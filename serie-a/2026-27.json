@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-11-28T15:01:19.7796291+00:00",
+  "generatedAt": "2026-11-28T17:01:21.2748717+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -40214,7 +40214,7 @@
       "title": "Frosinone - Parma",
       "session": "match",
       "startsAt": "2026-11-28T14:00:00+00:00",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "470",
         "name": "Frosinone Calcio",
@@ -40227,7 +40227,302 @@
         "shortName": "Parma",
         "logoUrl": "https://crests.football-data.org/112.png"
       },
-      "videos": []
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 28,
+            "type": "yellow",
+            "side": "away",
+            "player": "Enrico Del Prato",
+            "short": "Del Prato"
+          },
+          {
+            "minute": 33,
+            "type": "yellow",
+            "side": "home",
+            "player": "Ilario Monterisi",
+            "short": "Monterisi"
+          },
+          {
+            "minute": 41,
+            "type": "yellow",
+            "side": "away",
+            "player": "Hans Nicolussi Caviglia",
+            "short": "Nicolussi Caviglia"
+          },
+          {
+            "minute": 55,
+            "type": "goal",
+            "side": "home",
+            "player": "Tomas Bobcek",
+            "short": "Bobcek"
+          },
+          {
+            "minute": 61,
+            "type": "goal",
+            "side": "home",
+            "player": "Tomas Bobcek",
+            "short": "Bobcek"
+          },
+          {
+            "minute": 71,
+            "type": "yellow",
+            "side": "away",
+            "player": "Nesta Elphege",
+            "short": "Elphege"
+          },
+          {
+            "minute": 79,
+            "type": "goal",
+            "side": "home",
+            "player": "Tomas Bobcek",
+            "short": "Bobcek"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 22,
+              "name": "Lorenzo Palmisani",
+              "short": "Palmisani"
+            },
+            {
+              "number": 30,
+              "name": "Ilario Monterisi",
+              "short": "Monterisi"
+            },
+            {
+              "number": 3,
+              "name": "Gabriele Calvani",
+              "short": "Calvani"
+            },
+            {
+              "number": 79,
+              "name": "Gabriele Bracaglia",
+              "short": "Bracaglia"
+            },
+            {
+              "number": 20,
+              "name": "Anthony Oyono",
+              "short": "Oyono"
+            },
+            {
+              "number": 10,
+              "name": "Romano Schmid",
+              "short": "Schmid"
+            },
+            {
+              "number": 14,
+              "name": "Giacomo Calo",
+              "short": "Calo"
+            },
+            {
+              "number": 73,
+              "name": "Patrizio Masini",
+              "short": "Masini"
+            },
+            {
+              "number": 89,
+              "name": "Tomas Bobcek",
+              "short": "Bobcek"
+            },
+            {
+              "number": 17,
+              "name": "Giorgi Kvernadze",
+              "short": "Kvernadze"
+            },
+            {
+              "number": 7,
+              "name": "Farès Ghedjemis",
+              "short": "Ghedjemis"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "in": {
+                "number": 2,
+                "name": "Giorgio Cittadini",
+                "short": "Cittadini"
+              },
+              "out": {
+                "number": 30,
+                "name": "Ilario Monterisi",
+                "short": "Monterisi"
+              }
+            },
+            {
+              "minute": 74,
+              "in": {
+                "number": 24,
+                "name": "Alessio Zerbin",
+                "short": "Zerbin"
+              },
+              "out": {
+                "number": 17,
+                "name": "Giorgi Kvernadze",
+                "short": "Kvernadze"
+              }
+            },
+            {
+              "minute": 78,
+              "in": {
+                "number": 16,
+                "name": "Matteo Cichella",
+                "short": "Cichella"
+              },
+              "out": {
+                "number": 14,
+                "name": "Giacomo Calo",
+                "short": "Calo"
+              }
+            },
+            {
+              "minute": 79,
+              "in": {
+                "number": 71,
+                "name": "Aleksa Terzic",
+                "short": "Terzic"
+              },
+              "out": {
+                "number": 79,
+                "name": "Gabriele Bracaglia",
+                "short": "Bracaglia"
+              }
+            },
+            {
+              "minute": 82,
+              "in": {
+                "number": 40,
+                "name": "Seydou Fini",
+                "short": "Fini"
+              },
+              "out": {
+                "number": 89,
+                "name": "Tomas Bobcek",
+                "short": "Bobcek"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 30,
+              "name": "Giovanni Daffara",
+              "short": "Daffara"
+            },
+            {
+              "number": 37,
+              "name": "Mariano Troilo",
+              "short": "Troilo"
+            },
+            {
+              "number": 3,
+              "name": "Abdoulaye Ndiaye",
+              "short": "Ndiaye"
+            },
+            {
+              "number": 15,
+              "name": "Enrico Del Prato",
+              "short": "Del Prato"
+            },
+            {
+              "number": 16,
+              "name": "Mandela Keita",
+              "short": "Keita"
+            },
+            {
+              "number": 80,
+              "name": "Giovanni Fabbian",
+              "short": "Fabbian"
+            },
+            {
+              "number": 41,
+              "name": "Hans Nicolussi Caviglia",
+              "short": "Nicolussi Caviglia"
+            },
+            {
+              "number": 29,
+              "name": "Franco Carboni",
+              "short": "Carboni"
+            },
+            {
+              "number": 8,
+              "name": "Benjamin Cremaschi",
+              "short": "Cremaschi"
+            },
+            {
+              "number": 19,
+              "name": "El Bilal Toure",
+              "short": "Toure"
+            },
+            {
+              "number": 23,
+              "name": "Nesta Elphege",
+              "short": "Elphege"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 59,
+              "in": {
+                "number": 11,
+                "name": "Pontus Almqvist",
+                "short": "Almqvist"
+              },
+              "out": {
+                "number": 80,
+                "name": "Giovanni Fabbian",
+                "short": "Fabbian"
+              }
+            },
+            {
+              "minute": 59,
+              "in": {
+                "number": 27,
+                "name": "Sascha Britschgi",
+                "short": "Britschgi"
+              },
+              "out": {
+                "number": 29,
+                "name": "Franco Carboni",
+                "short": "Carboni"
+              }
+            },
+            {
+              "minute": 60,
+              "in": {
+                "number": 10,
+                "name": "Adrián Bernabé",
+                "short": "Bernabé"
+              },
+              "out": {
+                "number": 41,
+                "name": "Hans Nicolussi Caviglia",
+                "short": "Nicolussi Caviglia"
+              }
+            },
+            {
+              "minute": 71,
+              "in": {
+                "number": 20,
+                "name": "Matija Frigan",
+                "short": "Frigan"
+              },
+              "out": {
+                "number": 8,
+                "name": "Benjamin Cremaschi",
+                "short": "Cremaschi"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "serie-a-2026-27-558514",
@@ -46427,6 +46722,19 @@
         {
           "pos": 6,
           "posText": "6",
+          "name": "Frosinone",
+          "code": "FRO",
+          "points": 23,
+          "wins": 7,
+          "played": 13,
+          "draws": 2,
+          "losses": 4,
+          "goalDifference": 8,
+          "zone": "conference"
+        },
+        {
+          "pos": 7,
+          "posText": "7",
           "name": "Juventus",
           "code": "JUV",
           "points": 21,
@@ -46434,20 +46742,7 @@
           "played": 12,
           "draws": 3,
           "losses": 3,
-          "goalDifference": 7,
-          "zone": "conference"
-        },
-        {
-          "pos": 7,
-          "posText": "7",
-          "name": "Frosinone",
-          "code": "FRO",
-          "points": 20,
-          "wins": 6,
-          "played": 12,
-          "draws": 2,
-          "losses": 4,
-          "goalDifference": 5
+          "goalDifference": 7
         },
         {
           "pos": 8,
@@ -46560,18 +46855,6 @@
         {
           "pos": 17,
           "posText": "17",
-          "name": "Parma",
-          "code": "PAR",
-          "points": 8,
-          "wins": 2,
-          "played": 12,
-          "draws": 2,
-          "losses": 8,
-          "goalDifference": -12
-        },
-        {
-          "pos": 18,
-          "posText": "18",
           "name": "Sassuolo",
           "code": "SAS",
           "points": 8,
@@ -46579,6 +46862,18 @@
           "played": 12,
           "draws": 2,
           "losses": 8,
+          "goalDifference": -15
+        },
+        {
+          "pos": 18,
+          "posText": "18",
+          "name": "Parma",
+          "code": "PAR",
+          "points": 8,
+          "wins": 2,
+          "played": 13,
+          "draws": 2,
+          "losses": 9,
           "goalDifference": -15,
           "zone": "relegation"
         },

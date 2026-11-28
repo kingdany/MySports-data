@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T15:01:19.7796291+00:00",
+  "generatedAt": "2026-11-28T17:01:21.2748717+00:00",
   "events": [
     {
       "id": "wwe-2026-survivor-series-wargames-2026",
@@ -12,43 +12,6 @@
       "venue": "Daikin Park",
       "city": "Houston, Texas",
       "status": "scheduled",
-      "videos": []
-    },
-    {
-      "id": "serie-a-2026-27-558513",
-      "competition": "serie-a",
-      "season": "2026-27",
-      "round": 13,
-      "title": "Frosinone - Parma",
-      "session": "match",
-      "startsAt": "2026-11-28T14:00:00+00:00",
-      "status": "live",
-      "homeTeam": {
-        "id": "470",
-        "name": "Frosinone Calcio",
-        "shortName": "Frosinone",
-        "logoUrl": "https://crests.football-data.org/470.png"
-      },
-      "awayTeam": {
-        "id": "112",
-        "name": "Parma Calcio 1913",
-        "shortName": "Parma",
-        "logoUrl": "https://crests.football-data.org/112.png"
-      },
-      "videos": []
-    },
-    {
-      "id": "f1-2026-22-fp3",
-      "competition": "f1",
-      "season": "2026",
-      "round": 22,
-      "title": "Qatar Grand Prix",
-      "session": "fp3",
-      "startsAt": "2026-11-28T14:30:00+00:00",
-      "venue": "Lusail International Circuit",
-      "city": "Lusail",
-      "country": "Qatar",
-      "status": "live",
       "videos": []
     },
     {
@@ -1975,6 +1938,46 @@
         "name": "Venezia FC",
         "shortName": "Venezia",
         "logoUrl": "https://crests.football-data.org/454.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "serie-a-2026-27-558492",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 15,
+      "title": "Lecce - Sassuolo",
+      "session": "match",
+      "startsAt": "2026-12-12T17:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "5890",
+        "name": "US Lecce",
+        "shortName": "Lecce",
+        "logoUrl": "https://crests.football-data.org/5890.png"
+      },
+      "awayTeam": {
+        "id": "471",
+        "name": "US Sassuolo Calcio",
+        "shortName": "Sassuolo",
+        "logoUrl": "https://crests.football-data.org/471.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "coppa-intercontinentale-2026-401931575",
+      "competition": "coppa-intercontinentale",
+      "season": "2026",
+      "stage": "challenger",
+      "title": "Da definire - Mamelodi Sundowns",
+      "session": "match",
+      "startsAt": "2026-12-12T17:00:00+00:00",
+      "status": "scheduled",
+      "awayTeam": {
+        "id": "espn-7084",
+        "name": "Mamelodi Sundowns",
+        "shortName": "Mamelodi Sundowns",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7084.png"
       },
       "videos": []
     }
