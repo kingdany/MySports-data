@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-11-28T19:01:09.5641033+00:00",
+  "generatedAt": "2026-11-28T21:01:21.7886865+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -40851,7 +40851,7 @@
       "title": "Inter - Genoa",
       "session": "match",
       "startsAt": "2026-11-28T19:45:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "108",
         "name": "FC Internazionale Milano",
@@ -47227,6 +47227,13 @@
           "points": 8
         },
         {
+          "pos": 3,
+          "posText": "3",
+          "name": "Marcus Thuram-Ulien",
+          "team": "Inter",
+          "points": 8
+        },
+        {
           "pos": 4,
           "posText": "4",
           "name": "Nikola Krstović",
@@ -47252,13 +47259,6 @@
           "posText": "5",
           "name": "Milutin Osmajić",
           "team": "Genoa",
-          "points": 6
-        },
-        {
-          "pos": 5,
-          "posText": "5",
-          "name": "Marcus Thuram-Ulien",
-          "team": "Inter",
           "points": 6
         },
         {
@@ -47301,6 +47301,13 @@
           "posText": "6",
           "name": "Rodrigo Mora",
           "team": "Roma",
+          "points": 5
+        },
+        {
+          "pos": 6,
+          "posText": "6",
+          "name": "Lautaro Martínez",
+          "team": "Inter",
           "points": 5
         },
         {

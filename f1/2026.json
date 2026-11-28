@@ -1,7 +1,7 @@
 {
   "competition": "f1",
   "season": "2026",
-  "generatedAt": "2026-11-28T19:01:09.5641033+00:00",
+  "generatedAt": "2026-11-28T21:01:21.7886865+00:00",
   "events": [
     {
       "id": "f1-2026-1-fp1",
@@ -2792,7 +2792,7 @@
       "round": 4,
       "title": "Miami Grand Prix",
       "session": "race",
-      "startsAt": "2026-05-03T20:00:00+00:00",
+      "startsAt": "2026-05-03T17:00:00+00:00",
       "venue": "Miami International Autodrome",
       "city": "Miami",
       "country": "USA",
@@ -13999,8 +13999,17 @@
       "venue": "Lusail International Circuit",
       "city": "Lusail",
       "country": "Qatar",
-      "status": "live",
-      "videos": []
+      "status": "finished",
+      "videos": [
+        {
+          "videoId": "LAA8736A8MM",
+          "title": "F1, GP del Qatar, gli highlights delle qualifiche a Lusail",
+          "thumbnailUrl": "https://i.ytimg.com/vi/LAA8736A8MM/hqdefault.jpg",
+          "publishedAt": "2026-11-28T19:34:50+00:00",
+          "source": "Sky Sport F1",
+          "duration": "2:29"
+        }
+      ]
     },
     {
       "id": "f1-2026-22-race",
