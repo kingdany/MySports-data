@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T13:01:27.8894915+00:00",
+  "generatedAt": "2026-11-28T15:01:19.7796291+00:00",
   "events": [
     {
       "id": "wwe-2026-survivor-series-wargames-2026",
@@ -15,20 +15,6 @@
       "videos": []
     },
     {
-      "id": "motogp-2026-22-sprint",
-      "competition": "motogp",
-      "season": "2026",
-      "round": 22,
-      "title": "Grand Prix of Valencia",
-      "session": "sprint",
-      "startsAt": "2026-11-28T14:00:00+00:00",
-      "venue": "Circuit Ricardo Tormo",
-      "city": "Cheste",
-      "country": "Spain",
-      "status": "scheduled",
-      "videos": []
-    },
-    {
       "id": "serie-a-2026-27-558513",
       "competition": "serie-a",
       "season": "2026-27",
@@ -36,7 +22,7 @@
       "title": "Frosinone - Parma",
       "session": "match",
       "startsAt": "2026-11-28T14:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "470",
         "name": "Frosinone Calcio",
@@ -62,7 +48,7 @@
       "venue": "Lusail International Circuit",
       "city": "Lusail",
       "country": "Qatar",
-      "status": "scheduled",
+      "status": "live",
       "videos": []
     },
     {
@@ -878,6 +864,23 @@
         "name": "Galatasaray SK",
         "shortName": "Galatasaray",
         "logoUrl": "https://crests.football-data.org/610.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "coppa-intercontinentale-2026-401931552",
+      "competition": "coppa-intercontinentale",
+      "season": "2026",
+      "stage": "round_2",
+      "title": "Da definire - Toluca",
+      "session": "match",
+      "startsAt": "2026-12-09T17:00:00+00:00",
+      "status": "scheduled",
+      "awayTeam": {
+        "id": "espn-223",
+        "name": "Toluca",
+        "shortName": "Toluca",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/223.png"
       },
       "videos": []
     },
@@ -1950,6 +1953,29 @@
       "venue": "RAC Arena",
       "city": "Perth, Western Australia, Australia",
       "status": "scheduled",
+      "videos": []
+    },
+    {
+      "id": "serie-a-2026-27-558494",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 15,
+      "title": "Cagliari - Venezia",
+      "session": "match",
+      "startsAt": "2026-12-12T14:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "104",
+        "name": "Cagliari Calcio",
+        "shortName": "Cagliari",
+        "logoUrl": "https://crests.football-data.org/104.png"
+      },
+      "awayTeam": {
+        "id": "454",
+        "name": "Venezia FC",
+        "shortName": "Venezia",
+        "logoUrl": "https://crests.football-data.org/454.png"
+      },
       "videos": []
     }
   ]

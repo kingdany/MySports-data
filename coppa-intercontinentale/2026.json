@@ -1,7 +1,7 @@
 {
   "competition": "coppa-intercontinentale",
   "season": "2026",
-  "generatedAt": "2026-11-28T13:01:27.8894915+00:00",
+  "generatedAt": "2026-11-28T15:01:19.7796291+00:00",
   "events": [
     {
       "id": "coppa-intercontinentale-2026-401909659",
@@ -661,6 +661,57 @@
           ]
         }
       }
+    },
+    {
+      "id": "coppa-intercontinentale-2026-401931552",
+      "competition": "coppa-intercontinentale",
+      "season": "2026",
+      "stage": "round_2",
+      "title": "Da definire - Toluca",
+      "session": "match",
+      "startsAt": "2026-12-09T17:00:00+00:00",
+      "status": "scheduled",
+      "awayTeam": {
+        "id": "espn-223",
+        "name": "Toluca",
+        "shortName": "Toluca",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/223.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "coppa-intercontinentale-2026-401931575",
+      "competition": "coppa-intercontinentale",
+      "season": "2026",
+      "stage": "challenger",
+      "title": "Da definire - Mamelodi Sundowns",
+      "session": "match",
+      "startsAt": "2026-12-12T17:00:00+00:00",
+      "status": "scheduled",
+      "awayTeam": {
+        "id": "espn-7084",
+        "name": "Mamelodi Sundowns",
+        "shortName": "Mamelodi Sundowns",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7084.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "coppa-intercontinentale-2026-401931554",
+      "competition": "coppa-intercontinentale",
+      "season": "2026",
+      "stage": "final",
+      "title": "PSG - Da definire",
+      "session": "match",
+      "startsAt": "2026-12-16T16:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-160",
+        "name": "Paris Saint-Germain",
+        "shortName": "PSG",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png"
+      },
+      "videos": []
     }
   ],
   "standings": [
