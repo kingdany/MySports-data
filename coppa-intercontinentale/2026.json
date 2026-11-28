@@ -1,7 +1,7 @@
 {
   "competition": "coppa-intercontinentale",
   "season": "2026",
-  "generatedAt": "2026-11-28T21:01:21.7886865+00:00",
+  "generatedAt": "2026-11-28T23:01:24.1194788+00:00",
   "events": [
     {
       "id": "coppa-intercontinentale-2026-401909659",
@@ -667,10 +667,16 @@
       "competition": "coppa-intercontinentale",
       "season": "2026",
       "stage": "round_2",
-      "title": "Da definire - Toluca",
+      "title": "Palmeiras - Toluca",
       "session": "match",
       "startsAt": "2026-12-09T17:00:00+00:00",
       "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-2029",
+        "name": "Palmeiras",
+        "shortName": "Palmeiras",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2029.png"
+      },
       "awayTeam": {
         "id": "espn-223",
         "name": "Toluca",

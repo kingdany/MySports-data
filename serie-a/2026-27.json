@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-11-28T21:01:21.7886865+00:00",
+  "generatedAt": "2026-11-28T23:01:24.1194788+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -40214,7 +40214,7 @@
       "title": "Frosinone - Parma",
       "session": "match",
       "startsAt": "2026-11-28T14:00:00+00:00",
-      "status": "finished",
+      "status": "scheduled",
       "homeTeam": {
         "id": "470",
         "name": "Frosinone Calcio",
@@ -40227,18 +40227,7 @@
         "shortName": "Parma",
         "logoUrl": "https://crests.football-data.org/112.png"
       },
-      "homeScore": 3,
-      "awayScore": 0,
-      "videos": [
-        {
-          "videoId": "odDHhgKpuW8",
-          "title": "Frosinone-Parma 3-0: gol e highlights | Serie A",
-          "thumbnailUrl": "https://i.ytimg.com/vi/odDHhgKpuW8/hqdefault.jpg",
-          "publishedAt": "2026-11-28T18:53:10+00:00",
-          "source": "Sky Sport",
-          "duration": "3:22"
-        }
-      ],
+      "videos": [],
       "details": {
         "version": 2,
         "incidents": [
@@ -40541,7 +40530,7 @@
       "title": "Torino - Lazio",
       "session": "match",
       "startsAt": "2026-11-28T17:00:00+00:00",
-      "status": "finished",
+      "status": "scheduled",
       "homeTeam": {
         "id": "586",
         "name": "Torino FC",
@@ -40554,8 +40543,6 @@
         "shortName": "Lazio",
         "logoUrl": "https://crests.football-data.org/110.png"
       },
-      "homeScore": 1,
-      "awayScore": 2,
       "videos": [],
       "details": {
         "version": 2,
@@ -40851,7 +40838,7 @@
       "title": "Inter - Genoa",
       "session": "match",
       "startsAt": "2026-11-28T19:45:00+00:00",
-      "status": "live",
+      "status": "scheduled",
       "homeTeam": {
         "id": "108",
         "name": "FC Internazionale Milano",
@@ -46966,6 +46953,19 @@
         {
           "pos": 2,
           "posText": "2",
+          "name": "Inter",
+          "code": "INT",
+          "points": 32,
+          "wins": 10,
+          "played": 13,
+          "draws": 2,
+          "losses": 1,
+          "goalDifference": 19,
+          "zone": "champions"
+        },
+        {
+          "pos": 3,
+          "posText": "3",
           "name": "Roma",
           "code": "ROM",
           "points": 30,
@@ -46974,19 +46974,6 @@
           "draws": 3,
           "losses": 0,
           "goalDifference": 25,
-          "zone": "champions"
-        },
-        {
-          "pos": 3,
-          "posText": "3",
-          "name": "Inter",
-          "code": "INT",
-          "points": 29,
-          "wins": 9,
-          "played": 12,
-          "draws": 2,
-          "losses": 1,
-          "goalDifference": 15,
           "zone": "champions"
         },
         {
@@ -47071,10 +47058,10 @@
           "code": "GEN",
           "points": 16,
           "wins": 5,
-          "played": 12,
+          "played": 13,
           "draws": 1,
-          "losses": 6,
-          "goalDifference": -3
+          "losses": 7,
+          "goalDifference": -7
         },
         {
           "pos": 11,
