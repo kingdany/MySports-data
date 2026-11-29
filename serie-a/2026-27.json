@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-11-29T17:01:24.9333216+00:00",
+  "generatedAt": "2026-11-29T19:01:12.4157404+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -41214,7 +41214,16 @@
       },
       "homeScore": 1,
       "awayScore": 0,
-      "videos": [],
+      "videos": [
+        {
+          "videoId": "FuHqshBsGuo",
+          "title": "Udinese-Fiorentina 1-0: gol e highlights | Serie A",
+          "thumbnailUrl": "https://i.ytimg.com/vi/FuHqshBsGuo/hqdefault.jpg",
+          "publishedAt": "2026-11-29T16:25:10+00:00",
+          "source": "Sky Sport",
+          "duration": "2:44"
+        }
+      ],
       "details": {
         "version": 2,
         "incidents": [
@@ -41511,7 +41520,16 @@
       },
       "homeScore": 0,
       "awayScore": 0,
-      "videos": [],
+      "videos": [
+        {
+          "videoId": "xSKLGO5ssPI",
+          "title": "Sassuolo-Napoli: highlights | Serie A",
+          "thumbnailUrl": "https://i.ytimg.com/vi/xSKLGO5ssPI/hqdefault.jpg",
+          "publishedAt": "2026-11-29T18:55:07+00:00",
+          "source": "Sky Sport",
+          "duration": "2:39"
+        }
+      ],
       "details": {
         "version": 2,
         "incidents": [
@@ -41770,7 +41788,7 @@
       "title": "Roma - Monza",
       "session": "match",
       "startsAt": "2026-11-29T17:00:00+00:00",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "100",
         "name": "AS Roma",
@@ -41783,7 +41801,315 @@
         "shortName": "Monza",
         "logoUrl": "https://crests.football-data.org/5911.png"
       },
-      "videos": []
+      "homeScore": 4,
+      "awayScore": 0,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 12,
+            "type": "goal",
+            "side": "home",
+            "player": "Donyell Malen",
+            "short": "Malen"
+          },
+          {
+            "minute": 24,
+            "type": "goal",
+            "side": "home",
+            "player": "Matìas Soulè",
+            "short": "Soulè"
+          },
+          {
+            "minute": 36,
+            "type": "goal",
+            "side": "home",
+            "player": "Matìas Soulè",
+            "short": "Soulè"
+          },
+          {
+            "minute": 66,
+            "type": "yellow",
+            "side": "away",
+            "player": "Andrea Carboni",
+            "short": "Carboni"
+          },
+          {
+            "minute": 74,
+            "type": "yellow",
+            "side": "home",
+            "player": "Leonardo Balerdi",
+            "short": "Balerdi"
+          },
+          {
+            "minute": 90,
+            "addedTime": 1,
+            "type": "goal",
+            "side": "home",
+            "player": "Santiago Castro",
+            "short": "Castro"
+          },
+          {
+            "minute": 90,
+            "addedTime": 4,
+            "type": "yellow",
+            "side": "home",
+            "player": "Niccolò Pisilli",
+            "short": "Pisilli"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 99,
+              "name": "Mile Svilar",
+              "short": "Svilar"
+            },
+            {
+              "number": 5,
+              "name": "Evan Ndicka",
+              "short": "Ndicka"
+            },
+            {
+              "number": 22,
+              "name": "Mario Hermoso",
+              "short": "Hermoso"
+            },
+            {
+              "number": 26,
+              "name": "Leonardo Balerdi",
+              "short": "Balerdi"
+            },
+            {
+              "number": 17,
+              "name": "Manu Koné",
+              "short": "Koné"
+            },
+            {
+              "number": 4,
+              "name": "Bryan Cristante",
+              "short": "Cristante"
+            },
+            {
+              "number": 43,
+              "name": "Wesley"
+            },
+            {
+              "number": 77,
+              "name": "Emanuele Lulli",
+              "short": "Lulli"
+            },
+            {
+              "number": 14,
+              "name": "Donyell Malen",
+              "short": "Malen"
+            },
+            {
+              "number": 86,
+              "name": "Rodrigo Mora",
+              "short": "Mora"
+            },
+            {
+              "number": 18,
+              "name": "Matìas Soulè",
+              "short": "Soulè"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "in": {
+                "number": 9,
+                "name": "Santiago Castro",
+                "short": "Castro"
+              },
+              "out": {
+                "number": 14,
+                "name": "Donyell Malen",
+                "short": "Malen"
+              }
+            },
+            {
+              "minute": 58,
+              "in": {
+                "number": 21,
+                "name": "Paulo Dybala",
+                "short": "Dybala"
+              },
+              "out": {
+                "number": 18,
+                "name": "Matìas Soulè",
+                "short": "Soulè"
+              }
+            },
+            {
+              "minute": 70,
+              "in": {
+                "number": 87,
+                "name": "Daniele Ghilardi",
+                "short": "Ghilardi"
+              },
+              "out": {
+                "number": 43,
+                "name": "Wesley"
+              }
+            },
+            {
+              "minute": 71,
+              "in": {
+                "number": 3,
+                "name": "Konstantinos Koulierakis",
+                "short": "Koulierakis"
+              },
+              "out": {
+                "number": 22,
+                "name": "Mario Hermoso",
+                "short": "Hermoso"
+              }
+            },
+            {
+              "minute": 88,
+              "in": {
+                "number": 61,
+                "name": "Niccolò Pisilli",
+                "short": "Pisilli"
+              },
+              "out": {
+                "number": 86,
+                "name": "Rodrigo Mora",
+                "short": "Mora"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 20,
+              "name": "Demba Thiam",
+              "short": "Thiam"
+            },
+            {
+              "number": 2,
+              "name": "Saba Goglichidze",
+              "short": "Goglichidze"
+            },
+            {
+              "number": 44,
+              "name": "Andrea Carboni",
+              "short": "Carboni"
+            },
+            {
+              "number": 60,
+              "name": "Eddy Kouadio",
+              "short": "Kouadio"
+            },
+            {
+              "number": 32,
+              "name": "Matteo Pessina",
+              "short": "Pessina"
+            },
+            {
+              "number": 21,
+              "name": "Leonardo Colombo",
+              "short": "Colombo"
+            },
+            {
+              "number": 7,
+              "name": "Ricardo Mangas",
+              "short": "Mangas"
+            },
+            {
+              "number": 19,
+              "name": "Samuele Birindelli",
+              "short": "Birindelli"
+            },
+            {
+              "number": 9,
+              "name": "Gustavo Varela",
+              "short": "Varela"
+            },
+            {
+              "number": 46,
+              "name": "Jay Robinson",
+              "short": "Robinson"
+            },
+            {
+              "number": 47,
+              "name": "Dany Mota",
+              "short": "Mota"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 52,
+              "in": {
+                "number": 4,
+                "name": "Jan Ziólkowski",
+                "short": "Ziólkowski"
+              },
+              "out": {
+                "number": 2,
+                "name": "Saba Goglichidze",
+                "short": "Goglichidze"
+              }
+            },
+            {
+              "minute": 68,
+              "in": {
+                "number": 3,
+                "name": "Lorenzo Lucchesi",
+                "short": "Lucchesi"
+              },
+              "out": {
+                "number": 44,
+                "name": "Andrea Carboni",
+                "short": "Carboni"
+              }
+            },
+            {
+              "minute": 69,
+              "in": {
+                "number": 22,
+                "name": "Exequiel Zeballos",
+                "short": "Zeballos"
+              },
+              "out": {
+                "number": 46,
+                "name": "Jay Robinson",
+                "short": "Robinson"
+              }
+            },
+            {
+              "minute": 84,
+              "in": {
+                "number": 8,
+                "name": "Manga Foe Ondoa",
+                "short": "Foe Ondoa"
+              },
+              "out": {
+                "number": 21,
+                "name": "Leonardo Colombo",
+                "short": "Colombo"
+              }
+            },
+            {
+              "minute": 84,
+              "in": {
+                "number": 27,
+                "name": "Idrissa Touré",
+                "short": "Touré"
+              },
+              "out": {
+                "number": 19,
+                "name": "Samuele Birindelli",
+                "short": "Birindelli"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "serie-a-2026-27-558511",
@@ -47816,6 +48142,19 @@
         {
           "pos": 2,
           "posText": "2",
+          "name": "Roma",
+          "code": "ROM",
+          "points": 33,
+          "wins": 10,
+          "played": 13,
+          "draws": 3,
+          "losses": 0,
+          "goalDifference": 29,
+          "zone": "champions"
+        },
+        {
+          "pos": 3,
+          "posText": "3",
           "name": "Inter",
           "code": "INT",
           "points": 32,
@@ -47824,19 +48163,6 @@
           "draws": 2,
           "losses": 1,
           "goalDifference": 19,
-          "zone": "champions"
-        },
-        {
-          "pos": 3,
-          "posText": "3",
-          "name": "Roma",
-          "code": "ROM",
-          "points": 30,
-          "wins": 9,
-          "played": 12,
-          "draws": 3,
-          "losses": 0,
-          "goalDifference": 25,
           "zone": "champions"
         },
         {
@@ -47969,10 +48295,10 @@
           "code": "MON",
           "points": 10,
           "wins": 3,
-          "played": 12,
+          "played": 13,
           "draws": 1,
-          "losses": 8,
-          "goalDifference": -5
+          "losses": 9,
+          "goalDifference": -9
         },
         {
           "pos": 15,
@@ -48060,7 +48386,7 @@
           "posText": "1",
           "name": "Donyell Malen",
           "team": "Roma",
-          "points": 12
+          "points": 13
         },
         {
           "pos": 2,
@@ -48144,6 +48470,13 @@
           "posText": "6",
           "name": "Davide Frattesi",
           "team": "Lazio",
+          "points": 5
+        },
+        {
+          "pos": 6,
+          "posText": "6",
+          "name": "Matias Soule",
+          "team": "Roma",
           "points": 5
         },
         {
