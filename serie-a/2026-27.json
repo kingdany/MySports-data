@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-11-29T15:01:20.9800268+00:00",
+  "generatedAt": "2026-11-29T17:01:24.9333216+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -41496,7 +41496,7 @@
       "title": "Sassuolo - Napoli",
       "session": "match",
       "startsAt": "2026-11-29T14:00:00+00:00",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "471",
         "name": "US Sassuolo Calcio",
@@ -41509,7 +41509,258 @@
         "shortName": "Napoli",
         "logoUrl": "https://crests.football-data.org/113.png"
       },
-      "videos": []
+      "homeScore": 0,
+      "awayScore": 0,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 35,
+            "type": "yellow",
+            "side": "home",
+            "player": "Jay Idzes",
+            "short": "Idzes"
+          },
+          {
+            "minute": 57,
+            "type": "yellow",
+            "side": "home",
+            "player": "Nemanja Matic",
+            "short": "Matic"
+          },
+          {
+            "minute": 80,
+            "type": "yellow",
+            "side": "away",
+            "player": "David Neres",
+            "short": "Neres"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 49,
+              "name": "Arijanet Muric",
+              "short": "Muric"
+            },
+            {
+              "number": 15,
+              "name": "Duje Caleta-Car",
+              "short": "Caleta-Car"
+            },
+            {
+              "number": 21,
+              "name": "Jay Idzes",
+              "short": "Idzes"
+            },
+            {
+              "number": 3,
+              "name": "Josh Doig",
+              "short": "Doig"
+            },
+            {
+              "number": 6,
+              "name": "Sebastian Walukiewicz",
+              "short": "Walukiewicz"
+            },
+            {
+              "number": 18,
+              "name": "Nemanja Matic",
+              "short": "Matic"
+            },
+            {
+              "number": 42,
+              "name": "Kristian Thorstvedt",
+              "short": "Thorstvedt"
+            },
+            {
+              "number": 55,
+              "name": "Sulemana"
+            },
+            {
+              "number": 9,
+              "name": "Kieron Bowie",
+              "short": "Bowie"
+            },
+            {
+              "number": 45,
+              "name": "Armand Laurienté",
+              "short": "Laurienté"
+            },
+            {
+              "number": 10,
+              "name": "Domenico Berardi",
+              "short": "Berardi"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 64,
+              "in": {
+                "number": 94,
+                "name": "Sebastiano Esposito",
+                "short": "Esposito"
+              },
+              "out": {
+                "number": 9,
+                "name": "Kieron Bowie",
+                "short": "Bowie"
+              }
+            },
+            {
+              "minute": 65,
+              "in": {
+                "number": 33,
+                "name": "Rafael Obrador",
+                "short": "Obrador"
+              },
+              "out": {
+                "number": 3,
+                "name": "Josh Doig",
+                "short": "Doig"
+              }
+            },
+            {
+              "minute": 70,
+              "in": {
+                "number": 50,
+                "name": "Darryl Bakola",
+                "short": "Bakola"
+              },
+              "out": {
+                "number": 55,
+                "name": "Sulemana"
+              }
+            },
+            {
+              "minute": 77,
+              "in": {
+                "number": 25,
+                "name": "Benjamín Domínguez",
+                "short": "Domínguez"
+              },
+              "out": {
+                "number": 45,
+                "name": "Armand Laurienté",
+                "short": "Laurienté"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 32,
+              "name": "Vanja Milinkovic-Savic",
+              "short": "Milinkovic-Savic"
+            },
+            {
+              "number": 13,
+              "name": "Amir Rrahmani",
+              "short": "Rrahmani"
+            },
+            {
+              "number": 31,
+              "name": "Sam Beukema",
+              "short": "Beukema"
+            },
+            {
+              "number": 17,
+              "name": "Mathías Olivera",
+              "short": "Olivera"
+            },
+            {
+              "number": 37,
+              "name": "Leonardo Spinazzola",
+              "short": "Spinazzola"
+            },
+            {
+              "number": 6,
+              "name": "Billy Gilmour",
+              "short": "Gilmour"
+            },
+            {
+              "number": 8,
+              "name": "Scott McTominay",
+              "short": "McTominay"
+            },
+            {
+              "number": 99,
+              "name": "Frank Anguissa",
+              "short": "Anguissa"
+            },
+            {
+              "number": 19,
+              "name": "Rasmus Højlund",
+              "short": "Højlund"
+            },
+            {
+              "number": 70,
+              "name": "Noa Lang",
+              "short": "Lang"
+            },
+            {
+              "number": 21,
+              "name": "Matteo Politano",
+              "short": "Politano"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 62,
+              "in": {
+                "number": 7,
+                "name": "David Neres",
+                "short": "Neres"
+              },
+              "out": {
+                "number": 21,
+                "name": "Matteo Politano",
+                "short": "Politano"
+              }
+            },
+            {
+              "minute": 62,
+              "in": {
+                "number": 2,
+                "name": "Costantino Favasuli",
+                "short": "Favasuli"
+              },
+              "out": {
+                "number": 17,
+                "name": "Mathías Olivera",
+                "short": "Olivera"
+              }
+            },
+            {
+              "minute": 77,
+              "in": {
+                "number": 23,
+                "name": "Giovane"
+              },
+              "out": {
+                "number": 99,
+                "name": "Frank Anguissa",
+                "short": "Anguissa"
+              }
+            },
+            {
+              "minute": 83,
+              "in": {
+                "number": 20,
+                "name": "Lorenzo Lucca",
+                "short": "Lucca"
+              },
+              "out": {
+                "number": 19,
+                "name": "Rasmus Højlund",
+                "short": "Højlund"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "serie-a-2026-27-558512",
@@ -47642,6 +47893,18 @@
         {
           "pos": 8,
           "posText": "8",
+          "name": "Napoli",
+          "code": "NAP",
+          "points": 19,
+          "wins": 5,
+          "played": 13,
+          "draws": 4,
+          "losses": 4,
+          "goalDifference": 5
+        },
+        {
+          "pos": 9,
+          "posText": "9",
           "name": "Bologna",
           "code": "BOL",
           "points": 19,
@@ -47650,18 +47913,6 @@
           "draws": 4,
           "losses": 4,
           "goalDifference": 2
-        },
-        {
-          "pos": 9,
-          "posText": "9",
-          "name": "Napoli",
-          "code": "NAP",
-          "points": 18,
-          "wins": 5,
-          "played": 12,
-          "draws": 3,
-          "losses": 4,
-          "goalDifference": 5
         },
         {
           "pos": 10,
@@ -47764,10 +48015,10 @@
           "posText": "18",
           "name": "Sassuolo",
           "code": "SAS",
-          "points": 8,
+          "points": 9,
           "wins": 2,
-          "played": 12,
-          "draws": 2,
+          "played": 13,
+          "draws": 3,
           "losses": 8,
           "goalDifference": -15,
           "zone": "relegation"

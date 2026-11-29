@@ -1,6 +1,280 @@
 {
-  "generatedAt": "2026-11-29T15:01:20.9800268+00:00",
+  "generatedAt": "2026-11-29T17:01:24.9333216+00:00",
   "events": [
+    {
+      "id": "serie-a-2026-27-558509",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 13,
+      "title": "Sassuolo - Napoli",
+      "session": "match",
+      "startsAt": "2026-11-29T14:00:00+00:00",
+      "status": "finished",
+      "homeTeam": {
+        "id": "471",
+        "name": "US Sassuolo Calcio",
+        "shortName": "Sassuolo",
+        "logoUrl": "https://crests.football-data.org/471.png"
+      },
+      "awayTeam": {
+        "id": "113",
+        "name": "SSC Napoli",
+        "shortName": "Napoli",
+        "logoUrl": "https://crests.football-data.org/113.png"
+      },
+      "homeScore": 0,
+      "awayScore": 0,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 35,
+            "type": "yellow",
+            "side": "home",
+            "player": "Jay Idzes",
+            "short": "Idzes"
+          },
+          {
+            "minute": 57,
+            "type": "yellow",
+            "side": "home",
+            "player": "Nemanja Matic",
+            "short": "Matic"
+          },
+          {
+            "minute": 80,
+            "type": "yellow",
+            "side": "away",
+            "player": "David Neres",
+            "short": "Neres"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 49,
+              "name": "Arijanet Muric",
+              "short": "Muric"
+            },
+            {
+              "number": 15,
+              "name": "Duje Caleta-Car",
+              "short": "Caleta-Car"
+            },
+            {
+              "number": 21,
+              "name": "Jay Idzes",
+              "short": "Idzes"
+            },
+            {
+              "number": 3,
+              "name": "Josh Doig",
+              "short": "Doig"
+            },
+            {
+              "number": 6,
+              "name": "Sebastian Walukiewicz",
+              "short": "Walukiewicz"
+            },
+            {
+              "number": 18,
+              "name": "Nemanja Matic",
+              "short": "Matic"
+            },
+            {
+              "number": 42,
+              "name": "Kristian Thorstvedt",
+              "short": "Thorstvedt"
+            },
+            {
+              "number": 55,
+              "name": "Sulemana"
+            },
+            {
+              "number": 9,
+              "name": "Kieron Bowie",
+              "short": "Bowie"
+            },
+            {
+              "number": 45,
+              "name": "Armand Laurienté",
+              "short": "Laurienté"
+            },
+            {
+              "number": 10,
+              "name": "Domenico Berardi",
+              "short": "Berardi"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 64,
+              "in": {
+                "number": 94,
+                "name": "Sebastiano Esposito",
+                "short": "Esposito"
+              },
+              "out": {
+                "number": 9,
+                "name": "Kieron Bowie",
+                "short": "Bowie"
+              }
+            },
+            {
+              "minute": 65,
+              "in": {
+                "number": 33,
+                "name": "Rafael Obrador",
+                "short": "Obrador"
+              },
+              "out": {
+                "number": 3,
+                "name": "Josh Doig",
+                "short": "Doig"
+              }
+            },
+            {
+              "minute": 70,
+              "in": {
+                "number": 50,
+                "name": "Darryl Bakola",
+                "short": "Bakola"
+              },
+              "out": {
+                "number": 55,
+                "name": "Sulemana"
+              }
+            },
+            {
+              "minute": 77,
+              "in": {
+                "number": 25,
+                "name": "Benjamín Domínguez",
+                "short": "Domínguez"
+              },
+              "out": {
+                "number": 45,
+                "name": "Armand Laurienté",
+                "short": "Laurienté"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 32,
+              "name": "Vanja Milinkovic-Savic",
+              "short": "Milinkovic-Savic"
+            },
+            {
+              "number": 13,
+              "name": "Amir Rrahmani",
+              "short": "Rrahmani"
+            },
+            {
+              "number": 31,
+              "name": "Sam Beukema",
+              "short": "Beukema"
+            },
+            {
+              "number": 17,
+              "name": "Mathías Olivera",
+              "short": "Olivera"
+            },
+            {
+              "number": 37,
+              "name": "Leonardo Spinazzola",
+              "short": "Spinazzola"
+            },
+            {
+              "number": 6,
+              "name": "Billy Gilmour",
+              "short": "Gilmour"
+            },
+            {
+              "number": 8,
+              "name": "Scott McTominay",
+              "short": "McTominay"
+            },
+            {
+              "number": 99,
+              "name": "Frank Anguissa",
+              "short": "Anguissa"
+            },
+            {
+              "number": 19,
+              "name": "Rasmus Højlund",
+              "short": "Højlund"
+            },
+            {
+              "number": 70,
+              "name": "Noa Lang",
+              "short": "Lang"
+            },
+            {
+              "number": 21,
+              "name": "Matteo Politano",
+              "short": "Politano"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 62,
+              "in": {
+                "number": 7,
+                "name": "David Neres",
+                "short": "Neres"
+              },
+              "out": {
+                "number": 21,
+                "name": "Matteo Politano",
+                "short": "Politano"
+              }
+            },
+            {
+              "minute": 62,
+              "in": {
+                "number": 2,
+                "name": "Costantino Favasuli",
+                "short": "Favasuli"
+              },
+              "out": {
+                "number": 17,
+                "name": "Mathías Olivera",
+                "short": "Olivera"
+              }
+            },
+            {
+              "minute": 77,
+              "in": {
+                "number": 23,
+                "name": "Giovane"
+              },
+              "out": {
+                "number": 99,
+                "name": "Frank Anguissa",
+                "short": "Anguissa"
+              }
+            },
+            {
+              "minute": 83,
+              "in": {
+                "number": 20,
+                "name": "Lorenzo Lucca",
+                "short": "Lucca"
+              },
+              "out": {
+                "number": 19,
+                "name": "Rasmus Højlund",
+                "short": "Højlund"
+              }
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "motogp-2026-22-race",
       "competition": "motogp",
@@ -32028,719 +32302,6 @@
                 "number": 12,
                 "name": "Ben White",
                 "short": "White"
-              }
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "nations-league-2026-27-401861173",
-      "competition": "nations-league",
-      "season": "2026-27",
-      "round": 6,
-      "title": "Bielorussia - Albania",
-      "session": "match",
-      "startsAt": "2026-11-15T17:00:00+00:00",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-583",
-        "name": "Belarus",
-        "shortName": "Bielorussia",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/blr.png"
-      },
-      "awayTeam": {
-        "id": "espn-585",
-        "name": "Albania",
-        "shortName": "Albania",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/alb.png"
-      },
-      "homeScore": 0,
-      "awayScore": 2,
-      "videos": [],
-      "details": {
-        "version": 2,
-        "incidents": [
-          {
-            "minute": 28,
-            "type": "goal",
-            "side": "away",
-            "player": "Rey Manaj",
-            "short": "Manaj"
-          },
-          {
-            "minute": 31,
-            "type": "yellow",
-            "side": "home",
-            "player": "Roman Begunov",
-            "short": "Begunov"
-          },
-          {
-            "minute": 36,
-            "type": "yellow",
-            "side": "home",
-            "player": "German Barkovskiy",
-            "short": "Barkovskiy"
-          },
-          {
-            "minute": 57,
-            "type": "goal",
-            "side": "away",
-            "player": "Elseid Hysaj",
-            "short": "Hysaj"
-          },
-          {
-            "minute": 71,
-            "type": "yellow",
-            "side": "home",
-            "player": "Zakhar Volkov",
-            "short": "Volkov"
-          },
-          {
-            "minute": 85,
-            "type": "yellow",
-            "side": "home",
-            "player": "Trofim Melnichenko",
-            "short": "Melnichenko"
-          },
-          {
-            "minute": 87,
-            "type": "yellow",
-            "side": "away",
-            "player": "Mario Mitaj",
-            "short": "Mitaj"
-          },
-          {
-            "minute": 90,
-            "addedTime": 3,
-            "type": "yellow",
-            "side": "away",
-            "player": "Mirlind Daku",
-            "short": "Daku"
-          }
-        ],
-        "home": {
-          "starters": [
-            {
-              "number": 21,
-              "name": "Fedor Lapoukhov",
-              "short": "Lapoukhov"
-            },
-            {
-              "number": 20,
-              "name": "Zakhar Volkov",
-              "short": "Volkov"
-            },
-            {
-              "number": 13,
-              "name": "Kirill Gomanov",
-              "short": "Gomanov"
-            },
-            {
-              "number": 6,
-              "name": "Roman Begunov",
-              "short": "Begunov"
-            },
-            {
-              "number": 9,
-              "name": "Max Ebong",
-              "short": "Ebong"
-            },
-            {
-              "number": 8,
-              "name": "Aleksandr Selyava",
-              "short": "Selyava"
-            },
-            {
-              "number": 2,
-              "name": "Kirill Pechenin",
-              "short": "Pechenin"
-            },
-            {
-              "number": 4,
-              "name": "Anton Lukashov",
-              "short": "Lukashov"
-            },
-            {
-              "number": 11,
-              "name": "German Barkovskiy",
-              "short": "Barkovskiy"
-            },
-            {
-              "number": 7,
-              "name": "Artem Shumanskiy",
-              "short": "Shumanskiy"
-            },
-            {
-              "number": 22,
-              "name": "Artem Kontsevoy",
-              "short": "Kontsevoy"
-            }
-          ],
-          "substitutions": [
-            {
-              "minute": 62,
-              "in": {
-                "number": 23,
-                "name": "Trofim Melnichenko",
-                "short": "Melnichenko"
-              },
-              "out": {
-                "number": 11,
-                "name": "German Barkovskiy",
-                "short": "Barkovskiy"
-              }
-            },
-            {
-              "minute": 62,
-              "in": {
-                "number": 16,
-                "name": "Anton Kovalev",
-                "short": "Kovalev"
-              },
-              "out": {
-                "number": 7,
-                "name": "Artem Shumanskiy",
-                "short": "Shumanskiy"
-              }
-            },
-            {
-              "minute": 62,
-              "in": {
-                "number": 10,
-                "name": "Valeri Gromyko",
-                "short": "Gromyko"
-              },
-              "out": {
-                "number": 6,
-                "name": "Roman Begunov",
-                "short": "Begunov"
-              }
-            },
-            {
-              "minute": 73,
-              "in": {
-                "number": 18,
-                "name": "Vladislav Morozov",
-                "short": "Morozov"
-              },
-              "out": {
-                "number": 22,
-                "name": "Artem Kontsevoy",
-                "short": "Kontsevoy"
-              }
-            },
-            {
-              "minute": 85,
-              "in": {
-                "number": 15,
-                "name": "Valeri Bocherov",
-                "short": "Bocherov"
-              },
-              "out": {
-                "number": 8,
-                "name": "Aleksandr Selyava",
-                "short": "Selyava"
-              }
-            }
-          ]
-        },
-        "away": {
-          "starters": [
-            {
-              "number": 1,
-              "name": "Etrit Berisha",
-              "short": "Berisha"
-            },
-            {
-              "number": 18,
-              "name": "Adrian Ismajli",
-              "short": "Ismajli"
-            },
-            {
-              "number": 3,
-              "name": "Mario Mitaj",
-              "short": "Mitaj"
-            },
-            {
-              "number": 6,
-              "name": "Berat Djimsiti",
-              "short": "Djimsiti"
-            },
-            {
-              "number": 8,
-              "name": "Kristjan Asllani",
-              "short": "Asllani"
-            },
-            {
-              "number": 16,
-              "name": "Juljan Shehu",
-              "short": "Shehu"
-            },
-            {
-              "number": 2,
-              "name": "Stavros Pilios",
-              "short": "Pilios"
-            },
-            {
-              "number": 4,
-              "name": "Elseid Hysaj",
-              "short": "Hysaj"
-            },
-            {
-              "number": 7,
-              "name": "Rey Manaj",
-              "short": "Manaj"
-            },
-            {
-              "number": 21,
-              "name": "Arbër Hoxha",
-              "short": "Hoxha"
-            },
-            {
-              "number": 14,
-              "name": "Qazim Laçi",
-              "short": "Laçi"
-            }
-          ],
-          "substitutions": [
-            {
-              "minute": 74,
-              "in": {
-                "number": 22,
-                "name": "Luis Hasa",
-                "short": "Hasa"
-              },
-              "out": {
-                "number": 14,
-                "name": "Qazim Laçi",
-                "short": "Laçi"
-              }
-            },
-            {
-              "minute": 74,
-              "in": {
-                "number": 11,
-                "name": "Myrto Uzuni",
-                "short": "Uzuni"
-              },
-              "out": {
-                "number": 21,
-                "name": "Arbër Hoxha",
-                "short": "Hoxha"
-              }
-            },
-            {
-              "minute": 80,
-              "in": {
-                "number": 19,
-                "name": "Mirlind Daku",
-                "short": "Daku"
-              },
-              "out": {
-                "number": 7,
-                "name": "Rey Manaj",
-                "short": "Manaj"
-              }
-            },
-            {
-              "minute": 90,
-              "in": {
-                "number": 10,
-                "name": "Feta Fetai",
-                "short": "Fetai"
-              },
-              "out": {
-                "number": 8,
-                "name": "Kristjan Asllani",
-                "short": "Asllani"
-              }
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "nations-league-2026-27-401861174",
-      "competition": "nations-league",
-      "season": "2026-27",
-      "round": 6,
-      "title": "Finlandia - San Marino",
-      "session": "match",
-      "startsAt": "2026-11-15T17:00:00+00:00",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-458",
-        "name": "Finland",
-        "shortName": "Finlandia",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fin.png"
-      },
-      "awayTeam": {
-        "id": "espn-588",
-        "name": "San Marino",
-        "shortName": "San Marino",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/smr.png"
-      },
-      "homeScore": 7,
-      "awayScore": 2,
-      "videos": [],
-      "details": {
-        "version": 2,
-        "incidents": [
-          {
-            "minute": 8,
-            "type": "goal",
-            "side": "home",
-            "player": "Adrian Svanbäck",
-            "short": "Svanbäck"
-          },
-          {
-            "minute": 12,
-            "type": "yellow",
-            "side": "away",
-            "player": "Lorenzo Lazzari",
-            "short": "Lazzari"
-          },
-          {
-            "minute": 17,
-            "type": "goal",
-            "side": "home",
-            "player": "Leo Walta",
-            "short": "Walta"
-          },
-          {
-            "minute": 20,
-            "type": "goal",
-            "side": "home",
-            "player": "Adrian Svanbäck",
-            "short": "Svanbäck"
-          },
-          {
-            "minute": 26,
-            "type": "penalty",
-            "side": "away",
-            "player": "Nicola Nanni",
-            "short": "Nanni"
-          },
-          {
-            "minute": 31,
-            "type": "yellow",
-            "side": "away",
-            "player": "Marco Pasolini",
-            "short": "Pasolini"
-          },
-          {
-            "minute": 35,
-            "type": "yellow",
-            "side": "away",
-            "player": "Cristian Meloni",
-            "short": "Meloni"
-          },
-          {
-            "minute": 36,
-            "type": "goal",
-            "side": "home",
-            "player": "Joel Pohjanpalo",
-            "short": "Pohjanpalo"
-          },
-          {
-            "minute": 42,
-            "type": "goal",
-            "side": "home",
-            "player": "Joel Pohjanpalo",
-            "short": "Pohjanpalo"
-          },
-          {
-            "minute": 47,
-            "type": "yellow",
-            "side": "home",
-            "player": "Robert Ivanov",
-            "short": "Ivanov"
-          },
-          {
-            "minute": 54,
-            "type": "yellow",
-            "side": "away",
-            "player": "Alessandro Tosi",
-            "short": "Tosi"
-          },
-          {
-            "minute": 60,
-            "type": "yellow",
-            "side": "home",
-            "player": "Ryan Mahuta",
-            "short": "Mahuta"
-          },
-          {
-            "minute": 70,
-            "type": "goal",
-            "side": "home",
-            "player": "Daniel Håkans",
-            "short": "Håkans"
-          },
-          {
-            "minute": 76,
-            "type": "goal",
-            "side": "away",
-            "player": "Nicola Nanni",
-            "short": "Nanni"
-          },
-          {
-            "minute": 78,
-            "type": "goal",
-            "side": "home",
-            "player": "Adrian Svanbäck",
-            "short": "Svanbäck"
-          }
-        ],
-        "home": {
-          "starters": [
-            {
-              "number": 12,
-              "name": "Viljami Sinisalo",
-              "short": "Sinisalo"
-            },
-            {
-              "number": 4,
-              "name": "Robert Ivanov",
-              "short": "Ivanov"
-            },
-            {
-              "number": 21,
-              "name": "Ville Koski",
-              "short": "Koski"
-            },
-            {
-              "number": 13,
-              "name": "Juho Lähteenmäki",
-              "short": "Lähteenmäki"
-            },
-            {
-              "number": 18,
-              "name": "Topi Keskinen",
-              "short": "Keskinen"
-            },
-            {
-              "number": 6,
-              "name": "Santeri Vaananen",
-              "short": "Vaananen"
-            },
-            {
-              "number": 10,
-              "name": "Leo Walta",
-              "short": "Walta"
-            },
-            {
-              "number": 15,
-              "name": "Onni Valakari",
-              "short": "Valakari"
-            },
-            {
-              "number": 20,
-              "name": "Joel Pohjanpalo",
-              "short": "Pohjanpalo"
-            },
-            {
-              "number": 11,
-              "name": "Adrian Svanbäck",
-              "short": "Svanbäck"
-            },
-            {
-              "number": 8,
-              "name": "Naatan Skyttä",
-              "short": "Skyttä"
-            }
-          ],
-          "substitutions": [
-            {
-              "minute": 45,
-              "in": {
-                "number": 9,
-                "name": "Fredrik Oldrup Jensen",
-                "short": "Jensen"
-              },
-              "out": {
-                "number": 21,
-                "name": "Ville Koski",
-                "short": "Koski"
-              }
-            },
-            {
-              "minute": 45,
-              "in": {
-                "number": 17,
-                "name": "Ryan Mahuta",
-                "short": "Mahuta"
-              },
-              "out": {
-                "number": 18,
-                "name": "Topi Keskinen",
-                "short": "Keskinen"
-              }
-            },
-            {
-              "minute": 45,
-              "in": {
-                "number": 16,
-                "name": "Roman Eremenko",
-                "short": "Eremenko"
-              },
-              "out": {
-                "number": 10,
-                "name": "Leo Walta",
-                "short": "Walta"
-              }
-            },
-            {
-              "minute": 56,
-              "in": {
-                "number": 22,
-                "name": "Daniel Håkans",
-                "short": "Håkans"
-              },
-              "out": {
-                "number": 8,
-                "name": "Naatan Skyttä",
-                "short": "Skyttä"
-              }
-            },
-            {
-              "minute": 82,
-              "in": {
-                "number": 7,
-                "name": "Oliver Antman",
-                "short": "Antman"
-              },
-              "out": {
-                "number": 11,
-                "name": "Adrian Svanbäck",
-                "short": "Svanbäck"
-              }
-            }
-          ]
-        },
-        "away": {
-          "starters": [
-            {
-              "number": 1,
-              "name": "Edoardo Colombo",
-              "short": "Colombo"
-            },
-            {
-              "number": 15,
-              "name": "Marco Pasolini",
-              "short": "Pasolini"
-            },
-            {
-              "number": 2,
-              "name": "Giacomo Benvenuti",
-              "short": "Benvenuti"
-            },
-            {
-              "number": 12,
-              "name": "Alessandro Tosi",
-              "short": "Tosi"
-            },
-            {
-              "number": 3,
-              "name": "Simone Giocondi",
-              "short": "Giocondi"
-            },
-            {
-              "number": 9,
-              "name": "Nicola Nanni",
-              "short": "Nanni"
-            },
-            {
-              "number": 8,
-              "name": "Lorenzo Capicchioni",
-              "short": "Capicchioni"
-            },
-            {
-              "number": 21,
-              "name": "Lorenzo Lazzari",
-              "short": "Lazzari"
-            },
-            {
-              "number": 10,
-              "name": "Samuele Zannoni",
-              "short": "Zannoni"
-            },
-            {
-              "number": 16,
-              "name": "Cristian Meloni",
-              "short": "Meloni"
-            },
-            {
-              "number": 11,
-              "name": "Nicolas Giacopetti",
-              "short": "Giacopetti"
-            }
-          ],
-          "substitutions": [
-            {
-              "minute": 45,
-              "in": {
-                "number": 18,
-                "name": "Enea Della Balda",
-                "short": "Della Balda"
-              },
-              "out": {
-                "number": 16,
-                "name": "Cristian Meloni",
-                "short": "Meloni"
-              }
-            },
-            {
-              "minute": 61,
-              "in": {
-                "number": 5,
-                "name": "Tommaso Benvenuti",
-                "short": "Benvenuti"
-              },
-              "out": {
-                "number": 15,
-                "name": "Marco Pasolini",
-                "short": "Pasolini"
-              }
-            },
-            {
-              "minute": 61,
-              "in": {
-                "number": 19,
-                "name": "Samuel Pancotti",
-                "short": "Pancotti"
-              },
-              "out": {
-                "number": 10,
-                "name": "Samuele Zannoni",
-                "short": "Zannoni"
-              }
-            },
-            {
-              "minute": 71,
-              "in": {
-                "number": 17,
-                "name": "Alessandro Golinucci",
-                "short": "Golinucci"
-              },
-              "out": {
-                "number": 8,
-                "name": "Lorenzo Capicchioni",
-                "short": "Capicchioni"
-              }
-            },
-            {
-              "minute": 83,
-              "in": {
-                "number": 6,
-                "name": "Andrea Contadini",
-                "short": "Contadini"
-              },
-              "out": {
-                "number": 11,
-                "name": "Nicolas Giacopetti",
-                "short": "Giacopetti"
               }
             }
           ]
