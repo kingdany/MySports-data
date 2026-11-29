@@ -1,7 +1,7 @@
 {
   "competition": "wwe",
   "season": "2026",
-  "generatedAt": "2026-11-28T23:01:24.1194788+00:00",
+  "generatedAt": "2026-11-29T03:01:21.174154+00:00",
   "events": [
     {
       "id": "wwe-2026-royal-rumble-2026",
@@ -484,8 +484,29 @@
       "dateOnly": true,
       "venue": "Daikin Park",
       "city": "Houston, Texas",
-      "status": "scheduled",
-      "videos": []
+      "status": "finished",
+      "videos": [],
+      "card": [
+        {
+          "match": "Charlotte Flair, Stephanie Vaquer, Alexa Bliss, Tatum Paxley, and Bayley defeated Fatal Influence (Jacy Jayne, Fallon Henley, and Lainey Reid), Jade Cargill, and Michin by pinfall",
+          "stipulation": "Women's WarGames match",
+          "time": "34:55"
+        },
+        {
+          "match": "Team Mexico (Rey Mysterio, Penta, Rey Fénix, Dragon Lee, and El Grande Americano) defeated Team USA (Cody Rhodes, CM Punk, Je'Von Evans, LA Knight, and Seth Rollins)",
+          "stipulation": "5-on-5 Survivor Series elimination match",
+          "time": "40:25"
+        },
+        {
+          "match": "Liv Morgan (c) defeated Becky Lynch by pinfall",
+          "stipulation": "Singles match for the Women's World Championship",
+          "time": "9:50"
+        },
+        {
+          "match": "The Bloodline (Roman Reigns, Jacob Fatu, Jey Uso, Jimmy Uso, and Solo Sikoa) vs. The 946 (Royce Keys, Bronco Nima, Carmelo Hayes, Cruz Montana, and Lucien Price) (with Jaida Parker)",
+          "stipulation": "Men's WarGames match"
+        }
+      ]
     },
     {
       "id": "wwe-2026-wrestlepalooza-2026",
