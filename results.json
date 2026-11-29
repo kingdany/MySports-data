@@ -1,6 +1,532 @@
 {
-  "generatedAt": "2026-11-29T13:01:25.3536066+00:00",
+  "generatedAt": "2026-11-29T15:01:20.9800268+00:00",
   "events": [
+    {
+      "id": "motogp-2026-22-race",
+      "competition": "motogp",
+      "season": "2026",
+      "round": 22,
+      "title": "Grand Prix of Valencia",
+      "session": "race",
+      "startsAt": "2026-11-29T13:00:00+00:00",
+      "venue": "Circuit Ricardo Tormo",
+      "city": "Cheste",
+      "country": "Spain",
+      "status": "finished",
+      "result": [
+        {
+          "pos": 1,
+          "number": "25",
+          "driver": "Raul Fernandez",
+          "code": "R. Fernandez",
+          "team": "SuperFile Trackhouse MotoGP Team",
+          "teamColor": "#5CACEE",
+          "time": "40:46.900",
+          "points": 25
+        },
+        {
+          "pos": 2,
+          "number": "93",
+          "driver": "Marc Marquez",
+          "code": "Marquez",
+          "team": "Ducati Lenovo Team",
+          "teamColor": "#CD0000",
+          "time": "+2.200",
+          "points": 20
+        },
+        {
+          "pos": 3,
+          "number": "37",
+          "driver": "Pedro Acosta",
+          "code": "Acosta",
+          "team": "Red Bull KTM Factory Racing",
+          "teamColor": "#FF8C00",
+          "time": "+2.418",
+          "points": 16
+        },
+        {
+          "pos": 4,
+          "number": "72",
+          "driver": "Marco Bezzecchi",
+          "code": "Bezzecchi",
+          "team": "Aprilia Racing",
+          "teamColor": "#8A2BE2",
+          "time": "+3.660",
+          "points": 13
+        },
+        {
+          "pos": 5,
+          "number": "89",
+          "driver": "Jorge Martin",
+          "code": "Martin",
+          "team": "Aprilia Racing",
+          "teamColor": "#8A2BE2",
+          "time": "+7.555",
+          "points": 11
+        },
+        {
+          "pos": 6,
+          "number": "79",
+          "driver": "Ai Ogura",
+          "code": "Ogura",
+          "team": "SuperFile Trackhouse MotoGP Team",
+          "teamColor": "#5CACEE",
+          "time": "+10.309",
+          "points": 10
+        },
+        {
+          "pos": 7,
+          "number": "54",
+          "driver": "Fermin Aldeguer",
+          "code": "Aldeguer",
+          "team": "BK8 Gresini Racing MotoGP",
+          "teamColor": "#CAE1FF",
+          "time": "+11.687",
+          "points": 9
+        },
+        {
+          "pos": 8,
+          "number": "23",
+          "driver": "Enea Bastianini",
+          "code": "Bastianini",
+          "team": "Red Bull KTM Tech3",
+          "teamColor": "#EE7621",
+          "time": "+16.274",
+          "points": 8
+        },
+        {
+          "pos": 9,
+          "number": "49",
+          "driver": "Fabio Di Giannantonio",
+          "code": "Di Giannantonio",
+          "team": "Pertamina Enduro VR46 Racing Team",
+          "teamColor": "#EEEE00",
+          "time": "+18.593",
+          "points": 7
+        },
+        {
+          "pos": 10,
+          "number": "36",
+          "driver": "Joan Mir",
+          "code": "Mir",
+          "team": "Honda HRC Castrol",
+          "teamColor": "#FF0000",
+          "time": "+20.308",
+          "points": 6
+        },
+        {
+          "pos": 11,
+          "number": "44",
+          "driver": "Pol Espargaro",
+          "code": "Espargaro",
+          "team": "Red Bull KTM Tech3",
+          "teamColor": "#EE7621",
+          "time": "+23.544",
+          "points": 5
+        },
+        {
+          "pos": 12,
+          "number": "11",
+          "driver": "Diogo Moreira",
+          "code": "Moreira",
+          "team": "Pro Honda LCR",
+          "teamColor": "#FAFAFA",
+          "time": "+24.271",
+          "points": 4
+        },
+        {
+          "pos": 13,
+          "number": "5",
+          "driver": "Johann Zarco",
+          "code": "Zarco",
+          "team": "Castrol Honda LCR",
+          "teamColor": "#FAFAFA",
+          "time": "+24.687",
+          "points": 3
+        },
+        {
+          "pos": 14,
+          "number": "20",
+          "driver": "Fabio Quartararo",
+          "code": "Quartararo",
+          "team": "Monster Energy Yamaha MotoGP Team",
+          "teamColor": "#000F89",
+          "time": "+24.776",
+          "points": 2
+        },
+        {
+          "pos": 15,
+          "number": "10",
+          "driver": "Luca Marini",
+          "code": "Marini",
+          "team": "Honda HRC Castrol",
+          "teamColor": "#FF0000",
+          "time": "+28.310",
+          "points": 1
+        },
+        {
+          "pos": 16,
+          "number": "21",
+          "driver": "Franco Morbidelli",
+          "code": "Morbidelli",
+          "team": "Pertamina Enduro VR46 Racing Team",
+          "teamColor": "#EEEE00",
+          "time": "+33.048"
+        },
+        {
+          "pos": 17,
+          "number": "33",
+          "driver": "Brad Binder",
+          "code": "Binder",
+          "team": "Red Bull KTM Factory Racing",
+          "teamColor": "#FF8C00",
+          "time": "+36.166"
+        },
+        {
+          "pos": 18,
+          "number": "42",
+          "driver": "Alex Rins",
+          "code": "Rins",
+          "team": "Monster Energy Yamaha MotoGP Team",
+          "teamColor": "#000F89",
+          "time": "+42.980"
+        },
+        {
+          "pos": 19,
+          "number": "47",
+          "driver": "Augusto Fernandez",
+          "code": "A. Fernandez",
+          "team": "Prima Pramac Yamaha MotoGP",
+          "teamColor": "#055BDD",
+          "time": "+43.320"
+        },
+        {
+          "pos": 20,
+          "number": "43",
+          "driver": "Jack Miller",
+          "code": "Miller",
+          "team": "Prima Pramac Yamaha MotoGP",
+          "teamColor": "#055BDD",
+          "time": "+58.364"
+        },
+        {
+          "pos": 21,
+          "number": "27",
+          "driver": "Iker Lecuona",
+          "code": "Lecuona",
+          "team": "Ducati Lenovo Team",
+          "teamColor": "#CD0000",
+          "time": "Ritirato"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "0kzslD6Fx-o",
+          "title": "MotoGP, GP di Valencia: gli highlights della gara",
+          "thumbnailUrl": "https://i.ytimg.com/vi/0kzslD6Fx-o/hqdefault.jpg",
+          "publishedAt": "2026-11-29T14:35:08+00:00",
+          "source": "Sky Sport MotoGP",
+          "duration": "3:50"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-2026-27-558517",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 13,
+      "title": "Udinese - Fiorentina",
+      "session": "match",
+      "startsAt": "2026-11-29T11:30:00+00:00",
+      "status": "finished",
+      "homeTeam": {
+        "id": "115",
+        "name": "Udinese Calcio",
+        "shortName": "Udinese",
+        "logoUrl": "https://crests.football-data.org/115.png"
+      },
+      "awayTeam": {
+        "id": "99",
+        "name": "ACF Fiorentina",
+        "shortName": "Fiorentina",
+        "logoUrl": "https://crests.football-data.org/99.png"
+      },
+      "homeScore": 1,
+      "awayScore": 0,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 8,
+            "type": "goal",
+            "side": "home",
+            "player": "Sandi Lovric",
+            "short": "Lovric"
+          },
+          {
+            "minute": 60,
+            "type": "yellow",
+            "side": "away",
+            "player": "Luca Ranieri",
+            "short": "Ranieri"
+          },
+          {
+            "minute": 90,
+            "addedTime": 3,
+            "type": "yellow",
+            "side": "home",
+            "player": "Jurgen Ekkelenkamp",
+            "short": "Ekkelenkamp"
+          },
+          {
+            "minute": 90,
+            "addedTime": 4,
+            "type": "yellow",
+            "side": "away",
+            "player": "Cher Ndour",
+            "short": "Ndour"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 40,
+              "name": "Maduka Okoye",
+              "short": "Okoye"
+            },
+            {
+              "number": 27,
+              "name": "Christian Kabasele",
+              "short": "Kabasele"
+            },
+            {
+              "number": 28,
+              "name": "Oumar Solet",
+              "short": "Solet"
+            },
+            {
+              "number": 14,
+              "name": "James Abankwah",
+              "short": "Abankwah"
+            },
+            {
+              "number": 6,
+              "name": "Oier Zarraga",
+              "short": "Zarraga"
+            },
+            {
+              "number": 4,
+              "name": "Sandi Lovric",
+              "short": "Lovric"
+            },
+            {
+              "number": 8,
+              "name": "Jesper Karlström",
+              "short": "Karlström"
+            },
+            {
+              "number": 11,
+              "name": "Hassane Kamara",
+              "short": "Kamara"
+            },
+            {
+              "number": 23,
+              "name": "Mërgim Vojvoda",
+              "short": "Vojvoda"
+            },
+            {
+              "number": 32,
+              "name": "Jurgen Ekkelenkamp",
+              "short": "Ekkelenkamp"
+            },
+            {
+              "number": 10,
+              "name": "Nicolò Zaniolo",
+              "short": "Zaniolo"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 61,
+              "in": {
+                "number": 59,
+                "name": "Alessandro Zanoli",
+                "short": "Zanoli"
+              },
+              "out": {
+                "number": 23,
+                "name": "Mërgim Vojvoda",
+                "short": "Vojvoda"
+              }
+            },
+            {
+              "minute": 71,
+              "in": {
+                "number": 15,
+                "name": "Bayo Youssouf",
+                "short": "Youssouf"
+              },
+              "out": {
+                "number": 6,
+                "name": "Oier Zarraga",
+                "short": "Zarraga"
+              }
+            },
+            {
+              "minute": 89,
+              "in": {
+                "number": 38,
+                "name": "Lennon Miller",
+                "short": "Miller"
+              },
+              "out": {
+                "number": 4,
+                "name": "Sandi Lovric",
+                "short": "Lovric"
+              }
+            },
+            {
+              "minute": 89,
+              "in": {
+                "number": 20,
+                "name": "Juan David Arizala",
+                "short": "Arizala"
+              },
+              "out": {
+                "number": 10,
+                "name": "Nicolò Zaniolo",
+                "short": "Zaniolo"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 43,
+              "name": "David de Gea",
+              "short": "de Gea"
+            },
+            {
+              "number": 6,
+              "name": "Luca Ranieri",
+              "short": "Ranieri"
+            },
+            {
+              "number": 3,
+              "name": "Radu Dragusin",
+              "short": "Dragusin"
+            },
+            {
+              "number": 17,
+              "name": "João Mário"
+            },
+            {
+              "number": 20,
+              "name": "Álex Jiménez",
+              "short": "Jiménez"
+            },
+            {
+              "number": 44,
+              "name": "Nicolò Fagioli",
+              "short": "Fagioli"
+            },
+            {
+              "number": 4,
+              "name": "Marco Brescianini",
+              "short": "Brescianini"
+            },
+            {
+              "number": 27,
+              "name": "Cher Ndour",
+              "short": "Ndour"
+            },
+            {
+              "number": 32,
+              "name": "Mateo Pellegrino",
+              "short": "Pellegrino"
+            },
+            {
+              "number": 25,
+              "name": "Alieu Njie",
+              "short": "Njie"
+            },
+            {
+              "number": 30,
+              "name": "Franco Mastantuono",
+              "short": "Mastantuono"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "addedTime": 2,
+              "in": {
+                "number": 53,
+                "name": "Oliver Christensen",
+                "short": "Christensen"
+              },
+              "out": {
+                "number": 43,
+                "name": "David de Gea",
+                "short": "de Gea"
+              }
+            },
+            {
+              "minute": 45,
+              "in": {
+                "number": 28,
+                "name": "Pedro Gonçalves",
+                "short": "Gonçalves"
+              },
+              "out": {
+                "number": 4,
+                "name": "Marco Brescianini",
+                "short": "Brescianini"
+              }
+            },
+            {
+              "minute": 45,
+              "in": {
+                "number": 21,
+                "name": "Víctor Valdepeñas",
+                "short": "Valdepeñas"
+              },
+              "out": {
+                "number": 17,
+                "name": "João Mário"
+              }
+            },
+            {
+              "minute": 68,
+              "in": {
+                "number": 23,
+                "name": "Beto"
+              },
+              "out": {
+                "number": 30,
+                "name": "Franco Mastantuono",
+                "short": "Mastantuono"
+              }
+            },
+            {
+              "minute": 80,
+              "in": {
+                "number": 14,
+                "name": "Arthur Atta",
+                "short": "Atta"
+              },
+              "out": {
+                "number": 32,
+                "name": "Mateo Pellegrino",
+                "short": "Pellegrino"
+              }
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "motogp-2026-22-warm_up",
       "competition": "motogp",
@@ -32215,623 +32741,6 @@
                 "number": 11,
                 "name": "Nicolas Giacopetti",
                 "short": "Giacopetti"
-              }
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "nations-league-2026-27-401861172",
-      "competition": "nations-league",
-      "season": "2026-27",
-      "round": 6,
-      "title": "Cipro - Montenegro",
-      "session": "match",
-      "startsAt": "2026-11-15T14:00:00+00:00",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-445",
-        "name": "Cyprus",
-        "shortName": "Cipro",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cyp.png"
-      },
-      "awayTeam": {
-        "id": "espn-6775",
-        "name": "Montenegro",
-        "shortName": "Montenegro",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/mtg.png"
-      },
-      "homeScore": 1,
-      "awayScore": 4,
-      "videos": [],
-      "details": {
-        "version": 2,
-        "incidents": [
-          {
-            "minute": 5,
-            "type": "goal",
-            "side": "away",
-            "player": "Milutin Osmajic",
-            "short": "Osmajic"
-          },
-          {
-            "minute": 12,
-            "type": "yellow",
-            "side": "away",
-            "player": "Dzonatan Dresaj",
-            "short": "Dresaj"
-          },
-          {
-            "minute": 39,
-            "type": "yellow",
-            "side": "away",
-            "player": "Vasilije Adzic",
-            "short": "Adzic"
-          },
-          {
-            "minute": 44,
-            "type": "yellow",
-            "side": "home",
-            "player": "Stavros Georgiou",
-            "short": "Georgiou"
-          },
-          {
-            "minute": 52,
-            "type": "penalty",
-            "side": "home",
-            "player": "Ioannis Pittas",
-            "short": "Pittas"
-          },
-          {
-            "minute": 58,
-            "type": "goal",
-            "side": "away",
-            "player": "Milan Vukotic",
-            "short": "Vukotic"
-          },
-          {
-            "minute": 67,
-            "type": "goal",
-            "side": "away",
-            "player": "Nikola Krstovic",
-            "short": "Krstovic"
-          },
-          {
-            "minute": 70,
-            "type": "yellow",
-            "side": "away",
-            "player": "Marko Jankovic",
-            "short": "Jankovic"
-          },
-          {
-            "minute": 70,
-            "type": "yellow",
-            "side": "home",
-            "player": "Konstantinos Laifis",
-            "short": "Laifis"
-          },
-          {
-            "minute": 74,
-            "type": "yellow",
-            "side": "away",
-            "player": "Miloš Brnovic",
-            "short": "Brnovic"
-          },
-          {
-            "minute": 83,
-            "type": "goal",
-            "side": "away",
-            "player": "Nikola Krstovic",
-            "short": "Krstovic"
-          }
-        ],
-        "home": {
-          "starters": [
-            {
-              "number": 1,
-              "name": "Fabiano"
-            },
-            {
-              "number": 19,
-              "name": "Konstantinos Laifis",
-              "short": "Laifis"
-            },
-            {
-              "number": 15,
-              "name": "Leonidas Konomis",
-              "short": "Konomis"
-            },
-            {
-              "number": 14,
-              "name": "Giorgos Malekkides",
-              "short": "Malekkides"
-            },
-            {
-              "number": 6,
-              "name": "Andreas Shikkis",
-              "short": "Shikkis"
-            },
-            {
-              "number": 5,
-              "name": "Charalampos Charalampous",
-              "short": "Charalampous"
-            },
-            {
-              "number": 20,
-              "name": "Grigoris Kastanos",
-              "short": "Kastanos"
-            },
-            {
-              "number": 18,
-              "name": "Kostakis Artymatas",
-              "short": "Artymatas"
-            },
-            {
-              "number": 9,
-              "name": "Ioannis Pittas",
-              "short": "Pittas"
-            },
-            {
-              "number": 17,
-              "name": "Stavros Georgiou",
-              "short": "Georgiou"
-            },
-            {
-              "number": 23,
-              "name": "Marcus Edwards",
-              "short": "Edwards"
-            }
-          ],
-          "substitutions": [
-            {
-              "minute": 68,
-              "in": {
-                "number": 11,
-                "name": "Iasonas Pikis",
-                "short": "Pikis"
-              },
-              "out": {
-                "number": 9,
-                "name": "Ioannis Pittas",
-                "short": "Pittas"
-              }
-            },
-            {
-              "minute": 68,
-              "in": {
-                "number": 16,
-                "name": "Morgan Brown",
-                "short": "Brown"
-              },
-              "out": {
-                "number": 18,
-                "name": "Kostakis Artymatas",
-                "short": "Artymatas"
-              }
-            },
-            {
-              "minute": 78,
-              "in": {
-                "number": 13,
-                "name": "Ioannis Kosti",
-                "short": "Kosti"
-              },
-              "out": {
-                "number": 23,
-                "name": "Marcus Edwards",
-                "short": "Edwards"
-              }
-            },
-            {
-              "minute": 78,
-              "in": {
-                "number": 21,
-                "name": "Marinos Tzionis",
-                "short": "Tzionis"
-              },
-              "out": {
-                "number": 5,
-                "name": "Charalampos Charalampous",
-                "short": "Charalampous"
-              }
-            },
-            {
-              "minute": 88,
-              "in": {
-                "number": 7,
-                "name": "Zanos Savva",
-                "short": "Savva"
-              },
-              "out": {
-                "number": 17,
-                "name": "Stavros Georgiou",
-                "short": "Georgiou"
-              }
-            }
-          ]
-        },
-        "away": {
-          "starters": [
-            {
-              "number": 12,
-              "name": "Danijel Petković",
-              "short": "Petković"
-            },
-            {
-              "number": 5,
-              "name": "Igor Vujacic",
-              "short": "Vujacic"
-            },
-            {
-              "number": 6,
-              "name": "Slobodan Rubezic",
-              "short": "Rubezic"
-            },
-            {
-              "number": 3,
-              "name": "Risto Radunovic",
-              "short": "Radunovic"
-            },
-            {
-              "number": 21,
-              "name": "Dzonatan Dresaj",
-              "short": "Dresaj"
-            },
-            {
-              "number": 15,
-              "name": "Stefan Loncar",
-              "short": "Loncar"
-            },
-            {
-              "number": 17,
-              "name": "Vasilije Adzic",
-              "short": "Adzic"
-            },
-            {
-              "number": 8,
-              "name": "Marko Jankovic",
-              "short": "Jankovic"
-            },
-            {
-              "number": 9,
-              "name": "Nikola Krstovic",
-              "short": "Krstovic"
-            },
-            {
-              "number": 10,
-              "name": "Stevan Jovetic",
-              "short": "Jovetic"
-            },
-            {
-              "number": 20,
-              "name": "Milutin Osmajic",
-              "short": "Osmajic"
-            }
-          ],
-          "substitutions": [
-            {
-              "minute": 42,
-              "in": {
-                "number": 11,
-                "name": "Milan Vukotic",
-                "short": "Vukotic"
-              },
-              "out": {
-                "number": 17,
-                "name": "Vasilije Adzic",
-                "short": "Adzic"
-              }
-            },
-            {
-              "minute": 45,
-              "in": {
-                "number": 18,
-                "name": "Sead Haksabanovic",
-                "short": "Haksabanovic"
-              },
-              "out": {
-                "number": 10,
-                "name": "Stevan Jovetic",
-                "short": "Jovetic"
-              }
-            },
-            {
-              "minute": 60,
-              "in": {
-                "number": 14,
-                "name": "Miloš Brnovic",
-                "short": "Brnovic"
-              },
-              "out": {
-                "number": 21,
-                "name": "Dzonatan Dresaj",
-                "short": "Dresaj"
-              }
-            },
-            {
-              "minute": 84,
-              "in": {
-                "number": 22,
-                "name": "Dusan Vukovic",
-                "short": "Vukovic"
-              },
-              "out": {
-                "number": 20,
-                "name": "Milutin Osmajic",
-                "short": "Osmajic"
-              }
-            },
-            {
-              "minute": 84,
-              "in": {
-                "number": 2,
-                "name": "Bodin Tomasevic",
-                "short": "Tomasevic"
-              },
-              "out": {
-                "number": 6,
-                "name": "Slobodan Rubezic",
-                "short": "Rubezic"
-              }
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "nations-league-2026-27-401861171",
-      "competition": "nations-league",
-      "season": "2026-27",
-      "round": 6,
-      "title": "Lettonia - Armenia",
-      "session": "match",
-      "startsAt": "2026-11-15T14:00:00+00:00",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-456",
-        "name": "Latvia",
-        "shortName": "Lettonia",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/lva.png"
-      },
-      "awayTeam": {
-        "id": "espn-579",
-        "name": "Armenia",
-        "shortName": "Armenia",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fifa.armenia.png"
-      },
-      "homeScore": 0,
-      "awayScore": 0,
-      "videos": [],
-      "details": {
-        "version": 2,
-        "incidents": [
-          {
-            "minute": 5,
-            "type": "yellow",
-            "side": "home",
-            "player": "Oskars Vientiess",
-            "short": "Vientiess"
-          },
-          {
-            "minute": 90,
-            "type": "yellow",
-            "side": "home",
-            "player": "Eduards Daskevics",
-            "short": "Daskevics"
-          }
-        ],
-        "home": {
-          "starters": [
-            {
-              "number": 23,
-              "name": "Rihards Matrevics",
-              "short": "Matrevics"
-            },
-            {
-              "number": 5,
-              "name": "Antonijs Cernomordijs",
-              "short": "Cernomordijs"
-            },
-            {
-              "number": 4,
-              "name": "Oskars Vientiess",
-              "short": "Vientiess"
-            },
-            {
-              "number": 2,
-              "name": "Daniels Balodis",
-              "short": "Balodis"
-            },
-            {
-              "number": 3,
-              "name": "Dennis Cirkin",
-              "short": "Cirkin"
-            },
-            {
-              "number": 11,
-              "name": "Roberts Savalnieks",
-              "short": "Savalnieks"
-            },
-            {
-              "number": 15,
-              "name": "Dmitrijs Zelenkovs",
-              "short": "Zelenkovs"
-            },
-            {
-              "number": 17,
-              "name": "Lukass Vapne",
-              "short": "Vapne"
-            },
-            {
-              "number": 14,
-              "name": "Andrej Ciganiks",
-              "short": "Ciganiks"
-            },
-            {
-              "number": 7,
-              "name": "Eduards Daskevics",
-              "short": "Daskevics"
-            },
-            {
-              "number": 9,
-              "name": "Vladislavs Gutkovskis",
-              "short": "Gutkovskis"
-            }
-          ],
-          "substitutions": [
-            {
-              "minute": 82,
-              "in": {
-                "number": 20,
-                "name": "Roberts Uldrikis",
-                "short": "Uldrikis"
-              },
-              "out": {
-                "number": 9,
-                "name": "Vladislavs Gutkovskis",
-                "short": "Gutkovskis"
-              }
-            },
-            {
-              "minute": 90,
-              "addedTime": 1,
-              "in": {
-                "number": 16,
-                "name": "Kristaps Grabovskis",
-                "short": "Grabovskis"
-              },
-              "out": {
-                "number": 7,
-                "name": "Eduards Daskevics",
-                "short": "Daskevics"
-              }
-            },
-            {
-              "minute": 90,
-              "addedTime": 1,
-              "in": {
-                "number": 19,
-                "name": "Maksims Tonisevs",
-                "short": "Tonisevs"
-              },
-              "out": {
-                "number": 11,
-                "name": "Roberts Savalnieks",
-                "short": "Savalnieks"
-              }
-            }
-          ]
-        },
-        "away": {
-          "starters": [
-            {
-              "number": 16,
-              "name": "Aleksandr Mishiev",
-              "short": "Mishiev"
-            },
-            {
-              "number": 5,
-              "name": "Styopa Mkrtchyan",
-              "short": "Mkrtchyan"
-            },
-            {
-              "number": 4,
-              "name": "Georgii Harutyunyan",
-              "short": "Harutyunyan"
-            },
-            {
-              "number": 21,
-              "name": "Nayair Tiknizyan",
-              "short": "Tiknizyan"
-            },
-            {
-              "number": 2,
-              "name": "Artyom Bandikyan",
-              "short": "Bandikyan"
-            },
-            {
-              "number": 22,
-              "name": "Narek Grigoryan",
-              "short": "Grigoryan"
-            },
-            {
-              "number": 8,
-              "name": "Karlen Hovhannisyan",
-              "short": "Hovhannisyan"
-            },
-            {
-              "number": 6,
-              "name": "Uguchukwu Iwu",
-              "short": "Iwu"
-            },
-            {
-              "number": 7,
-              "name": "Artur Gharibyan",
-              "short": "Gharibyan"
-            },
-            {
-              "number": 10,
-              "name": "Zhirayr Shaghoyan",
-              "short": "Shaghoyan"
-            },
-            {
-              "number": 9,
-              "name": "Artur Serobyan",
-              "short": "Serobyan"
-            }
-          ],
-          "substitutions": [
-            {
-              "minute": 78,
-              "in": {
-                "number": 17,
-                "name": "Grant-Leon Ranos",
-                "short": "Ranos"
-              },
-              "out": {
-                "number": 22,
-                "name": "Narek Grigoryan",
-                "short": "Grigoryan"
-              }
-            },
-            {
-              "minute": 78,
-              "in": {
-                "number": 23,
-                "name": "Narek Hovhannisyan",
-                "short": "Hovhannisyan"
-              },
-              "out": {
-                "number": 10,
-                "name": "Zhirayr Shaghoyan",
-                "short": "Shaghoyan"
-              }
-            },
-            {
-              "minute": 78,
-              "in": {
-                "number": 18,
-                "name": "Artur Miranyan",
-                "short": "Miranyan"
-              },
-              "out": {
-                "number": 7,
-                "name": "Artur Gharibyan",
-                "short": "Gharibyan"
-              }
-            },
-            {
-              "minute": 82,
-              "in": {
-                "number": 3,
-                "name": "Erik Piloyan",
-                "short": "Piloyan"
-              },
-              "out": {
-                "number": 5,
-                "name": "Styopa Mkrtchyan",
-                "short": "Mkrtchyan"
               }
             }
           ]
