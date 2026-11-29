@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T11:01:28.8597742+00:00",
+  "generatedAt": "2026-11-29T13:01:25.3536066+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558517",
@@ -35,7 +35,7 @@
       "venue": "Circuit Ricardo Tormo",
       "city": "Cheste",
       "country": "Spain",
-      "status": "scheduled",
+      "status": "live",
       "videos": []
     },
     {
@@ -1920,6 +1920,29 @@
         "name": "Bologna FC 1909",
         "shortName": "Bologna",
         "logoUrl": "https://crests.football-data.org/103.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "serie-a-2026-27-558498",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 15,
+      "title": "Lazio - Roma",
+      "session": "match",
+      "startsAt": "2026-12-13T11:30:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "110",
+        "name": "SS Lazio",
+        "shortName": "Lazio",
+        "logoUrl": "https://crests.football-data.org/110.png"
+      },
+      "awayTeam": {
+        "id": "100",
+        "name": "AS Roma",
+        "shortName": "Roma",
+        "logoUrl": "https://crests.football-data.org/100.png"
       },
       "videos": []
     }
