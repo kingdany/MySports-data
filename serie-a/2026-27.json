@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-11-30T19:01:21.6902111+00:00",
+  "generatedAt": "2026-11-30T21:01:25.1873453+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -42461,7 +42461,7 @@
       "title": "Lecce - Atalanta",
       "session": "match",
       "startsAt": "2026-11-30T17:30:00+00:00",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "5890",
         "name": "US Lecce",
@@ -42474,7 +42474,295 @@
         "shortName": "Atalanta",
         "logoUrl": "https://crests.football-data.org/102.png"
       },
-      "videos": []
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 5,
+            "type": "goal",
+            "side": "away",
+            "player": "Eljif Elmas",
+            "short": "Elmas"
+          },
+          {
+            "minute": 6,
+            "type": "goal",
+            "side": "away",
+            "player": "Nikola Krstovic",
+            "short": "Krstovic"
+          },
+          {
+            "minute": 8,
+            "type": "goal",
+            "side": "home",
+            "player": "Medon Berisha",
+            "short": "Berisha"
+          },
+          {
+            "minute": 62,
+            "type": "yellow",
+            "side": "home",
+            "player": "Joel Monteiro",
+            "short": "Almada Monteiro"
+          },
+          {
+            "minute": 71,
+            "type": "yellow",
+            "side": "home",
+            "player": "Danilo Veiga",
+            "short": "Veiga"
+          },
+          {
+            "minute": 77,
+            "type": "yellow",
+            "side": "home",
+            "player": "Kialonda Gaspar",
+            "short": "Gaspar"
+          },
+          {
+            "minute": 78,
+            "type": "missedPenalty",
+            "side": "away",
+            "player": "Franck Kessié",
+            "short": "Kessié"
+          },
+          {
+            "minute": 88,
+            "type": "yellow",
+            "side": "away",
+            "player": "Gianluca Gaetano",
+            "short": "Gaetano"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 30,
+              "name": "Wladimiro Falcone",
+              "short": "Falcone"
+            },
+            {
+              "number": 5,
+              "name": "Jamil Siebert",
+              "short": "Siebert"
+            },
+            {
+              "number": 4,
+              "name": "Kialonda Gaspar",
+              "short": "Gaspar"
+            },
+            {
+              "number": 25,
+              "name": "Antonino Gallo",
+              "short": "Gallo"
+            },
+            {
+              "number": 17,
+              "name": "Danilo Veiga",
+              "short": "Veiga"
+            },
+            {
+              "number": 79,
+              "name": "Oumar Ngom",
+              "short": "Ngom"
+            },
+            {
+              "number": 29,
+              "name": "Lassana Coulibaly",
+              "short": "Coulibaly"
+            },
+            {
+              "number": 7,
+              "name": "Amar Ahmed",
+              "short": "Ahmed"
+            },
+            {
+              "number": 10,
+              "name": "Medon Berisha",
+              "short": "Berisha"
+            },
+            {
+              "number": 69,
+              "name": "Willem Geubbels",
+              "short": "Geubbels"
+            },
+            {
+              "number": 99,
+              "name": "Joel Monteiro",
+              "short": "Almada Monteiro"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 32,
+              "in": {
+                "number": 11,
+                "name": "Konan N’Dri",
+                "short": "N’Dri"
+              },
+              "out": {
+                "number": 7,
+                "name": "Amar Ahmed",
+                "short": "Ahmed"
+              }
+            },
+            {
+              "minute": 62,
+              "in": {
+                "number": 16,
+                "name": "Omri Gandelman",
+                "short": "Gandelman"
+              },
+              "out": {
+                "number": 10,
+                "name": "Medon Berisha",
+                "short": "Berisha"
+              }
+            },
+            {
+              "minute": 62,
+              "in": {
+                "number": 14,
+                "name": "Youssef Maleh",
+                "short": "Maleh"
+              },
+              "out": {
+                "number": 79,
+                "name": "Oumar Ngom",
+                "short": "Ngom"
+              }
+            },
+            {
+              "minute": 70,
+              "in": {
+                "number": 9,
+                "name": "Nikola Stulic",
+                "short": "Stulic"
+              },
+              "out": {
+                "number": 99,
+                "name": "Joel Monteiro",
+                "short": "Almada Monteiro"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 57,
+              "name": "Marco Sportiello",
+              "short": "Sportiello"
+            },
+            {
+              "number": 42,
+              "name": "Giorgio Scalvini",
+              "short": "Scalvini"
+            },
+            {
+              "number": 31,
+              "name": "Thomas Kristensen",
+              "short": "Kristensen"
+            },
+            {
+              "number": 77,
+              "name": "Davide Zappacosta",
+              "short": "Zappacosta"
+            },
+            {
+              "number": 16,
+              "name": "Raoul Bellanova",
+              "short": "Bellanova"
+            },
+            {
+              "number": 17,
+              "name": "Charles De Ketelaere",
+              "short": "De Ketelaere"
+            },
+            {
+              "number": 8,
+              "name": "Mario Pasalic",
+              "short": "Pasalic"
+            },
+            {
+              "number": 19,
+              "name": "Franck Kessié",
+              "short": "Kessié"
+            },
+            {
+              "number": 90,
+              "name": "Nikola Krstovic",
+              "short": "Krstovic"
+            },
+            {
+              "number": 59,
+              "name": "Nicola Zalewski",
+              "short": "Zalewski"
+            },
+            {
+              "number": 99,
+              "name": "Eljif Elmas",
+              "short": "Elmas"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 60,
+              "in": {
+                "number": 23,
+                "name": "Sead Kolasinac",
+                "short": "Kolasinac"
+              },
+              "out": {
+                "number": 16,
+                "name": "Raoul Bellanova",
+                "short": "Bellanova"
+              }
+            },
+            {
+              "minute": 60,
+              "in": {
+                "number": 11,
+                "name": "Jon Rowe",
+                "short": "Rowe"
+              },
+              "out": {
+                "number": 17,
+                "name": "Charles De Ketelaere",
+                "short": "De Ketelaere"
+              }
+            },
+            {
+              "minute": 82,
+              "in": {
+                "number": 70,
+                "name": "Gianluca Gaetano",
+                "short": "Gaetano"
+              },
+              "out": {
+                "number": 59,
+                "name": "Nicola Zalewski",
+                "short": "Zalewski"
+              }
+            },
+            {
+              "minute": 90,
+              "in": {
+                "number": 13,
+                "name": "Éderson"
+              },
+              "out": {
+                "number": 19,
+                "name": "Franck Kessié",
+                "short": "Kessié"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "serie-a-2026-27-558510",
@@ -42484,7 +42772,7 @@
       "title": "Cagliari - Milan",
       "session": "match",
       "startsAt": "2026-11-30T19:45:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "104",
         "name": "Cagliari Calcio",
@@ -48562,6 +48850,18 @@
         {
           "pos": 10,
           "posText": "10",
+          "name": "Atalanta",
+          "code": "ATA",
+          "points": 18,
+          "wins": 5,
+          "played": 13,
+          "draws": 3,
+          "losses": 5,
+          "goalDifference": -2
+        },
+        {
+          "pos": 11,
+          "posText": "11",
           "name": "Genoa",
           "code": "GEN",
           "points": 16,
@@ -48572,8 +48872,8 @@
           "goalDifference": -7
         },
         {
-          "pos": 11,
-          "posText": "11",
+          "pos": 12,
+          "posText": "12",
           "name": "Cagliari",
           "code": "CAG",
           "points": 16,
@@ -48582,18 +48882,6 @@
           "draws": 1,
           "losses": 6,
           "goalDifference": -7
-        },
-        {
-          "pos": 12,
-          "posText": "12",
-          "name": "Atalanta",
-          "code": "ATA",
-          "points": 15,
-          "wins": 4,
-          "played": 12,
-          "draws": 3,
-          "losses": 5,
-          "goalDifference": -3
         },
         {
           "pos": 13,
@@ -48626,10 +48914,10 @@
           "code": "USL",
           "points": 10,
           "wins": 3,
-          "played": 12,
+          "played": 13,
           "draws": 1,
-          "losses": 8,
-          "goalDifference": -13
+          "losses": 9,
+          "goalDifference": -14
         },
         {
           "pos": 16,
@@ -48753,6 +49041,13 @@
           "pos": 5,
           "posText": "5",
           "name": "Alphadjo Cisse",
+          "team": "Milan",
+          "points": 6
+        },
+        {
+          "pos": 5,
+          "posText": "5",
+          "name": "Adrien Rabiot",
           "team": "Milan",
           "points": 6
         },
