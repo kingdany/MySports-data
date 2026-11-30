@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-11-30T17:01:31.3411226+00:00",
+  "generatedAt": "2026-11-30T19:01:21.6902111+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -42461,7 +42461,7 @@
       "title": "Lecce - Atalanta",
       "session": "match",
       "startsAt": "2026-11-30T17:30:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "5890",
         "name": "US Lecce",
@@ -48717,6 +48717,13 @@
         {
           "pos": 3,
           "posText": "3",
+          "name": "Nikola Krstović",
+          "team": "Atalanta",
+          "points": 8
+        },
+        {
+          "pos": 3,
+          "posText": "3",
           "name": "Antonio Raimondo",
           "team": "Frosinone",
           "points": 8
@@ -48733,13 +48740,6 @@
           "posText": "4",
           "name": "Anastasios Douvikas",
           "team": "Como",
-          "points": 7
-        },
-        {
-          "pos": 4,
-          "posText": "4",
-          "name": "Nikola Krstović",
-          "team": "Atalanta",
           "points": 7
         },
         {
