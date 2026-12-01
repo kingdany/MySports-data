@@ -1,6 +1,300 @@
 {
-  "generatedAt": "2026-12-01T21:01:22.2671191+00:00",
+  "generatedAt": "2026-12-01T23:01:24.2782487+00:00",
   "events": [
+    {
+      "id": "coppa-italia-2026-27-401912257",
+      "competition": "coppa-italia",
+      "season": "2026-27",
+      "stage": "last_16",
+      "title": "Inter - Genoa",
+      "session": "match",
+      "startsAt": "2026-12-01T20:00:00+00:00",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-110",
+        "name": "Internazionale",
+        "shortName": "Inter",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png"
+      },
+      "awayTeam": {
+        "id": "espn-3263",
+        "name": "Genoa",
+        "shortName": "Genoa",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png"
+      },
+      "homeScore": 1,
+      "awayScore": 0,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 33,
+            "type": "goal",
+            "side": "home",
+            "player": "Benjamin Pavard",
+            "short": "Pavard"
+          },
+          {
+            "minute": 62,
+            "type": "yellow",
+            "side": "away",
+            "player": "Vitinha"
+          },
+          {
+            "minute": 77,
+            "type": "yellow",
+            "side": "home",
+            "player": "Curtis Jones",
+            "short": "Jones"
+          },
+          {
+            "minute": 90,
+            "addedTime": 4,
+            "type": "missedPenalty",
+            "side": "away",
+            "player": "Junior Messias",
+            "short": "Messias"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 49,
+              "name": "Ivan Provedel",
+              "short": "Provedel"
+            },
+            {
+              "number": 6,
+              "name": "John Stones",
+              "short": "Stones"
+            },
+            {
+              "number": 31,
+              "name": "Yann Bisseck",
+              "short": "Bisseck"
+            },
+            {
+              "number": 28,
+              "name": "Benjamin Pavard",
+              "short": "Pavard"
+            },
+            {
+              "number": 7,
+              "name": "Piotr Zielinski",
+              "short": "Zielinski"
+            },
+            {
+              "number": 22,
+              "name": "Henrikh Mkhitaryan",
+              "short": "Mkhitaryan"
+            },
+            {
+              "number": 5,
+              "name": "Aleksandar Stankovic",
+              "short": "Stankovic"
+            },
+            {
+              "number": 17,
+              "name": "Andy Diouf",
+              "short": "Diouf"
+            },
+            {
+              "number": 99,
+              "name": "Djed Spence",
+              "short": "Spence"
+            },
+            {
+              "number": 10,
+              "name": "Lautaro Martínez",
+              "short": "Martínez"
+            },
+            {
+              "number": 94,
+              "name": "Pio Esposito",
+              "short": "Esposito"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 70,
+              "in": {
+                "number": 9,
+                "name": "Marcus Thuram",
+                "short": "Thuram"
+              },
+              "out": {
+                "number": 10,
+                "name": "Lautaro Martínez",
+                "short": "Martínez"
+              }
+            },
+            {
+              "minute": 70,
+              "in": {
+                "number": 21,
+                "name": "Curtis Jones",
+                "short": "Jones"
+              },
+              "out": {
+                "number": 7,
+                "name": "Piotr Zielinski",
+                "short": "Zielinski"
+              }
+            },
+            {
+              "minute": 70,
+              "in": {
+                "number": 11,
+                "name": "Luis Henrique"
+              },
+              "out": {
+                "number": 17,
+                "name": "Andy Diouf",
+                "short": "Diouf"
+              }
+            },
+            {
+              "minute": 78,
+              "in": {
+                "number": 8,
+                "name": "Petar Sucic",
+                "short": "Sucic"
+              },
+              "out": {
+                "number": 5,
+                "name": "Aleksandar Stankovic",
+                "short": "Stankovic"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 99,
+              "name": "Franz Stolz",
+              "short": "Stolz"
+            },
+            {
+              "number": 22,
+              "name": "Johan Vásquez",
+              "short": "Vásquez"
+            },
+            {
+              "number": 27,
+              "name": "Alessandro Marcandalli",
+              "short": "Marcandalli"
+            },
+            {
+              "number": 76,
+              "name": "Lorenzo Venturino",
+              "short": "Venturino"
+            },
+            {
+              "number": 3,
+              "name": "Kingsley Ehizibue",
+              "short": "Ehizibue"
+            },
+            {
+              "number": 97,
+              "name": "Djibril Sow",
+              "short": "Sow"
+            },
+            {
+              "number": 32,
+              "name": "Morten Frendrup",
+              "short": "Frendrup"
+            },
+            {
+              "number": 92,
+              "name": "Stephan El Shaarawy",
+              "short": "El Shaarawy"
+            },
+            {
+              "number": 77,
+              "name": "Mikael Ellertsson",
+              "short": "Ellertsson"
+            },
+            {
+              "number": 18,
+              "name": "Milutin Osmajic",
+              "short": "Osmajic"
+            },
+            {
+              "number": 9,
+              "name": "Vitinha"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 59,
+              "in": {
+                "number": 31,
+                "name": "David Puczka",
+                "short": "Puczka"
+              },
+              "out": {
+                "number": 77,
+                "name": "Mikael Ellertsson",
+                "short": "Ellertsson"
+              }
+            },
+            {
+              "minute": 59,
+              "in": {
+                "number": 11,
+                "name": "Ethan Meichtry",
+                "short": "Meichtry"
+              },
+              "out": {
+                "number": 76,
+                "name": "Lorenzo Venturino",
+                "short": "Venturino"
+              }
+            },
+            {
+              "minute": 70,
+              "in": {
+                "number": 10,
+                "name": "Junior Messias",
+                "short": "Messias"
+              },
+              "out": {
+                "number": 92,
+                "name": "Stephan El Shaarawy",
+                "short": "El Shaarawy"
+              }
+            },
+            {
+              "minute": 71,
+              "in": {
+                "number": 25,
+                "name": "Hamed Traoré",
+                "short": "Traoré"
+              },
+              "out": {
+                "number": 97,
+                "name": "Djibril Sow",
+                "short": "Sow"
+              }
+            },
+            {
+              "minute": 81,
+              "in": {
+                "number": 17,
+                "name": "Elias Havel",
+                "short": "Havel"
+              },
+              "out": {
+                "number": 9,
+                "name": "Vitinha"
+              }
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "serie-a-2026-27-558510",
       "competition": "serie-a",
