@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T19:01:17.0923232+00:00",
+  "generatedAt": "2026-12-01T21:01:22.2671191+00:00",
   "events": [
     {
       "id": "coppa-italia-2026-27-401912257",
@@ -9,7 +9,7 @@
       "title": "Inter - Genoa",
       "session": "match",
       "startsAt": "2026-12-01T20:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-110",
         "name": "Internazionale",
@@ -1892,6 +1892,29 @@
         "name": "AC Monza",
         "shortName": "Monza",
         "logoUrl": "https://crests.football-data.org/5911.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "coppa-italia-2026-27-401912258",
+      "competition": "coppa-italia",
+      "season": "2026-27",
+      "stage": "last_16",
+      "title": "Bologna - Palermo",
+      "session": "match",
+      "startsAt": "2026-12-15T20:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-107",
+        "name": "Bologna",
+        "shortName": "Bologna",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png"
+      },
+      "awayTeam": {
+        "id": "espn-2923",
+        "name": "Palermo",
+        "shortName": "Palermo",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2923.png"
       },
       "videos": []
     }
