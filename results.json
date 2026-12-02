@@ -1,6 +1,322 @@
 {
-  "generatedAt": "2026-12-02T21:01:28.8520373+00:00",
+  "generatedAt": "2026-12-02T23:01:31.2716729+00:00",
   "events": [
+    {
+      "id": "coppa-italia-2026-27-401912495",
+      "competition": "coppa-italia",
+      "season": "2026-27",
+      "stage": "last_16",
+      "title": "Como - Cremonese",
+      "session": "match",
+      "startsAt": "2026-12-02T20:00:00+00:00",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2572",
+        "name": "Como",
+        "shortName": "Como",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png"
+      },
+      "awayTeam": {
+        "id": "espn-4050",
+        "name": "Cremonese",
+        "shortName": "Cremonese",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4050.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 24,
+            "type": "yellow",
+            "side": "away",
+            "player": "Dachi Lordkipanidze",
+            "short": "Lordkipanidze"
+          },
+          {
+            "minute": 63,
+            "type": "yellow",
+            "side": "away",
+            "player": "Adrian Lickunas",
+            "short": "Lickunas"
+          },
+          {
+            "minute": 68,
+            "type": "yellow",
+            "side": "home",
+            "player": "Jayden Addai",
+            "short": "Addai"
+          },
+          {
+            "minute": 70,
+            "type": "goal",
+            "side": "away",
+            "player": "Fellipe Jack",
+            "short": "Moreira Pacheco"
+          },
+          {
+            "minute": 88,
+            "type": "goal",
+            "side": "away",
+            "player": "Tommaso Berti",
+            "short": "Berti"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 97,
+              "name": "Robert Sánchez",
+              "short": "Sánchez"
+            },
+            {
+              "number": 2,
+              "name": "Marc-Oliver Kempf",
+              "short": "Kempf"
+            },
+            {
+              "number": 13,
+              "name": "Alberto Dossena",
+              "short": "Dossena"
+            },
+            {
+              "number": 16,
+              "name": "Kaiki"
+            },
+            {
+              "number": 28,
+              "name": "Ivan Smolcic",
+              "short": "Smolcic"
+            },
+            {
+              "number": 30,
+              "name": "Mattia Liberali",
+              "short": "Liberali"
+            },
+            {
+              "number": 21,
+              "name": "Samuele Ricci",
+              "short": "Ricci"
+            },
+            {
+              "number": 15,
+              "name": "Adrian Lahdo",
+              "short": "Lahdo"
+            },
+            {
+              "number": 11,
+              "name": "Assane Diao",
+              "short": "Diao"
+            },
+            {
+              "number": 8,
+              "name": "Maxence Caqueret",
+              "short": "Caqueret"
+            },
+            {
+              "number": 42,
+              "name": "Jayden Addai",
+              "short": "Addai"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 68,
+              "in": {
+                "number": 10,
+                "name": "Nico Paz",
+                "short": "Paz"
+              },
+              "out": {
+                "number": 8,
+                "name": "Maxence Caqueret",
+                "short": "Caqueret"
+              }
+            },
+            {
+              "minute": 69,
+              "in": {
+                "number": 9,
+                "name": "Tasos Douvikas",
+                "short": "Douvikas"
+              },
+              "out": {
+                "number": 42,
+                "name": "Jayden Addai",
+                "short": "Addai"
+              }
+            },
+            {
+              "minute": 69,
+              "in": {
+                "number": 7,
+                "name": "Lucas Da Cunha",
+                "short": "Da Cunha"
+              },
+              "out": {
+                "number": 21,
+                "name": "Samuele Ricci",
+                "short": "Ricci"
+              }
+            },
+            {
+              "minute": 69,
+              "in": {
+                "number": 5,
+                "name": "Máximo Perrone",
+                "short": "Perrone"
+              },
+              "out": {
+                "number": 11,
+                "name": "Assane Diao",
+                "short": "Diao"
+              }
+            },
+            {
+              "minute": 83,
+              "in": {
+                "number": 4,
+                "name": "Jacobo Ramón",
+                "short": "Ramón"
+              },
+              "out": {
+                "number": 15,
+                "name": "Adrian Lahdo",
+                "short": "Lahdo"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 22,
+              "name": "Federico Agazzi",
+              "short": "Agazzi"
+            },
+            {
+              "number": 13,
+              "name": "Fellipe Jack",
+              "short": "Moreira Pacheco"
+            },
+            {
+              "number": 6,
+              "name": "Federico Baschirotto",
+              "short": "Baschirotto"
+            },
+            {
+              "number": 21,
+              "name": "Yuri Rocchetti",
+              "short": "Rocchetti"
+            },
+            {
+              "number": 4,
+              "name": "Tommaso Barbieri",
+              "short": "Barbieri"
+            },
+            {
+              "number": 8,
+              "name": "Simone Lottici Tessadri",
+              "short": "Lottici Tessadri"
+            },
+            {
+              "number": 20,
+              "name": "Simone Pontisso",
+              "short": "Pontisso"
+            },
+            {
+              "number": 25,
+              "name": "Dachi Lordkipanidze",
+              "short": "Lordkipanidze"
+            },
+            {
+              "number": 9,
+              "name": "Manuel De Luca",
+              "short": "De Luca"
+            },
+            {
+              "number": 26,
+              "name": "Gabriel Herzuah",
+              "short": "Herzuah"
+            },
+            {
+              "number": 17,
+              "name": "Adrian Lickunas",
+              "short": "Lickunas"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "in": {
+                "number": 14,
+                "name": "Tommaso Berti",
+                "short": "Berti"
+              },
+              "out": {
+                "number": 20,
+                "name": "Simone Pontisso",
+                "short": "Pontisso"
+              }
+            },
+            {
+              "minute": 45,
+              "in": {
+                "number": 7,
+                "name": "David Stuckler",
+                "short": "Stuckler"
+              },
+              "out": {
+                "number": 25,
+                "name": "Dachi Lordkipanidze",
+                "short": "Lordkipanidze"
+              }
+            },
+            {
+              "minute": 45,
+              "in": {
+                "number": 15,
+                "name": "Matteo Bianchetti",
+                "short": "Bianchetti"
+              },
+              "out": {
+                "number": 21,
+                "name": "Yuri Rocchetti",
+                "short": "Rocchetti"
+              }
+            },
+            {
+              "minute": 74,
+              "in": {
+                "number": 19,
+                "name": "Marco Nasti",
+                "short": "Nasti"
+              },
+              "out": {
+                "number": 17,
+                "name": "Adrian Lickunas",
+                "short": "Lickunas"
+              }
+            },
+            {
+              "minute": 84,
+              "in": {
+                "number": 16,
+                "name": "Fabio Gerli",
+                "short": "Gerli"
+              },
+              "out": {
+                "number": 26,
+                "name": "Gabriel Herzuah",
+                "short": "Herzuah"
+              }
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "coppa-italia-2026-27-401912257",
       "competition": "coppa-italia",
