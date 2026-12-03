@@ -1,0 +1,746 @@
+{
+  "competition": "atp-finals",
+  "season": "2020",
+  "generatedAt": "2026-12-03T15:57:49.6422118+00:00",
+  "events": [
+    {
+      "id": "atp-finals-2020-105565",
+      "competition": "atp-finals",
+      "season": "2020",
+      "round": 1,
+      "title": "D. Thiem - S. Tsitsipas",
+      "session": "match",
+      "startsAt": "2020-11-15T14:30:00+00:00",
+      "venue": "The O2",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1852",
+        "name": "Dominic Thiem",
+        "shortName": "D. Thiem",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aut.png"
+      },
+      "awayTeam": {
+        "id": "espn-2869",
+        "name": "Stefanos Tsitsipas",
+        "shortName": "S. Tsitsipas",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gre.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 5
+        },
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2020-105563",
+      "competition": "atp-finals",
+      "season": "2020",
+      "round": 1,
+      "title": "R. Nadal - A. Rublev",
+      "session": "match",
+      "startsAt": "2020-11-15T20:10:00+00:00",
+      "venue": "The O2",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-261",
+        "name": "Rafael Nadal",
+        "shortName": "R. Nadal",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-2642",
+        "name": "Andrey Rublev",
+        "shortName": "A. Rublev",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2020-105558",
+      "competition": "atp-finals",
+      "season": "2020",
+      "round": 1,
+      "title": "N. Djokovic - D. Schwartzman",
+      "session": "match",
+      "startsAt": "2020-11-16T14:10:00+00:00",
+      "venue": "The O2",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-2324",
+        "name": "Diego Schwartzman",
+        "shortName": "D. Schwartzman",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2020-105560",
+      "competition": "atp-finals",
+      "season": "2020",
+      "round": 1,
+      "title": "D. Medvedev - A. Zverev",
+      "session": "match",
+      "startsAt": "2020-11-16T20:05:00+00:00",
+      "venue": "The O2",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2383",
+        "name": "Daniil Medvedev",
+        "shortName": "D. Medvedev",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-2375",
+        "name": "Alexander Zverev",
+        "shortName": "A. Zverev",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2020-105555",
+      "competition": "atp-finals",
+      "season": "2020",
+      "round": 2,
+      "title": "R. Nadal - D. Thiem",
+      "session": "match",
+      "startsAt": "2020-11-17T14:10:00+00:00",
+      "venue": "The O2",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-261",
+        "name": "Rafael Nadal",
+        "shortName": "R. Nadal",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-1852",
+        "name": "Dominic Thiem",
+        "shortName": "D. Thiem",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aut.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 7,
+          "awayTiebreak": 9
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 4,
+          "awayTiebreak": 7
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-finals-2020-105556",
+      "competition": "atp-finals",
+      "season": "2020",
+      "round": 2,
+      "title": "S. Tsitsipas - A. Rublev",
+      "session": "match",
+      "startsAt": "2020-11-17T20:05:00+00:00",
+      "venue": "The O2",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2869",
+        "name": "Stefanos Tsitsipas",
+        "shortName": "S. Tsitsipas",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gre.png"
+      },
+      "awayTeam": {
+        "id": "espn-2642",
+        "name": "Andrey Rublev",
+        "shortName": "A. Rublev",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 1
+        },
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 8,
+          "awayTiebreak": 6
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2020-105557",
+      "competition": "atp-finals",
+      "season": "2020",
+      "round": 2,
+      "title": "A. Zverev - D. Schwartzman",
+      "session": "match",
+      "startsAt": "2020-11-18T14:30:00+00:00",
+      "venue": "The O2",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2375",
+        "name": "Alexander Zverev",
+        "shortName": "A. Zverev",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "awayTeam": {
+        "id": "espn-2324",
+        "name": "Diego Schwartzman",
+        "shortName": "D. Schwartzman",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2020-105554",
+      "competition": "atp-finals",
+      "season": "2020",
+      "round": 2,
+      "title": "N. Djokovic - D. Medvedev",
+      "session": "match",
+      "startsAt": "2020-11-18T20:05:00+00:00",
+      "venue": "The O2",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-2383",
+        "name": "Daniil Medvedev",
+        "shortName": "D. Medvedev",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-finals-2020-105564",
+      "competition": "atp-finals",
+      "season": "2020",
+      "round": 3,
+      "title": "D. Thiem - A. Rublev",
+      "session": "match",
+      "startsAt": "2020-11-19T14:10:00+00:00",
+      "venue": "The O2",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1852",
+        "name": "Dominic Thiem",
+        "shortName": "D. Thiem",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aut.png"
+      },
+      "awayTeam": {
+        "id": "espn-2642",
+        "name": "Andrey Rublev",
+        "shortName": "A. Rublev",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 5,
+          "away": 7
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-finals-2020-105562",
+      "competition": "atp-finals",
+      "season": "2020",
+      "round": 3,
+      "title": "R. Nadal - S. Tsitsipas",
+      "session": "match",
+      "startsAt": "2020-11-19T20:30:00+00:00",
+      "venue": "The O2",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-261",
+        "name": "Rafael Nadal",
+        "shortName": "R. Nadal",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-2869",
+        "name": "Stefanos Tsitsipas",
+        "shortName": "S. Tsitsipas",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gre.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2020-105559",
+      "competition": "atp-finals",
+      "season": "2020",
+      "round": 3,
+      "title": "N. Djokovic - A. Zverev",
+      "session": "match",
+      "startsAt": "2020-11-20T14:05:00+00:00",
+      "venue": "The O2",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-2375",
+        "name": "Alexander Zverev",
+        "shortName": "A. Zverev",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2020-105561",
+      "competition": "atp-finals",
+      "season": "2020",
+      "round": 3,
+      "title": "D. Medvedev - D. Schwartzman",
+      "session": "match",
+      "startsAt": "2020-11-20T20:05:00+00:00",
+      "venue": "The O2",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2383",
+        "name": "Daniil Medvedev",
+        "shortName": "D. Medvedev",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-2324",
+        "name": "Diego Schwartzman",
+        "shortName": "D. Schwartzman",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2020-105586",
+      "competition": "atp-finals",
+      "season": "2020",
+      "stage": "semi_finals",
+      "title": "D. Thiem - N. Djokovic",
+      "session": "match",
+      "startsAt": "2020-11-21T14:05:00+00:00",
+      "venue": "The O2",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1852",
+        "name": "Dominic Thiem",
+        "shortName": "D. Thiem",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aut.png"
+      },
+      "awayTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 10,
+          "awayTiebreak": 12
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 5
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2020-105590",
+      "competition": "atp-finals",
+      "season": "2020",
+      "stage": "semi_finals",
+      "title": "D. Medvedev - R. Nadal",
+      "session": "match",
+      "startsAt": "2020-11-21T20:10:00+00:00",
+      "venue": "The O2",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2383",
+        "name": "Daniil Medvedev",
+        "shortName": "D. Medvedev",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-261",
+        "name": "Rafael Nadal",
+        "shortName": "R. Nadal",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 4
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2020-105585",
+      "competition": "atp-finals",
+      "season": "2020",
+      "stage": "final",
+      "title": "D. Medvedev - D. Thiem",
+      "session": "match",
+      "startsAt": "2020-11-22T18:05:00+00:00",
+      "venue": "The O2",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2383",
+        "name": "Daniil Medvedev",
+        "shortName": "D. Medvedev",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-1852",
+        "name": "Dominic Thiem",
+        "shortName": "D. Thiem",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aut.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 2
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    }
+  ],
+  "standings": [
+    {
+      "id": "groups",
+      "title": "Gironi",
+      "rows": [
+        {
+          "pos": 1,
+          "posText": "1",
+          "name": "D. Medvedev",
+          "points": 3,
+          "wins": 3,
+          "played": 3,
+          "losses": 0,
+          "goalDifference": 6,
+          "zone": "semi_finals",
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+        },
+        {
+          "pos": 2,
+          "posText": "2",
+          "name": "N. Djokovic",
+          "points": 2,
+          "wins": 2,
+          "played": 3,
+          "losses": 1,
+          "goalDifference": 2,
+          "zone": "semi_finals",
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+        },
+        {
+          "pos": 3,
+          "posText": "3",
+          "name": "A. Zverev",
+          "points": 1,
+          "wins": 1,
+          "played": 3,
+          "losses": 2,
+          "goalDifference": -3,
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+        },
+        {
+          "pos": 4,
+          "posText": "4",
+          "name": "D. Schwartzman",
+          "points": 0,
+          "wins": 0,
+          "played": 3,
+          "losses": 3,
+          "goalDifference": -5,
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png"
+        },
+        {
+          "pos": 1,
+          "posText": "1",
+          "name": "R. Nadal",
+          "points": 2,
+          "wins": 2,
+          "played": 3,
+          "losses": 1,
+          "goalDifference": 1,
+          "zone": "semi_finals",
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+        },
+        {
+          "pos": 2,
+          "posText": "2",
+          "name": "D. Thiem",
+          "points": 2,
+          "wins": 2,
+          "played": 3,
+          "losses": 1,
+          "goalDifference": 1,
+          "zone": "semi_finals",
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aut.png"
+        },
+        {
+          "pos": 3,
+          "posText": "3",
+          "name": "S. Tsitsipas",
+          "points": 1,
+          "wins": 1,
+          "played": 3,
+          "losses": 2,
+          "goalDifference": -1,
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gre.png"
+        },
+        {
+          "pos": 4,
+          "posText": "4",
+          "name": "A. Rublev",
+          "points": 1,
+          "wins": 1,
+          "played": 3,
+          "losses": 2,
+          "goalDifference": -1,
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,720 @@
+{
+  "competition": "atp-finals",
+  "season": "2024",
+  "generatedAt": "2026-12-03T15:57:49.6422118+00:00",
+  "events": [
+    {
+      "id": "atp-finals-2024-152437",
+      "competition": "atp-finals",
+      "season": "2024",
+      "round": 1,
+      "title": "D. Medvedev - T. Fritz",
+      "session": "match",
+      "startsAt": "2024-11-10T13:15:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2383",
+        "name": "Daniil Medvedev",
+        "shortName": "D. Medvedev",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-2946",
+        "name": "Taylor Fritz",
+        "shortName": "T. Fritz",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-finals-2024-152436",
+      "competition": "atp-finals",
+      "season": "2024",
+      "round": 1,
+      "title": "J. Sinner - A. de Minaur",
+      "session": "match",
+      "startsAt": "2024-11-10T19:45:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3623",
+        "name": "Jannik Sinner",
+        "shortName": "J. Sinner",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "awayTeam": {
+        "id": "espn-2651",
+        "name": "Alex de Minaur",
+        "shortName": "A. de Minaur",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2024-152444",
+      "competition": "atp-finals",
+      "season": "2024",
+      "round": 1,
+      "title": "C. Alcaraz - C. Ruud",
+      "session": "match",
+      "startsAt": "2024-11-11T13:10:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3782",
+        "name": "Carlos Alcaraz",
+        "shortName": "C. Alcaraz",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-2989",
+        "name": "Casper Ruud",
+        "shortName": "C. Ruud",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/nor.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 5,
+          "away": 7
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-finals-2024-152443",
+      "competition": "atp-finals",
+      "season": "2024",
+      "round": 1,
+      "title": "A. Zverev - A. Rublev",
+      "session": "match",
+      "startsAt": "2024-11-11T19:55:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2375",
+        "name": "Alexander Zverev",
+        "shortName": "A. Zverev",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "awayTeam": {
+        "id": "espn-2642",
+        "name": "Andrey Rublev",
+        "shortName": "A. Rublev",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2024-152438",
+      "competition": "atp-finals",
+      "season": "2024",
+      "round": 2,
+      "title": "D. Medvedev - A. de Minaur",
+      "session": "match",
+      "startsAt": "2024-11-12T13:10:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2383",
+        "name": "Daniil Medvedev",
+        "shortName": "D. Medvedev",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-2651",
+        "name": "Alex de Minaur",
+        "shortName": "A. de Minaur",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2024-152435",
+      "competition": "atp-finals",
+      "season": "2024",
+      "round": 2,
+      "title": "J. Sinner - T. Fritz",
+      "session": "match",
+      "startsAt": "2024-11-12T19:40:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3623",
+        "name": "Jannik Sinner",
+        "shortName": "J. Sinner",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "awayTeam": {
+        "id": "espn-2946",
+        "name": "Taylor Fritz",
+        "shortName": "T. Fritz",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2024-152446",
+      "competition": "atp-finals",
+      "season": "2024",
+      "round": 2,
+      "title": "C. Alcaraz - A. Rublev",
+      "session": "match",
+      "startsAt": "2024-11-13T13:10:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3782",
+        "name": "Carlos Alcaraz",
+        "shortName": "C. Alcaraz",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-2642",
+        "name": "Andrey Rublev",
+        "shortName": "A. Rublev",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 10,
+          "awayTiebreak": 8
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2024-152442",
+      "competition": "atp-finals",
+      "season": "2024",
+      "round": 2,
+      "title": "A. Zverev - C. Ruud",
+      "session": "match",
+      "startsAt": "2024-11-13T19:40:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2375",
+        "name": "Alexander Zverev",
+        "shortName": "A. Zverev",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "awayTeam": {
+        "id": "espn-2989",
+        "name": "Casper Ruud",
+        "shortName": "C. Ruud",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/nor.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 3
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2024-152439",
+      "competition": "atp-finals",
+      "season": "2024",
+      "round": 3,
+      "title": "T. Fritz - A. de Minaur",
+      "session": "match",
+      "startsAt": "2024-11-14T13:10:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2946",
+        "name": "Taylor Fritz",
+        "shortName": "T. Fritz",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-2651",
+        "name": "Alex de Minaur",
+        "shortName": "A. de Minaur",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 5,
+          "away": 7
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2024-152434",
+      "competition": "atp-finals",
+      "season": "2024",
+      "round": 3,
+      "title": "J. Sinner - D. Medvedev",
+      "session": "match",
+      "startsAt": "2024-11-14T19:40:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3623",
+        "name": "Jannik Sinner",
+        "shortName": "J. Sinner",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "awayTeam": {
+        "id": "espn-2383",
+        "name": "Daniil Medvedev",
+        "shortName": "D. Medvedev",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2024-152440",
+      "competition": "atp-finals",
+      "season": "2024",
+      "round": 3,
+      "title": "A. Zverev - C. Alcaraz",
+      "session": "match",
+      "startsAt": "2024-11-15T13:10:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2375",
+        "name": "Alexander Zverev",
+        "shortName": "A. Zverev",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "awayTeam": {
+        "id": "espn-3782",
+        "name": "Carlos Alcaraz",
+        "shortName": "C. Alcaraz",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 5
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2024-152447",
+      "competition": "atp-finals",
+      "season": "2024",
+      "round": 3,
+      "title": "C. Ruud - A. Rublev",
+      "session": "match",
+      "startsAt": "2024-11-15T19:40:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2989",
+        "name": "Casper Ruud",
+        "shortName": "C. Ruud",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/nor.png"
+      },
+      "awayTeam": {
+        "id": "espn-2642",
+        "name": "Andrey Rublev",
+        "shortName": "A. Rublev",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 5,
+          "away": 7
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2024-152458",
+      "competition": "atp-finals",
+      "season": "2024",
+      "stage": "semi_finals",
+      "title": "A. Zverev - T. Fritz",
+      "session": "match",
+      "startsAt": "2024-11-16T13:40:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2375",
+        "name": "Alexander Zverev",
+        "shortName": "A. Zverev",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "awayTeam": {
+        "id": "espn-2946",
+        "name": "Taylor Fritz",
+        "shortName": "T. Fritz",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 3,
+          "awayTiebreak": 7
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-finals-2024-152460",
+      "competition": "atp-finals",
+      "season": "2024",
+      "stage": "semi_finals",
+      "title": "J. Sinner - C. Ruud",
+      "session": "match",
+      "startsAt": "2024-11-16T19:40:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3623",
+        "name": "Jannik Sinner",
+        "shortName": "J. Sinner",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "awayTeam": {
+        "id": "espn-2989",
+        "name": "Casper Ruud",
+        "shortName": "C. Ruud",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/nor.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 1
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2024-152459",
+      "competition": "atp-finals",
+      "season": "2024",
+      "stage": "final",
+      "title": "J. Sinner - T. Fritz",
+      "session": "match",
+      "startsAt": "2024-11-17T17:15:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3623",
+        "name": "Jannik Sinner",
+        "shortName": "J. Sinner",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "awayTeam": {
+        "id": "espn-2946",
+        "name": "Taylor Fritz",
+        "shortName": "T. Fritz",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    }
+  ],
+  "standings": [
+    {
+      "id": "groups",
+      "title": "Gironi",
+      "rows": [
+        {
+          "pos": 1,
+          "posText": "1",
+          "name": "J. Sinner",
+          "points": 3,
+          "wins": 3,
+          "played": 3,
+          "losses": 0,
+          "goalDifference": 6,
+          "zone": "semi_finals",
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+        },
+        {
+          "pos": 2,
+          "posText": "2",
+          "name": "T. Fritz",
+          "points": 2,
+          "wins": 2,
+          "played": 3,
+          "losses": 1,
+          "goalDifference": 1,
+          "zone": "semi_finals",
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+        },
+        {
+          "pos": 3,
+          "posText": "3",
+          "name": "D. Medvedev",
+          "points": 1,
+          "wins": 1,
+          "played": 3,
+          "losses": 2,
+          "goalDifference": -2,
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+        },
+        {
+          "pos": 4,
+          "posText": "4",
+          "name": "A. de Minaur",
+          "points": 0,
+          "wins": 0,
+          "played": 3,
+          "losses": 3,
+          "goalDifference": -5,
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+        },
+        {
+          "pos": 1,
+          "posText": "1",
+          "name": "A. Zverev",
+          "points": 3,
+          "wins": 3,
+          "played": 3,
+          "losses": 0,
+          "goalDifference": 6,
+          "zone": "semi_finals",
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+        },
+        {
+          "pos": 2,
+          "posText": "2",
+          "name": "C. Ruud",
+          "points": 2,
+          "wins": 2,
+          "played": 3,
+          "losses": 1,
+          "goalDifference": 1,
+          "zone": "semi_finals",
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/nor.png"
+        },
+        {
+          "pos": 3,
+          "posText": "3",
+          "name": "C. Alcaraz",
+          "points": 1,
+          "wins": 1,
+          "played": 3,
+          "losses": 2,
+          "goalDifference": -2,
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+        },
+        {
+          "pos": 4,
+          "posText": "4",
+          "name": "A. Rublev",
+          "points": 0,
+          "wins": 0,
+          "played": 3,
+          "losses": 3,
+          "goalDifference": -5,
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+        }
+      ]
+    }
+  ]
+}

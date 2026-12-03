@@ -1,0 +1,775 @@
+{
+  "competition": "atp-finals",
+  "season": "2009",
+  "generatedAt": "2026-12-03T15:57:49.6422118+00:00",
+  "events": [
+    {
+      "id": "atp-finals-2009-23320",
+      "competition": "atp-finals",
+      "season": "2009",
+      "round": 1,
+      "title": "A. Murray - J. del Potro",
+      "session": "match",
+      "startsAt": "2009-11-22T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-235",
+        "name": "Andy Murray",
+        "shortName": "A. Murray",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "awayTeam": {
+        "id": "espn-284",
+        "name": "Juan Martin del Potro",
+        "shortName": "J. del Potro",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2009-23319",
+      "competition": "atp-finals",
+      "season": "2009",
+      "round": 1,
+      "title": "R. Federer - F. Verdasco",
+      "session": "match",
+      "startsAt": "2009-11-22T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-425",
+        "name": "Roger Federer",
+        "shortName": "R. Federer",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "awayTeam": {
+        "id": "espn-366",
+        "name": "Fernando Verdasco",
+        "shortName": "F. Verdasco",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 6,
+          "away": 1
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2009-23313",
+      "competition": "atp-finals",
+      "season": "2009",
+      "round": 1,
+      "title": "R. Nadal - R. Soderling",
+      "session": "match",
+      "startsAt": "2009-11-23T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-261",
+        "name": "Rafael Nadal",
+        "shortName": "R. Nadal",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-217",
+        "name": "Robin Soderling",
+        "shortName": "R. Soderling",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/swe.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 4,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-finals-2009-23314",
+      "competition": "atp-finals",
+      "season": "2009",
+      "round": 1,
+      "title": "N. Djokovic - N. Davydenko",
+      "session": "match",
+      "startsAt": "2009-11-23T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-272",
+        "name": "Nikolay Davydenko",
+        "shortName": "N. Davydenko",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 7,
+          "away": 5
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2009-23322",
+      "competition": "atp-finals",
+      "season": "2009",
+      "round": 2,
+      "title": "J. del Potro - F. Verdasco",
+      "session": "match",
+      "startsAt": "2009-11-24T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-284",
+        "name": "Juan Martin del Potro",
+        "shortName": "J. del Potro",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png"
+      },
+      "awayTeam": {
+        "id": "espn-366",
+        "name": "Fernando Verdasco",
+        "shortName": "F. Verdasco",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 1
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2009-23317",
+      "competition": "atp-finals",
+      "season": "2009",
+      "round": 2,
+      "title": "R. Federer - A. Murray",
+      "session": "match",
+      "startsAt": "2009-11-24T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-425",
+        "name": "Roger Federer",
+        "shortName": "R. Federer",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "awayTeam": {
+        "id": "espn-235",
+        "name": "Andy Murray",
+        "shortName": "A. Murray",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 1
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2009-23315",
+      "competition": "atp-finals",
+      "season": "2009",
+      "round": 2,
+      "title": "N. Djokovic - R. Soderling",
+      "session": "match",
+      "startsAt": "2009-11-25T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-217",
+        "name": "Robin Soderling",
+        "shortName": "R. Soderling",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/swe.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 5,
+          "awayTiebreak": 7
+        },
+        {
+          "home": 1,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-finals-2009-23312",
+      "competition": "atp-finals",
+      "season": "2009",
+      "round": 2,
+      "title": "R. Nadal - N. Davydenko",
+      "session": "match",
+      "startsAt": "2009-11-25T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-261",
+        "name": "Rafael Nadal",
+        "shortName": "R. Nadal",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-272",
+        "name": "Nikolay Davydenko",
+        "shortName": "N. Davydenko",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 4,
+          "awayTiebreak": 7
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-finals-2009-23321",
+      "competition": "atp-finals",
+      "season": "2009",
+      "round": 3,
+      "title": "A. Murray - F. Verdasco",
+      "session": "match",
+      "startsAt": "2009-11-26T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-235",
+        "name": "Andy Murray",
+        "shortName": "A. Murray",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "awayTeam": {
+        "id": "espn-366",
+        "name": "Fernando Verdasco",
+        "shortName": "F. Verdasco",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 4,
+          "awayTiebreak": 7
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2009-23318",
+      "competition": "atp-finals",
+      "season": "2009",
+      "round": 3,
+      "title": "R. Federer - J. del Potro",
+      "session": "match",
+      "startsAt": "2009-11-26T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-425",
+        "name": "Roger Federer",
+        "shortName": "R. Federer",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "awayTeam": {
+        "id": "espn-284",
+        "name": "Juan Martin del Potro",
+        "shortName": "J. del Potro",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 5
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-finals-2009-23311",
+      "competition": "atp-finals",
+      "season": "2009",
+      "round": 3,
+      "title": "R. Nadal - N. Djokovic",
+      "session": "match",
+      "startsAt": "2009-11-27T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-261",
+        "name": "Rafael Nadal",
+        "shortName": "R. Nadal",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 5,
+          "awayTiebreak": 7
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-finals-2009-23316",
+      "competition": "atp-finals",
+      "season": "2009",
+      "round": 3,
+      "title": "N. Davydenko - R. Soderling",
+      "session": "match",
+      "startsAt": "2009-11-27T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-272",
+        "name": "Nikolay Davydenko",
+        "shortName": "N. Davydenko",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-217",
+        "name": "Robin Soderling",
+        "shortName": "R. Soderling",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/swe.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 4
+        },
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2009-23323",
+      "competition": "atp-finals",
+      "season": "2009",
+      "stage": "semi_finals",
+      "title": "R. Federer - N. Davydenko",
+      "session": "match",
+      "startsAt": "2009-11-28T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-425",
+        "name": "Roger Federer",
+        "shortName": "R. Federer",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "awayTeam": {
+        "id": "espn-272",
+        "name": "Nikolay Davydenko",
+        "shortName": "N. Davydenko",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 5,
+          "away": 7
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-finals-2009-23324",
+      "competition": "atp-finals",
+      "season": "2009",
+      "stage": "semi_finals",
+      "title": "R. Soderling - J. del Potro",
+      "session": "match",
+      "startsAt": "2009-11-28T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-217",
+        "name": "Robin Soderling",
+        "shortName": "R. Soderling",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/swe.png"
+      },
+      "awayTeam": {
+        "id": "espn-284",
+        "name": "Juan Martin del Potro",
+        "shortName": "J. del Potro",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 1
+        },
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 3,
+          "awayTiebreak": 7
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-finals-2009-23325",
+      "competition": "atp-finals",
+      "season": "2009",
+      "stage": "final",
+      "title": "N. Davydenko - J. del Potro",
+      "session": "match",
+      "startsAt": "2009-11-29T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-272",
+        "name": "Nikolay Davydenko",
+        "shortName": "N. Davydenko",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-284",
+        "name": "Juan Martin del Potro",
+        "shortName": "J. del Potro",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    }
+  ],
+  "standings": [
+    {
+      "id": "groups",
+      "title": "Gironi",
+      "rows": [
+        {
+          "pos": 1,
+          "posText": "1",
+          "name": "R. Federer",
+          "points": 2,
+          "wins": 2,
+          "played": 3,
+          "losses": 1,
+          "goalDifference": 1,
+          "zone": "semi_finals",
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+        },
+        {
+          "pos": 2,
+          "posText": "2",
+          "name": "J. del Potro",
+          "points": 2,
+          "wins": 2,
+          "played": 3,
+          "losses": 1,
+          "goalDifference": 1,
+          "zone": "semi_finals",
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png"
+        },
+        {
+          "pos": 3,
+          "posText": "3",
+          "name": "A. Murray",
+          "points": 2,
+          "wins": 2,
+          "played": 3,
+          "losses": 1,
+          "goalDifference": 1,
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+        },
+        {
+          "pos": 4,
+          "posText": "4",
+          "name": "F. Verdasco",
+          "points": 0,
+          "wins": 0,
+          "played": 3,
+          "losses": 3,
+          "goalDifference": -3,
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+        },
+        {
+          "pos": 1,
+          "posText": "1",
+          "name": "R. Soderling",
+          "points": 2,
+          "wins": 2,
+          "played": 3,
+          "losses": 1,
+          "goalDifference": 3,
+          "zone": "semi_finals",
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/swe.png"
+        },
+        {
+          "pos": 2,
+          "posText": "2",
+          "name": "N. Davydenko",
+          "points": 2,
+          "wins": 2,
+          "played": 3,
+          "losses": 1,
+          "goalDifference": 2,
+          "zone": "semi_finals",
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+        },
+        {
+          "pos": 3,
+          "posText": "3",
+          "name": "N. Djokovic",
+          "points": 2,
+          "wins": 2,
+          "played": 3,
+          "losses": 1,
+          "goalDifference": 1,
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+        },
+        {
+          "pos": 4,
+          "posText": "4",
+          "name": "R. Nadal",
+          "points": 0,
+          "wins": 0,
+          "played": 3,
+          "losses": 3,
+          "goalDifference": -6,
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+        }
+      ]
+    }
+  ]
+}

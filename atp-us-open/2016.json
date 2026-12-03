@@ -1,0 +1,1410 @@
+{
+  "competition": "atp-us-open",
+  "season": "2016",
+  "generatedAt": "2026-12-03T15:57:49.6422118+00:00",
+  "events": [
+    {
+      "id": "atp-us-open-2016-73570",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "J. Tsonga - K. Anderson",
+      "session": "match",
+      "startsAt": "2016-09-02T15:00:00+00:00",
+      "venue": "Grandstand",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-435",
+        "name": "Jo-Wilfried Tsonga",
+        "shortName": "J. Tsonga",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "awayTeam": {
+        "id": "espn-1068",
+        "name": "Kevin Anderson",
+        "shortName": "K. Anderson",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rsa.png"
+      },
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-us-open-2016-73581",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "M. Baghdatis - R. Harrison",
+      "session": "match",
+      "startsAt": "2016-09-02T16:30:00+00:00",
+      "venue": "Court 17",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-216",
+        "name": "Marcos Baghdatis",
+        "shortName": "M. Baghdatis",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cyp.png"
+      },
+      "awayTeam": {
+        "id": "espn-1236",
+        "name": "Ryan Harrison",
+        "shortName": "R. Harrison",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 3,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 4
+        },
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 1
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-us-open-2016-73593",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "J. Sock - M. Cilic",
+      "session": "match",
+      "startsAt": "2016-09-02T18:00:00+00:00",
+      "venue": "Louis Armstrong Stadium",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1895",
+        "name": "Jack Sock",
+        "shortName": "J. Sock",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-464",
+        "name": "Marin Cilic",
+        "shortName": "M. Cilic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cro.png"
+      },
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-us-open-2016-73587",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "G. Monfils - N. Almagro",
+      "session": "match",
+      "startsAt": "2016-09-02T19:30:00+00:00",
+      "venue": "Grandstand",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-242",
+        "name": "Gael Monfils",
+        "shortName": "G. Monfils",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "awayTeam": {
+        "id": "espn-270",
+        "name": "Nicolas Almagro",
+        "shortName": "N. Almagro",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-us-open-2016-73572",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "N. Djokovic - M. Youzhny",
+      "session": "match",
+      "startsAt": "2016-09-02T20:00:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-229",
+        "name": "Mikhail Youzhny",
+        "shortName": "M. Youzhny",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 0,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 2
+        }
+      ],
+      "winner": "home",
+      "ending": "retired"
+    },
+    {
+      "id": "atp-us-open-2016-73598",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "L. Pouille - R. Bautista Agut",
+      "session": "match",
+      "startsAt": "2016-09-02T20:30:00+00:00",
+      "venue": "Court 17",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2322",
+        "name": "Lucas Pouille",
+        "shortName": "L. Pouille",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "awayTeam": {
+        "id": "espn-1733",
+        "name": "Roberto Bautista Agut",
+        "shortName": "R. Bautista Agut",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "homeScore": 3,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 6,
+          "away": 1
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-us-open-2016-73568",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "J. Isner - K. Edmund",
+      "session": "match",
+      "startsAt": "2016-09-02T21:30:00+00:00",
+      "venue": "Louis Armstrong Stadium",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1023",
+        "name": "John Isner",
+        "shortName": "J. Isner",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-1858",
+        "name": "Kyle Edmund",
+        "shortName": "K. Edmund",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "homeScore": 1,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 5,
+          "awayTiebreak": 7
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-us-open-2016-73592",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "R. Nadal - A. Kuznetsov",
+      "session": "match",
+      "startsAt": "2016-09-02T23:00:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-261",
+        "name": "Rafael Nadal",
+        "shortName": "R. Nadal",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-1625",
+        "name": "Andrey Kuznetsov",
+        "shortName": "A. Kuznetsov",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 1
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-us-open-2016-73606",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "D. Thiem - P. Carreno Busta",
+      "session": "match",
+      "startsAt": "2016-09-03T15:00:00+00:00",
+      "venue": "Grandstand",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1852",
+        "name": "Dominic Thiem",
+        "shortName": "D. Thiem",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aut.png"
+      },
+      "awayTeam": {
+        "id": "espn-1590",
+        "name": "Pablo Carreno Busta",
+        "shortName": "P. Carreno Busta",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "homeScore": 3,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 7,
+          "away": 5
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-us-open-2016-73611",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "J. Sousa - G. Dimitrov",
+      "session": "match",
+      "startsAt": "2016-09-03T17:30:00+00:00",
+      "venue": "Court 17",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2109",
+        "name": "João Sousa",
+        "shortName": "J. Sousa",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/por.png"
+      },
+      "awayTeam": {
+        "id": "espn-1287",
+        "name": "Grigor Dimitrov",
+        "shortName": "G. Dimitrov",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/bul.png"
+      },
+      "homeScore": 1,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 2,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-us-open-2016-73603",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "P. Lorenzi - A. Murray",
+      "session": "match",
+      "startsAt": "2016-09-03T19:00:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-712",
+        "name": "Paolo Lorenzi",
+        "shortName": "P. Lorenzi",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "awayTeam": {
+        "id": "espn-235",
+        "name": "Andy Murray",
+        "shortName": "A. Murray",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "homeScore": 1,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 4,
+          "awayTiebreak": 7
+        },
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-us-open-2016-73622",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "J. del Potro - D. Ferrer",
+      "session": "match",
+      "startsAt": "2016-09-03T19:00:00+00:00",
+      "venue": "Louis Armstrong Stadium",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-284",
+        "name": "Juan Martin del Potro",
+        "shortName": "J. del Potro",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png"
+      },
+      "awayTeam": {
+        "id": "espn-346",
+        "name": "David Ferrer",
+        "shortName": "D. Ferrer",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 3
+        },
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-us-open-2016-73602",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "K. Nishikori - N. Mahut",
+      "session": "match",
+      "startsAt": "2016-09-03T21:30:00+00:00",
+      "venue": "Grandstand",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1035",
+        "name": "Kei Nishikori",
+        "shortName": "K. Nishikori",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/jpn.png"
+      },
+      "awayTeam": {
+        "id": "espn-222",
+        "name": "Nicolas Mahut",
+        "shortName": "N. Mahut",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "homeScore": 3,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 1
+        },
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-us-open-2016-73621",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "D. Evans - S. Wawrinka",
+      "session": "match",
+      "startsAt": "2016-09-03T21:30:00+00:00",
+      "venue": "Louis Armstrong Stadium",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-901",
+        "name": "Daniel Evans",
+        "shortName": "D. Evans",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "awayTeam": {
+        "id": "espn-264",
+        "name": "Stan Wawrinka",
+        "shortName": "S. Wawrinka",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "homeScore": 2,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 8,
+          "awayTiebreak": 6
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 8,
+          "awayTiebreak": 10
+        },
+        {
+          "home": 2,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-us-open-2016-73617",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "I. Karlovic - J. Donaldson",
+      "session": "match",
+      "startsAt": "2016-09-03T23:30:00+00:00",
+      "venue": "Court 17",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-233",
+        "name": "Ivo Karlovic",
+        "shortName": "I. Karlovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cro.png"
+      },
+      "awayTeam": {
+        "id": "espn-2788",
+        "name": "Jared Donaldson",
+        "shortName": "J. Donaldson",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 3
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-us-open-2016-73619",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "N. Kyrgios - I. Marchenko",
+      "session": "match",
+      "startsAt": "2016-09-04T01:30:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1984",
+        "name": "Nick Kyrgios",
+        "shortName": "N. Kyrgios",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+      },
+      "awayTeam": {
+        "id": "espn-1537",
+        "name": "Illya Marchenko",
+        "shortName": "I. Marchenko",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ukr.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 0,
+          "away": 0
+        }
+      ],
+      "winner": "away",
+      "ending": "retired"
+    },
+    {
+      "id": "atp-us-open-2016-73644",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "last_16",
+      "title": "R. Nadal - L. Pouille",
+      "session": "match",
+      "startsAt": "2016-09-04T07:15:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-261",
+        "name": "Rafael Nadal",
+        "shortName": "R. Nadal",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-2322",
+        "name": "Lucas Pouille",
+        "shortName": "L. Pouille",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "homeScore": 2,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 6,
+          "awayTiebreak": 8
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-us-open-2016-73635",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "last_16",
+      "title": "N. Djokovic - K. Edmund",
+      "session": "match",
+      "startsAt": "2016-09-04T14:30:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-1858",
+        "name": "Kyle Edmund",
+        "shortName": "K. Edmund",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 6,
+          "away": 1
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-us-open-2016-73633",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "last_16",
+      "title": "G. Monfils - M. Baghdatis",
+      "session": "match",
+      "startsAt": "2016-09-04T15:00:00+00:00",
+      "venue": "Grandstand",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-242",
+        "name": "Gael Monfils",
+        "shortName": "G. Monfils",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "awayTeam": {
+        "id": "espn-216",
+        "name": "Marcos Baghdatis",
+        "shortName": "M. Baghdatis",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cyp.png"
+      },
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-us-open-2016-73629",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "last_16",
+      "title": "J. Tsonga - J. Sock",
+      "session": "match",
+      "startsAt": "2016-09-04T17:15:00+00:00",
+      "venue": "Louis Armstrong Stadium",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-435",
+        "name": "Jo-Wilfried Tsonga",
+        "shortName": "J. Tsonga",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "awayTeam": {
+        "id": "espn-1895",
+        "name": "Jack Sock",
+        "shortName": "J. Sock",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 3,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 7,
+          "awayTiebreak": 9
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-us-open-2016-73661",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "last_16",
+      "title": "I. Marchenko - S. Wawrinka",
+      "session": "match",
+      "startsAt": "2016-09-05T05:30:00+00:00",
+      "venue": "Louis Armstrong Stadium",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1537",
+        "name": "Illya Marchenko",
+        "shortName": "I. Marchenko",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ukr.png"
+      },
+      "awayTeam": {
+        "id": "espn-264",
+        "name": "Stan Wawrinka",
+        "shortName": "S. Wawrinka",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "homeScore": 1,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 5
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-us-open-2016-73659",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "last_16",
+      "title": "K. Nishikori - I. Karlovic",
+      "session": "match",
+      "startsAt": "2016-09-05T08:20:00+00:00",
+      "venue": "Louis Armstrong Stadium",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1035",
+        "name": "Kei Nishikori",
+        "shortName": "K. Nishikori",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/jpn.png"
+      },
+      "awayTeam": {
+        "id": "espn-233",
+        "name": "Ivo Karlovic",
+        "shortName": "I. Karlovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cro.png"
+      },
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-us-open-2016-73654",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "last_16",
+      "title": "G. Dimitrov - A. Murray",
+      "session": "match",
+      "startsAt": "2016-09-05T11:00:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1287",
+        "name": "Grigor Dimitrov",
+        "shortName": "G. Dimitrov",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/bul.png"
+      },
+      "awayTeam": {
+        "id": "espn-235",
+        "name": "Andy Murray",
+        "shortName": "A. Murray",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "homeScore": 0,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 2,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-us-open-2016-73650",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "last_16",
+      "title": "D. Thiem - J. del Potro",
+      "session": "match",
+      "startsAt": "2016-09-05T15:00:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1852",
+        "name": "Dominic Thiem",
+        "shortName": "D. Thiem",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aut.png"
+      },
+      "awayTeam": {
+        "id": "espn-284",
+        "name": "Juan Martin del Potro",
+        "shortName": "J. del Potro",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png"
+      },
+      "homeScore": 0,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 2,
+          "away": 3
+        }
+      ],
+      "winner": "away",
+      "ending": "retired"
+    },
+    {
+      "id": "atp-us-open-2016-73666",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "quarter_finals",
+      "title": "L. Pouille - G. Monfils",
+      "session": "match",
+      "startsAt": "2016-09-06T18:00:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2322",
+        "name": "Lucas Pouille",
+        "shortName": "L. Pouille",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "awayTeam": {
+        "id": "espn-242",
+        "name": "Gael Monfils",
+        "shortName": "G. Monfils",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "homeScore": 0,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-us-open-2016-73671",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "quarter_finals",
+      "title": "N. Djokovic - J. Tsonga",
+      "session": "match",
+      "startsAt": "2016-09-07T01:00:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-435",
+        "name": "Jo-Wilfried Tsonga",
+        "shortName": "J. Tsonga",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "homeScore": 1,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home",
+      "ending": "retired"
+    },
+    {
+      "id": "atp-us-open-2016-73680",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "quarter_finals",
+      "title": "K. Nishikori - A. Murray",
+      "session": "match",
+      "startsAt": "2016-09-07T18:00:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1035",
+        "name": "Kei Nishikori",
+        "shortName": "K. Nishikori",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/jpn.png"
+      },
+      "awayTeam": {
+        "id": "espn-235",
+        "name": "Andy Murray",
+        "shortName": "A. Murray",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "homeScore": 3,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 1
+        },
+        {
+          "home": 7,
+          "away": 5
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-us-open-2016-73676",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "quarter_finals",
+      "title": "J. del Potro - S. Wawrinka",
+      "session": "match",
+      "startsAt": "2016-09-08T02:10:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-284",
+        "name": "Juan Martin del Potro",
+        "shortName": "J. del Potro",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png"
+      },
+      "awayTeam": {
+        "id": "espn-264",
+        "name": "Stan Wawrinka",
+        "shortName": "S. Wawrinka",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "homeScore": 1,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 5,
+          "awayTiebreak": 7
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 2,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-us-open-2016-73690",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "semi_finals",
+      "title": "S. Wawrinka - K. Nishikori",
+      "session": "match",
+      "startsAt": "2016-09-09T10:30:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-264",
+        "name": "Stan Wawrinka",
+        "shortName": "S. Wawrinka",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "awayTeam": {
+        "id": "espn-1035",
+        "name": "Kei Nishikori",
+        "shortName": "K. Nishikori",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/jpn.png"
+      },
+      "homeScore": 3,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-us-open-2016-73685",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "semi_finals",
+      "title": "N. Djokovic - G. Monfils",
+      "session": "match",
+      "startsAt": "2016-09-09T19:00:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-242",
+        "name": "Gael Monfils",
+        "shortName": "G. Monfils",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "homeScore": 3,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-us-open-2016-73694",
+      "competition": "atp-us-open",
+      "season": "2016",
+      "stage": "final",
+      "title": "N. Djokovic - S. Wawrinka",
+      "session": "match",
+      "startsAt": "2016-09-11T08:00:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-264",
+        "name": "Stan Wawrinka",
+        "shortName": "S. Wawrinka",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "homeScore": 1,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 1
+        },
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 5,
+          "away": 7
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    }
+  ],
+  "standings": []
+}

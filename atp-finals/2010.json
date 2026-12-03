@@ -1,0 +1,737 @@
+{
+  "competition": "atp-finals",
+  "season": "2010",
+  "generatedAt": "2026-12-03T15:57:49.6422118+00:00",
+  "events": [
+    {
+      "id": "atp-finals-2010-30034",
+      "competition": "atp-finals",
+      "season": "2010",
+      "round": 1,
+      "title": "R. Federer - D. Ferrer",
+      "session": "match",
+      "startsAt": "2010-11-21T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-425",
+        "name": "Roger Federer",
+        "shortName": "R. Federer",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "awayTeam": {
+        "id": "espn-346",
+        "name": "David Ferrer",
+        "shortName": "D. Ferrer",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 1
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2010-30035",
+      "competition": "atp-finals",
+      "season": "2010",
+      "round": 1,
+      "title": "R. Soderling - A. Murray",
+      "session": "match",
+      "startsAt": "2010-11-21T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-217",
+        "name": "Robin Soderling",
+        "shortName": "R. Soderling",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/swe.png"
+      },
+      "awayTeam": {
+        "id": "espn-235",
+        "name": "Andy Murray",
+        "shortName": "A. Murray",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 4,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-finals-2010-30040",
+      "competition": "atp-finals",
+      "season": "2010",
+      "round": 1,
+      "title": "R. Nadal - A. Roddick",
+      "session": "match",
+      "startsAt": "2010-11-22T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-261",
+        "name": "Rafael Nadal",
+        "shortName": "R. Nadal",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-436",
+        "name": "Andy Roddick",
+        "shortName": "A. Roddick",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 5
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2010-30041",
+      "competition": "atp-finals",
+      "season": "2010",
+      "round": 1,
+      "title": "N. Djokovic - T. Berdych",
+      "session": "match",
+      "startsAt": "2010-11-22T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-363",
+        "name": "Tomas Berdych",
+        "shortName": "T. Berdych",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2010-30033",
+      "competition": "atp-finals",
+      "season": "2010",
+      "round": 2,
+      "title": "R. Federer - A. Murray",
+      "session": "match",
+      "startsAt": "2010-11-23T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-425",
+        "name": "Roger Federer",
+        "shortName": "R. Federer",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "awayTeam": {
+        "id": "espn-235",
+        "name": "Andy Murray",
+        "shortName": "A. Murray",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2010-30036",
+      "competition": "atp-finals",
+      "season": "2010",
+      "round": 2,
+      "title": "R. Soderling - D. Ferrer",
+      "session": "match",
+      "startsAt": "2010-11-23T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-217",
+        "name": "Robin Soderling",
+        "shortName": "R. Soderling",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/swe.png"
+      },
+      "awayTeam": {
+        "id": "espn-346",
+        "name": "David Ferrer",
+        "shortName": "D. Ferrer",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 7,
+          "away": 5
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2010-30038",
+      "competition": "atp-finals",
+      "season": "2010",
+      "round": 2,
+      "title": "R. Nadal - N. Djokovic",
+      "session": "match",
+      "startsAt": "2010-11-24T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-261",
+        "name": "Rafael Nadal",
+        "shortName": "R. Nadal",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2010-30043",
+      "competition": "atp-finals",
+      "season": "2010",
+      "round": 2,
+      "title": "T. Berdych - A. Roddick",
+      "session": "match",
+      "startsAt": "2010-11-24T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-363",
+        "name": "Tomas Berdych",
+        "shortName": "T. Berdych",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "awayTeam": {
+        "id": "espn-436",
+        "name": "Andy Roddick",
+        "shortName": "A. Roddick",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2010-30032",
+      "competition": "atp-finals",
+      "season": "2010",
+      "round": 3,
+      "title": "R. Federer - R. Soderling",
+      "session": "match",
+      "startsAt": "2010-11-25T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-425",
+        "name": "Roger Federer",
+        "shortName": "R. Federer",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "awayTeam": {
+        "id": "espn-217",
+        "name": "Robin Soderling",
+        "shortName": "R. Soderling",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/swe.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 5
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2010-30037",
+      "competition": "atp-finals",
+      "season": "2010",
+      "round": 3,
+      "title": "A. Murray - D. Ferrer",
+      "session": "match",
+      "startsAt": "2010-11-25T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-235",
+        "name": "Andy Murray",
+        "shortName": "A. Murray",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "awayTeam": {
+        "id": "espn-346",
+        "name": "David Ferrer",
+        "shortName": "D. Ferrer",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2010-30039",
+      "competition": "atp-finals",
+      "season": "2010",
+      "round": 3,
+      "title": "R. Nadal - T. Berdych",
+      "session": "match",
+      "startsAt": "2010-11-26T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-261",
+        "name": "Rafael Nadal",
+        "shortName": "R. Nadal",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-363",
+        "name": "Tomas Berdych",
+        "shortName": "T. Berdych",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 3
+        },
+        {
+          "home": 6,
+          "away": 1
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2010-30042",
+      "competition": "atp-finals",
+      "season": "2010",
+      "round": 3,
+      "title": "N. Djokovic - A. Roddick",
+      "session": "match",
+      "startsAt": "2010-11-26T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-436",
+        "name": "Andy Roddick",
+        "shortName": "A. Roddick",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2010-30044",
+      "competition": "atp-finals",
+      "season": "2010",
+      "stage": "semi_finals",
+      "title": "R. Nadal - A. Murray",
+      "session": "match",
+      "startsAt": "2010-11-27T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-261",
+        "name": "Rafael Nadal",
+        "shortName": "R. Nadal",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-235",
+        "name": "Andy Murray",
+        "shortName": "A. Murray",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 5
+        },
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 8,
+          "awayTiebreak": 6
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2010-30045",
+      "competition": "atp-finals",
+      "season": "2010",
+      "stage": "semi_finals",
+      "title": "R. Federer - N. Djokovic",
+      "session": "match",
+      "startsAt": "2010-11-27T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-425",
+        "name": "Roger Federer",
+        "shortName": "R. Federer",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "awayTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 1
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2010-30046",
+      "competition": "atp-finals",
+      "season": "2010",
+      "stage": "final",
+      "title": "R. Nadal - R. Federer",
+      "session": "match",
+      "startsAt": "2010-11-28T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-261",
+        "name": "Rafael Nadal",
+        "shortName": "R. Nadal",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-425",
+        "name": "Roger Federer",
+        "shortName": "R. Federer",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 1,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    }
+  ],
+  "standings": [
+    {
+      "id": "groups",
+      "title": "Gironi",
+      "rows": [
+        {
+          "pos": 1,
+          "posText": "1",
+          "name": "R. Nadal",
+          "points": 3,
+          "wins": 3,
+          "played": 3,
+          "losses": 0,
+          "goalDifference": 5,
+          "zone": "semi_finals",
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+        },
+        {
+          "pos": 2,
+          "posText": "2",
+          "name": "N. Djokovic",
+          "points": 2,
+          "wins": 2,
+          "played": 3,
+          "losses": 1,
+          "goalDifference": 2,
+          "zone": "semi_finals",
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+        },
+        {
+          "pos": 3,
+          "posText": "3",
+          "name": "T. Berdych",
+          "points": 1,
+          "wins": 1,
+          "played": 3,
+          "losses": 2,
+          "goalDifference": -2,
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+        },
+        {
+          "pos": 4,
+          "posText": "4",
+          "name": "A. Roddick",
+          "points": 0,
+          "wins": 0,
+          "played": 3,
+          "losses": 3,
+          "goalDifference": -5,
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+        },
+        {
+          "pos": 1,
+          "posText": "1",
+          "name": "R. Federer",
+          "points": 3,
+          "wins": 3,
+          "played": 3,
+          "losses": 0,
+          "goalDifference": 6,
+          "zone": "semi_finals",
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+        },
+        {
+          "pos": 2,
+          "posText": "2",
+          "name": "A. Murray",
+          "points": 2,
+          "wins": 2,
+          "played": 3,
+          "losses": 1,
+          "goalDifference": 2,
+          "zone": "semi_finals",
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+        },
+        {
+          "pos": 3,
+          "posText": "3",
+          "name": "R. Soderling",
+          "points": 1,
+          "wins": 1,
+          "played": 3,
+          "losses": 2,
+          "goalDifference": -2,
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/swe.png"
+        },
+        {
+          "pos": 4,
+          "posText": "4",
+          "name": "D. Ferrer",
+          "points": 0,
+          "wins": 0,
+          "played": 3,
+          "losses": 3,
+          "goalDifference": -6,
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+        }
+      ]
+    }
+  ]
+}

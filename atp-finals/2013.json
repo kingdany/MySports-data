@@ -1,0 +1,763 @@
+{
+  "competition": "atp-finals",
+  "season": "2013",
+  "generatedAt": "2026-12-03T15:57:49.6422118+00:00",
+  "events": [
+    {
+      "id": "atp-finals-2013-50336",
+      "competition": "atp-finals",
+      "season": "2013",
+      "round": 1,
+      "title": "J. del Potro - R. Gasquet",
+      "session": "match",
+      "startsAt": "2013-11-04T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "O2 Arena",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-284",
+        "name": "Juan Martin del Potro",
+        "shortName": "J. del Potro",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png"
+      },
+      "awayTeam": {
+        "id": "espn-310",
+        "name": "Richard Gasquet",
+        "shortName": "R. Gasquet",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 4,
+          "awayTiebreak": 7
+        },
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 7,
+          "away": 5
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2013-50342",
+      "competition": "atp-finals",
+      "season": "2013",
+      "round": 1,
+      "title": "T. Berdych - S. Wawrinka",
+      "session": "match",
+      "startsAt": "2013-11-04T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "O2 Arena",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-363",
+        "name": "Tomas Berdych",
+        "shortName": "T. Berdych",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "awayTeam": {
+        "id": "espn-264",
+        "name": "Stan Wawrinka",
+        "shortName": "S. Wawrinka",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 0
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-finals-2013-50378",
+      "competition": "atp-finals",
+      "season": "2013",
+      "round": 1,
+      "title": "N. Djokovic - R. Federer",
+      "session": "match",
+      "startsAt": "2013-11-05T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "O2 Arena",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-425",
+        "name": "Roger Federer",
+        "shortName": "R. Federer",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 2,
+          "awayTiebreak": 7
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2013-50338",
+      "competition": "atp-finals",
+      "season": "2013",
+      "round": 1,
+      "title": "R. Nadal - D. Ferrer",
+      "session": "match",
+      "startsAt": "2013-11-05T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "O2 Arena",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-261",
+        "name": "Rafael Nadal",
+        "shortName": "R. Nadal",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-346",
+        "name": "David Ferrer",
+        "shortName": "D. Ferrer",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2013-50340",
+      "competition": "atp-finals",
+      "season": "2013",
+      "round": 2,
+      "title": "R. Nadal - S. Wawrinka",
+      "session": "match",
+      "startsAt": "2013-11-06T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "O2 Arena",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-261",
+        "name": "Rafael Nadal",
+        "shortName": "R. Nadal",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-264",
+        "name": "Stan Wawrinka",
+        "shortName": "S. Wawrinka",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 5
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 8,
+          "awayTiebreak": 6
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2013-50341",
+      "competition": "atp-finals",
+      "season": "2013",
+      "round": 2,
+      "title": "D. Ferrer - T. Berdych",
+      "session": "match",
+      "startsAt": "2013-11-06T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "O2 Arena",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-346",
+        "name": "David Ferrer",
+        "shortName": "D. Ferrer",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-363",
+        "name": "Tomas Berdych",
+        "shortName": "T. Berdych",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 4,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-finals-2013-50380",
+      "competition": "atp-finals",
+      "season": "2013",
+      "round": 2,
+      "title": "R. Federer - R. Gasquet",
+      "session": "match",
+      "startsAt": "2013-11-07T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "O2 Arena",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-425",
+        "name": "Roger Federer",
+        "shortName": "R. Federer",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "awayTeam": {
+        "id": "espn-310",
+        "name": "Richard Gasquet",
+        "shortName": "R. Gasquet",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2013-50332",
+      "competition": "atp-finals",
+      "season": "2013",
+      "round": 2,
+      "title": "N. Djokovic - J. del Potro",
+      "session": "match",
+      "startsAt": "2013-11-07T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "O2 Arena",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-284",
+        "name": "Juan Martin del Potro",
+        "shortName": "J. del Potro",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2013-50343",
+      "competition": "atp-finals",
+      "season": "2013",
+      "round": 3,
+      "title": "D. Ferrer - S. Wawrinka",
+      "session": "match",
+      "startsAt": "2013-11-08T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "O2 Arena",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-346",
+        "name": "David Ferrer",
+        "shortName": "D. Ferrer",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-264",
+        "name": "Stan Wawrinka",
+        "shortName": "S. Wawrinka",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 3
+        },
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 1,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-finals-2013-50339",
+      "competition": "atp-finals",
+      "season": "2013",
+      "round": 3,
+      "title": "R. Nadal - T. Berdych",
+      "session": "match",
+      "startsAt": "2013-11-08T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "O2 Arena",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-261",
+        "name": "Rafael Nadal",
+        "shortName": "R. Nadal",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-363",
+        "name": "Tomas Berdych",
+        "shortName": "T. Berdych",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2013-50334",
+      "competition": "atp-finals",
+      "season": "2013",
+      "round": 3,
+      "title": "N. Djokovic - R. Gasquet",
+      "session": "match",
+      "startsAt": "2013-11-09T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "O2 Arena",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-310",
+        "name": "Richard Gasquet",
+        "shortName": "R. Gasquet",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 5
+        },
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2013-50379",
+      "competition": "atp-finals",
+      "season": "2013",
+      "round": 3,
+      "title": "J. del Potro - R. Federer",
+      "session": "match",
+      "startsAt": "2013-11-09T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "O2 Arena",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-284",
+        "name": "Juan Martin del Potro",
+        "shortName": "J. del Potro",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png"
+      },
+      "awayTeam": {
+        "id": "espn-425",
+        "name": "Roger Federer",
+        "shortName": "R. Federer",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 2,
+          "awayTiebreak": 7
+        },
+        {
+          "home": 5,
+          "away": 7
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-finals-2013-50382",
+      "competition": "atp-finals",
+      "season": "2013",
+      "stage": "semi_finals",
+      "title": "R. Nadal - R. Federer",
+      "session": "match",
+      "startsAt": "2013-11-10T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "O2 Arena",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-261",
+        "name": "Rafael Nadal",
+        "shortName": "R. Nadal",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-425",
+        "name": "Roger Federer",
+        "shortName": "R. Federer",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2013-50384",
+      "competition": "atp-finals",
+      "season": "2013",
+      "stage": "semi_finals",
+      "title": "N. Djokovic - S. Wawrinka",
+      "session": "match",
+      "startsAt": "2013-11-10T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "O2 Arena",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-264",
+        "name": "Stan Wawrinka",
+        "shortName": "S. Wawrinka",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2013-50386",
+      "competition": "atp-finals",
+      "season": "2013",
+      "stage": "final",
+      "title": "R. Nadal - N. Djokovic",
+      "session": "match",
+      "startsAt": "2013-11-11T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Centre Court",
+      "city": "O2 Arena",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-261",
+        "name": "Rafael Nadal",
+        "shortName": "R. Nadal",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 4,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    }
+  ],
+  "standings": [
+    {
+      "id": "groups",
+      "title": "Gironi",
+      "rows": [
+        {
+          "pos": 1,
+          "posText": "1",
+          "name": "R. Nadal",
+          "points": 3,
+          "wins": 3,
+          "played": 3,
+          "losses": 0,
+          "goalDifference": 5,
+          "zone": "semi_finals",
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+        },
+        {
+          "pos": 2,
+          "posText": "2",
+          "name": "S. Wawrinka",
+          "points": 2,
+          "wins": 2,
+          "played": 3,
+          "losses": 1,
+          "goalDifference": 0,
+          "zone": "semi_finals",
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+        },
+        {
+          "pos": 3,
+          "posText": "3",
+          "name": "T. Berdych",
+          "points": 1,
+          "wins": 1,
+          "played": 3,
+          "losses": 2,
+          "goalDifference": 0,
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+        },
+        {
+          "pos": 4,
+          "posText": "4",
+          "name": "D. Ferrer",
+          "points": 0,
+          "wins": 0,
+          "played": 3,
+          "losses": 3,
+          "goalDifference": -5,
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+        },
+        {
+          "pos": 1,
+          "posText": "1",
+          "name": "N. Djokovic",
+          "points": 3,
+          "wins": 3,
+          "played": 3,
+          "losses": 0,
+          "goalDifference": 3,
+          "zone": "semi_finals",
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+        },
+        {
+          "pos": 2,
+          "posText": "2",
+          "name": "R. Federer",
+          "points": 2,
+          "wins": 2,
+          "played": 3,
+          "losses": 1,
+          "goalDifference": 2,
+          "zone": "semi_finals",
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+        },
+        {
+          "pos": 3,
+          "posText": "3",
+          "name": "J. del Potro",
+          "points": 1,
+          "wins": 1,
+          "played": 3,
+          "losses": 2,
+          "goalDifference": -1,
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png"
+        },
+        {
+          "pos": 4,
+          "posText": "4",
+          "name": "R. Gasquet",
+          "points": 0,
+          "wins": 0,
+          "played": 3,
+          "losses": 3,
+          "goalDifference": -4,
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+        }
+      ]
+    }
+  ]
+}

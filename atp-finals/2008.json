@@ -1,0 +1,769 @@
+{
+  "competition": "atp-finals",
+  "season": "2008",
+  "generatedAt": "2026-12-03T15:57:49.6422118+00:00",
+  "events": [
+    {
+      "id": "atp-finals-2008-16601",
+      "competition": "atp-finals",
+      "season": "2008",
+      "round": 1,
+      "title": "N. Djokovic - J. del Potro",
+      "session": "match",
+      "startsAt": "2008-11-09T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Center",
+      "city": "Shanghai",
+      "country": "Cina",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-284",
+        "name": "Juan Martin del Potro",
+        "shortName": "J. del Potro",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2008-16602",
+      "competition": "atp-finals",
+      "season": "2008",
+      "round": 1,
+      "title": "N. Davydenko - J. Tsonga",
+      "session": "match",
+      "startsAt": "2008-11-09T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Center",
+      "city": "Shanghai",
+      "country": "Cina",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-272",
+        "name": "Nikolay Davydenko",
+        "shortName": "N. Davydenko",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-435",
+        "name": "Jo-Wilfried Tsonga",
+        "shortName": "J. Tsonga",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 6,
+          "awayTiebreak": 8
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 0
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2008-16595",
+      "competition": "atp-finals",
+      "season": "2008",
+      "round": 1,
+      "title": "R. Federer - G. Simon",
+      "session": "match",
+      "startsAt": "2008-11-10T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Center",
+      "city": "Shanghai",
+      "country": "Cina",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-425",
+        "name": "Roger Federer",
+        "shortName": "R. Federer",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "awayTeam": {
+        "id": "espn-302",
+        "name": "Gilles Simon",
+        "shortName": "G. Simon",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-finals-2008-16596",
+      "competition": "atp-finals",
+      "season": "2008",
+      "round": 1,
+      "title": "A. Murray - A. Roddick",
+      "session": "match",
+      "startsAt": "2008-11-10T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Center",
+      "city": "Shanghai",
+      "country": "Cina",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-235",
+        "name": "Andy Murray",
+        "shortName": "A. Murray",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "awayTeam": {
+        "id": "espn-436",
+        "name": "Andy Roddick",
+        "shortName": "A. Roddick",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 1
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2008-16599",
+      "competition": "atp-finals",
+      "season": "2008",
+      "round": 2,
+      "title": "N. Djokovic - N. Davydenko",
+      "session": "match",
+      "startsAt": "2008-11-11T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Center",
+      "city": "Shanghai",
+      "country": "Cina",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-272",
+        "name": "Nikolay Davydenko",
+        "shortName": "N. Davydenko",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 3
+        },
+        {
+          "home": 0,
+          "away": 6
+        },
+        {
+          "home": 7,
+          "away": 5
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2008-16604",
+      "competition": "atp-finals",
+      "season": "2008",
+      "round": 2,
+      "title": "J. Tsonga - J. del Potro",
+      "session": "match",
+      "startsAt": "2008-11-11T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Center",
+      "city": "Shanghai",
+      "country": "Cina",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-435",
+        "name": "Jo-Wilfried Tsonga",
+        "shortName": "J. Tsonga",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "awayTeam": {
+        "id": "espn-284",
+        "name": "Juan Martin del Potro",
+        "shortName": "J. del Potro",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 4,
+          "awayTiebreak": 7
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 5,
+          "awayTiebreak": 7
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-finals-2008-16594",
+      "competition": "atp-finals",
+      "season": "2008",
+      "round": 2,
+      "title": "R. Federer - R. Stepanek",
+      "session": "match",
+      "startsAt": "2008-11-12T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Center",
+      "city": "Shanghai",
+      "country": "Cina",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-425",
+        "name": "Roger Federer",
+        "shortName": "R. Federer",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "awayTeam": {
+        "id": "espn-300",
+        "name": "Radek Stepanek",
+        "shortName": "R. Stepanek",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 4
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2008-16597",
+      "competition": "atp-finals",
+      "season": "2008",
+      "round": 2,
+      "title": "A. Murray - G. Simon",
+      "session": "match",
+      "startsAt": "2008-11-12T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Center",
+      "city": "Shanghai",
+      "country": "Cina",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-235",
+        "name": "Andy Murray",
+        "shortName": "A. Murray",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "awayTeam": {
+        "id": "espn-302",
+        "name": "Gilles Simon",
+        "shortName": "G. Simon",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2008-16600",
+      "competition": "atp-finals",
+      "season": "2008",
+      "round": 3,
+      "title": "N. Djokovic - J. Tsonga",
+      "session": "match",
+      "startsAt": "2008-11-13T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Center",
+      "city": "Shanghai",
+      "country": "Cina",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-435",
+        "name": "Jo-Wilfried Tsonga",
+        "shortName": "J. Tsonga",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 1
+        },
+        {
+          "home": 5,
+          "away": 7
+        },
+        {
+          "home": 1,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-finals-2008-16603",
+      "competition": "atp-finals",
+      "season": "2008",
+      "round": 3,
+      "title": "N. Davydenko - J. del Potro",
+      "session": "match",
+      "startsAt": "2008-11-13T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Center",
+      "city": "Shanghai",
+      "country": "Cina",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-272",
+        "name": "Nikolay Davydenko",
+        "shortName": "N. Davydenko",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-284",
+        "name": "Juan Martin del Potro",
+        "shortName": "J. del Potro",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2008-16593",
+      "competition": "atp-finals",
+      "season": "2008",
+      "round": 3,
+      "title": "R. Federer - A. Murray",
+      "session": "match",
+      "startsAt": "2008-11-14T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Center",
+      "city": "Shanghai",
+      "country": "Cina",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-425",
+        "name": "Roger Federer",
+        "shortName": "R. Federer",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "awayTeam": {
+        "id": "espn-235",
+        "name": "Andy Murray",
+        "shortName": "A. Murray",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 3,
+          "awayTiebreak": 7
+        },
+        {
+          "home": 5,
+          "away": 7
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-finals-2008-16598",
+      "competition": "atp-finals",
+      "season": "2008",
+      "round": 3,
+      "title": "R. Stepanek - G. Simon",
+      "session": "match",
+      "startsAt": "2008-11-14T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Center",
+      "city": "Shanghai",
+      "country": "Cina",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-300",
+        "name": "Radek Stepanek",
+        "shortName": "R. Stepanek",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "awayTeam": {
+        "id": "espn-302",
+        "name": "Gilles Simon",
+        "shortName": "G. Simon",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 4,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-finals-2008-16608",
+      "competition": "atp-finals",
+      "season": "2008",
+      "stage": "semi_finals",
+      "title": "N. Djokovic - G. Simon",
+      "session": "match",
+      "startsAt": "2008-11-15T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Center",
+      "city": "Shanghai",
+      "country": "Cina",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-302",
+        "name": "Gilles Simon",
+        "shortName": "G. Simon",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 7,
+          "away": 5
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2008-16609",
+      "competition": "atp-finals",
+      "season": "2008",
+      "stage": "semi_finals",
+      "title": "A. Murray - N. Davydenko",
+      "session": "match",
+      "startsAt": "2008-11-15T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Center",
+      "city": "Shanghai",
+      "country": "Cina",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-235",
+        "name": "Andy Murray",
+        "shortName": "A. Murray",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "awayTeam": {
+        "id": "espn-272",
+        "name": "Nikolay Davydenko",
+        "shortName": "N. Davydenko",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 5,
+          "away": 7
+        },
+        {
+          "home": 2,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-finals-2008-16610",
+      "competition": "atp-finals",
+      "season": "2008",
+      "stage": "final",
+      "title": "N. Djokovic - N. Davydenko",
+      "session": "match",
+      "startsAt": "2008-11-16T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Center",
+      "city": "Shanghai",
+      "country": "Cina",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-272",
+        "name": "Nikolay Davydenko",
+        "shortName": "N. Davydenko",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 1
+        },
+        {
+          "home": 7,
+          "away": 5
+        }
+      ],
+      "winner": "home"
+    }
+  ],
+  "standings": [
+    {
+      "id": "groups",
+      "title": "Gironi",
+      "rows": [
+        {
+          "pos": 1,
+          "posText": "1",
+          "name": "A. Murray",
+          "points": 3,
+          "wins": 3,
+          "played": 3,
+          "losses": 0,
+          "goalDifference": 4,
+          "zone": "semi_finals",
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+        },
+        {
+          "pos": 2,
+          "posText": "2",
+          "name": "G. Simon",
+          "points": 2,
+          "wins": 2,
+          "played": 3,
+          "losses": 1,
+          "goalDifference": 1,
+          "zone": "semi_finals",
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+        },
+        {
+          "pos": 3,
+          "posText": "3",
+          "name": "R. Federer",
+          "points": 1,
+          "wins": 1,
+          "played": 3,
+          "losses": 2,
+          "goalDifference": 0,
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+        },
+        {
+          "pos": 4,
+          "posText": "4",
+          "name": "A. Roddick",
+          "points": 0,
+          "wins": 0,
+          "played": 1,
+          "losses": 1,
+          "goalDifference": -1,
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+        },
+        {
+          "pos": 5,
+          "posText": "5",
+          "name": "R. Stepanek",
+          "points": 0,
+          "wins": 0,
+          "played": 2,
+          "losses": 2,
+          "goalDifference": -4,
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+        },
+        {
+          "pos": 1,
+          "posText": "1",
+          "name": "N. Davydenko",
+          "points": 2,
+          "wins": 2,
+          "played": 3,
+          "losses": 1,
+          "goalDifference": 2,
+          "zone": "semi_finals",
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+        },
+        {
+          "pos": 2,
+          "posText": "2",
+          "name": "N. Djokovic",
+          "points": 2,
+          "wins": 2,
+          "played": 3,
+          "losses": 1,
+          "goalDifference": 2,
+          "zone": "semi_finals",
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+        },
+        {
+          "pos": 3,
+          "posText": "3",
+          "name": "J. Tsonga",
+          "points": 1,
+          "wins": 1,
+          "played": 3,
+          "losses": 2,
+          "goalDifference": -2,
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+        },
+        {
+          "pos": 4,
+          "posText": "4",
+          "name": "J. del Potro",
+          "points": 1,
+          "wins": 1,
+          "played": 3,
+          "losses": 2,
+          "goalDifference": -2,
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png"
+        }
+      ]
+    }
+  ]
+}

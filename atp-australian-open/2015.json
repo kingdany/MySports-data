@@ -1,0 +1,1424 @@
+{
+  "competition": "atp-australian-open",
+  "season": "2015",
+  "generatedAt": "2026-12-03T15:57:49.6422118+00:00",
+  "events": [
+    {
+      "id": "atp-australian-open-2015-58035",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "last_32",
+      "title": "M. Baghdatis - G. Dimitrov",
+      "session": "match",
+      "startsAt": "2015-01-23T00:00:00+00:00",
+      "venue": "Show Court 3",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-216",
+        "name": "Marcos Baghdatis",
+        "shortName": "M. Baghdatis",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cyp.png"
+      },
+      "awayTeam": {
+        "id": "espn-1287",
+        "name": "Grigor Dimitrov",
+        "shortName": "G. Dimitrov",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/bul.png"
+      },
+      "homeScore": 2,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-australian-open-2015-58029",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "last_32",
+      "title": "T. Berdych - V. Troicki",
+      "session": "match",
+      "startsAt": "2015-01-23T05:00:00+00:00",
+      "venue": "Margaret Court Arena",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-363",
+        "name": "Tomas Berdych",
+        "shortName": "T. Berdych",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "awayTeam": {
+        "id": "espn-685",
+        "name": "Viktor Troicki",
+        "shortName": "V. Troicki",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-australian-open-2015-58036",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "last_32",
+      "title": "K. Anderson - R. Gasquet",
+      "session": "match",
+      "startsAt": "2015-01-23T05:00:00+00:00",
+      "venue": "Show Court 2",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1068",
+        "name": "Kevin Anderson",
+        "shortName": "K. Anderson",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rsa.png"
+      },
+      "awayTeam": {
+        "id": "espn-310",
+        "name": "Richard Gasquet",
+        "shortName": "R. Gasquet",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 3
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 8,
+          "awayTiebreak": 6
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-australian-open-2015-58038",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "last_32",
+      "title": "A. Murray - J. Sousa",
+      "session": "match",
+      "startsAt": "2015-01-23T05:00:00+00:00",
+      "venue": "Hisense Arena",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-235",
+        "name": "Andy Murray",
+        "shortName": "A. Murray",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "awayTeam": {
+        "id": "espn-2109",
+        "name": "João Sousa",
+        "shortName": "J. Sousa",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/por.png"
+      },
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 1
+        },
+        {
+          "home": 6,
+          "away": 1
+        },
+        {
+          "home": 7,
+          "away": 5
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-australian-open-2015-58051",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "last_32",
+      "title": "A. Seppi - R. Federer",
+      "session": "match",
+      "startsAt": "2015-01-23T05:00:00+00:00",
+      "venue": "Rod Laver Arena",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-241",
+        "name": "Andreas Seppi",
+        "shortName": "A. Seppi",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "awayTeam": {
+        "id": "espn-425",
+        "name": "Roger Federer",
+        "shortName": "R. Federer",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "homeScore": 3,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 5
+        },
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 5
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-australian-open-2015-58056",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "last_32",
+      "title": "D. Sela - R. Nadal",
+      "session": "match",
+      "startsAt": "2015-01-23T05:00:00+00:00",
+      "venue": "Rod Laver Arena",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-462",
+        "name": "Dudi Sela",
+        "shortName": "D. Sela",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/isr.png"
+      },
+      "awayTeam": {
+        "id": "espn-261",
+        "name": "Rafael Nadal",
+        "shortName": "R. Nadal",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "homeScore": 0,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 0,
+          "away": 6
+        },
+        {
+          "home": 5,
+          "away": 7
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-australian-open-2015-58057",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "last_32",
+      "title": "B. Tomic - S. Groth",
+      "session": "match",
+      "startsAt": "2015-01-23T05:00:00+00:00",
+      "venue": "Hisense Arena",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1317",
+        "name": "Bernard Tomic",
+        "shortName": "B. Tomic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+      },
+      "awayTeam": {
+        "id": "espn-1173",
+        "name": "Sam Groth",
+        "shortName": "S. Groth",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+      },
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 10,
+          "awayTiebreak": 8
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-australian-open-2015-58053",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "last_32",
+      "title": "M. Jaziri - N. Kyrgios",
+      "session": "match",
+      "startsAt": "2015-01-23T08:00:00+00:00",
+      "venue": "Margaret Court Arena",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1950",
+        "name": "Malek Jaziri",
+        "shortName": "M. Jaziri",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/tun.png"
+      },
+      "awayTeam": {
+        "id": "espn-1984",
+        "name": "Nick Kyrgios",
+        "shortName": "N. Kyrgios",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+      },
+      "homeScore": 0,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 6,
+          "awayTiebreak": 8
+        },
+        {
+          "home": 1,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-australian-open-2015-58080",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "last_32",
+      "title": "V. Pospisil - G. Garcia-Lopez",
+      "session": "match",
+      "startsAt": "2015-01-24T05:00:00+00:00",
+      "venue": "Show Court 2",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1352",
+        "name": "Vasek Pospisil",
+        "shortName": "V. Pospisil",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/can.png"
+      },
+      "awayTeam": {
+        "id": "espn-244",
+        "name": "Guillermo Garcia-Lopez",
+        "shortName": "G. Garcia-Lopez",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "homeScore": 0,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 4,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-australian-open-2015-58081",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "last_32",
+      "title": "S. Johnson - K. Nishikori",
+      "session": "match",
+      "startsAt": "2015-01-24T05:00:00+00:00",
+      "venue": "Hisense Arena",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1893",
+        "name": "Steve Johnson",
+        "shortName": "S. Johnson",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-1035",
+        "name": "Kei Nishikori",
+        "shortName": "K. Nishikori",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/jpn.png"
+      },
+      "homeScore": 1,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 9,
+          "awayTiebreak": 7
+        },
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-australian-open-2015-58082",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "last_32",
+      "title": "J. Isner - G. Muller",
+      "session": "match",
+      "startsAt": "2015-01-24T05:00:00+00:00",
+      "venue": "Show Court 3",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1023",
+        "name": "John Isner",
+        "shortName": "J. Isner",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-294",
+        "name": "Gilles Muller",
+        "shortName": "G. Muller",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/lux.png"
+      },
+      "homeScore": 0,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 4,
+          "awayTiebreak": 7
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 6,
+          "awayTiebreak": 8
+        },
+        {
+          "home": 4,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-australian-open-2015-58083",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "last_32",
+      "title": "S. Wawrinka - J. Nieminen",
+      "session": "match",
+      "startsAt": "2015-01-24T05:00:00+00:00",
+      "venue": "Rod Laver Arena",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-264",
+        "name": "Stan Wawrinka",
+        "shortName": "S. Wawrinka",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "awayTeam": {
+        "id": "espn-347",
+        "name": "Jarkko Nieminen",
+        "shortName": "J. Nieminen",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fin.png"
+      },
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-australian-open-2015-58085",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "last_32",
+      "title": "F. Lopez - J. Janowicz",
+      "session": "match",
+      "startsAt": "2015-01-24T05:00:00+00:00",
+      "venue": "Margaret Court Arena",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-426",
+        "name": "Feliciano Lopez",
+        "shortName": "F. Lopez",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-1278",
+        "name": "Jerzy Janowicz",
+        "shortName": "J. Janowicz",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png"
+      },
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 8,
+          "awayTiebreak": 6
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-australian-open-2015-58099",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "last_32",
+      "title": "B. Becker - M. Raonic",
+      "session": "match",
+      "startsAt": "2015-01-24T05:00:00+00:00",
+      "venue": "Hisense Arena",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-309",
+        "name": "Benjamin Becker",
+        "shortName": "B. Becker",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "awayTeam": {
+        "id": "espn-1333",
+        "name": "Milos Raonic",
+        "shortName": "M. Raonic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/can.png"
+      },
+      "homeScore": 0,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-australian-open-2015-58088",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "last_32",
+      "title": "N. Djokovic - F. Verdasco",
+      "session": "match",
+      "startsAt": "2015-01-24T08:00:00+00:00",
+      "venue": "Rod Laver Arena",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-366",
+        "name": "Fernando Verdasco",
+        "shortName": "F. Verdasco",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 10,
+          "awayTiebreak": 8
+        },
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-australian-open-2015-58094",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "last_32",
+      "title": "D. Ferrer - G. Simon",
+      "session": "match",
+      "startsAt": "2015-01-24T08:00:00+00:00",
+      "venue": "Margaret Court Arena",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-346",
+        "name": "David Ferrer",
+        "shortName": "D. Ferrer",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-302",
+        "name": "Gilles Simon",
+        "shortName": "G. Simon",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "homeScore": 3,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 5,
+          "away": 7
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-australian-open-2015-58107",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "last_16",
+      "title": "T. Berdych - B. Tomic",
+      "session": "match",
+      "startsAt": "2015-01-25T05:00:00+00:00",
+      "venue": "Margaret Court Arena",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-363",
+        "name": "Tomas Berdych",
+        "shortName": "T. Berdych",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "awayTeam": {
+        "id": "espn-1317",
+        "name": "Bernard Tomic",
+        "shortName": "B. Tomic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+      },
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 3
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-australian-open-2015-58108",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "last_16",
+      "title": "A. Murray - G. Dimitrov",
+      "session": "match",
+      "startsAt": "2015-01-25T05:00:00+00:00",
+      "venue": "Rod Laver Arena",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-235",
+        "name": "Andy Murray",
+        "shortName": "A. Murray",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "awayTeam": {
+        "id": "espn-1287",
+        "name": "Grigor Dimitrov",
+        "shortName": "G. Dimitrov",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/bul.png"
+      },
+      "homeScore": 3,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 5,
+          "awayTiebreak": 7
+        },
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 7,
+          "away": 5
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-australian-open-2015-58120",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "last_16",
+      "title": "N. Kyrgios - A. Seppi",
+      "session": "match",
+      "startsAt": "2015-01-25T05:00:00+00:00",
+      "venue": "Hisense Arena",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1984",
+        "name": "Nick Kyrgios",
+        "shortName": "N. Kyrgios",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+      },
+      "awayTeam": {
+        "id": "espn-241",
+        "name": "Andreas Seppi",
+        "shortName": "A. Seppi",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "homeScore": 3,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 5,
+          "away": 7
+        },
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 5
+        },
+        {
+          "home": 8,
+          "away": 6
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-australian-open-2015-58149",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "last_16",
+      "title": "K. Anderson - R. Nadal",
+      "session": "match",
+      "startsAt": "2015-01-25T05:00:00+00:00",
+      "venue": "Rod Laver Arena",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1068",
+        "name": "Kevin Anderson",
+        "shortName": "K. Anderson",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rsa.png"
+      },
+      "awayTeam": {
+        "id": "espn-261",
+        "name": "Rafael Nadal",
+        "shortName": "R. Nadal",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "homeScore": 0,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 5,
+          "away": 7
+        },
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 4,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-australian-open-2015-58202",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "last_16",
+      "title": "F. Lopez - M. Raonic",
+      "session": "match",
+      "startsAt": "2015-01-26T05:00:00+00:00",
+      "venue": "Hisense Arena",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-426",
+        "name": "Feliciano Lopez",
+        "shortName": "F. Lopez",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-1333",
+        "name": "Milos Raonic",
+        "shortName": "M. Raonic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/can.png"
+      },
+      "homeScore": 2,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 9,
+          "awayTiebreak": 7
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-australian-open-2015-58206",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "last_16",
+      "title": "S. Wawrinka - G. Garcia-Lopez",
+      "session": "match",
+      "startsAt": "2015-01-26T05:00:00+00:00",
+      "venue": "Margaret Court Arena",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-264",
+        "name": "Stan Wawrinka",
+        "shortName": "S. Wawrinka",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "awayTeam": {
+        "id": "espn-244",
+        "name": "Guillermo Garcia-Lopez",
+        "shortName": "G. Garcia-Lopez",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "homeScore": 3,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 2
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 10,
+          "awayTiebreak": 8
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-australian-open-2015-58215",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "last_16",
+      "title": "D. Ferrer - K. Nishikori",
+      "session": "match",
+      "startsAt": "2015-01-26T05:00:00+00:00",
+      "venue": "Rod Laver Arena",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-346",
+        "name": "David Ferrer",
+        "shortName": "D. Ferrer",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-1035",
+        "name": "Kei Nishikori",
+        "shortName": "K. Nishikori",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/jpn.png"
+      },
+      "homeScore": 0,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-australian-open-2015-58216",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "last_16",
+      "title": "N. Djokovic - G. Muller",
+      "session": "match",
+      "startsAt": "2015-01-26T05:00:00+00:00",
+      "venue": "Rod Laver Arena",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-294",
+        "name": "Gilles Muller",
+        "shortName": "G. Muller",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/lux.png"
+      },
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 7,
+          "away": 5
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-australian-open-2015-58278",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "quarter_finals",
+      "title": "T. Berdych - R. Nadal",
+      "session": "match",
+      "startsAt": "2015-01-27T05:00:00+00:00",
+      "venue": "Rod Laver Arena",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-363",
+        "name": "Tomas Berdych",
+        "shortName": "T. Berdych",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "awayTeam": {
+        "id": "espn-261",
+        "name": "Rafael Nadal",
+        "shortName": "R. Nadal",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 6,
+          "away": 0
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 5
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-australian-open-2015-58289",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "quarter_finals",
+      "title": "A. Murray - N. Kyrgios",
+      "session": "match",
+      "startsAt": "2015-01-27T08:00:00+00:00",
+      "venue": "Rod Laver Arena",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-235",
+        "name": "Andy Murray",
+        "shortName": "A. Murray",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "awayTeam": {
+        "id": "espn-1984",
+        "name": "Nick Kyrgios",
+        "shortName": "N. Kyrgios",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+      },
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 5
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-australian-open-2015-58301",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "quarter_finals",
+      "title": "S. Wawrinka - K. Nishikori",
+      "session": "match",
+      "startsAt": "2015-01-28T05:00:00+00:00",
+      "venue": "Rod Laver Arena",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-264",
+        "name": "Stan Wawrinka",
+        "shortName": "S. Wawrinka",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "awayTeam": {
+        "id": "espn-1035",
+        "name": "Kei Nishikori",
+        "shortName": "K. Nishikori",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/jpn.png"
+      },
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 8,
+          "awayTiebreak": 6
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-australian-open-2015-58310",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "quarter_finals",
+      "title": "N. Djokovic - M. Raonic",
+      "session": "match",
+      "startsAt": "2015-01-28T08:30:00+00:00",
+      "venue": "Rod Laver Arena",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-1333",
+        "name": "Milos Raonic",
+        "shortName": "M. Raonic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/can.png"
+      },
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 5
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-australian-open-2015-58327",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "semi_finals",
+      "title": "T. Berdych - A. Murray",
+      "session": "match",
+      "startsAt": "2015-01-29T08:30:00+00:00",
+      "venue": "Rod Laver Arena",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-363",
+        "name": "Tomas Berdych",
+        "shortName": "T. Berdych",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "awayTeam": {
+        "id": "espn-235",
+        "name": "Andy Murray",
+        "shortName": "A. Murray",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "homeScore": 1,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 8,
+          "awayTiebreak": 6
+        },
+        {
+          "home": 0,
+          "away": 6
+        },
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 5,
+          "away": 7
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-australian-open-2015-58347",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "semi_finals",
+      "title": "N. Djokovic - S. Wawrinka",
+      "session": "match",
+      "startsAt": "2015-01-30T05:00:00+00:00",
+      "venue": "Rod Laver Arena",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-264",
+        "name": "Stan Wawrinka",
+        "shortName": "S. Wawrinka",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "homeScore": 3,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 1
+        },
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 0
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-australian-open-2015-58359",
+      "competition": "atp-australian-open",
+      "season": "2015",
+      "stage": "final",
+      "title": "N. Djokovic - A. Murray",
+      "session": "match",
+      "startsAt": "2015-02-01T08:00:00+00:00",
+      "venue": "Rod Laver Arena",
+      "country": "Australia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-235",
+        "name": "Andy Murray",
+        "shortName": "A. Murray",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "homeScore": 3,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 5
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 4,
+          "awayTiebreak": 7
+        },
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 0
+        }
+      ],
+      "winner": "home"
+    }
+  ],
+  "standings": []
+}

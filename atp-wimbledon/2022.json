@@ -1,0 +1,1453 @@
+{
+  "competition": "atp-wimbledon",
+  "season": "2022",
+  "generatedAt": "2026-12-03T15:57:49.6422118+00:00",
+  "events": [
+    {
+      "id": "atp-wimbledon-2022-121586",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "N. Basilashvili - T. Van Rijthoven",
+      "session": "match",
+      "startsAt": "2022-07-01T10:10:00+00:00",
+      "venue": "Court 12",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2498",
+        "name": "Nikoloz Basilashvili",
+        "shortName": "N. Basilashvili",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/geo.png"
+      },
+      "awayTeam": {
+        "id": "espn-9973",
+        "name": "Tim Van Rijthoven",
+        "shortName": "T. Van Rijthoven",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png"
+      },
+      "homeScore": 0,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 4,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-wimbledon-2022-121590",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "F. Tiafoe - A. Bublik",
+      "session": "match",
+      "startsAt": "2022-07-01T10:10:00+00:00",
+      "venue": "No. 2 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2708",
+        "name": "Frances Tiafoe",
+        "shortName": "F. Tiafoe",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-2865",
+        "name": "Alexander Bublik",
+        "shortName": "A. Bublik",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/kaz.png"
+      },
+      "homeScore": 3,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 1
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 3
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-wimbledon-2022-121589",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "U. Humbert - D. Goffin",
+      "session": "match",
+      "startsAt": "2022-07-01T13:25:00+00:00",
+      "venue": "Court 18",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3085",
+        "name": "Ugo Humbert",
+        "shortName": "U. Humbert",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "awayTeam": {
+        "id": "espn-1360",
+        "name": "David Goffin",
+        "shortName": "D. Goffin",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png"
+      },
+      "homeScore": 1,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 5,
+          "away": 7
+        },
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 5,
+          "away": 7
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-wimbledon-2022-121592",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "T. Paul - J. Vesely",
+      "session": "match",
+      "startsAt": "2022-07-01T13:45:00+00:00",
+      "venue": "No. 3 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2964",
+        "name": "Tommy Paul",
+        "shortName": "T. Paul",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-1796",
+        "name": "Jiri Vesely",
+        "shortName": "J. Vesely",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-wimbledon-2022-121585",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "N. Djokovic - M. Kecmanovic",
+      "session": "match",
+      "startsAt": "2022-07-01T14:15:00+00:00",
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-2874",
+        "name": "Miomir Kecmanovic",
+        "shortName": "M. Kecmanovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 0
+        },
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-wimbledon-2022-121587",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "J. Sinner - J. Isner",
+      "session": "match",
+      "startsAt": "2022-07-01T15:20:00+00:00",
+      "venue": "No. 2 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3623",
+        "name": "Jannik Sinner",
+        "shortName": "J. Sinner",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "awayTeam": {
+        "id": "espn-1023",
+        "name": "John Isner",
+        "shortName": "J. Isner",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 4
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-wimbledon-2022-121588",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "O. Otte - C. Alcaraz",
+      "session": "match",
+      "startsAt": "2022-07-01T16:05:00+00:00",
+      "venue": "No. 1 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3499",
+        "name": "Oscar Otte",
+        "shortName": "O. Otte",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "awayTeam": {
+        "id": "espn-3782",
+        "name": "Carlos Alcaraz",
+        "shortName": "C. Alcaraz",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "homeScore": 0,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 2,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-wimbledon-2022-121591",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "C. Norrie - S. Johnson",
+      "session": "match",
+      "startsAt": "2022-07-01T16:30:00+00:00",
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2366",
+        "name": "Cameron Norrie",
+        "shortName": "C. Norrie",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "awayTeam": {
+        "id": "espn-1893",
+        "name": "Steve Johnson",
+        "shortName": "S. Johnson",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 1
+        },
+        {
+          "home": 6,
+          "away": 0
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-wimbledon-2022-121593",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "C. Garin - J. Brooksby",
+      "session": "match",
+      "startsAt": "2022-07-02T10:00:00+00:00",
+      "venue": "No. 3 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2228",
+        "name": "Cristian Garin",
+        "shortName": "C. Garin",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/chi.png"
+      },
+      "awayTeam": {
+        "id": "espn-3621",
+        "name": "Jenson Brooksby",
+        "shortName": "J. Brooksby",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 3,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-wimbledon-2022-121597",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "J. Sock - J. Kubler",
+      "session": "match",
+      "startsAt": "2022-07-02T10:00:00+00:00",
+      "venue": "Court 18",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1895",
+        "name": "Jack Sock",
+        "shortName": "J. Sock",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-1745",
+        "name": "Jason Kubler",
+        "shortName": "J. Kubler",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 4,
+          "awayTiebreak": 7
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-wimbledon-2022-121599",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "R. Gasquet - B. Van De Zandschulp",
+      "session": "match",
+      "startsAt": "2022-07-02T11:30:00+00:00",
+      "venue": "No. 2 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-310",
+        "name": "Richard Gasquet",
+        "shortName": "R. Gasquet",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "awayTeam": {
+        "id": "espn-3310",
+        "name": "Botic Van De Zandschulp",
+        "shortName": "B. Van De Zandschulp",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png"
+      },
+      "homeScore": 1,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 5,
+          "away": 7
+        },
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 7,
+          "awayTiebreak": 9
+        },
+        {
+          "home": 1,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-wimbledon-2022-121594",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "A. de Minaur - L. Broady",
+      "session": "match",
+      "startsAt": "2022-07-02T12:10:00+00:00",
+      "venue": "No. 1 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2651",
+        "name": "Alex de Minaur",
+        "shortName": "A. de Minaur",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+      },
+      "awayTeam": {
+        "id": "espn-1586",
+        "name": "Liam Broady",
+        "shortName": "L. Broady",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 7,
+          "away": 5
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-wimbledon-2022-121595",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "B. Nakashima - D. Galan",
+      "session": "match",
+      "startsAt": "2022-07-02T12:35:00+00:00",
+      "venue": "Court 12",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3774",
+        "name": "Brandon Nakashima",
+        "shortName": "B. Nakashima",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-3009",
+        "name": "Daniel Elahi Galan",
+        "shortName": "D. Galan",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/col.png"
+      },
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 1
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-wimbledon-2022-121598",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "A. Molcan - T. Fritz",
+      "session": "match",
+      "startsAt": "2022-07-02T13:20:00+00:00",
+      "venue": "No. 3 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2635",
+        "name": "Alex Molcan",
+        "shortName": "A. Molcan",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/svk.png"
+      },
+      "awayTeam": {
+        "id": "espn-2946",
+        "name": "Taylor Fritz",
+        "shortName": "T. Fritz",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 0,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 3,
+          "awayTiebreak": 7
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-wimbledon-2022-121596",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "N. Kyrgios - S. Tsitsipas",
+      "session": "match",
+      "startsAt": "2022-07-02T17:00:00+00:00",
+      "venue": "No. 1 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1984",
+        "name": "Nick Kyrgios",
+        "shortName": "N. Kyrgios",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+      },
+      "awayTeam": {
+        "id": "espn-2869",
+        "name": "Stefanos Tsitsipas",
+        "shortName": "S. Tsitsipas",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gre.png"
+      },
+      "homeScore": 3,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 2,
+          "awayTiebreak": 7
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 9,
+          "awayTiebreak": 7
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-wimbledon-2022-121600",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "L. Sonego - R. Nadal",
+      "session": "match",
+      "startsAt": "2022-07-02T17:40:00+00:00",
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3052",
+        "name": "Lorenzo Sonego",
+        "shortName": "L. Sonego",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "awayTeam": {
+        "id": "espn-261",
+        "name": "Rafael Nadal",
+        "shortName": "R. Nadal",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "homeScore": 0,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 4,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-wimbledon-2022-121603",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "last_16",
+      "title": "D. Goffin - F. Tiafoe",
+      "session": "match",
+      "startsAt": "2022-07-03T12:00:00+00:00",
+      "venue": "No. 2 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1360",
+        "name": "David Goffin",
+        "shortName": "D. Goffin",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png"
+      },
+      "awayTeam": {
+        "id": "espn-2708",
+        "name": "Frances Tiafoe",
+        "shortName": "F. Tiafoe",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 3,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 3
+        },
+        {
+          "home": 5,
+          "away": 7
+        },
+        {
+          "home": 5,
+          "away": 7
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 7,
+          "away": 5
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-wimbledon-2022-121604",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "last_16",
+      "title": "C. Norrie - T. Paul",
+      "session": "match",
+      "startsAt": "2022-07-03T14:40:00+00:00",
+      "venue": "No. 1 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2366",
+        "name": "Cameron Norrie",
+        "shortName": "C. Norrie",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "awayTeam": {
+        "id": "espn-2964",
+        "name": "Tommy Paul",
+        "shortName": "T. Paul",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 3,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-wimbledon-2022-121602",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "last_16",
+      "title": "J. Sinner - C. Alcaraz",
+      "session": "match",
+      "startsAt": "2022-07-03T15:05:00+00:00",
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3623",
+        "name": "Jannik Sinner",
+        "shortName": "J. Sinner",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "awayTeam": {
+        "id": "espn-3782",
+        "name": "Carlos Alcaraz",
+        "shortName": "C. Alcaraz",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "homeScore": 3,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 1
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 8,
+          "awayTiebreak": 10
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-wimbledon-2022-121601",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "last_16",
+      "title": "N. Djokovic - T. Van Rijthoven",
+      "session": "match",
+      "startsAt": "2022-07-03T19:05:00+00:00",
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-9973",
+        "name": "Tim Van Rijthoven",
+        "shortName": "T. Van Rijthoven",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png"
+      },
+      "homeScore": 3,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 1
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-wimbledon-2022-121605",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "last_16",
+      "title": "C. Garin - A. de Minaur",
+      "session": "match",
+      "startsAt": "2022-07-04T10:10:00+00:00",
+      "venue": "No. 2 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2228",
+        "name": "Cristian Garin",
+        "shortName": "C. Garin",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/chi.png"
+      },
+      "awayTeam": {
+        "id": "espn-2651",
+        "name": "Alex de Minaur",
+        "shortName": "A. de Minaur",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+      },
+      "homeScore": 3,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 5,
+          "away": 7
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 3
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 10,
+          "awayTiebreak": 6
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-wimbledon-2022-121606",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "last_16",
+      "title": "B. Nakashima - N. Kyrgios",
+      "session": "match",
+      "startsAt": "2022-07-04T12:35:00+00:00",
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3774",
+        "name": "Brandon Nakashima",
+        "shortName": "B. Nakashima",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-1984",
+        "name": "Nick Kyrgios",
+        "shortName": "N. Kyrgios",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 2,
+          "awayTiebreak": 7
+        },
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 2,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-wimbledon-2022-121607",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "last_16",
+      "title": "J. Kubler - T. Fritz",
+      "session": "match",
+      "startsAt": "2022-07-04T13:55:00+00:00",
+      "venue": "No. 1 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1745",
+        "name": "Jason Kubler",
+        "shortName": "J. Kubler",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+      },
+      "awayTeam": {
+        "id": "espn-2946",
+        "name": "Taylor Fritz",
+        "shortName": "T. Fritz",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 0,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 4,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-wimbledon-2022-121608",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "last_16",
+      "title": "B. Van De Zandschulp - R. Nadal",
+      "session": "match",
+      "startsAt": "2022-07-04T17:35:00+00:00",
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3310",
+        "name": "Botic Van De Zandschulp",
+        "shortName": "B. Van De Zandschulp",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png"
+      },
+      "awayTeam": {
+        "id": "espn-261",
+        "name": "Rafael Nadal",
+        "shortName": "R. Nadal",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "homeScore": 0,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 6,
+          "awayTiebreak": 8
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-wimbledon-2022-121609",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "quarter_finals",
+      "title": "N. Djokovic - J. Sinner",
+      "session": "match",
+      "startsAt": "2022-07-05T12:40:00+00:00",
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-3623",
+        "name": "Jannik Sinner",
+        "shortName": "J. Sinner",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "homeScore": 3,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 5,
+          "away": 7
+        },
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-wimbledon-2022-121611",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "quarter_finals",
+      "title": "D. Goffin - C. Norrie",
+      "session": "match",
+      "startsAt": "2022-07-05T14:50:00+00:00",
+      "venue": "No. 1 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1360",
+        "name": "David Goffin",
+        "shortName": "D. Goffin",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png"
+      },
+      "awayTeam": {
+        "id": "espn-2366",
+        "name": "Cameron Norrie",
+        "shortName": "C. Norrie",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "homeScore": 2,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 5,
+          "away": 7
+        },
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 5,
+          "away": 7
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-wimbledon-2022-121614",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "quarter_finals",
+      "title": "T. Fritz - R. Nadal",
+      "session": "match",
+      "startsAt": "2022-07-06T14:10:00+00:00",
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2946",
+        "name": "Taylor Fritz",
+        "shortName": "T. Fritz",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-261",
+        "name": "Rafael Nadal",
+        "shortName": "R. Nadal",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "homeScore": 2,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 5,
+          "away": 7
+        },
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 5,
+          "away": 7
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 4,
+          "awayTiebreak": 10
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-wimbledon-2022-121612",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "quarter_finals",
+      "title": "C. Garin - N. Kyrgios",
+      "session": "match",
+      "startsAt": "2022-07-06T14:30:00+00:00",
+      "venue": "No. 1 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2228",
+        "name": "Cristian Garin",
+        "shortName": "C. Garin",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/chi.png"
+      },
+      "awayTeam": {
+        "id": "espn-1984",
+        "name": "Nick Kyrgios",
+        "shortName": "N. Kyrgios",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+      },
+      "homeScore": 0,
+      "awayScore": 3,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 5,
+          "awayTiebreak": 7
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-wimbledon-2022-121616",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "semi_finals",
+      "title": "N. Djokovic - C. Norrie",
+      "session": "match",
+      "startsAt": "2022-07-08T14:20:00+00:00",
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-2366",
+        "name": "Cameron Norrie",
+        "shortName": "C. Norrie",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "homeScore": 3,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-wimbledon-2022-121530",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "semi_finals",
+      "title": "N. Kyrgios - R. Nadal",
+      "session": "match",
+      "startsAt": "2022-07-08T22:00:00+00:00",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1984",
+        "name": "Nick Kyrgios",
+        "shortName": "N. Kyrgios",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+      },
+      "awayTeam": {
+        "id": "espn-261",
+        "name": "Rafael Nadal",
+        "shortName": "R. Nadal",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "homeScore": 0,
+      "awayScore": 0,
+      "videos": [],
+      "winner": "home",
+      "ending": "walkover"
+    },
+    {
+      "id": "atp-wimbledon-2022-121532",
+      "competition": "atp-wimbledon",
+      "season": "2022",
+      "stage": "final",
+      "title": "N. Djokovic - N. Kyrgios",
+      "session": "match",
+      "startsAt": "2022-07-10T13:10:00+00:00",
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-296",
+        "name": "Novak Djokovic",
+        "shortName": "N. Djokovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-1984",
+        "name": "Nick Kyrgios",
+        "shortName": "N. Kyrgios",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+      },
+      "homeScore": 3,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 3
+        }
+      ],
+      "winner": "home"
+    }
+  ],
+  "standings": []
+}

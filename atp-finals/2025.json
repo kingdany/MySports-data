@@ -1,0 +1,728 @@
+{
+  "competition": "atp-finals",
+  "season": "2025",
+  "generatedAt": "2026-12-03T15:57:49.6422118+00:00",
+  "events": [
+    {
+      "id": "atp-finals-2025-167265",
+      "competition": "atp-finals",
+      "season": "2025",
+      "round": 1,
+      "title": "C. Alcaraz - A. de Minaur",
+      "session": "match",
+      "startsAt": "2025-11-09T13:10:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3782",
+        "name": "Carlos Alcaraz",
+        "shortName": "C. Alcaraz",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-2651",
+        "name": "Alex de Minaur",
+        "shortName": "A. de Minaur",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 5
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2025-167272",
+      "competition": "atp-finals",
+      "season": "2025",
+      "round": 1,
+      "title": "A. Zverev - B. Shelton",
+      "session": "match",
+      "startsAt": "2025-11-09T19:40:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2375",
+        "name": "Alexander Zverev",
+        "shortName": "A. Zverev",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "awayTeam": {
+        "id": "espn-9250",
+        "name": "Ben Shelton",
+        "shortName": "B. Shelton",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 8,
+          "awayTiebreak": 6
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2025-167266",
+      "competition": "atp-finals",
+      "season": "2025",
+      "round": 1,
+      "title": "L. Musetti - T. Fritz",
+      "session": "match",
+      "startsAt": "2025-11-10T13:15:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3764",
+        "name": "Lorenzo Musetti",
+        "shortName": "L. Musetti",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "awayTeam": {
+        "id": "espn-2946",
+        "name": "Taylor Fritz",
+        "shortName": "T. Fritz",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 4,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-finals-2025-167271",
+      "competition": "atp-finals",
+      "season": "2025",
+      "round": 1,
+      "title": "J. Sinner - F. Auger-Aliassime",
+      "session": "match",
+      "startsAt": "2025-11-10T19:40:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3623",
+        "name": "Jannik Sinner",
+        "shortName": "J. Sinner",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "awayTeam": {
+        "id": "espn-3209",
+        "name": "Felix Auger-Aliassime",
+        "shortName": "F. Auger-Aliassime",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/can.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 6,
+          "away": 1
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2025-167264",
+      "competition": "atp-finals",
+      "season": "2025",
+      "round": 2,
+      "title": "C. Alcaraz - T. Fritz",
+      "session": "match",
+      "startsAt": "2025-11-11T13:10:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3782",
+        "name": "Carlos Alcaraz",
+        "shortName": "C. Alcaraz",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-2946",
+        "name": "Taylor Fritz",
+        "shortName": "T. Fritz",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 2,
+          "awayTiebreak": 7
+        },
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2025-167267",
+      "competition": "atp-finals",
+      "season": "2025",
+      "round": 2,
+      "title": "L. Musetti - A. de Minaur",
+      "session": "match",
+      "startsAt": "2025-11-11T19:40:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3764",
+        "name": "Lorenzo Musetti",
+        "shortName": "L. Musetti",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "awayTeam": {
+        "id": "espn-2651",
+        "name": "Alex de Minaur",
+        "shortName": "A. de Minaur",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 7,
+          "away": 5
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2025-167274",
+      "competition": "atp-finals",
+      "season": "2025",
+      "round": 2,
+      "title": "B. Shelton - F. Auger-Aliassime",
+      "session": "match",
+      "startsAt": "2025-11-12T13:10:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-9250",
+        "name": "Ben Shelton",
+        "shortName": "B. Shelton",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-3209",
+        "name": "Felix Auger-Aliassime",
+        "shortName": "F. Auger-Aliassime",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/can.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 7,
+          "awayTiebreak": 9
+        },
+        {
+          "home": 5,
+          "away": 7
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-finals-2025-167269",
+      "competition": "atp-finals",
+      "season": "2025",
+      "round": 2,
+      "title": "J. Sinner - A. Zverev",
+      "session": "match",
+      "startsAt": "2025-11-12T19:40:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3623",
+        "name": "Jannik Sinner",
+        "shortName": "J. Sinner",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "awayTeam": {
+        "id": "espn-2375",
+        "name": "Alexander Zverev",
+        "shortName": "A. Zverev",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2025-167268",
+      "competition": "atp-finals",
+      "season": "2025",
+      "round": 3,
+      "title": "T. Fritz - A. de Minaur",
+      "session": "match",
+      "startsAt": "2025-11-13T13:10:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2946",
+        "name": "Taylor Fritz",
+        "shortName": "T. Fritz",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-2651",
+        "name": "Alex de Minaur",
+        "shortName": "A. de Minaur",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 3,
+          "awayTiebreak": 7
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-finals-2025-167263",
+      "competition": "atp-finals",
+      "season": "2025",
+      "round": 3,
+      "title": "C. Alcaraz - L. Musetti",
+      "session": "match",
+      "startsAt": "2025-11-13T19:40:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3782",
+        "name": "Carlos Alcaraz",
+        "shortName": "C. Alcaraz",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-3764",
+        "name": "Lorenzo Musetti",
+        "shortName": "L. Musetti",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 1
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2025-167270",
+      "competition": "atp-finals",
+      "season": "2025",
+      "round": 3,
+      "title": "J. Sinner - B. Shelton",
+      "session": "match",
+      "startsAt": "2025-11-14T13:25:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3623",
+        "name": "Jannik Sinner",
+        "shortName": "J. Sinner",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "awayTeam": {
+        "id": "espn-9250",
+        "name": "Ben Shelton",
+        "shortName": "B. Shelton",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2025-167273",
+      "competition": "atp-finals",
+      "season": "2025",
+      "round": 3,
+      "title": "A. Zverev - F. Auger-Aliassime",
+      "session": "match",
+      "startsAt": "2025-11-14T19:45:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2375",
+        "name": "Alexander Zverev",
+        "shortName": "A. Zverev",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "awayTeam": {
+        "id": "espn-3209",
+        "name": "Felix Auger-Aliassime",
+        "shortName": "F. Auger-Aliassime",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/can.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 4,
+          "awayTiebreak": 7
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "atp-finals-2025-167711",
+      "competition": "atp-finals",
+      "season": "2025",
+      "stage": "semi_finals",
+      "title": "J. Sinner - A. de Minaur",
+      "session": "match",
+      "startsAt": "2025-11-15T13:40:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3623",
+        "name": "Jannik Sinner",
+        "shortName": "J. Sinner",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "awayTeam": {
+        "id": "espn-2651",
+        "name": "Alex de Minaur",
+        "shortName": "A. de Minaur",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2025-167709",
+      "competition": "atp-finals",
+      "season": "2025",
+      "stage": "semi_finals",
+      "title": "C. Alcaraz - F. Auger-Aliassime",
+      "session": "match",
+      "startsAt": "2025-11-15T19:40:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3782",
+        "name": "Carlos Alcaraz",
+        "shortName": "C. Alcaraz",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-3209",
+        "name": "Felix Auger-Aliassime",
+        "shortName": "F. Auger-Aliassime",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/can.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "atp-finals-2025-167710",
+      "competition": "atp-finals",
+      "season": "2025",
+      "stage": "final",
+      "title": "C. Alcaraz - J. Sinner",
+      "session": "match",
+      "startsAt": "2025-11-16T17:15:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3782",
+        "name": "Carlos Alcaraz",
+        "shortName": "C. Alcaraz",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-3623",
+        "name": "Jannik Sinner",
+        "shortName": "J. Sinner",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 4,
+          "awayTiebreak": 7
+        },
+        {
+          "home": 5,
+          "away": 7
+        }
+      ],
+      "winner": "away"
+    }
+  ],
+  "standings": [
+    {
+      "id": "groups",
+      "title": "Gironi",
+      "rows": [
+        {
+          "pos": 1,
+          "posText": "1",
+          "name": "C. Alcaraz",
+          "points": 3,
+          "wins": 3,
+          "played": 3,
+          "losses": 0,
+          "goalDifference": 5,
+          "zone": "semi_finals",
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+        },
+        {
+          "pos": 2,
+          "posText": "2",
+          "name": "A. de Minaur",
+          "points": 1,
+          "wins": 1,
+          "played": 3,
+          "losses": 2,
+          "goalDifference": -1,
+          "zone": "semi_finals",
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+        },
+        {
+          "pos": 3,
+          "posText": "3",
+          "name": "T. Fritz",
+          "points": 1,
+          "wins": 1,
+          "played": 3,
+          "losses": 2,
+          "goalDifference": -1,
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+        },
+        {
+          "pos": 4,
+          "posText": "4",
+          "name": "L. Musetti",
+          "points": 1,
+          "wins": 1,
+          "played": 3,
+          "losses": 2,
+          "goalDifference": -3,
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+        },
+        {
+          "pos": 1,
+          "posText": "1",
+          "name": "J. Sinner",
+          "points": 3,
+          "wins": 3,
+          "played": 3,
+          "losses": 0,
+          "goalDifference": 6,
+          "zone": "semi_finals",
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+        },
+        {
+          "pos": 2,
+          "posText": "2",
+          "name": "F. Auger-Aliassime",
+          "points": 2,
+          "wins": 2,
+          "played": 3,
+          "losses": 1,
+          "goalDifference": 1,
+          "zone": "semi_finals",
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/can.png"
+        },
+        {
+          "pos": 3,
+          "posText": "3",
+          "name": "A. Zverev",
+          "points": 1,
+          "wins": 1,
+          "played": 3,
+          "losses": 2,
+          "goalDifference": -2,
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+        },
+        {
+          "pos": 4,
+          "posText": "4",
+          "name": "B. Shelton",
+          "points": 0,
+          "wins": 0,
+          "played": 3,
+          "losses": 3,
+          "goalDifference": -5,
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+        }
+      ]
+    }
+  ]
+}
