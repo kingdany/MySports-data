@@ -1,0 +1,753 @@
+{
+  "competition": "wta-finals",
+  "season": "2012",
+  "generatedAt": "2026-12-03T15:58:57.1538224+00:00",
+  "events": [
+    {
+      "id": "wta-finals-2012-43467",
+      "competition": "wta-finals",
+      "season": "2012",
+      "round": 1,
+      "title": "S. Williams - A. Kerber",
+      "session": "match",
+      "startsAt": "2012-10-23T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Stadium",
+      "city": "Istanbul",
+      "country": "Turchia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-394",
+        "name": "Serena Williams",
+        "shortName": "S. Williams",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-745",
+        "name": "Angelique Kerber",
+        "shortName": "A. Kerber",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 1
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2012-43472",
+      "competition": "wta-finals",
+      "season": "2012",
+      "round": 1,
+      "title": "M. Sharapova - S. Errani",
+      "session": "match",
+      "startsAt": "2012-10-23T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Stadium",
+      "city": "Istanbul",
+      "country": "Turchia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-399",
+        "name": "Maria Sharapova",
+        "shortName": "M. Sharapova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-636",
+        "name": "Sara Errani",
+        "shortName": "S. Errani",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2012-43473",
+      "competition": "wta-finals",
+      "season": "2012",
+      "round": 1,
+      "title": "A. Radwanska - P. Kvitova",
+      "session": "match",
+      "startsAt": "2012-10-23T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Stadium",
+      "city": "Istanbul",
+      "country": "Turchia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-405",
+        "name": "Agnieszka Radwanska",
+        "shortName": "A. Radwanska",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png"
+      },
+      "awayTeam": {
+        "id": "espn-928",
+        "name": "Petra Kvitova",
+        "shortName": "P. Kvitova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2012-43465",
+      "competition": "wta-finals",
+      "season": "2012",
+      "round": 2,
+      "title": "V. Azarenka - A. Kerber",
+      "session": "match",
+      "startsAt": "2012-10-24T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Stadium",
+      "city": "Istanbul",
+      "country": "Turchia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-421",
+        "name": "Victoria Azarenka",
+        "shortName": "V. Azarenka",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/blr.png"
+      },
+      "awayTeam": {
+        "id": "espn-745",
+        "name": "Angelique Kerber",
+        "shortName": "A. Kerber",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 11,
+          "awayTiebreak": 13
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 2
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2012-43470",
+      "competition": "wta-finals",
+      "season": "2012",
+      "round": 2,
+      "title": "M. Sharapova - A. Radwanska",
+      "session": "match",
+      "startsAt": "2012-10-24T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Stadium",
+      "city": "Istanbul",
+      "country": "Turchia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-399",
+        "name": "Maria Sharapova",
+        "shortName": "M. Sharapova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-405",
+        "name": "Agnieszka Radwanska",
+        "shortName": "A. Radwanska",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 5,
+          "away": 7
+        },
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 7,
+          "away": 5
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2012-43468",
+      "competition": "wta-finals",
+      "season": "2012",
+      "round": 2,
+      "title": "S. Williams - L. Na",
+      "session": "match",
+      "startsAt": "2012-10-24T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Stadium",
+      "city": "Istanbul",
+      "country": "Turchia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-394",
+        "name": "Serena Williams",
+        "shortName": "S. Williams",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-208",
+        "name": "Na Li",
+        "shortName": "L. Na",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/chn.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 2
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2012-43496",
+      "competition": "wta-finals",
+      "season": "2012",
+      "round": 2,
+      "title": "S. Stosur - S. Errani",
+      "session": "match",
+      "startsAt": "2012-10-25T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Stadium",
+      "city": "Istanbul",
+      "country": "Turchia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-214",
+        "name": "Samantha Stosur",
+        "shortName": "S. Stosur",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+      },
+      "awayTeam": {
+        "id": "espn-636",
+        "name": "Sara Errani",
+        "shortName": "S. Errani",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 0,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-finals-2012-43464",
+      "competition": "wta-finals",
+      "season": "2012",
+      "round": 3,
+      "title": "V. Azarenka - S. Williams",
+      "session": "match",
+      "startsAt": "2012-10-25T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Stadium",
+      "city": "Istanbul",
+      "country": "Turchia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-421",
+        "name": "Victoria Azarenka",
+        "shortName": "V. Azarenka",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/blr.png"
+      },
+      "awayTeam": {
+        "id": "espn-394",
+        "name": "Serena Williams",
+        "shortName": "S. Williams",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 4,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-finals-2012-43469",
+      "competition": "wta-finals",
+      "season": "2012",
+      "round": 3,
+      "title": "A. Kerber - L. Na",
+      "session": "match",
+      "startsAt": "2012-10-25T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Stadium",
+      "city": "Istanbul",
+      "country": "Turchia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-745",
+        "name": "Angelique Kerber",
+        "shortName": "A. Kerber",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "awayTeam": {
+        "id": "espn-208",
+        "name": "Na Li",
+        "shortName": "L. Na",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/chn.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-finals-2012-43474",
+      "competition": "wta-finals",
+      "season": "2012",
+      "round": 3,
+      "title": "A. Radwanska - S. Errani",
+      "session": "match",
+      "startsAt": "2012-10-26T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Stadium",
+      "city": "Istanbul",
+      "country": "Turchia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-405",
+        "name": "Agnieszka Radwanska",
+        "shortName": "A. Radwanska",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png"
+      },
+      "awayTeam": {
+        "id": "espn-636",
+        "name": "Sara Errani",
+        "shortName": "S. Errani",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 6,
+          "awayTiebreak": 8
+        },
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2012-43466",
+      "competition": "wta-finals",
+      "season": "2012",
+      "round": 3,
+      "title": "V. Azarenka - L. Na",
+      "session": "match",
+      "startsAt": "2012-10-26T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Stadium",
+      "city": "Istanbul",
+      "country": "Turchia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-421",
+        "name": "Victoria Azarenka",
+        "shortName": "V. Azarenka",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/blr.png"
+      },
+      "awayTeam": {
+        "id": "espn-208",
+        "name": "Na Li",
+        "shortName": "L. Na",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/chn.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 4
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2012-43497",
+      "competition": "wta-finals",
+      "season": "2012",
+      "round": 3,
+      "title": "M. Sharapova - S. Stosur",
+      "session": "match",
+      "startsAt": "2012-10-26T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Stadium",
+      "city": "Istanbul",
+      "country": "Turchia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-399",
+        "name": "Maria Sharapova",
+        "shortName": "M. Sharapova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-214",
+        "name": "Samantha Stosur",
+        "shortName": "S. Stosur",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 0
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2012-43507",
+      "competition": "wta-finals",
+      "season": "2012",
+      "stage": "semi_finals",
+      "title": "S. Williams - A. Radwanska",
+      "session": "match",
+      "startsAt": "2012-10-27T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Stadium",
+      "city": "Istanbul",
+      "country": "Turchia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-394",
+        "name": "Serena Williams",
+        "shortName": "S. Williams",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-405",
+        "name": "Agnieszka Radwanska",
+        "shortName": "A. Radwanska",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 6,
+          "away": 1
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2012-43508",
+      "competition": "wta-finals",
+      "season": "2012",
+      "stage": "semi_finals",
+      "title": "M. Sharapova - V. Azarenka",
+      "session": "match",
+      "startsAt": "2012-10-27T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Stadium",
+      "city": "Istanbul",
+      "country": "Turchia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-399",
+        "name": "Maria Sharapova",
+        "shortName": "M. Sharapova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-421",
+        "name": "Victoria Azarenka",
+        "shortName": "V. Azarenka",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/blr.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2012-43509",
+      "competition": "wta-finals",
+      "season": "2012",
+      "stage": "final",
+      "title": "S. Williams - M. Sharapova",
+      "session": "match",
+      "startsAt": "2012-10-28T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Stadium",
+      "city": "Istanbul",
+      "country": "Turchia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-394",
+        "name": "Serena Williams",
+        "shortName": "S. Williams",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-399",
+        "name": "Maria Sharapova",
+        "shortName": "M. Sharapova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    }
+  ],
+  "standings": [
+    {
+      "id": "groups",
+      "title": "Gironi",
+      "rows": [
+        {
+          "pos": 1,
+          "posText": "1",
+          "name": "S. Williams",
+          "points": 3,
+          "wins": 3,
+          "played": 3,
+          "losses": 0,
+          "goalDifference": 6,
+          "zone": "semi_finals",
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+        },
+        {
+          "pos": 2,
+          "posText": "2",
+          "name": "V. Azarenka",
+          "points": 2,
+          "wins": 2,
+          "played": 3,
+          "losses": 1,
+          "goalDifference": 1,
+          "zone": "semi_finals",
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/blr.png"
+        },
+        {
+          "pos": 3,
+          "posText": "3",
+          "name": "L. Na",
+          "points": 1,
+          "wins": 1,
+          "played": 3,
+          "losses": 2,
+          "goalDifference": -2,
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/chn.png"
+        },
+        {
+          "pos": 4,
+          "posText": "4",
+          "name": "A. Kerber",
+          "points": 0,
+          "wins": 0,
+          "played": 3,
+          "losses": 3,
+          "goalDifference": -5,
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+        },
+        {
+          "pos": 1,
+          "posText": "1",
+          "name": "M. Sharapova",
+          "points": 3,
+          "wins": 3,
+          "played": 3,
+          "losses": 0,
+          "goalDifference": 5,
+          "zone": "semi_finals",
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+        },
+        {
+          "pos": 2,
+          "posText": "2",
+          "name": "A. Radwanska",
+          "points": 2,
+          "wins": 2,
+          "played": 3,
+          "losses": 1,
+          "goalDifference": 2,
+          "zone": "semi_finals",
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png"
+        },
+        {
+          "pos": 3,
+          "posText": "3",
+          "name": "S. Errani",
+          "points": 1,
+          "wins": 1,
+          "played": 3,
+          "losses": 2,
+          "goalDifference": -2,
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+        },
+        {
+          "pos": 4,
+          "posText": "4",
+          "name": "P. Kvitova",
+          "points": 0,
+          "wins": 0,
+          "played": 1,
+          "losses": 1,
+          "goalDifference": -2,
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+        },
+        {
+          "pos": 5,
+          "posText": "5",
+          "name": "S. Stosur",
+          "points": 0,
+          "wins": 0,
+          "played": 2,
+          "losses": 2,
+          "goalDifference": -3,
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+        }
+      ]
+    }
+  ]
+}

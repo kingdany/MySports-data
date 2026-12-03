@@ -1,0 +1,1230 @@
+{
+  "competition": "wta-wimbledon",
+  "season": "2016",
+  "generatedAt": "2026-12-03T15:58:57.1538224+00:00",
+  "events": [
+    {
+      "id": "wta-wimbledon-2016-71830",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "V. Williams - D. Kasatkina",
+      "session": "match",
+      "startsAt": "2016-07-01T12:00:00+00:00",
+      "venue": "Court 1",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-403",
+        "name": "Venus Williams",
+        "shortName": "V. Williams",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-2191",
+        "name": "Daria Kasatkina",
+        "shortName": "D. Kasatkina",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 10,
+          "away": 8
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2016-71835",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "M. Erakovic - C. Suarez Navarro",
+      "session": "match",
+      "startsAt": "2016-07-01T13:30:00+00:00",
+      "venue": "Court 11",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-316",
+        "name": "Marina Erakovic",
+        "shortName": "M. Erakovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/nzl.png"
+      },
+      "awayTeam": {
+        "id": "espn-1184",
+        "name": "Carla Suarez Navarro",
+        "shortName": "C. Suarez Navarro",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 2,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-wimbledon-2016-71824",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "M. Doi - A. Friedsam",
+      "session": "match",
+      "startsAt": "2016-07-02T10:00:00+00:00",
+      "venue": "Court 16",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-933",
+        "name": "Misaki Doi",
+        "shortName": "M. Doi",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/jpn.png"
+      },
+      "awayTeam": {
+        "id": "espn-2506",
+        "name": "Anna-Lena Friedsam",
+        "shortName": "A. Friedsam",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 1
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2016-71837",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "C. Witthoeft - A. Kerber",
+      "session": "match",
+      "startsAt": "2016-07-02T10:00:00+00:00",
+      "venue": "Court 2",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2281",
+        "name": "Carina Witthoeft",
+        "shortName": "C. Witthoeft",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "awayTeam": {
+        "id": "espn-745",
+        "name": "Angelique Kerber",
+        "shortName": "A. Kerber",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 11,
+          "awayTiebreak": 13
+        },
+        {
+          "home": 1,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-wimbledon-2016-71825",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "S. Halep - K. Bertens",
+      "session": "match",
+      "startsAt": "2016-07-02T12:00:00+00:00",
+      "venue": "Centre Court",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-936",
+        "name": "Simona Halep",
+        "shortName": "S. Halep",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rom.png"
+      },
+      "awayTeam": {
+        "id": "espn-1974",
+        "name": "Kiki Bertens",
+        "shortName": "K. Bertens",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ned.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2016-71841",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "L. Safarova - J. Cepelova",
+      "session": "match",
+      "startsAt": "2016-07-02T12:30:00+00:00",
+      "venue": "Court 12",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-392",
+        "name": "Lucie Safarova",
+        "shortName": "L. Safarova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "awayTeam": {
+        "id": "espn-1641",
+        "name": "Jana Cepelova",
+        "shortName": "J. Cepelova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/svk.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 1
+        },
+        {
+          "home": 12,
+          "away": 10
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2016-71826",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "S. Lisicki - Y. Shvedova",
+      "session": "match",
+      "startsAt": "2016-07-02T14:30:00+00:00",
+      "venue": "Court 16",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-737",
+        "name": "Sabine Lisicki",
+        "shortName": "S. Lisicki",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "awayTeam": {
+        "id": "espn-611",
+        "name": "Yaroslava Shvedova",
+        "shortName": "Y. Shvedova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/kaz.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 2,
+          "awayTiebreak": 7
+        },
+        {
+          "home": 1,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-wimbledon-2016-71827",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "A. Cornet - M. Keys",
+      "session": "match",
+      "startsAt": "2016-07-02T16:00:00+00:00",
+      "venue": "Court 1",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-476",
+        "name": "Alize Cornet",
+        "shortName": "A. Cornet",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "awayTeam": {
+        "id": "espn-1556",
+        "name": "Madison Keys",
+        "shortName": "M. Keys",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 2,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-wimbledon-2016-71850",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "D. Cibulkova - E. Bouchard",
+      "session": "match",
+      "startsAt": "2016-07-02T16:00:00+00:00",
+      "venue": "Court 2",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-334",
+        "name": "Dominika Cibulkova",
+        "shortName": "D. Cibulkova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/svk.png"
+      },
+      "awayTeam": {
+        "id": "espn-1638",
+        "name": "Eugenie Bouchard",
+        "shortName": "E. Bouchard",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/can.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2016-71836",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "A. Radwanska - K. Siniakova",
+      "session": "match",
+      "startsAt": "2016-07-02T17:00:00+00:00",
+      "venue": "Court 3",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-405",
+        "name": "Agnieszka Radwanska",
+        "shortName": "A. Radwanska",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png"
+      },
+      "awayTeam": {
+        "id": "espn-2248",
+        "name": "Katerina Siniakova",
+        "shortName": "K. Siniakova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 1
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2016-71838",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "E. Vesnina - J. Boserup",
+      "session": "match",
+      "startsAt": "2016-07-03T10:30:00+00:00",
+      "venue": "Court 12",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-193",
+        "name": "Elena Vesnina",
+        "shortName": "E. Vesnina",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-912",
+        "name": "Julia Boserup",
+        "shortName": "J. Boserup",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 7,
+          "away": 5
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2016-71847",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "C. Vandeweghe - R. Vinci",
+      "session": "match",
+      "startsAt": "2016-07-03T10:30:00+00:00",
+      "venue": "Centre Court",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1056",
+        "name": "Coco Vandeweghe",
+        "shortName": "C. Vandeweghe",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-199",
+        "name": "Roberta Vinci",
+        "shortName": "R. Vinci",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2016-71871",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "T. Bacsinszky - A. Pavlyuchenkova",
+      "session": "match",
+      "startsAt": "2016-07-03T10:30:00+00:00",
+      "venue": "Court 2",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-747",
+        "name": "Timea Bacsinszky",
+        "shortName": "T. Bacsinszky",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/sui.png"
+      },
+      "awayTeam": {
+        "id": "espn-824",
+        "name": "Anastasia Pavlyuchenkova",
+        "shortName": "A. Pavlyuchenkova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 2,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-wimbledon-2016-71910",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "S. Stephens - S. Kuznetsova",
+      "session": "match",
+      "startsAt": "2016-07-03T10:30:00+00:00",
+      "venue": "Court 1",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1472",
+        "name": "Sloane Stephens",
+        "shortName": "S. Stephens",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-379",
+        "name": "Svetlana Kuznetsova",
+        "shortName": "S. Kuznetsova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 1
+        },
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 8
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-wimbledon-2016-71865",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "S. Williams - A. Beck",
+      "session": "match",
+      "startsAt": "2016-07-03T12:30:00+00:00",
+      "venue": "Centre Court",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-394",
+        "name": "Serena Williams",
+        "shortName": "S. Williams",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-2158",
+        "name": "Annika Beck",
+        "shortName": "A. Beck",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 0
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2016-71867",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "last_32",
+      "title": "E. Makarova - B. Strycova",
+      "session": "match",
+      "startsAt": "2016-07-03T13:00:00+00:00",
+      "venue": "Court 3",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1065",
+        "name": "Ekaterina Makarova",
+        "shortName": "E. Makarova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-1497",
+        "name": "Barbora Strycova",
+        "shortName": "B. Strycova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2016-71949",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "last_16",
+      "title": "M. Doi - A. Kerber",
+      "session": "match",
+      "startsAt": "2016-07-04T10:30:00+00:00",
+      "venue": "Court 2",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-933",
+        "name": "Misaki Doi",
+        "shortName": "M. Doi",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/jpn.png"
+      },
+      "awayTeam": {
+        "id": "espn-745",
+        "name": "Angelique Kerber",
+        "shortName": "A. Kerber",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 1,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-wimbledon-2016-71963",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "last_16",
+      "title": "A. Radwanska - D. Cibulkova",
+      "session": "match",
+      "startsAt": "2016-07-04T10:30:00+00:00",
+      "venue": "Court 3",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-405",
+        "name": "Agnieszka Radwanska",
+        "shortName": "A. Radwanska",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png"
+      },
+      "awayTeam": {
+        "id": "espn-334",
+        "name": "Dominika Cibulkova",
+        "shortName": "D. Cibulkova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/svk.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 7,
+          "away": 9
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-wimbledon-2016-71974",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "last_16",
+      "title": "A. Pavlyuchenkova - C. Vandeweghe",
+      "session": "match",
+      "startsAt": "2016-07-04T10:30:00+00:00",
+      "venue": "Court 18",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-824",
+        "name": "Anastasia Pavlyuchenkova",
+        "shortName": "A. Pavlyuchenkova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-1056",
+        "name": "Coco Vandeweghe",
+        "shortName": "C. Vandeweghe",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2016-71948",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "last_16",
+      "title": "S. Halep - M. Keys",
+      "session": "match",
+      "startsAt": "2016-07-04T12:00:00+00:00",
+      "venue": "Court 1",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-936",
+        "name": "Simona Halep",
+        "shortName": "S. Halep",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rom.png"
+      },
+      "awayTeam": {
+        "id": "espn-1556",
+        "name": "Madison Keys",
+        "shortName": "M. Keys",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 5,
+          "awayTiebreak": 7
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2016-71956",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "last_16",
+      "title": "Y. Shvedova - L. Safarova",
+      "session": "match",
+      "startsAt": "2016-07-04T12:30:00+00:00",
+      "venue": "Court 12",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-611",
+        "name": "Yaroslava Shvedova",
+        "shortName": "Y. Shvedova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/kaz.png"
+      },
+      "awayTeam": {
+        "id": "espn-392",
+        "name": "Lucie Safarova",
+        "shortName": "L. Safarova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2016-71978",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "last_16",
+      "title": "E. Makarova - E. Vesnina",
+      "session": "match",
+      "startsAt": "2016-07-04T12:30:00+00:00",
+      "venue": "Court 3",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1065",
+        "name": "Ekaterina Makarova",
+        "shortName": "E. Makarova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-193",
+        "name": "Elena Vesnina",
+        "shortName": "E. Vesnina",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 7,
+          "away": 9
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-wimbledon-2016-71866",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "last_16",
+      "title": "V. Williams - C. Suarez Navarro",
+      "session": "match",
+      "startsAt": "2016-07-04T14:00:00+00:00",
+      "venue": "Court 1",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-403",
+        "name": "Venus Williams",
+        "shortName": "V. Williams",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-1184",
+        "name": "Carla Suarez Navarro",
+        "shortName": "C. Suarez Navarro",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 3
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2016-71981",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "last_16",
+      "title": "S. Williams - S. Kuznetsova",
+      "session": "match",
+      "startsAt": "2016-07-04T14:30:00+00:00",
+      "venue": "Centre Court",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-394",
+        "name": "Serena Williams",
+        "shortName": "S. Williams",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-379",
+        "name": "Svetlana Kuznetsova",
+        "shortName": "S. Kuznetsova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 6,
+          "away": 0
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2016-72072",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "quarter_finals",
+      "title": "S. Halep - A. Kerber",
+      "session": "match",
+      "startsAt": "2016-07-05T12:00:00+00:00",
+      "venue": "Centre Court",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-936",
+        "name": "Simona Halep",
+        "shortName": "S. Halep",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rom.png"
+      },
+      "awayTeam": {
+        "id": "espn-745",
+        "name": "Angelique Kerber",
+        "shortName": "A. Kerber",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 5,
+          "away": 7
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 2,
+          "awayTiebreak": 7
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-wimbledon-2016-72080",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "quarter_finals",
+      "title": "V. Williams - Y. Shvedova",
+      "session": "match",
+      "startsAt": "2016-07-05T12:00:00+00:00",
+      "venue": "Court 1",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-403",
+        "name": "Venus Williams",
+        "shortName": "V. Williams",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-611",
+        "name": "Yaroslava Shvedova",
+        "shortName": "Y. Shvedova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/kaz.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 5
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2016-72073",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "quarter_finals",
+      "title": "S. Williams - A. Pavlyuchenkova",
+      "session": "match",
+      "startsAt": "2016-07-05T14:00:00+00:00",
+      "venue": "Centre Court",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-394",
+        "name": "Serena Williams",
+        "shortName": "S. Williams",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-824",
+        "name": "Anastasia Pavlyuchenkova",
+        "shortName": "A. Pavlyuchenkova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2016-72079",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "quarter_finals",
+      "title": "D. Cibulkova - E. Vesnina",
+      "session": "match",
+      "startsAt": "2016-07-05T14:00:00+00:00",
+      "venue": "Court 1",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-334",
+        "name": "Dominika Cibulkova",
+        "shortName": "D. Cibulkova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/svk.png"
+      },
+      "awayTeam": {
+        "id": "espn-193",
+        "name": "Elena Vesnina",
+        "shortName": "E. Vesnina",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 2,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-wimbledon-2016-72124",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "semi_finals",
+      "title": "S. Williams - E. Vesnina",
+      "session": "match",
+      "startsAt": "2016-07-07T12:00:00+00:00",
+      "venue": "Centre Court",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-394",
+        "name": "Serena Williams",
+        "shortName": "S. Williams",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-193",
+        "name": "Elena Vesnina",
+        "shortName": "E. Vesnina",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 6,
+          "away": 0
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2016-72115",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "semi_finals",
+      "title": "A. Kerber - V. Williams",
+      "session": "match",
+      "startsAt": "2016-07-07T14:00:00+00:00",
+      "venue": "Centre Court",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-745",
+        "name": "Angelique Kerber",
+        "shortName": "A. Kerber",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "awayTeam": {
+        "id": "espn-403",
+        "name": "Venus Williams",
+        "shortName": "V. Williams",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2016-72162",
+      "competition": "wta-wimbledon",
+      "season": "2016",
+      "stage": "final",
+      "title": "S. Williams - A. Kerber",
+      "session": "match",
+      "startsAt": "2016-07-09T13:00:00+00:00",
+      "venue": "Centre Court",
+      "country": "Inghilterra",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-394",
+        "name": "Serena Williams",
+        "shortName": "S. Williams",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-745",
+        "name": "Angelique Kerber",
+        "shortName": "A. Kerber",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    }
+  ],
+  "standings": []
+}

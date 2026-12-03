@@ -1,0 +1,720 @@
+{
+  "competition": "wta-finals",
+  "season": "2023",
+  "generatedAt": "2026-12-03T15:58:57.1538224+00:00",
+  "events": [
+    {
+      "id": "wta-finals-2023-139696",
+      "competition": "wta-finals",
+      "season": "2023",
+      "round": 1,
+      "title": "E. Rybakina - J. Pegula",
+      "session": "match",
+      "startsAt": "2023-10-29T22:10:00+00:00",
+      "venue": "Estadio Paradisus",
+      "city": "Cancun",
+      "country": "Messico",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3126",
+        "name": "Elena Rybakina",
+        "shortName": "E. Rybakina",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/kaz.png"
+      },
+      "awayTeam": {
+        "id": "espn-2113",
+        "name": "Jessica Pegula",
+        "shortName": "J. Pegula",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 5,
+          "away": 7
+        },
+        {
+          "home": 2,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-finals-2023-139695",
+      "competition": "wta-finals",
+      "season": "2023",
+      "round": 1,
+      "title": "A. Sabalenka - M. Sakkari",
+      "session": "match",
+      "startsAt": "2023-10-30T00:05:00+00:00",
+      "venue": "Estadio Paradisus",
+      "city": "Cancun",
+      "country": "Messico",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3038",
+        "name": "Aryna Sabalenka",
+        "shortName": "A. Sabalenka",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/blr.png"
+      },
+      "awayTeam": {
+        "id": "espn-3018",
+        "name": "Maria Sakkari",
+        "shortName": "M. Sakkari",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gre.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 0
+        },
+        {
+          "home": 6,
+          "away": 1
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2023-139701",
+      "competition": "wta-finals",
+      "season": "2023",
+      "round": 1,
+      "title": "I. Swiatek - M. Vondrousova",
+      "session": "match",
+      "startsAt": "2023-10-30T22:10:00+00:00",
+      "venue": "Estadio Paradisus",
+      "city": "Cancun",
+      "country": "Messico",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3730",
+        "name": "Iga Swiatek",
+        "shortName": "I. Swiatek",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png"
+      },
+      "awayTeam": {
+        "id": "espn-2735",
+        "name": "Marketa Vondrousova",
+        "shortName": "M. Vondrousova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 3
+        },
+        {
+          "home": 6,
+          "away": 0
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2023-139702",
+      "competition": "wta-finals",
+      "season": "2023",
+      "round": 1,
+      "title": "C. Gauff - O. Jabeur",
+      "session": "match",
+      "startsAt": "2023-10-31T01:10:00+00:00",
+      "venue": "Estadio Paradisus",
+      "city": "Cancun",
+      "country": "Messico",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3626",
+        "name": "Coco Gauff",
+        "shortName": "C. Gauff",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-1803",
+        "name": "Ons Jabeur",
+        "shortName": "O. Jabeur",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/tun.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 0
+        },
+        {
+          "home": 6,
+          "away": 1
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2023-139694",
+      "competition": "wta-finals",
+      "season": "2023",
+      "round": 2,
+      "title": "A. Sabalenka - J. Pegula",
+      "session": "match",
+      "startsAt": "2023-10-31T22:10:00+00:00",
+      "venue": "Estadio Paradisus",
+      "city": "Cancun",
+      "country": "Messico",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3038",
+        "name": "Aryna Sabalenka",
+        "shortName": "A. Sabalenka",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/blr.png"
+      },
+      "awayTeam": {
+        "id": "espn-2113",
+        "name": "Jessica Pegula",
+        "shortName": "J. Pegula",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-finals-2023-139697",
+      "competition": "wta-finals",
+      "season": "2023",
+      "round": 2,
+      "title": "E. Rybakina - M. Sakkari",
+      "session": "match",
+      "startsAt": "2023-11-01T00:05:00+00:00",
+      "venue": "Estadio Paradisus",
+      "city": "Cancun",
+      "country": "Messico",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3126",
+        "name": "Elena Rybakina",
+        "shortName": "E. Rybakina",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/kaz.png"
+      },
+      "awayTeam": {
+        "id": "espn-3018",
+        "name": "Maria Sakkari",
+        "shortName": "M. Sakkari",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gre.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 0
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 4,
+          "awayTiebreak": 7
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2023-139699",
+      "competition": "wta-finals",
+      "season": "2023",
+      "round": 2,
+      "title": "I. Swiatek - C. Gauff",
+      "session": "match",
+      "startsAt": "2023-11-01T22:10:00+00:00",
+      "venue": "Estadio Paradisus",
+      "city": "Cancun",
+      "country": "Messico",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3730",
+        "name": "Iga Swiatek",
+        "shortName": "I. Swiatek",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png"
+      },
+      "awayTeam": {
+        "id": "espn-3626",
+        "name": "Coco Gauff",
+        "shortName": "C. Gauff",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 0
+        },
+        {
+          "home": 7,
+          "away": 5
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2023-139704",
+      "competition": "wta-finals",
+      "season": "2023",
+      "round": 2,
+      "title": "O. Jabeur - M. Vondrousova",
+      "session": "match",
+      "startsAt": "2023-11-02T00:00:00+00:00",
+      "venue": "Estadio Paradisus",
+      "city": "Cancun",
+      "country": "Messico",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1803",
+        "name": "Ons Jabeur",
+        "shortName": "O. Jabeur",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/tun.png"
+      },
+      "awayTeam": {
+        "id": "espn-2735",
+        "name": "Marketa Vondrousova",
+        "shortName": "M. Vondrousova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2023-139698",
+      "competition": "wta-finals",
+      "season": "2023",
+      "round": 3,
+      "title": "J. Pegula - M. Sakkari",
+      "session": "match",
+      "startsAt": "2023-11-02T23:25:00+00:00",
+      "venue": "Estadio Paradisus",
+      "city": "Cancun",
+      "country": "Messico",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2113",
+        "name": "Jessica Pegula",
+        "shortName": "J. Pegula",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-3018",
+        "name": "Maria Sakkari",
+        "shortName": "M. Sakkari",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gre.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2023-139693",
+      "competition": "wta-finals",
+      "season": "2023",
+      "round": 3,
+      "title": "A. Sabalenka - E. Rybakina",
+      "session": "match",
+      "startsAt": "2023-11-03T20:15:00+00:00",
+      "venue": "Estadio Paradisus",
+      "city": "Cancun",
+      "country": "Messico",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3038",
+        "name": "Aryna Sabalenka",
+        "shortName": "A. Sabalenka",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/blr.png"
+      },
+      "awayTeam": {
+        "id": "espn-3126",
+        "name": "Elena Rybakina",
+        "shortName": "E. Rybakina",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/kaz.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2023-139703",
+      "competition": "wta-finals",
+      "season": "2023",
+      "round": 3,
+      "title": "C. Gauff - M. Vondrousova",
+      "session": "match",
+      "startsAt": "2023-11-03T21:40:00+00:00",
+      "venue": "Estadio Paradisus",
+      "city": "Cancun",
+      "country": "Messico",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3626",
+        "name": "Coco Gauff",
+        "shortName": "C. Gauff",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-2735",
+        "name": "Marketa Vondrousova",
+        "shortName": "M. Vondrousova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 5,
+          "away": 7
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 4
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2023-139700",
+      "competition": "wta-finals",
+      "season": "2023",
+      "round": 3,
+      "title": "I. Swiatek - O. Jabeur",
+      "session": "match",
+      "startsAt": "2023-11-04T01:50:00+00:00",
+      "venue": "Estadio Paradisus",
+      "city": "Cancun",
+      "country": "Messico",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3730",
+        "name": "Iga Swiatek",
+        "shortName": "I. Swiatek",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png"
+      },
+      "awayTeam": {
+        "id": "espn-1803",
+        "name": "Ons Jabeur",
+        "shortName": "O. Jabeur",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/tun.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 1
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2023-139909",
+      "competition": "wta-finals",
+      "season": "2023",
+      "stage": "semi_finals",
+      "title": "J. Pegula - C. Gauff",
+      "session": "match",
+      "startsAt": "2023-11-04T22:55:00+00:00",
+      "venue": "Estadio Paradisus",
+      "city": "Cancun",
+      "country": "Messico",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2113",
+        "name": "Jessica Pegula",
+        "shortName": "J. Pegula",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-3626",
+        "name": "Coco Gauff",
+        "shortName": "C. Gauff",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 6,
+          "away": 1
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2023-139911",
+      "competition": "wta-finals",
+      "season": "2023",
+      "stage": "semi_finals",
+      "title": "A. Sabalenka - I. Swiatek",
+      "session": "match",
+      "startsAt": "2023-11-05T23:10:00+00:00",
+      "venue": "Estadio Paradisus",
+      "city": "Cancun",
+      "country": "Messico",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3038",
+        "name": "Aryna Sabalenka",
+        "shortName": "A. Sabalenka",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/blr.png"
+      },
+      "awayTeam": {
+        "id": "espn-3730",
+        "name": "Iga Swiatek",
+        "shortName": "I. Swiatek",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 2,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-finals-2023-139910",
+      "competition": "wta-finals",
+      "season": "2023",
+      "stage": "final",
+      "title": "J. Pegula - I. Swiatek",
+      "session": "match",
+      "startsAt": "2023-11-06T21:45:00+00:00",
+      "venue": "Estadio Paradisus",
+      "city": "Cancun",
+      "country": "Messico",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2113",
+        "name": "Jessica Pegula",
+        "shortName": "J. Pegula",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-3730",
+        "name": "Iga Swiatek",
+        "shortName": "I. Swiatek",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 0,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    }
+  ],
+  "standings": [
+    {
+      "id": "groups",
+      "title": "Gironi",
+      "rows": [
+        {
+          "pos": 1,
+          "posText": "1",
+          "name": "J. Pegula",
+          "points": 3,
+          "wins": 3,
+          "played": 3,
+          "losses": 0,
+          "goalDifference": 6,
+          "zone": "semi_finals",
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+        },
+        {
+          "pos": 2,
+          "posText": "2",
+          "name": "A. Sabalenka",
+          "points": 2,
+          "wins": 2,
+          "played": 3,
+          "losses": 1,
+          "goalDifference": 1,
+          "zone": "semi_finals",
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/blr.png"
+        },
+        {
+          "pos": 3,
+          "posText": "3",
+          "name": "E. Rybakina",
+          "points": 1,
+          "wins": 1,
+          "played": 3,
+          "losses": 2,
+          "goalDifference": -2,
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/kaz.png"
+        },
+        {
+          "pos": 4,
+          "posText": "4",
+          "name": "M. Sakkari",
+          "points": 0,
+          "wins": 0,
+          "played": 3,
+          "losses": 3,
+          "goalDifference": -5,
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gre.png"
+        },
+        {
+          "pos": 1,
+          "posText": "1",
+          "name": "I. Swiatek",
+          "points": 3,
+          "wins": 3,
+          "played": 3,
+          "losses": 0,
+          "goalDifference": 6,
+          "zone": "semi_finals",
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png"
+        },
+        {
+          "pos": 2,
+          "posText": "2",
+          "name": "C. Gauff",
+          "points": 2,
+          "wins": 2,
+          "played": 3,
+          "losses": 1,
+          "goalDifference": 1,
+          "zone": "semi_finals",
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+        },
+        {
+          "pos": 3,
+          "posText": "3",
+          "name": "O. Jabeur",
+          "points": 1,
+          "wins": 1,
+          "played": 3,
+          "losses": 2,
+          "goalDifference": -2,
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/tun.png"
+        },
+        {
+          "pos": 4,
+          "posText": "4",
+          "name": "M. Vondrousova",
+          "points": 0,
+          "wins": 0,
+          "played": 3,
+          "losses": 3,
+          "goalDifference": -5,
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+        }
+      ]
+    }
+  ]
+}

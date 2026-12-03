@@ -1,0 +1,1277 @@
+{
+  "competition": "wta-wimbledon",
+  "season": "2022",
+  "generatedAt": "2026-12-03T15:58:57.1538224+00:00",
+  "events": [
+    {
+      "id": "wta-wimbledon-2022-121738",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "I. Begu - J. Ostapenko",
+      "session": "match",
+      "startsAt": "2022-07-01T10:10:00+00:00",
+      "venue": "No. 3 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-906",
+        "name": "Irina-Camelia Begu",
+        "shortName": "I. Begu",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rom.png"
+      },
+      "awayTeam": {
+        "id": "espn-2195",
+        "name": "Jelena Ostapenko",
+        "shortName": "J. Ostapenko",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/lat.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 1,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-wimbledon-2022-121740",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "L. Tsurenko - J. Niemeier",
+      "session": "match",
+      "startsAt": "2022-07-01T10:10:00+00:00",
+      "venue": "Court 18",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1726",
+        "name": "Lesia Tsurenko",
+        "shortName": "L. Tsurenko",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ukr.png"
+      },
+      "awayTeam": {
+        "id": "espn-3836",
+        "name": "Jule Niemeier",
+        "shortName": "J. Niemeier",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-wimbledon-2022-121739",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "H. Watson - K. Juvan",
+      "session": "match",
+      "startsAt": "2022-07-01T12:10:00+00:00",
+      "venue": "No. 1 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1382",
+        "name": "Heather Watson",
+        "shortName": "H. Watson",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "awayTeam": {
+        "id": "espn-3133",
+        "name": "Kaja Juvan",
+        "shortName": "K. Juvan",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/slo.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 8,
+          "awayTiebreak": 6
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2022-121735",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "D. Parry - O. Jabeur",
+      "session": "match",
+      "startsAt": "2022-07-01T12:40:00+00:00",
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3332",
+        "name": "Diane Parry",
+        "shortName": "D. Parry",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "awayTeam": {
+        "id": "espn-1803",
+        "name": "Ons Jabeur",
+        "shortName": "O. Jabeur",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/tun.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-wimbledon-2022-121736",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "M. Sakkari - T. Maria",
+      "session": "match",
+      "startsAt": "2022-07-01T13:30:00+00:00",
+      "venue": "No. 2 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3018",
+        "name": "Maria Sakkari",
+        "shortName": "M. Sakkari",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gre.png"
+      },
+      "awayTeam": {
+        "id": "espn-2346",
+        "name": "Tatjana Maria",
+        "shortName": "T. Maria",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 5,
+          "away": 7
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-wimbledon-2022-121734",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "A. Kerber - E. Mertens",
+      "session": "match",
+      "startsAt": "2022-07-01T14:15:00+00:00",
+      "venue": "No. 1 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-745",
+        "name": "Angelique Kerber",
+        "shortName": "A. Kerber",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "awayTeam": {
+        "id": "espn-2221",
+        "name": "Elise Mertens",
+        "shortName": "E. Mertens",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 5,
+          "away": 7
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-wimbledon-2022-121732",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "M. Bouzkova - A. Riske-Amritraj",
+      "session": "match",
+      "startsAt": "2022-07-01T14:25:00+00:00",
+      "venue": "Court 12",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2392",
+        "name": "Marie Bouzkova",
+        "shortName": "M. Bouzkova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "awayTeam": {
+        "id": "espn-1765",
+        "name": "Alison Riske-Amritraj",
+        "shortName": "A. Riske-Amritraj",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2022-121733",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "Z. Shuai - C. Garcia",
+      "session": "match",
+      "startsAt": "2022-07-01T15:30:00+00:00",
+      "venue": "No. 3 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-707",
+        "name": "Zhang Shuai",
+        "shortName": "Z. Shuai",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/chn.png"
+      },
+      "awayTeam": {
+        "id": "espn-1804",
+        "name": "Caroline Garcia",
+        "shortName": "C. Garcia",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 3,
+          "awayTiebreak": 7
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 5,
+          "awayTiebreak": 7
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-wimbledon-2022-121724",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "A. Tomljanovic - B. Krejcikova",
+      "session": "match",
+      "startsAt": "2022-07-02T10:00:00+00:00",
+      "venue": "Court 12",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1549",
+        "name": "Ajla Tomljanovic",
+        "shortName": "A. Tomljanovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+      },
+      "awayTeam": {
+        "id": "espn-2042",
+        "name": "Barbora Krejcikova",
+        "shortName": "B. Krejcikova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2022-121731",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "H. Tan - K. Boulter",
+      "session": "match",
+      "startsAt": "2022-07-02T10:10:00+00:00",
+      "venue": "No. 2 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3330",
+        "name": "Harmony Tan",
+        "shortName": "H. Tan",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "awayTeam": {
+        "id": "espn-2054",
+        "name": "Katie Boulter",
+        "shortName": "K. Boulter",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 1
+        },
+        {
+          "home": 6,
+          "away": 1
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2022-121730",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "C. Gauff - A. Anisimova",
+      "session": "match",
+      "startsAt": "2022-07-02T12:40:00+00:00",
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3626",
+        "name": "Coco Gauff",
+        "shortName": "C. Gauff",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-3221",
+        "name": "Amanda Anisimova",
+        "shortName": "A. Anisimova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 4
+        },
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 1,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-wimbledon-2022-121729",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "M. Frech - S. Halep",
+      "session": "match",
+      "startsAt": "2022-07-02T14:20:00+00:00",
+      "venue": "No. 2 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2672",
+        "name": "Magdalena Frech",
+        "shortName": "M. Frech",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png"
+      },
+      "awayTeam": {
+        "id": "espn-936",
+        "name": "Simona Halep",
+        "shortName": "S. Halep",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rom.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 1,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-wimbledon-2022-121725",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "Q. Zheng - E. Rybakina",
+      "session": "match",
+      "startsAt": "2022-07-02T14:40:00+00:00",
+      "venue": "Court 18",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-6048",
+        "name": "Zheng Qinwen",
+        "shortName": "Q. Zheng",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/chn.png"
+      },
+      "awayTeam": {
+        "id": "espn-3126",
+        "name": "Elena Rybakina",
+        "shortName": "E. Rybakina",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/kaz.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 4,
+          "awayTiebreak": 7
+        },
+        {
+          "home": 5,
+          "away": 7
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-wimbledon-2022-121723",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "I. Swiatek - A. Cornet",
+      "session": "match",
+      "startsAt": "2022-07-02T15:00:00+00:00",
+      "venue": "No. 1 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3730",
+        "name": "Iga Swiatek",
+        "shortName": "I. Swiatek",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png"
+      },
+      "awayTeam": {
+        "id": "espn-476",
+        "name": "Alize Cornet",
+        "shortName": "A. Cornet",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 2,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-wimbledon-2022-121726",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "P. Martic - J. Pegula",
+      "session": "match",
+      "startsAt": "2022-07-02T15:15:00+00:00",
+      "venue": "No. 3 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-687",
+        "name": "Petra Martic",
+        "shortName": "P. Martic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cro.png"
+      },
+      "awayTeam": {
+        "id": "espn-2113",
+        "name": "Jessica Pegula",
+        "shortName": "J. Pegula",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 5
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2022-121727",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "last_32",
+      "title": "P. Badosa - P. Kvitova",
+      "session": "match",
+      "startsAt": "2022-07-02T15:15:00+00:00",
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2731",
+        "name": "Paula Badosa",
+        "shortName": "P. Badosa",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-928",
+        "name": "Petra Kvitova",
+        "shortName": "P. Kvitova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2022-121746",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "last_16",
+      "title": "M. Bouzkova - C. Garcia",
+      "session": "match",
+      "startsAt": "2022-07-03T10:10:00+00:00",
+      "venue": "No. 2 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2392",
+        "name": "Marie Bouzkova",
+        "shortName": "M. Bouzkova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "awayTeam": {
+        "id": "espn-1804",
+        "name": "Caroline Garcia",
+        "shortName": "C. Garcia",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2022-121658",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "last_16",
+      "title": "T. Maria - J. Ostapenko",
+      "session": "match",
+      "startsAt": "2022-07-03T12:10:00+00:00",
+      "venue": "No. 1 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2346",
+        "name": "Tatjana Maria",
+        "shortName": "T. Maria",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "awayTeam": {
+        "id": "espn-2195",
+        "name": "Jelena Ostapenko",
+        "shortName": "J. Ostapenko",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/lat.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 5,
+          "away": 7
+        },
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 7,
+          "away": 5
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2022-121659",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "last_16",
+      "title": "H. Watson - J. Niemeier",
+      "session": "match",
+      "startsAt": "2022-07-03T13:25:00+00:00",
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1382",
+        "name": "Heather Watson",
+        "shortName": "H. Watson",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/gbr.png"
+      },
+      "awayTeam": {
+        "id": "espn-3836",
+        "name": "Jule Niemeier",
+        "shortName": "J. Niemeier",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 4,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-wimbledon-2022-121748",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "last_16",
+      "title": "E. Mertens - O. Jabeur",
+      "session": "match",
+      "startsAt": "2022-07-03T17:30:00+00:00",
+      "venue": "No. 1 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2221",
+        "name": "Elise Mertens",
+        "shortName": "E. Mertens",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png"
+      },
+      "awayTeam": {
+        "id": "espn-1803",
+        "name": "Ons Jabeur",
+        "shortName": "O. Jabeur",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/tun.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 9,
+          "awayTiebreak": 11
+        },
+        {
+          "home": 4,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-wimbledon-2022-121743",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "last_16",
+      "title": "E. Rybakina - P. Martic",
+      "session": "match",
+      "startsAt": "2022-07-04T12:10:00+00:00",
+      "venue": "No. 1 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3126",
+        "name": "Elena Rybakina",
+        "shortName": "E. Rybakina",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/kaz.png"
+      },
+      "awayTeam": {
+        "id": "espn-687",
+        "name": "Petra Martic",
+        "shortName": "P. Martic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cro.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2022-121742",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "last_16",
+      "title": "A. Cornet - A. Tomljanovic",
+      "session": "match",
+      "startsAt": "2022-07-04T15:00:00+00:00",
+      "venue": "No. 2 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-476",
+        "name": "Alize Cornet",
+        "shortName": "A. Cornet",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "awayTeam": {
+        "id": "espn-1549",
+        "name": "Ajla Tomljanovic",
+        "shortName": "A. Tomljanovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-wimbledon-2022-121744",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "last_16",
+      "title": "P. Badosa - S. Halep",
+      "session": "match",
+      "startsAt": "2022-07-04T16:15:00+00:00",
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2731",
+        "name": "Paula Badosa",
+        "shortName": "P. Badosa",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-936",
+        "name": "Simona Halep",
+        "shortName": "S. Halep",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rom.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 2,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-wimbledon-2022-121745",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "last_16",
+      "title": "A. Anisimova - H. Tan",
+      "session": "match",
+      "startsAt": "2022-07-04T16:25:00+00:00",
+      "venue": "No. 1 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3221",
+        "name": "Amanda Anisimova",
+        "shortName": "A. Anisimova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-3330",
+        "name": "Harmony Tan",
+        "shortName": "H. Tan",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2022-121668",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "quarter_finals",
+      "title": "T. Maria - J. Niemeier",
+      "session": "match",
+      "startsAt": "2022-07-05T12:10:00+00:00",
+      "venue": "No. 1 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2346",
+        "name": "Tatjana Maria",
+        "shortName": "T. Maria",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "awayTeam": {
+        "id": "espn-3836",
+        "name": "Jule Niemeier",
+        "shortName": "J. Niemeier",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 7,
+          "away": 5
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2022-121665",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "quarter_finals",
+      "title": "M. Bouzkova - O. Jabeur",
+      "session": "match",
+      "startsAt": "2022-07-05T16:45:00+00:00",
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2392",
+        "name": "Marie Bouzkova",
+        "shortName": "M. Bouzkova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "awayTeam": {
+        "id": "espn-1803",
+        "name": "Ons Jabeur",
+        "shortName": "O. Jabeur",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/tun.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 1,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-wimbledon-2022-121660",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "quarter_finals",
+      "title": "A. Tomljanovic - E. Rybakina",
+      "session": "match",
+      "startsAt": "2022-07-06T12:10:00+00:00",
+      "venue": "No. 1 Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1549",
+        "name": "Ajla Tomljanovic",
+        "shortName": "A. Tomljanovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+      },
+      "awayTeam": {
+        "id": "espn-3126",
+        "name": "Elena Rybakina",
+        "shortName": "E. Rybakina",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/kaz.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-wimbledon-2022-121662",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "quarter_finals",
+      "title": "S. Halep - A. Anisimova",
+      "session": "match",
+      "startsAt": "2022-07-06T12:40:00+00:00",
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-936",
+        "name": "Simona Halep",
+        "shortName": "S. Halep",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rom.png"
+      },
+      "awayTeam": {
+        "id": "espn-3221",
+        "name": "Amanda Anisimova",
+        "shortName": "A. Anisimova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2022-121672",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "semi_finals",
+      "title": "O. Jabeur - T. Maria",
+      "session": "match",
+      "startsAt": "2022-07-07T12:45:00+00:00",
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1803",
+        "name": "Ons Jabeur",
+        "shortName": "O. Jabeur",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/tun.png"
+      },
+      "awayTeam": {
+        "id": "espn-2346",
+        "name": "Tatjana Maria",
+        "shortName": "T. Maria",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 1
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2022-121670",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "semi_finals",
+      "title": "E. Rybakina - S. Halep",
+      "session": "match",
+      "startsAt": "2022-07-07T14:55:00+00:00",
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3126",
+        "name": "Elena Rybakina",
+        "shortName": "E. Rybakina",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/kaz.png"
+      },
+      "awayTeam": {
+        "id": "espn-936",
+        "name": "Simona Halep",
+        "shortName": "S. Halep",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rom.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-wimbledon-2022-121674",
+      "competition": "wta-wimbledon",
+      "season": "2022",
+      "stage": "final",
+      "title": "E. Rybakina - O. Jabeur",
+      "session": "match",
+      "startsAt": "2022-07-09T13:10:00+00:00",
+      "venue": "Centre Court",
+      "city": "Londra",
+      "country": "Regno Unito",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3126",
+        "name": "Elena Rybakina",
+        "shortName": "E. Rybakina",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/kaz.png"
+      },
+      "awayTeam": {
+        "id": "espn-1803",
+        "name": "Ons Jabeur",
+        "shortName": "O. Jabeur",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/tun.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    }
+  ],
+  "standings": []
+}

@@ -1,0 +1,713 @@
+{
+  "competition": "wta-finals",
+  "season": "2015",
+  "generatedAt": "2026-12-03T15:58:57.1538224+00:00",
+  "events": [
+    {
+      "id": "wta-finals-2015-65419",
+      "competition": "wta-finals",
+      "season": "2015",
+      "round": 1,
+      "title": "S. Halep - F. Pennetta",
+      "session": "match",
+      "startsAt": "2015-10-25T04:00:00+00:00",
+      "venue": "Stadium",
+      "country": "World",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-936",
+        "name": "Simona Halep",
+        "shortName": "S. Halep",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rom.png"
+      },
+      "awayTeam": {
+        "id": "espn-238",
+        "name": "Flavia Pennetta",
+        "shortName": "F. Pennetta",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 0
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2015-65420",
+      "competition": "wta-finals",
+      "season": "2015",
+      "round": 1,
+      "title": "M. Sharapova - A. Radwanska",
+      "session": "match",
+      "startsAt": "2015-10-25T04:00:00+00:00",
+      "venue": "Stadium",
+      "country": "World",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-399",
+        "name": "Maria Sharapova",
+        "shortName": "M. Sharapova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-405",
+        "name": "Agnieszka Radwanska",
+        "shortName": "A. Radwanska",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2015-65425",
+      "competition": "wta-finals",
+      "season": "2015",
+      "round": 1,
+      "title": "G. Muguruza - L. Safarova",
+      "session": "match",
+      "startsAt": "2015-10-26T04:00:00+00:00",
+      "venue": "Stadium",
+      "country": "World",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2155",
+        "name": "Garbine Muguruza",
+        "shortName": "G. Muguruza",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-392",
+        "name": "Lucie Safarova",
+        "shortName": "L. Safarova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2015-65426",
+      "competition": "wta-finals",
+      "season": "2015",
+      "round": 1,
+      "title": "P. Kvitova - A. Kerber",
+      "session": "match",
+      "startsAt": "2015-10-26T04:00:00+00:00",
+      "venue": "Stadium",
+      "country": "World",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-928",
+        "name": "Petra Kvitova",
+        "shortName": "P. Kvitova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "awayTeam": {
+        "id": "espn-745",
+        "name": "Angelique Kerber",
+        "shortName": "A. Kerber",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 3,
+          "awayTiebreak": 7
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-finals-2015-65421",
+      "competition": "wta-finals",
+      "season": "2015",
+      "round": 2,
+      "title": "G. Muguruza - P. Kvitova",
+      "session": "match",
+      "startsAt": "2015-10-26T10:00:00+00:00",
+      "venue": "Stadium",
+      "country": "World",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2155",
+        "name": "Garbine Muguruza",
+        "shortName": "G. Muguruza",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-928",
+        "name": "Petra Kvitova",
+        "shortName": "P. Kvitova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 7,
+          "away": 5
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2015-65416",
+      "competition": "wta-finals",
+      "season": "2015",
+      "round": 2,
+      "title": "A. Radwanska - F. Pennetta",
+      "session": "match",
+      "startsAt": "2015-10-27T07:00:00+00:00",
+      "venue": "Stadium",
+      "country": "World",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-405",
+        "name": "Agnieszka Radwanska",
+        "shortName": "A. Radwanska",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png"
+      },
+      "awayTeam": {
+        "id": "espn-238",
+        "name": "Flavia Pennetta",
+        "shortName": "F. Pennetta",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 5,
+          "awayTiebreak": 7
+        },
+        {
+          "home": 4,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-finals-2015-65415",
+      "competition": "wta-finals",
+      "season": "2015",
+      "round": 2,
+      "title": "S. Halep - M. Sharapova",
+      "session": "match",
+      "startsAt": "2015-10-27T11:30:00+00:00",
+      "venue": "Stadium",
+      "country": "World",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-936",
+        "name": "Simona Halep",
+        "shortName": "S. Halep",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rom.png"
+      },
+      "awayTeam": {
+        "id": "espn-399",
+        "name": "Maria Sharapova",
+        "shortName": "M. Sharapova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 4,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-finals-2015-65423",
+      "competition": "wta-finals",
+      "season": "2015",
+      "round": 3,
+      "title": "G. Muguruza - A. Kerber",
+      "session": "match",
+      "startsAt": "2015-10-28T04:00:00+00:00",
+      "venue": "Stadium",
+      "country": "World",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2155",
+        "name": "Garbine Muguruza",
+        "shortName": "G. Muguruza",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-745",
+        "name": "Angelique Kerber",
+        "shortName": "A. Kerber",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2015-65424",
+      "competition": "wta-finals",
+      "season": "2015",
+      "round": 3,
+      "title": "P. Kvitova - L. Safarova",
+      "session": "match",
+      "startsAt": "2015-10-28T04:00:00+00:00",
+      "venue": "Stadium",
+      "country": "World",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-928",
+        "name": "Petra Kvitova",
+        "shortName": "P. Kvitova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "awayTeam": {
+        "id": "espn-392",
+        "name": "Lucie Safarova",
+        "shortName": "L. Safarova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 7,
+          "away": 5
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2015-65417",
+      "competition": "wta-finals",
+      "season": "2015",
+      "round": 3,
+      "title": "S. Halep - A. Radwanska",
+      "session": "match",
+      "startsAt": "2015-10-29T04:00:00+00:00",
+      "venue": "Stadium",
+      "country": "World",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-936",
+        "name": "Simona Halep",
+        "shortName": "S. Halep",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rom.png"
+      },
+      "awayTeam": {
+        "id": "espn-405",
+        "name": "Agnieszka Radwanska",
+        "shortName": "A. Radwanska",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 5,
+          "awayTiebreak": 7
+        },
+        {
+          "home": 1,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-finals-2015-65418",
+      "competition": "wta-finals",
+      "season": "2015",
+      "round": 3,
+      "title": "M. Sharapova - F. Pennetta",
+      "session": "match",
+      "startsAt": "2015-10-29T04:00:00+00:00",
+      "venue": "Stadium",
+      "country": "World",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-399",
+        "name": "Maria Sharapova",
+        "shortName": "M. Sharapova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-238",
+        "name": "Flavia Pennetta",
+        "shortName": "F. Pennetta",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 6,
+          "away": 1
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2015-65422",
+      "competition": "wta-finals",
+      "season": "2015",
+      "round": 3,
+      "title": "A. Kerber - L. Safarova",
+      "session": "match",
+      "startsAt": "2015-10-30T04:00:00+00:00",
+      "venue": "Stadium",
+      "country": "World",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-745",
+        "name": "Angelique Kerber",
+        "shortName": "A. Kerber",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "awayTeam": {
+        "id": "espn-392",
+        "name": "Lucie Safarova",
+        "shortName": "L. Safarova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-finals-2015-66483",
+      "competition": "wta-finals",
+      "season": "2015",
+      "stage": "semi_finals",
+      "title": "G. Muguruza - A. Radwanska",
+      "session": "match",
+      "startsAt": "2015-10-31T04:00:00+00:00",
+      "venue": "Stadium",
+      "country": "World",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2155",
+        "name": "Garbine Muguruza",
+        "shortName": "G. Muguruza",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-405",
+        "name": "Agnieszka Radwanska",
+        "shortName": "A. Radwanska",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 5
+        },
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 5,
+          "away": 7
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-finals-2015-66484",
+      "competition": "wta-finals",
+      "season": "2015",
+      "stage": "semi_finals",
+      "title": "M. Sharapova - P. Kvitova",
+      "session": "match",
+      "startsAt": "2015-10-31T04:00:00+00:00",
+      "venue": "Stadium",
+      "country": "World",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-399",
+        "name": "Maria Sharapova",
+        "shortName": "M. Sharapova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-928",
+        "name": "Petra Kvitova",
+        "shortName": "P. Kvitova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 3,
+          "awayTiebreak": 7
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-finals-2015-66536",
+      "competition": "wta-finals",
+      "season": "2015",
+      "stage": "final",
+      "title": "P. Kvitova - A. Radwanska",
+      "session": "match",
+      "startsAt": "2015-11-01T04:00:00+00:00",
+      "venue": "Stadium",
+      "country": "World",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-928",
+        "name": "Petra Kvitova",
+        "shortName": "P. Kvitova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "awayTeam": {
+        "id": "espn-405",
+        "name": "Agnieszka Radwanska",
+        "shortName": "A. Radwanska",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    }
+  ],
+  "standings": [
+    {
+      "id": "groups",
+      "title": "Gironi",
+      "rows": [
+        {
+          "pos": 1,
+          "posText": "1",
+          "name": "M. Sharapova",
+          "points": 3,
+          "wins": 3,
+          "played": 3,
+          "losses": 0,
+          "goalDifference": 5,
+          "zone": "semi_finals",
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+        },
+        {
+          "pos": 2,
+          "posText": "2",
+          "name": "A. Radwanska",
+          "points": 1,
+          "wins": 1,
+          "played": 3,
+          "losses": 2,
+          "goalDifference": -1,
+          "zone": "semi_finals",
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png"
+        },
+        {
+          "pos": 3,
+          "posText": "3",
+          "name": "S. Halep",
+          "points": 1,
+          "wins": 1,
+          "played": 3,
+          "losses": 2,
+          "goalDifference": -2,
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rom.png"
+        },
+        {
+          "pos": 4,
+          "posText": "4",
+          "name": "F. Pennetta",
+          "points": 1,
+          "wins": 1,
+          "played": 3,
+          "losses": 2,
+          "goalDifference": -2,
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+        },
+        {
+          "pos": 1,
+          "posText": "1",
+          "name": "G. Muguruza",
+          "points": 3,
+          "wins": 3,
+          "played": 3,
+          "losses": 0,
+          "goalDifference": 5,
+          "zone": "semi_finals",
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+        },
+        {
+          "pos": 2,
+          "posText": "2",
+          "name": "P. Kvitova",
+          "points": 1,
+          "wins": 1,
+          "played": 3,
+          "losses": 2,
+          "goalDifference": -1,
+          "zone": "semi_finals",
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+        },
+        {
+          "pos": 3,
+          "posText": "3",
+          "name": "L. Safarova",
+          "points": 1,
+          "wins": 1,
+          "played": 3,
+          "losses": 2,
+          "goalDifference": -2,
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+        },
+        {
+          "pos": 4,
+          "posText": "4",
+          "name": "A. Kerber",
+          "points": 1,
+          "wins": 1,
+          "played": 3,
+          "losses": 2,
+          "goalDifference": -2,
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+        }
+      ]
+    }
+  ]
+}

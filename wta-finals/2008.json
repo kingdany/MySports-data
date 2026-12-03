@@ -1,0 +1,779 @@
+{
+  "competition": "wta-finals",
+  "season": "2008",
+  "generatedAt": "2026-12-03T15:58:57.1538224+00:00",
+  "events": [
+    {
+      "id": "wta-finals-2008-16581",
+      "competition": "wta-finals",
+      "season": "2008",
+      "round": 1,
+      "title": "J. Jankovic - A. Ivanovic",
+      "session": "match",
+      "startsAt": "2008-11-04T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Khalifa Tennis Complex",
+      "city": "Doha",
+      "country": "Qatar",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-312",
+        "name": "Jelena Jankovic",
+        "shortName": "J. Jankovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-200",
+        "name": "Ana Ivanovic",
+        "shortName": "A. Ivanovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2008-16586",
+      "competition": "wta-finals",
+      "season": "2008",
+      "round": 1,
+      "title": "S. Kuznetsova - V. Zvonareva",
+      "session": "match",
+      "startsAt": "2008-11-04T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Khalifa Tennis Complex",
+      "city": "Doha",
+      "country": "Qatar",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-379",
+        "name": "Svetlana Kuznetsova",
+        "shortName": "S. Kuznetsova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-328",
+        "name": "Vera Zvonareva",
+        "shortName": "V. Zvonareva",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-finals-2008-16589",
+      "competition": "wta-finals",
+      "season": "2008",
+      "round": 1,
+      "title": "D. Safina - V. Williams",
+      "session": "match",
+      "startsAt": "2008-11-04T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Khalifa Tennis Complex",
+      "city": "Doha",
+      "country": "Qatar",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-246",
+        "name": "Dinara Safina",
+        "shortName": "D. Safina",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-403",
+        "name": "Venus Williams",
+        "shortName": "V. Williams",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 5,
+          "away": 7
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-finals-2008-16585",
+      "competition": "wta-finals",
+      "season": "2008",
+      "round": 2,
+      "title": "A. Ivanovic - V. Zvonareva",
+      "session": "match",
+      "startsAt": "2008-11-05T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Khalifa Tennis Complex",
+      "city": "Doha",
+      "country": "Qatar",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-200",
+        "name": "Ana Ivanovic",
+        "shortName": "A. Ivanovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-328",
+        "name": "Vera Zvonareva",
+        "shortName": "V. Zvonareva",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 5
+        },
+        {
+          "home": 4,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-finals-2008-16587",
+      "competition": "wta-finals",
+      "season": "2008",
+      "round": 2,
+      "title": "D. Safina - S. Williams",
+      "session": "match",
+      "startsAt": "2008-11-05T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Khalifa Tennis Complex",
+      "city": "Doha",
+      "country": "Qatar",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-246",
+        "name": "Dinara Safina",
+        "shortName": "D. Safina",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-394",
+        "name": "Serena Williams",
+        "shortName": "S. Williams",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 1,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-finals-2008-16592",
+      "competition": "wta-finals",
+      "season": "2008",
+      "round": 2,
+      "title": "E. Dementieva - V. Williams",
+      "session": "match",
+      "startsAt": "2008-11-05T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Khalifa Tennis Complex",
+      "city": "Doha",
+      "country": "Qatar",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-377",
+        "name": "Elena Dementieva",
+        "shortName": "E. Dementieva",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-403",
+        "name": "Venus Williams",
+        "shortName": "V. Williams",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-finals-2008-16582",
+      "competition": "wta-finals",
+      "season": "2008",
+      "round": 2,
+      "title": "J. Jankovic - S. Kuznetsova",
+      "session": "match",
+      "startsAt": "2008-11-06T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Khalifa Tennis Complex",
+      "city": "Doha",
+      "country": "Qatar",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-312",
+        "name": "Jelena Jankovic",
+        "shortName": "J. Jankovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-379",
+        "name": "Svetlana Kuznetsova",
+        "shortName": "S. Kuznetsova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 8,
+          "awayTiebreak": 6
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2008-16588",
+      "competition": "wta-finals",
+      "season": "2008",
+      "round": 3,
+      "title": "D. Safina - E. Dementieva",
+      "session": "match",
+      "startsAt": "2008-11-06T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Khalifa Tennis Complex",
+      "city": "Doha",
+      "country": "Qatar",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-246",
+        "name": "Dinara Safina",
+        "shortName": "D. Safina",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-377",
+        "name": "Elena Dementieva",
+        "shortName": "E. Dementieva",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 4,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-finals-2008-16591",
+      "competition": "wta-finals",
+      "season": "2008",
+      "round": 3,
+      "title": "S. Williams - V. Williams",
+      "session": "match",
+      "startsAt": "2008-11-06T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Khalifa Tennis Complex",
+      "city": "Doha",
+      "country": "Qatar",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-394",
+        "name": "Serena Williams",
+        "shortName": "S. Williams",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-403",
+        "name": "Venus Williams",
+        "shortName": "V. Williams",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 0,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-finals-2008-16583",
+      "competition": "wta-finals",
+      "season": "2008",
+      "round": 3,
+      "title": "J. Jankovic - V. Zvonareva",
+      "session": "match",
+      "startsAt": "2008-11-07T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Khalifa Tennis Complex",
+      "city": "Doha",
+      "country": "Qatar",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-312",
+        "name": "Jelena Jankovic",
+        "shortName": "J. Jankovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-328",
+        "name": "Vera Zvonareva",
+        "shortName": "V. Zvonareva",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 4,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-finals-2008-16584",
+      "competition": "wta-finals",
+      "season": "2008",
+      "round": 3,
+      "title": "A. Radwanska - S. Kuznetsova",
+      "session": "match",
+      "startsAt": "2008-11-07T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Khalifa Tennis Complex",
+      "city": "Doha",
+      "country": "Qatar",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-405",
+        "name": "Agnieszka Radwanska",
+        "shortName": "A. Radwanska",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png"
+      },
+      "awayTeam": {
+        "id": "espn-379",
+        "name": "Svetlana Kuznetsova",
+        "shortName": "S. Kuznetsova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 7,
+          "away": 5
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2008-16590",
+      "competition": "wta-finals",
+      "season": "2008",
+      "round": 3,
+      "title": "N. Petrova - E. Dementieva",
+      "session": "match",
+      "startsAt": "2008-11-07T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Khalifa Tennis Complex",
+      "city": "Doha",
+      "country": "Qatar",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-371",
+        "name": "Nadia Petrova",
+        "shortName": "N. Petrova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-377",
+        "name": "Elena Dementieva",
+        "shortName": "E. Dementieva",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 4,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-finals-2008-16605",
+      "competition": "wta-finals",
+      "season": "2008",
+      "stage": "semi_finals",
+      "title": "V. Zvonareva - E. Dementieva",
+      "session": "match",
+      "startsAt": "2008-11-08T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Khalifa Tennis Complex",
+      "city": "Doha",
+      "country": "Qatar",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-328",
+        "name": "Vera Zvonareva",
+        "shortName": "V. Zvonareva",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-377",
+        "name": "Elena Dementieva",
+        "shortName": "E. Dementieva",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 9,
+          "awayTiebreak": 7
+        },
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-finals-2008-16606",
+      "competition": "wta-finals",
+      "season": "2008",
+      "stage": "semi_finals",
+      "title": "J. Jankovic - V. Williams",
+      "session": "match",
+      "startsAt": "2008-11-08T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Khalifa Tennis Complex",
+      "city": "Doha",
+      "country": "Qatar",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-312",
+        "name": "Jelena Jankovic",
+        "shortName": "J. Jankovic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+      },
+      "awayTeam": {
+        "id": "espn-403",
+        "name": "Venus Williams",
+        "shortName": "V. Williams",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-finals-2008-16607",
+      "competition": "wta-finals",
+      "season": "2008",
+      "stage": "final",
+      "title": "V. Zvonareva - V. Williams",
+      "session": "match",
+      "startsAt": "2008-11-09T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Khalifa Tennis Complex",
+      "city": "Doha",
+      "country": "Qatar",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-328",
+        "name": "Vera Zvonareva",
+        "shortName": "V. Zvonareva",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-403",
+        "name": "Venus Williams",
+        "shortName": "V. Williams",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 5
+        },
+        {
+          "home": 0,
+          "away": 6
+        },
+        {
+          "home": 2,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    }
+  ],
+  "standings": [
+    {
+      "id": "groups",
+      "title": "Gironi",
+      "rows": [
+        {
+          "pos": 1,
+          "posText": "1",
+          "name": "V. Zvonareva",
+          "points": 3,
+          "wins": 3,
+          "played": 3,
+          "losses": 0,
+          "goalDifference": 4,
+          "zone": "semi_finals",
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+        },
+        {
+          "pos": 2,
+          "posText": "2",
+          "name": "J. Jankovic",
+          "points": 2,
+          "wins": 2,
+          "played": 3,
+          "losses": 1,
+          "goalDifference": 3,
+          "zone": "semi_finals",
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+        },
+        {
+          "pos": 3,
+          "posText": "3",
+          "name": "A. Radwanska",
+          "points": 1,
+          "wins": 1,
+          "played": 1,
+          "losses": 0,
+          "goalDifference": 2,
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png"
+        },
+        {
+          "pos": 4,
+          "posText": "4",
+          "name": "A. Ivanovic",
+          "points": 0,
+          "wins": 0,
+          "played": 2,
+          "losses": 2,
+          "goalDifference": -3,
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+        },
+        {
+          "pos": 5,
+          "posText": "5",
+          "name": "S. Kuznetsova",
+          "points": 0,
+          "wins": 0,
+          "played": 3,
+          "losses": 3,
+          "goalDifference": -6,
+          "group": "Gruppo A",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+        },
+        {
+          "pos": 1,
+          "posText": "1",
+          "name": "V. Williams",
+          "points": 3,
+          "wins": 3,
+          "played": 3,
+          "losses": 0,
+          "goalDifference": 4,
+          "zone": "semi_finals",
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+        },
+        {
+          "pos": 2,
+          "posText": "2",
+          "name": "E. Dementieva",
+          "points": 2,
+          "wins": 2,
+          "played": 3,
+          "losses": 1,
+          "goalDifference": 2,
+          "zone": "semi_finals",
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+        },
+        {
+          "pos": 3,
+          "posText": "3",
+          "name": "S. Williams",
+          "points": 1,
+          "wins": 1,
+          "played": 2,
+          "losses": 1,
+          "goalDifference": 1,
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+        },
+        {
+          "pos": 4,
+          "posText": "4",
+          "name": "N. Petrova",
+          "points": 0,
+          "wins": 0,
+          "played": 1,
+          "losses": 1,
+          "goalDifference": -1,
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+        },
+        {
+          "pos": 5,
+          "posText": "5",
+          "name": "D. Safina",
+          "points": 0,
+          "wins": 0,
+          "played": 3,
+          "losses": 3,
+          "goalDifference": -6,
+          "group": "Gruppo B",
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+        }
+      ]
+    }
+  ]
+}

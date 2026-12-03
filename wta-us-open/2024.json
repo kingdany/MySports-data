@@ -1,0 +1,1265 @@
+{
+  "competition": "wta-us-open",
+  "season": "2024",
+  "generatedAt": "2026-12-03T15:58:57.1538224+00:00",
+  "events": [
+    {
+      "id": "wta-us-open-2024-149054",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "last_32",
+      "title": "E. Ruse - P. Badosa",
+      "session": "match",
+      "startsAt": "2024-08-30T15:00:00+00:00",
+      "venue": "Louis Armstrong Stadium",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2748",
+        "name": "Elena-Gabriela Ruse",
+        "shortName": "E. Ruse",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rom.png"
+      },
+      "awayTeam": {
+        "id": "espn-2731",
+        "name": "Paula Badosa",
+        "shortName": "P. Badosa",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 8,
+          "awayTiebreak": 10
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-us-open-2024-149062",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "last_32",
+      "title": "Q. Zheng - J. Niemeier",
+      "session": "match",
+      "startsAt": "2024-08-30T15:00:00+00:00",
+      "venue": "Grandstand",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-6048",
+        "name": "Zheng Qinwen",
+        "shortName": "Q. Zheng",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/chn.png"
+      },
+      "awayTeam": {
+        "id": "espn-3836",
+        "name": "Jule Niemeier",
+        "shortName": "J. Niemeier",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 6,
+          "away": 1
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-us-open-2024-149063",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "last_32",
+      "title": "E. Svitolina - C. Gauff",
+      "session": "match",
+      "startsAt": "2024-08-30T16:10:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1797",
+        "name": "Elina Svitolina",
+        "shortName": "E. Svitolina",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ukr.png"
+      },
+      "awayTeam": {
+        "id": "espn-3626",
+        "name": "Coco Gauff",
+        "shortName": "C. Gauff",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-us-open-2024-149053",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "last_32",
+      "title": "V. Azarenka - W. Yafan",
+      "session": "match",
+      "startsAt": "2024-08-30T16:55:00+00:00",
+      "venue": "Grandstand",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-421",
+        "name": "Victoria Azarenka",
+        "shortName": "V. Azarenka",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/blr.png"
+      },
+      "awayTeam": {
+        "id": "espn-2533",
+        "name": "Wang Yafan",
+        "shortName": "W. Yafan",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/chn.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 1,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-us-open-2024-149061",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "last_32",
+      "title": "E. Navarro - M. Kostyuk",
+      "session": "match",
+      "startsAt": "2024-08-30T18:00:00+00:00",
+      "venue": "Louis Armstrong Stadium",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3785",
+        "name": "Emma Navarro",
+        "shortName": "E. Navarro",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-3382",
+        "name": "Marta Kostyuk",
+        "shortName": "M. Kostyuk",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ukr.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-us-open-2024-149052",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "last_32",
+      "title": "D. Vekic - P. Stearns",
+      "session": "match",
+      "startsAt": "2024-08-30T18:20:00+00:00",
+      "venue": "Stadium 17",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2040",
+        "name": "Donna Vekic",
+        "shortName": "D. Vekic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cro.png"
+      },
+      "awayTeam": {
+        "id": "espn-5848",
+        "name": "Peyton Stearns",
+        "shortName": "P. Stearns",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 5
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-us-open-2024-149051",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "last_32",
+      "title": "M. Keys - E. Mertens",
+      "session": "match",
+      "startsAt": "2024-08-30T23:45:00+00:00",
+      "venue": "Louis Armstrong Stadium",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1556",
+        "name": "Madison Keys",
+        "shortName": "M. Keys",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-2221",
+        "name": "Elise Mertens",
+        "shortName": "E. Mertens",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 5
+        },
+        {
+          "home": 5,
+          "away": 7
+        },
+        {
+          "home": 4,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-us-open-2024-149050",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "last_32",
+      "title": "E. Alexandrova - A. Sabalenka",
+      "session": "match",
+      "startsAt": "2024-08-31T04:10:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3182",
+        "name": "Ekaterina Alexandrova",
+        "shortName": "E. Alexandrova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-3038",
+        "name": "Aryna Sabalenka",
+        "shortName": "A. Sabalenka",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/blr.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 2
+        },
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 2,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-us-open-2024-149055",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "last_32",
+      "title": "Y. Putintseva - J. Paolini",
+      "session": "match",
+      "startsAt": "2024-08-31T15:10:00+00:00",
+      "venue": "Louis Armstrong Stadium",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1802",
+        "name": "Yulia Putintseva",
+        "shortName": "Y. Putintseva",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/kaz.png"
+      },
+      "awayTeam": {
+        "id": "espn-2615",
+        "name": "Jasmine Paolini",
+        "shortName": "J. Paolini",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 4,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-us-open-2024-149056",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "last_32",
+      "title": "K. Muchova - A. Potapova",
+      "session": "match",
+      "startsAt": "2024-08-31T15:10:00+00:00",
+      "venue": "Grandstand",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3039",
+        "name": "Karolina Muchova",
+        "shortName": "K. Muchova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "awayTeam": {
+        "id": "espn-2971",
+        "name": "Anastasia Potapova",
+        "shortName": "A. Potapova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aut.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-us-open-2024-149059",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "last_32",
+      "title": "J. Bouzas Maneiro - J. Pegula",
+      "session": "match",
+      "startsAt": "2024-08-31T16:15:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-6059",
+        "name": "Jessica Bouzas Maneiro",
+        "shortName": "J. Bouzas Maneiro",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-2113",
+        "name": "Jessica Pegula",
+        "shortName": "J. Pegula",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-us-open-2024-149060",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "last_32",
+      "title": "S. Errani - D. Shnaider",
+      "session": "match",
+      "startsAt": "2024-08-31T17:15:00+00:00",
+      "venue": "Louis Armstrong Stadium",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-636",
+        "name": "Sara Errani",
+        "shortName": "S. Errani",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "awayTeam": {
+        "id": "espn-8017",
+        "name": "Diana Shnaider",
+        "shortName": "D. Shnaider",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 2,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-us-open-2024-149049",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "last_32",
+      "title": "A. Krueger - L. Samsonova",
+      "session": "match",
+      "startsAt": "2024-08-31T19:05:00+00:00",
+      "venue": "Stadium 17",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-6724",
+        "name": "Ashlyn Krueger",
+        "shortName": "A. Krueger",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-3840",
+        "name": "Liudmila Samsonova",
+        "shortName": "L. Samsonova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 1,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-us-open-2024-149058",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "last_32",
+      "title": "J. Ponchet - C. Wozniacki",
+      "session": "match",
+      "startsAt": "2024-08-31T19:20:00+00:00",
+      "venue": "Grandstand",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3286",
+        "name": "Jessika Ponchet",
+        "shortName": "J. Ponchet",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "awayTeam": {
+        "id": "espn-630",
+        "name": "Caroline Wozniacki",
+        "shortName": "C. Wozniacki",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/den.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 2,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-us-open-2024-149048",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "last_32",
+      "title": "I. Swiatek - A. Pavlyuchenkova",
+      "session": "match",
+      "startsAt": "2024-08-31T23:15:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3730",
+        "name": "Iga Swiatek",
+        "shortName": "I. Swiatek",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png"
+      },
+      "awayTeam": {
+        "id": "espn-824",
+        "name": "Anastasia Pavlyuchenkova",
+        "shortName": "A. Pavlyuchenkova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-us-open-2024-149057",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "last_32",
+      "title": "B. Haddad Maia - A. Kalinskaya",
+      "session": "match",
+      "startsAt": "2024-09-01T02:40:00+00:00",
+      "venue": "Louis Armstrong Stadium",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2028",
+        "name": "Beatriz Haddad Maia",
+        "shortName": "B. Haddad Maia",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png"
+      },
+      "awayTeam": {
+        "id": "espn-2977",
+        "name": "Anna Kalinskaya",
+        "shortName": "A. Kalinskaya",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 1
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-us-open-2024-149064",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "last_16",
+      "title": "P. Badosa - W. Yafan",
+      "session": "match",
+      "startsAt": "2024-09-01T15:10:00+00:00",
+      "venue": "Louis Armstrong Stadium",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2731",
+        "name": "Paula Badosa",
+        "shortName": "P. Badosa",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-2533",
+        "name": "Wang Yafan",
+        "shortName": "W. Yafan",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/chn.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 1
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-us-open-2024-149071",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "last_16",
+      "title": "E. Navarro - C. Gauff",
+      "session": "match",
+      "startsAt": "2024-09-01T20:20:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3785",
+        "name": "Emma Navarro",
+        "shortName": "E. Navarro",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-3626",
+        "name": "Coco Gauff",
+        "shortName": "C. Gauff",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-us-open-2024-149069",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "last_16",
+      "title": "E. Mertens - A. Sabalenka",
+      "session": "match",
+      "startsAt": "2024-09-01T23:40:00+00:00",
+      "venue": "Louis Armstrong Stadium",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2221",
+        "name": "Elise Mertens",
+        "shortName": "E. Mertens",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png"
+      },
+      "awayTeam": {
+        "id": "espn-3038",
+        "name": "Aryna Sabalenka",
+        "shortName": "A. Sabalenka",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/blr.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 4,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-us-open-2024-149070",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "last_16",
+      "title": "Q. Zheng - D. Vekic",
+      "session": "match",
+      "startsAt": "2024-09-02T03:25:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-6048",
+        "name": "Zheng Qinwen",
+        "shortName": "Q. Zheng",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/chn.png"
+      },
+      "awayTeam": {
+        "id": "espn-2040",
+        "name": "Donna Vekic",
+        "shortName": "D. Vekic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cro.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 2
+        },
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-us-open-2024-149065",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "last_16",
+      "title": "K. Muchova - J. Paolini",
+      "session": "match",
+      "startsAt": "2024-09-02T15:10:00+00:00",
+      "venue": "Louis Armstrong Stadium",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3039",
+        "name": "Karolina Muchova",
+        "shortName": "K. Muchova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "awayTeam": {
+        "id": "espn-2615",
+        "name": "Jasmine Paolini",
+        "shortName": "J. Paolini",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 3
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-us-open-2024-149067",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "last_16",
+      "title": "D. Shnaider - J. Pegula",
+      "session": "match",
+      "startsAt": "2024-09-02T16:10:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-8017",
+        "name": "Diana Shnaider",
+        "shortName": "D. Shnaider",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-2113",
+        "name": "Jessica Pegula",
+        "shortName": "J. Pegula",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 4,
+          "away": 6
+        },
+        {
+          "home": 2,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-us-open-2024-149066",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "last_16",
+      "title": "C. Wozniacki - B. Haddad Maia",
+      "session": "match",
+      "startsAt": "2024-09-02T18:45:00+00:00",
+      "venue": "Louis Armstrong Stadium",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-630",
+        "name": "Caroline Wozniacki",
+        "shortName": "C. Wozniacki",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/den.png"
+      },
+      "awayTeam": {
+        "id": "espn-2028",
+        "name": "Beatriz Haddad Maia",
+        "shortName": "B. Haddad Maia",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png"
+      },
+      "homeScore": 1,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 3,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-us-open-2024-149068",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "last_16",
+      "title": "I. Swiatek - L. Samsonova",
+      "session": "match",
+      "startsAt": "2024-09-02T23:15:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3730",
+        "name": "Iga Swiatek",
+        "shortName": "I. Swiatek",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png"
+      },
+      "awayTeam": {
+        "id": "espn-3840",
+        "name": "Liudmila Samsonova",
+        "shortName": "L. Samsonova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 1
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-us-open-2024-149202",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "quarter_finals",
+      "title": "P. Badosa - E. Navarro",
+      "session": "match",
+      "startsAt": "2024-09-03T16:15:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2731",
+        "name": "Paula Badosa",
+        "shortName": "P. Badosa",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-3785",
+        "name": "Emma Navarro",
+        "shortName": "E. Navarro",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 5,
+          "away": 7
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-us-open-2024-149201",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "quarter_finals",
+      "title": "Q. Zheng - A. Sabalenka",
+      "session": "match",
+      "startsAt": "2024-09-03T23:15:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-6048",
+        "name": "Zheng Qinwen",
+        "shortName": "Q. Zheng",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/chn.png"
+      },
+      "awayTeam": {
+        "id": "espn-3038",
+        "name": "Aryna Sabalenka",
+        "shortName": "A. Sabalenka",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/blr.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 2,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-us-open-2024-149203",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "quarter_finals",
+      "title": "B. Haddad Maia - K. Muchova",
+      "session": "match",
+      "startsAt": "2024-09-04T16:15:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2028",
+        "name": "Beatriz Haddad Maia",
+        "shortName": "B. Haddad Maia",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png"
+      },
+      "awayTeam": {
+        "id": "espn-3039",
+        "name": "Karolina Muchova",
+        "shortName": "K. Muchova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 4,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-us-open-2024-149204",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "quarter_finals",
+      "title": "I. Swiatek - J. Pegula",
+      "session": "match",
+      "startsAt": "2024-09-04T23:15:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3730",
+        "name": "Iga Swiatek",
+        "shortName": "I. Swiatek",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png"
+      },
+      "awayTeam": {
+        "id": "espn-2113",
+        "name": "Jessica Pegula",
+        "shortName": "J. Pegula",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 4,
+          "away": 6
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-us-open-2024-149199",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "semi_finals",
+      "title": "E. Navarro - A. Sabalenka",
+      "session": "match",
+      "startsAt": "2024-09-05T23:15:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3785",
+        "name": "Emma Navarro",
+        "shortName": "E. Navarro",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-3038",
+        "name": "Aryna Sabalenka",
+        "shortName": "A. Sabalenka",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/blr.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 2,
+          "awayTiebreak": 7
+        }
+      ],
+      "winner": "away"
+    },
+    {
+      "id": "wta-us-open-2024-149200",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "semi_finals",
+      "title": "J. Pegula - K. Muchova",
+      "session": "match",
+      "startsAt": "2024-09-06T01:10:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2113",
+        "name": "Jessica Pegula",
+        "shortName": "J. Pegula",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-3039",
+        "name": "Karolina Muchova",
+        "shortName": "K. Muchova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 1,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 2
+        }
+      ],
+      "winner": "home"
+    },
+    {
+      "id": "wta-us-open-2024-149198",
+      "competition": "wta-us-open",
+      "season": "2024",
+      "stage": "final",
+      "title": "J. Pegula - A. Sabalenka",
+      "session": "match",
+      "startsAt": "2024-09-07T20:15:00+00:00",
+      "venue": "Arthur Ashe Stadium",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2113",
+        "name": "Jessica Pegula",
+        "shortName": "J. Pegula",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "awayTeam": {
+        "id": "espn-3038",
+        "name": "Aryna Sabalenka",
+        "shortName": "A. Sabalenka",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/blr.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 5,
+          "away": 7
+        },
+        {
+          "home": 5,
+          "away": 7
+        }
+      ],
+      "winner": "away"
+    }
+  ],
+  "standings": []
+}
