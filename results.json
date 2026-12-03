@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T15:02:11.4049151+00:00",
+  "generatedAt": "2026-12-03T16:13:39.0449689+00:00",
   "events": [
     {
       "id": "coppa-italia-2026-27-401912495",
@@ -23463,6 +23463,47 @@
       }
     },
     {
+      "id": "atp-finals-2026-187529",
+      "competition": "atp-finals",
+      "season": "2026",
+      "stage": "final",
+      "title": "A. Zverev - C. Alcaraz",
+      "session": "match",
+      "startsAt": "2026-11-22T17:15:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2375",
+        "name": "Alexander Zverev",
+        "shortName": "A. Zverev",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "awayTeam": {
+        "id": "espn-3782",
+        "name": "Carlos Alcaraz",
+        "shortName": "C. Alcaraz",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "homeScore": 0,
+      "awayScore": 2,
+      "videos": [],
+      "sets": [
+        {
+          "home": 2,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeTiebreak": 7,
+          "awayTiebreak": 9
+        }
+      ],
+      "winner": "away"
+    },
+    {
       "id": "serie-a-2026-27-558523",
       "competition": "serie-a",
       "season": "2026-27",
@@ -25602,6 +25643,47 @@
       }
     },
     {
+      "id": "atp-finals-2026-187527",
+      "competition": "atp-finals",
+      "season": "2026",
+      "stage": "semi_finals",
+      "title": "A. Zverev - D. Medvedev",
+      "session": "match",
+      "startsAt": "2026-11-21T19:45:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2375",
+        "name": "Alexander Zverev",
+        "shortName": "A. Zverev",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "awayTeam": {
+        "id": "espn-2383",
+        "name": "Daniil Medvedev",
+        "shortName": "D. Medvedev",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 0
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
       "id": "serie-a-2026-27-558526",
       "competition": "serie-a",
       "season": "2026-27",
@@ -26808,6 +26890,51 @@
       }
     },
     {
+      "id": "atp-finals-2026-187528",
+      "competition": "atp-finals",
+      "season": "2026",
+      "stage": "semi_finals",
+      "title": "C. Alcaraz - B. Shelton",
+      "session": "match",
+      "startsAt": "2026-11-21T13:40:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3782",
+        "name": "Carlos Alcaraz",
+        "shortName": "C. Alcaraz",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-9250",
+        "name": "Ben Shelton",
+        "shortName": "B. Shelton",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "sets": [
+        {
+          "home": 3,
+          "away": 6
+        },
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 7,
+          "awayTiebreak": 1
+        }
+      ],
+      "winner": "home"
+    },
+    {
       "id": "motogp-2026-21-qualifying",
       "competition": "motogp",
       "season": "2026",
@@ -27310,6 +27437,45 @@
       "videos": []
     },
     {
+      "id": "atp-finals-2026-187513",
+      "competition": "atp-finals",
+      "season": "2026",
+      "round": 3,
+      "title": "D. Medvedev - F. Tiafoe",
+      "session": "match",
+      "startsAt": "2026-11-20T19:40:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2383",
+        "name": "Daniil Medvedev",
+        "shortName": "D. Medvedev",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+      },
+      "awayTeam": {
+        "id": "espn-2708",
+        "name": "Frances Tiafoe",
+        "shortName": "F. Tiafoe",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 3
+        },
+        {
+          "home": 6,
+          "away": 4
+        }
+      ],
+      "winner": "home"
+    },
+    {
       "id": "motogp-2026-21-practice",
       "competition": "motogp",
       "season": "2026",
@@ -27322,6 +27488,45 @@
       "country": "Portugal",
       "status": "finished",
       "videos": []
+    },
+    {
+      "id": "atp-finals-2026-187510",
+      "competition": "atp-finals",
+      "season": "2026",
+      "round": 3,
+      "title": "C. Alcaraz - F. Cobolli",
+      "session": "match",
+      "startsAt": "2026-11-20T13:10:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-3782",
+        "name": "Carlos Alcaraz",
+        "shortName": "C. Alcaraz",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+      },
+      "awayTeam": {
+        "id": "espn-7602",
+        "name": "Flavio Cobolli",
+        "shortName": "F. Cobolli",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 6,
+          "away": 1
+        }
+      ],
+      "winner": "home"
     },
     {
       "id": "motogp-2026-21-fp1",
@@ -27364,6 +27569,47 @@
       "country": "USA",
       "status": "finished",
       "videos": []
+    },
+    {
+      "id": "atp-finals-2026-187504",
+      "competition": "atp-finals",
+      "season": "2026",
+      "round": 3,
+      "title": "A. Zverev - A. Fils",
+      "session": "match",
+      "startsAt": "2026-11-19T19:40:00+00:00",
+      "venue": "Inalpi Arena",
+      "city": "Torino",
+      "country": "Italia",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2375",
+        "name": "Alexander Zverev",
+        "shortName": "A. Zverev",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+      },
+      "awayTeam": {
+        "id": "espn-10052",
+        "name": "Arthur Fils",
+        "shortName": "A. Fils",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "sets": [
+        {
+          "home": 6,
+          "away": 4
+        },
+        {
+          "home": 7,
+          "away": 6,
+          "homeTiebreak": 8,
+          "awayTiebreak": 6
+        }
+      ],
+      "winner": "home"
     }
   ]
 }
