@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T19:01:28.7670152+00:00",
+  "generatedAt": "2026-12-03T21:01:14.1933486+00:00",
   "events": [
     {
       "id": "coppa-italia-2026-27-401912495",
@@ -27569,47 +27569,6 @@
       "country": "USA",
       "status": "finished",
       "videos": []
-    },
-    {
-      "id": "atp-finals-2026-187504",
-      "competition": "atp-finals",
-      "season": "2026",
-      "round": 3,
-      "title": "A. Zverev - A. Fils",
-      "session": "match",
-      "startsAt": "2026-11-19T19:40:00+00:00",
-      "venue": "Inalpi Arena",
-      "city": "Torino",
-      "country": "Italia",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-2375",
-        "name": "Alexander Zverev",
-        "shortName": "A. Zverev",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
-      },
-      "awayTeam": {
-        "id": "espn-10052",
-        "name": "Arthur Fils",
-        "shortName": "A. Fils",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
-      },
-      "homeScore": 2,
-      "awayScore": 0,
-      "videos": [],
-      "sets": [
-        {
-          "home": 6,
-          "away": 4
-        },
-        {
-          "home": 7,
-          "away": 6,
-          "homeTiebreak": 8,
-          "awayTiebreak": 6
-        }
-      ],
-      "winner": "home"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T19:01:28.7670152+00:00",
+  "generatedAt": "2026-12-03T21:01:14.1933486+00:00",
   "events": [
     {
       "id": "coppa-italia-2026-27-401912261",
@@ -9,7 +9,7 @@
       "title": "Juventus - Sassuolo",
       "session": "match",
       "startsAt": "2026-12-03T20:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-111",
         "name": "Juventus",
@@ -1909,6 +1909,420 @@
         "name": "Fiorentina",
         "shortName": "Fiorentina",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "conference-league-2026-27-401915731",
+      "competition": "conference-league",
+      "season": "2026-27",
+      "round": 6,
+      "title": "Ajax - Getafe",
+      "session": "match",
+      "startsAt": "2026-12-17T20:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-139",
+        "name": "Ajax Amsterdam",
+        "shortName": "Ajax",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png"
+      },
+      "awayTeam": {
+        "id": "espn-2922",
+        "name": "Getafe",
+        "shortName": "Getafe",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "conference-league-2026-27-401915627",
+      "competition": "conference-league",
+      "season": "2026-27",
+      "round": 6,
+      "title": "Monaco - Lincoln Red Imps",
+      "session": "match",
+      "startsAt": "2026-12-17T20:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-174",
+        "name": "AS Monaco",
+        "shortName": "Monaco",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png"
+      },
+      "awayTeam": {
+        "id": "espn-17856",
+        "name": "Lincoln Red Imps",
+        "shortName": "Lincoln Red Imps",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/17856.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "conference-league-2026-27-401915626",
+      "competition": "conference-league",
+      "season": "2026-27",
+      "round": 6,
+      "title": "Atalanta - Mjällby",
+      "session": "match",
+      "startsAt": "2026-12-17T20:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-105",
+        "name": "Atalanta",
+        "shortName": "Atalanta",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png"
+      },
+      "awayTeam": {
+        "id": "espn-20301",
+        "name": "Mjällby AIF",
+        "shortName": "Mjällby",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/20301.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "conference-league-2026-27-401915623",
+      "competition": "conference-league",
+      "season": "2026-27",
+      "round": 6,
+      "title": "Borac Banja Luka - Riga FC",
+      "session": "match",
+      "startsAt": "2026-12-17T20:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-20710",
+        "name": "Borac Banja Luka",
+        "shortName": "Borac Banja Luka",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/20710.png"
+      },
+      "awayTeam": {
+        "id": "espn-19246",
+        "name": "Riga FC",
+        "shortName": "Riga FC",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/19246.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "conference-league-2026-27-401915614",
+      "competition": "conference-league",
+      "season": "2026-27",
+      "round": 6,
+      "title": "Braga - Egnatia",
+      "session": "match",
+      "startsAt": "2026-12-17T20:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-2994",
+        "name": "Braga",
+        "shortName": "Braga",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png"
+      },
+      "awayTeam": {
+        "id": "espn-21943",
+        "name": "Egnatia",
+        "shortName": "Egnatia",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21943.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "conference-league-2026-27-401915615",
+      "competition": "conference-league",
+      "season": "2026-27",
+      "round": 6,
+      "title": "CSKA Sofia - Thun",
+      "session": "match",
+      "startsAt": "2026-12-17T20:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-10834",
+        "name": "CSKA Sofia",
+        "shortName": "CSKA Sofia",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/10834.png"
+      },
+      "awayTeam": {
+        "id": "espn-3024",
+        "name": "FC Thun",
+        "shortName": "Thun",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3024.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "conference-league-2026-27-401915625",
+      "competition": "conference-league",
+      "season": "2026-27",
+      "round": 6,
+      "title": "Lugano - Sint-Truiden",
+      "session": "match",
+      "startsAt": "2026-12-17T20:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-7672",
+        "name": "FC Lugano",
+        "shortName": "Lugano",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7672.png"
+      },
+      "awayTeam": {
+        "id": "espn-936",
+        "name": "Sint-Truidense",
+        "shortName": "Sint-Truiden",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/936.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "conference-league-2026-27-401915730",
+      "competition": "conference-league",
+      "season": "2026-27",
+      "round": 6,
+      "title": "Midtjylland - Hajduk Spalato",
+      "session": "match",
+      "startsAt": "2026-12-17T20:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-572",
+        "name": "FC Midtjylland",
+        "shortName": "Midtjylland",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/572.png"
+      },
+      "awayTeam": {
+        "id": "espn-489",
+        "name": "Hajduk Split",
+        "shortName": "Hajduk Spalato",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/489.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "conference-league-2026-27-401915729",
+      "competition": "conference-league",
+      "season": "2026-27",
+      "round": 6,
+      "title": "Nordsjælland - KuPS",
+      "session": "match",
+      "startsAt": "2026-12-17T20:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-3101",
+        "name": "FC Nordsjælland",
+        "shortName": "Nordsjælland",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3101.png"
+      },
+      "awayTeam": {
+        "id": "espn-8169",
+        "name": "KuPS Kuopio",
+        "shortName": "KuPS",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/8169.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "conference-league-2026-27-401915624",
+      "competition": "conference-league",
+      "season": "2026-27",
+      "round": 6,
+      "title": "Twente - Kairat Almaty",
+      "session": "match",
+      "startsAt": "2026-12-17T20:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-152",
+        "name": "FC Twente",
+        "shortName": "Twente",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png"
+      },
+      "awayTeam": {
+        "id": "espn-2528",
+        "name": "Kairat Almaty",
+        "shortName": "Kairat Almaty",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2528.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "conference-league-2026-27-401915619",
+      "competition": "conference-league",
+      "season": "2026-27",
+      "round": 6,
+      "title": "Inter Club d'Escaldes - Aarhus",
+      "session": "match",
+      "startsAt": "2026-12-17T20:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-20703",
+        "name": "Inter D'Escaldes",
+        "shortName": "Inter Club d'Escaldes",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/20703.png"
+      },
+      "awayTeam": {
+        "id": "espn-7853",
+        "name": "AGF",
+        "shortName": "Aarhus",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7853.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "conference-league-2026-27-401915621",
+      "competition": "conference-league",
+      "season": "2026-27",
+      "round": 6,
+      "title": "Jablonec - Iberia 1999",
+      "session": "match",
+      "startsAt": "2026-12-17T20:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-7922",
+        "name": "Jablonec",
+        "shortName": "Jablonec",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7922.png"
+      },
+      "awayTeam": {
+        "id": "espn-20025",
+        "name": "Iberia 1999",
+        "shortName": "Iberia 1999",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/20025.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "conference-league-2026-27-401915618",
+      "competition": "conference-league",
+      "season": "2026-27",
+      "round": 6,
+      "title": "Gent - Brann",
+      "session": "match",
+      "startsAt": "2026-12-17T20:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-3611",
+        "name": "KAA Gent",
+        "shortName": "Gent",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png"
+      },
+      "awayTeam": {
+        "id": "espn-620",
+        "name": "SK Brann",
+        "shortName": "Brann",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/620.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "conference-league-2026-27-401915620",
+      "competition": "conference-league",
+      "season": "2026-27",
+      "round": 6,
+      "title": "Kauno Žalgiris - Friburgo",
+      "session": "match",
+      "startsAt": "2026-12-17T20:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-20028",
+        "name": "Kauno Zalgiris",
+        "shortName": "Kauno Žalgiris",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/20028.png"
+      },
+      "awayTeam": {
+        "id": "espn-126",
+        "name": "SC Freiburg",
+        "shortName": "Friburgo",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "conference-league-2026-27-401915617",
+      "competition": "conference-league",
+      "season": "2026-27",
+      "round": 6,
+      "title": "Pafos - Hearts",
+      "session": "match",
+      "startsAt": "2026-12-17T20:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-22281",
+        "name": "Pafos",
+        "shortName": "Pafos",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/22281.png"
+      },
+      "awayTeam": {
+        "id": "espn-262",
+        "name": "Heart of Midlothian",
+        "shortName": "Hearts",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "conference-league-2026-27-401915616",
+      "competition": "conference-league",
+      "season": "2026-27",
+      "round": 6,
+      "title": "Panathinaikos - Brighton",
+      "session": "match",
+      "startsAt": "2026-12-17T20:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-443",
+        "name": "Panathinaikos",
+        "shortName": "Panathinaikos",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png"
+      },
+      "awayTeam": {
+        "id": "espn-331",
+        "name": "Brighton & Hove Albion",
+        "shortName": "Brighton",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "conference-league-2026-27-401915622",
+      "competition": "conference-league",
+      "season": "2026-27",
+      "round": 6,
+      "title": "Stella Rossa - Trabzonspor",
+      "session": "match",
+      "startsAt": "2026-12-17T20:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-2290",
+        "name": "Red Star Belgrade",
+        "shortName": "Stella Rossa",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2290.png"
+      },
+      "awayTeam": {
+        "id": "espn-997",
+        "name": "Trabzonspor",
+        "shortName": "Trabzonspor",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "conference-league-2026-27-401915613",
+      "competition": "conference-league",
+      "season": "2026-27",
+      "round": 6,
+      "title": "Universitatea Craiova - Copenaghen",
+      "session": "match",
+      "startsAt": "2026-12-17T20:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-8089",
+        "name": "Universitatea Craiova",
+        "shortName": "Universitatea Craiova",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/8089.png"
+      },
+      "awayTeam": {
+        "id": "espn-909",
+        "name": "F.C. København",
+        "shortName": "Copenaghen",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/909.png"
       },
       "videos": []
     }
