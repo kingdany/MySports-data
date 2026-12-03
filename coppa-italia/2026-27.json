@@ -1,7 +1,7 @@
 {
   "competition": "coppa-italia",
   "season": "2026-27",
-  "generatedAt": "2026-12-03T21:01:14.1933486+00:00",
+  "generatedAt": "2026-12-03T23:01:20.4088479+00:00",
   "events": [
     {
       "id": "coppa-italia-2026-27-401881688",
@@ -8775,7 +8775,7 @@
       "title": "Juventus - Sassuolo",
       "session": "match",
       "startsAt": "2026-12-03T20:00:00+00:00",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-111",
         "name": "Juventus",
@@ -8788,7 +8788,306 @@
         "shortName": "Sassuolo",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png"
       },
-      "videos": []
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 11,
+            "type": "goal",
+            "side": "home",
+            "player": "Douglas Luiz",
+            "short": "Luiz"
+          },
+          {
+            "minute": 21,
+            "type": "ownGoal",
+            "side": "away",
+            "player": "Juan Cabal",
+            "short": "Cabal"
+          },
+          {
+            "minute": 43,
+            "type": "penalty",
+            "side": "home",
+            "player": "Randal Kolo Muani",
+            "short": "Kolo Muani"
+          },
+          {
+            "minute": 54,
+            "type": "yellow",
+            "side": "away",
+            "player": "Sebastiano Esposito",
+            "short": "Esposito"
+          },
+          {
+            "minute": 57,
+            "type": "yellow",
+            "side": "home",
+            "player": "Edon Zhegrova",
+            "short": "Zhegrova"
+          },
+          {
+            "minute": 77,
+            "type": "yellow",
+            "side": "away",
+            "player": "Cas Odenthal",
+            "short": "Odenthal"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 25,
+              "name": "Guglielmo Vicario",
+              "short": "Vicario"
+            },
+            {
+              "number": 26,
+              "name": "Jhon Lucumí",
+              "short": "Lucumí"
+            },
+            {
+              "number": 4,
+              "name": "Federico Gatti",
+              "short": "Gatti"
+            },
+            {
+              "number": 32,
+              "name": "Juan Cabal",
+              "short": "Cabal"
+            },
+            {
+              "number": 15,
+              "name": "Pierre Kalulu",
+              "short": "Kalulu"
+            },
+            {
+              "number": 8,
+              "name": "Teun Koopmeiners",
+              "short": "Koopmeiners"
+            },
+            {
+              "number": 12,
+              "name": "Douglas Luiz",
+              "short": "Luiz"
+            },
+            {
+              "number": 13,
+              "name": "Jérémie Boga",
+              "short": "Boga"
+            },
+            {
+              "number": 22,
+              "name": "Weston McKennie",
+              "short": "McKennie"
+            },
+            {
+              "number": 18,
+              "name": "Jeff Ekhator",
+              "short": "Ekhator"
+            },
+            {
+              "number": 9,
+              "name": "Randal Kolo Muani",
+              "short": "Kolo Muani"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "in": {
+                "number": 11,
+                "name": "Edon Zhegrova",
+                "short": "Zhegrova"
+              },
+              "out": {
+                "number": 18,
+                "name": "Jeff Ekhator",
+                "short": "Ekhator"
+              }
+            },
+            {
+              "minute": 45,
+              "in": {
+                "number": 20,
+                "name": "Andrea Cambiaso",
+                "short": "Cambiaso"
+              },
+              "out": {
+                "number": 32,
+                "name": "Juan Cabal",
+                "short": "Cabal"
+              }
+            },
+            {
+              "minute": 60,
+              "in": {
+                "number": 2,
+                "name": "Zeki Çelik",
+                "short": "Çelik"
+              },
+              "out": {
+                "number": 12,
+                "name": "Douglas Luiz",
+                "short": "Luiz"
+              }
+            },
+            {
+              "minute": 72,
+              "in": {
+                "number": 17,
+                "name": "Kerim Alajbegovic",
+                "short": "Alajbegovic"
+              },
+              "out": {
+                "number": 13,
+                "name": "Jérémie Boga",
+                "short": "Boga"
+              }
+            },
+            {
+              "minute": 88,
+              "in": {
+                "number": 14,
+                "name": "Arkadiusz Milik",
+                "short": "Milik"
+              },
+              "out": {
+                "number": 9,
+                "name": "Randal Kolo Muani",
+                "short": "Kolo Muani"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 80,
+              "name": "Stefano Turati",
+              "short": "Turati"
+            },
+            {
+              "number": 26,
+              "name": "Cas Odenthal",
+              "short": "Odenthal"
+            },
+            {
+              "number": 5,
+              "name": "Fali Candé",
+              "short": "Candé"
+            },
+            {
+              "number": 20,
+              "name": "Ignace van der Brempt",
+              "short": "van der Brempt"
+            },
+            {
+              "number": 35,
+              "name": "Luca Lipani",
+              "short": "Lipani"
+            },
+            {
+              "number": 55,
+              "name": "Sulemana"
+            },
+            {
+              "number": 33,
+              "name": "Rafael Obrador",
+              "short": "Obrador"
+            },
+            {
+              "number": 46,
+              "name": "Simone Cinquegrano",
+              "short": "Cinquegrano"
+            },
+            {
+              "number": 9,
+              "name": "Kieron Bowie",
+              "short": "Bowie"
+            },
+            {
+              "number": 25,
+              "name": "Benjamín Domínguez",
+              "short": "Domínguez"
+            },
+            {
+              "number": 94,
+              "name": "Sebastiano Esposito",
+              "short": "Esposito"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 38,
+              "in": {
+                "number": 49,
+                "name": "Arijanet Muric",
+                "short": "Muric"
+              },
+              "out": {
+                "number": 80,
+                "name": "Stefano Turati",
+                "short": "Turati"
+              }
+            },
+            {
+              "minute": 59,
+              "in": {
+                "number": 50,
+                "name": "Darryl Bakola",
+                "short": "Bakola"
+              },
+              "out": {
+                "number": 55,
+                "name": "Sulemana"
+              }
+            },
+            {
+              "minute": 59,
+              "in": {
+                "number": 19,
+                "name": "Laurs Skjellerup",
+                "short": "Skjellerup"
+              },
+              "out": {
+                "number": 9,
+                "name": "Kieron Bowie",
+                "short": "Bowie"
+              }
+            },
+            {
+              "minute": 80,
+              "in": {
+                "number": 77,
+                "name": "Nicholas Pierini",
+                "short": "Pierini"
+              },
+              "out": {
+                "number": 25,
+                "name": "Benjamín Domínguez",
+                "short": "Domínguez"
+              }
+            },
+            {
+              "minute": 80,
+              "in": {
+                "number": 8,
+                "name": "Andrea Ghion",
+                "short": "Ghion"
+              },
+              "out": {
+                "number": 35,
+                "name": "Luca Lipani",
+                "short": "Lipani"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "coppa-italia-2026-27-401912258",
@@ -8940,11 +9239,17 @@
       "competition": "coppa-italia",
       "season": "2026-27",
       "stage": "quarter_finals",
-      "title": "Da definire - Da definire",
+      "title": "Da definire - Juventus",
       "session": "match",
       "startsAt": "2027-02-03T12:00:00+00:00",
       "dateOnly": true,
       "status": "scheduled",
+      "awayTeam": {
+        "id": "espn-111",
+        "name": "Juventus",
+        "shortName": "Juventus",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png"
+      },
       "videos": []
     },
     {
