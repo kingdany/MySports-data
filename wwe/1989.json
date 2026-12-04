@@ -1,7 +1,7 @@
 {
   "competition": "wwe",
   "season": "1989",
-  "generatedAt": "2026-11-24T15:29:10.4131033+00:00",
+  "generatedAt": "2026-12-04T16:44:50.5174954+00:00",
   "events": [
     {
       "id": "wwe-1989-royal-rumble-1989",
@@ -19,13 +19,11 @@
         {
           "match": "Jim Powers defeated Barry Horowitz",
           "stipulation": "Singles match",
-          "time": "6:40",
           "note": "dark"
         },
         {
           "match": "Sam Houston defeated Steve Lombardi",
           "stipulation": "Singles match",
-          "time": "7:14",
           "note": "dark"
         },
         {
@@ -36,7 +34,7 @@
         {
           "match": "Rockin' Robin (c) defeated Judy Martin",
           "stipulation": "Singles match for the WWF Women's Championship",
-          "time": "6:24"
+          "time": "16:24"
         },
         {
           "match": "King Haku (with Bobby Heenan) defeated Harley Race",
@@ -47,7 +45,8 @@
           "match": "Big John Studd won by last eliminating Ted DiBiase",
           "stipulation": "30-man Royal Rumble match"
         }
-      ]
+      ],
+      "posterUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Royal_Rumble_1989.jpg"
     },
     {
       "id": "wwe-1989-wrestlemania-v",
@@ -132,7 +131,8 @@
           "stipulation": "Singles match for the WWF World Heavyweight Championship",
           "time": "17:54"
         }
-      ]
+      ],
+      "posterUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Wrestlemania5.jpeg"
     },
     {
       "id": "wwe-1989-summerslam-1989",
@@ -198,7 +198,8 @@
           "stipulation": "Tag team match",
           "time": "15:04"
         }
-      ]
+      ],
+      "posterUrl": "https://en.wikipedia.org/wiki/Special:FilePath/SummerSlam_1989.jpg"
     },
     {
       "id": "wwe-1989-survivor-series-1989",
@@ -243,7 +244,8 @@
           "stipulation": "4-on-4 Survivor Series match",
           "time": "20:28"
         }
-      ]
+      ],
+      "posterUrl": "https://en.wikipedia.org/wiki/Special:FilePath/WWF_%E2%80%93_Survivor_Series_%2823_November_1989%29.jpg"
     }
   ],
   "standings": []
