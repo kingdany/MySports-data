@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-04T13:01:28.4971802+00:00",
+  "generatedAt": "2026-12-04T15:01:32.8716784+00:00",
   "events": [
+    {
+      "id": "f1-2026-23-fp2",
+      "competition": "f1",
+      "season": "2026",
+      "round": 23,
+      "title": "Abu Dhabi Grand Prix",
+      "session": "fp2",
+      "startsAt": "2026-12-04T13:00:00+00:00",
+      "venue": "Yas Marina Circuit",
+      "city": "Abu Dhabi",
+      "country": "UAE",
+      "status": "finished",
+      "videos": []
+    },
     {
       "id": "f1-2026-23-fp1",
       "competition": "f1",
@@ -27816,59 +27830,6 @@
         {
           "home": 6,
           "away": 4
-        }
-      ],
-      "winner": "home"
-    },
-    {
-      "id": "motogp-2026-21-practice",
-      "competition": "motogp",
-      "season": "2026",
-      "round": 21,
-      "title": "Grand Prix of Portugal",
-      "session": "practice",
-      "startsAt": "2026-11-20T15:00:00+00:00",
-      "venue": "Autódromo Internacional do Algarve",
-      "city": "Portimão",
-      "country": "Portugal",
-      "status": "finished",
-      "videos": []
-    },
-    {
-      "id": "atp-finals-2026-187510",
-      "competition": "atp-finals",
-      "season": "2026",
-      "round": 3,
-      "title": "C. Alcaraz - F. Cobolli",
-      "session": "match",
-      "startsAt": "2026-11-20T13:10:00+00:00",
-      "venue": "Inalpi Arena",
-      "city": "Torino",
-      "country": "Italia",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-3782",
-        "name": "Carlos Alcaraz",
-        "shortName": "C. Alcaraz",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
-      },
-      "awayTeam": {
-        "id": "espn-7602",
-        "name": "Flavio Cobolli",
-        "shortName": "F. Cobolli",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
-      },
-      "homeScore": 2,
-      "awayScore": 0,
-      "videos": [],
-      "sets": [
-        {
-          "home": 6,
-          "away": 4
-        },
-        {
-          "home": 6,
-          "away": 1
         }
       ],
       "winner": "home"
