@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-04T07:01:15.0499145+00:00",
+  "generatedAt": "2026-12-04T11:01:25.311588+00:00",
   "events": [
+    {
+      "id": "f1-2026-23-fp1",
+      "competition": "f1",
+      "season": "2026",
+      "round": 23,
+      "title": "Abu Dhabi Grand Prix",
+      "session": "fp1",
+      "startsAt": "2026-12-04T09:30:00+00:00",
+      "venue": "Yas Marina Circuit",
+      "city": "Abu Dhabi",
+      "country": "UAE",
+      "status": "finished",
+      "videos": []
+    },
     {
       "id": "coppa-italia-2026-27-401912261",
       "competition": "coppa-italia",
@@ -27858,20 +27872,6 @@
         }
       ],
       "winner": "home"
-    },
-    {
-      "id": "motogp-2026-21-fp1",
-      "competition": "motogp",
-      "season": "2026",
-      "round": 21,
-      "title": "Grand Prix of Portugal",
-      "session": "fp1",
-      "startsAt": "2026-11-20T10:45:00+00:00",
-      "venue": "Autódromo Internacional do Algarve",
-      "city": "Portimão",
-      "country": "Portugal",
-      "status": "finished",
-      "videos": []
     }
   ]
 }
