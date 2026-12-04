@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-12-04T21:01:30.3787958+00:00",
+  "generatedAt": "2026-12-04T23:01:33.3905876+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -43102,7 +43102,7 @@
       "title": "Bologna - Roma",
       "session": "match",
       "startsAt": "2026-12-04T19:45:00+00:00",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "103",
         "name": "Bologna FC 1909",
@@ -43115,7 +43115,321 @@
         "shortName": "Roma",
         "logoUrl": "https://crests.football-data.org/100.png"
       },
-      "videos": []
+      "homeScore": 1,
+      "awayScore": 0,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 44,
+            "type": "goal",
+            "side": "home",
+            "player": "Tommaso Pobega",
+            "short": "Pobega"
+          },
+          {
+            "minute": 47,
+            "type": "yellow",
+            "side": "away",
+            "player": "Leonardo Balerdi",
+            "short": "Balerdi"
+          },
+          {
+            "minute": 50,
+            "type": "yellow",
+            "side": "away",
+            "player": "Marten de Roon",
+            "short": "de Roon"
+          },
+          {
+            "minute": 53,
+            "type": "missedPenalty",
+            "side": "away",
+            "player": "Donyell Malen",
+            "short": "Malen"
+          },
+          {
+            "minute": 61,
+            "type": "yellow",
+            "side": "home",
+            "player": "Tommaso Pobega",
+            "short": "Pobega"
+          },
+          {
+            "minute": 73,
+            "type": "yellow",
+            "side": "away",
+            "player": "Gianluca Mancini",
+            "short": "Mancini"
+          },
+          {
+            "minute": 90,
+            "type": "yellow",
+            "side": "away",
+            "player": "Donyell Malen",
+            "short": "Malen"
+          },
+          {
+            "minute": 90,
+            "addedTime": 2,
+            "type": "yellow",
+            "side": "away",
+            "player": "Matìas Soulè",
+            "short": "Soulè"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 1,
+              "name": "Lukasz Skorupski",
+              "short": "Skorupski"
+            },
+            {
+              "number": 16,
+              "name": "Nicoló Casale",
+              "short": "Casale"
+            },
+            {
+              "number": 3,
+              "name": "Arthur Theate",
+              "short": "Theate"
+            },
+            {
+              "number": 36,
+              "name": "Matteo Darmian",
+              "short": "Darmian"
+            },
+            {
+              "number": 4,
+              "name": "Tommaso Pobega",
+              "short": "Pobega"
+            },
+            {
+              "number": 19,
+              "name": "Lewis Ferguson",
+              "short": "Ferguson"
+            },
+            {
+              "number": 23,
+              "name": "Rahim Alhassane",
+              "short": "Alhassane"
+            },
+            {
+              "number": 20,
+              "name": "Nadir Zortea",
+              "short": "Zortea"
+            },
+            {
+              "number": 21,
+              "name": "Jens Odgaard",
+              "short": "Odgaard"
+            },
+            {
+              "number": 28,
+              "name": "Nicolò Cambiaghi",
+              "short": "Cambiaghi"
+            },
+            {
+              "number": 7,
+              "name": "Riccardo Orsolini",
+              "short": "Orsolini"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 30,
+              "in": {
+                "number": 33,
+                "name": "Juan Miranda",
+                "short": "Miranda"
+              },
+              "out": {
+                "number": 23,
+                "name": "Rahim Alhassane",
+                "short": "Alhassane"
+              }
+            },
+            {
+              "minute": 45,
+              "in": {
+                "number": 14,
+                "name": "Torbjørn Heggem",
+                "short": "Heggem"
+              },
+              "out": {
+                "number": 3,
+                "name": "Arthur Theate",
+                "short": "Theate"
+              }
+            },
+            {
+              "minute": 64,
+              "in": {
+                "number": 10,
+                "name": "Federico Bernardeschi",
+                "short": "Bernardeschi"
+              },
+              "out": {
+                "number": 7,
+                "name": "Riccardo Orsolini",
+                "short": "Orsolini"
+              }
+            },
+            {
+              "minute": 64,
+              "in": {
+                "number": 91,
+                "name": "Roberto Piccoli",
+                "short": "Piccoli"
+              },
+              "out": {
+                "number": 21,
+                "name": "Jens Odgaard",
+                "short": "Odgaard"
+              }
+            },
+            {
+              "minute": 83,
+              "in": {
+                "number": 5,
+                "name": "Eivind Helland",
+                "short": "Helland"
+              },
+              "out": {
+                "number": 36,
+                "name": "Matteo Darmian",
+                "short": "Darmian"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 99,
+              "name": "Mile Svilar",
+              "short": "Svilar"
+            },
+            {
+              "number": 23,
+              "name": "Gianluca Mancini",
+              "short": "Mancini"
+            },
+            {
+              "number": 3,
+              "name": "Konstantinos Koulierakis",
+              "short": "Koulierakis"
+            },
+            {
+              "number": 26,
+              "name": "Leonardo Balerdi",
+              "short": "Balerdi"
+            },
+            {
+              "number": 15,
+              "name": "Marten de Roon",
+              "short": "de Roon"
+            },
+            {
+              "number": 4,
+              "name": "Bryan Cristante",
+              "short": "Cristante"
+            },
+            {
+              "number": 43,
+              "name": "Wesley"
+            },
+            {
+              "number": 20,
+              "name": "Nahuel Molina",
+              "short": "Molina"
+            },
+            {
+              "number": 9,
+              "name": "Santiago Castro",
+              "short": "Castro"
+            },
+            {
+              "number": 86,
+              "name": "Rodrigo Mora",
+              "short": "Mora"
+            },
+            {
+              "number": 21,
+              "name": "Paulo Dybala",
+              "short": "Dybala"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 14,
+              "in": {
+                "number": 77,
+                "name": "Emanuele Lulli",
+                "short": "Lulli"
+              },
+              "out": {
+                "number": 43,
+                "name": "Wesley"
+              }
+            },
+            {
+              "minute": 45,
+              "in": {
+                "number": 18,
+                "name": "Matìas Soulè",
+                "short": "Soulè"
+              },
+              "out": {
+                "number": 86,
+                "name": "Rodrigo Mora",
+                "short": "Mora"
+              }
+            },
+            {
+              "minute": 45,
+              "in": {
+                "number": 14,
+                "name": "Donyell Malen",
+                "short": "Malen"
+              },
+              "out": {
+                "number": 9,
+                "name": "Santiago Castro",
+                "short": "Castro"
+              }
+            },
+            {
+              "minute": 75,
+              "in": {
+                "number": 5,
+                "name": "Evan Ndicka",
+                "short": "Ndicka"
+              },
+              "out": {
+                "number": 23,
+                "name": "Gianluca Mancini",
+                "short": "Mancini"
+              }
+            },
+            {
+              "minute": 82,
+              "in": {
+                "number": 61,
+                "name": "Niccolò Pisilli",
+                "short": "Pisilli"
+              },
+              "out": {
+                "number": 20,
+                "name": "Nahuel Molina",
+                "short": "Molina"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "serie-a-2026-27-558507",
@@ -49060,10 +49374,10 @@
           "code": "ROM",
           "points": 33,
           "wins": 10,
-          "played": 13,
+          "played": 14,
           "draws": 3,
-          "losses": 0,
-          "goalDifference": 29,
+          "losses": 1,
+          "goalDifference": 28,
           "zone": "champions"
         },
         {
@@ -49121,6 +49435,18 @@
         {
           "pos": 7,
           "posText": "7",
+          "name": "Bologna",
+          "code": "BOL",
+          "points": 22,
+          "wins": 6,
+          "played": 14,
+          "draws": 4,
+          "losses": 4,
+          "goalDifference": 3
+        },
+        {
+          "pos": 8,
+          "posText": "8",
           "name": "Juventus",
           "code": "JUV",
           "points": 21,
@@ -49131,8 +49457,8 @@
           "goalDifference": 4
         },
         {
-          "pos": 8,
-          "posText": "8",
+          "pos": 9,
+          "posText": "9",
           "name": "Napoli",
           "code": "NAP",
           "points": 19,
@@ -49141,18 +49467,6 @@
           "draws": 4,
           "losses": 4,
           "goalDifference": 5
-        },
-        {
-          "pos": 9,
-          "posText": "9",
-          "name": "Bologna",
-          "code": "BOL",
-          "points": 19,
-          "wins": 5,
-          "played": 13,
-          "draws": 4,
-          "losses": 4,
-          "goalDifference": 2
         },
         {
           "pos": 10,
