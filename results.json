@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T19:01:30.826065+00:00",
+  "generatedAt": "2026-12-04T21:01:30.3787958+00:00",
   "events": [
     {
       "id": "f1-2026-23-fp2",
@@ -27795,45 +27795,6 @@
       "country": "USA",
       "status": "finished",
       "videos": []
-    },
-    {
-      "id": "atp-finals-2026-187513",
-      "competition": "atp-finals",
-      "season": "2026",
-      "round": 3,
-      "title": "D. Medvedev - F. Tiafoe",
-      "session": "match",
-      "startsAt": "2026-11-20T19:40:00+00:00",
-      "venue": "Inalpi Arena",
-      "city": "Torino",
-      "country": "Italia",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-2383",
-        "name": "Daniil Medvedev",
-        "shortName": "D. Medvedev",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
-      },
-      "awayTeam": {
-        "id": "espn-2708",
-        "name": "Frances Tiafoe",
-        "shortName": "F. Tiafoe",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
-      },
-      "homeScore": 2,
-      "awayScore": 0,
-      "videos": [],
-      "sets": [
-        {
-          "home": 6,
-          "away": 3
-        },
-        {
-          "home": 6,
-          "away": 4
-        }
-      ],
-      "winner": "home"
     }
   ]
 }
