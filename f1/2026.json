@@ -1,7 +1,7 @@
 {
   "competition": "f1",
   "season": "2026",
-  "generatedAt": "2026-12-05T15:01:16.0655321+00:00",
+  "generatedAt": "2026-12-05T17:01:20.9859266+00:00",
   "events": [
     {
       "id": "f1-2026-1-fp1",
@@ -2792,7 +2792,7 @@
       "round": 4,
       "title": "Miami Grand Prix",
       "session": "race",
-      "startsAt": "2026-05-03T20:00:00+00:00",
+      "startsAt": "2026-05-03T17:00:00+00:00",
       "venue": "Miami International Autodrome",
       "city": "Miami",
       "country": "USA",
@@ -14487,8 +14487,17 @@
       "venue": "Yas Marina Circuit",
       "city": "Abu Dhabi",
       "country": "UAE",
-      "status": "live",
-      "videos": []
+      "status": "finished",
+      "videos": [
+        {
+          "videoId": "_KBOVx0wZi8",
+          "title": "F1, gli highlights delle qualifiche del GP di Abu Dhabi",
+          "thumbnailUrl": "https://i.ytimg.com/vi/_KBOVx0wZi8/hqdefault.jpg",
+          "publishedAt": "2026-12-05T15:56:34+00:00",
+          "source": "Sky Sport F1",
+          "duration": "2:41"
+        }
+      ]
     },
     {
       "id": "f1-2026-23-race",

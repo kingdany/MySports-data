@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-12-05T15:01:16.0655321+00:00",
+  "generatedAt": "2026-12-05T17:01:20.9859266+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -43448,7 +43448,7 @@
       "title": "Monza - Como",
       "session": "match",
       "startsAt": "2026-12-05T14:00:00+00:00",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "5911",
         "name": "AC Monza",
@@ -43461,7 +43461,287 @@
         "shortName": "Como",
         "logoUrl": "https://crests.football-data.org/7397.png"
       },
-      "videos": []
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 29,
+            "type": "goal",
+            "side": "home",
+            "player": "Gustavo Varela",
+            "short": "Varela"
+          },
+          {
+            "minute": 56,
+            "type": "goal",
+            "side": "home",
+            "player": "Ricardo Mangas",
+            "short": "Mangas"
+          },
+          {
+            "minute": 65,
+            "type": "yellow",
+            "side": "home",
+            "player": "Eddy Kouadio",
+            "short": "Kouadio"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 20,
+              "name": "Demba Thiam",
+              "short": "Thiam"
+            },
+            {
+              "number": 4,
+              "name": "Jan Ziólkowski",
+              "short": "Ziólkowski"
+            },
+            {
+              "number": 3,
+              "name": "Lorenzo Lucchesi",
+              "short": "Lucchesi"
+            },
+            {
+              "number": 60,
+              "name": "Eddy Kouadio",
+              "short": "Kouadio"
+            },
+            {
+              "number": 32,
+              "name": "Matteo Pessina",
+              "short": "Pessina"
+            },
+            {
+              "number": 21,
+              "name": "Leonardo Colombo",
+              "short": "Colombo"
+            },
+            {
+              "number": 7,
+              "name": "Ricardo Mangas",
+              "short": "Mangas"
+            },
+            {
+              "number": 19,
+              "name": "Samuele Birindelli",
+              "short": "Birindelli"
+            },
+            {
+              "number": 9,
+              "name": "Gustavo Varela",
+              "short": "Varela"
+            },
+            {
+              "number": 46,
+              "name": "Jay Robinson",
+              "short": "Robinson"
+            },
+            {
+              "number": 47,
+              "name": "Dany Mota",
+              "short": "Mota"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "in": {
+                "number": 27,
+                "name": "Idrissa Touré",
+                "short": "Touré"
+              },
+              "out": {
+                "number": 19,
+                "name": "Samuele Birindelli",
+                "short": "Birindelli"
+              }
+            },
+            {
+              "minute": 74,
+              "in": {
+                "number": 44,
+                "name": "Andrea Carboni",
+                "short": "Carboni"
+              },
+              "out": {
+                "number": 46,
+                "name": "Jay Robinson",
+                "short": "Robinson"
+              }
+            },
+            {
+              "minute": 76,
+              "in": {
+                "number": 2,
+                "name": "Saba Goglichidze",
+                "short": "Goglichidze"
+              },
+              "out": {
+                "number": 60,
+                "name": "Eddy Kouadio",
+                "short": "Kouadio"
+              }
+            },
+            {
+              "minute": 76,
+              "in": {
+                "number": 8,
+                "name": "Manga Foe Ondoa",
+                "short": "Foe Ondoa"
+              },
+              "out": {
+                "number": 47,
+                "name": "Dany Mota",
+                "short": "Mota"
+              }
+            },
+            {
+              "minute": 90,
+              "addedTime": 1,
+              "in": {
+                "number": 10,
+                "name": "Patrick Cutrone",
+                "short": "Cutrone"
+              },
+              "out": {
+                "number": 9,
+                "name": "Gustavo Varela",
+                "short": "Varela"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 1,
+              "name": "Jean Butez",
+              "short": "Butez"
+            },
+            {
+              "number": 99,
+              "name": "Trevoh Chalobah",
+              "short": "Chalobah"
+            },
+            {
+              "number": 4,
+              "name": "Jacobo Ramón",
+              "short": "Ramón"
+            },
+            {
+              "number": 3,
+              "name": "Álex Valle",
+              "short": "Valle"
+            },
+            {
+              "number": 27,
+              "name": "Yan Couto",
+              "short": "Couto"
+            },
+            {
+              "number": 10,
+              "name": "Nico Paz",
+              "short": "Paz"
+            },
+            {
+              "number": 21,
+              "name": "Samuele Ricci",
+              "short": "Ricci"
+            },
+            {
+              "number": 5,
+              "name": "Máximo Perrone",
+              "short": "Perrone"
+            },
+            {
+              "number": 9,
+              "name": "Tasos Douvikas",
+              "short": "Douvikas"
+            },
+            {
+              "number": 8,
+              "name": "Maxence Caqueret",
+              "short": "Caqueret"
+            },
+            {
+              "number": 7,
+              "name": "Lucas Da Cunha",
+              "short": "Da Cunha"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 57,
+              "in": {
+                "number": 20,
+                "name": "Martin Baturina",
+                "short": "Baturina"
+              },
+              "out": {
+                "number": 5,
+                "name": "Máximo Perrone",
+                "short": "Perrone"
+              }
+            },
+            {
+              "minute": 58,
+              "in": {
+                "number": 11,
+                "name": "Assane Diao",
+                "short": "Diao"
+              },
+              "out": {
+                "number": 8,
+                "name": "Maxence Caqueret",
+                "short": "Caqueret"
+              }
+            },
+            {
+              "minute": 70,
+              "in": {
+                "number": 16,
+                "name": "Kaiki"
+              },
+              "out": {
+                "number": 3,
+                "name": "Álex Valle",
+                "short": "Valle"
+              }
+            },
+            {
+              "minute": 70,
+              "in": {
+                "number": 42,
+                "name": "Jayden Addai",
+                "short": "Addai"
+              },
+              "out": {
+                "number": 21,
+                "name": "Samuele Ricci",
+                "short": "Ricci"
+              }
+            },
+            {
+              "minute": 90,
+              "in": {
+                "number": 28,
+                "name": "Ivan Smolcic",
+                "short": "Smolcic"
+              },
+              "out": {
+                "number": 27,
+                "name": "Yan Couto",
+                "short": "Couto"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "serie-a-2026-27-558501",
@@ -49422,10 +49702,10 @@
           "code": "COM",
           "points": 29,
           "wins": 9,
-          "played": 13,
+          "played": 14,
           "draws": 2,
-          "losses": 2,
-          "goalDifference": 13,
+          "losses": 3,
+          "goalDifference": 11,
           "zone": "europa"
         },
         {
@@ -49530,12 +49810,12 @@
           "posText": "14",
           "name": "Monza",
           "code": "MON",
-          "points": 10,
-          "wins": 3,
-          "played": 13,
+          "points": 13,
+          "wins": 4,
+          "played": 14,
           "draws": 1,
           "losses": 9,
-          "goalDifference": -9
+          "goalDifference": -7
         },
         {
           "pos": 15,
