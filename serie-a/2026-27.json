@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-12-05T19:01:24.6671723+00:00",
+  "generatedAt": "2026-12-05T21:01:16.5724237+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -43751,7 +43751,7 @@
       "title": "Frosinone - Inter",
       "session": "match",
       "startsAt": "2026-12-05T17:00:00+00:00",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "470",
         "name": "Frosinone Calcio",
@@ -43764,7 +43764,343 @@
         "shortName": "Inter",
         "logoUrl": "https://crests.football-data.org/108.png"
       },
-      "videos": []
+      "homeScore": 4,
+      "awayScore": 4,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 2,
+            "type": "goal",
+            "side": "home",
+            "player": "Farès Ghedjemis",
+            "short": "Ghedjemis"
+          },
+          {
+            "minute": 9,
+            "type": "goal",
+            "side": "away",
+            "player": "Marcus Thuram",
+            "short": "Thuram"
+          },
+          {
+            "minute": 23,
+            "type": "goal",
+            "side": "home",
+            "player": "Anthony Oyono",
+            "short": "Oyono"
+          },
+          {
+            "minute": 30,
+            "type": "goal",
+            "side": "home",
+            "player": "Tomas Bobcek",
+            "short": "Bobcek"
+          },
+          {
+            "minute": 34,
+            "type": "yellow",
+            "side": "home",
+            "player": "Ilario Monterisi",
+            "short": "Monterisi"
+          },
+          {
+            "minute": 45,
+            "addedTime": 2,
+            "type": "goal",
+            "side": "home",
+            "player": "Alessio Zerbin",
+            "short": "Zerbin"
+          },
+          {
+            "minute": 73,
+            "type": "goal",
+            "side": "away",
+            "player": "Pio Esposito",
+            "short": "Esposito"
+          },
+          {
+            "minute": 79,
+            "type": "yellow",
+            "side": "home",
+            "player": "Patrizio Masini",
+            "short": "Masini"
+          },
+          {
+            "minute": 83,
+            "type": "yellow",
+            "side": "away",
+            "player": "Petar Sucic",
+            "short": "Sucic"
+          },
+          {
+            "minute": 90,
+            "type": "goal",
+            "side": "away",
+            "player": "Luis Henrique"
+          },
+          {
+            "minute": 90,
+            "addedTime": 1,
+            "type": "goal",
+            "side": "away",
+            "player": "Pio Esposito",
+            "short": "Esposito"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 22,
+              "name": "Lorenzo Palmisani",
+              "short": "Palmisani"
+            },
+            {
+              "number": 2,
+              "name": "Giorgio Cittadini",
+              "short": "Cittadini"
+            },
+            {
+              "number": 30,
+              "name": "Ilario Monterisi",
+              "short": "Monterisi"
+            },
+            {
+              "number": 79,
+              "name": "Gabriele Bracaglia",
+              "short": "Bracaglia"
+            },
+            {
+              "number": 20,
+              "name": "Anthony Oyono",
+              "short": "Oyono"
+            },
+            {
+              "number": 10,
+              "name": "Romano Schmid",
+              "short": "Schmid"
+            },
+            {
+              "number": 14,
+              "name": "Giacomo Calo",
+              "short": "Calo"
+            },
+            {
+              "number": 73,
+              "name": "Patrizio Masini",
+              "short": "Masini"
+            },
+            {
+              "number": 89,
+              "name": "Tomas Bobcek",
+              "short": "Bobcek"
+            },
+            {
+              "number": 24,
+              "name": "Alessio Zerbin",
+              "short": "Zerbin"
+            },
+            {
+              "number": 7,
+              "name": "Farès Ghedjemis",
+              "short": "Ghedjemis"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 69,
+              "in": {
+                "number": 9,
+                "name": "Antonio Raimondo",
+                "short": "Raimondo"
+              },
+              "out": {
+                "number": 89,
+                "name": "Tomas Bobcek",
+                "short": "Bobcek"
+              }
+            },
+            {
+              "minute": 69,
+              "in": {
+                "number": 3,
+                "name": "Gabriele Calvani",
+                "short": "Calvani"
+              },
+              "out": {
+                "number": 30,
+                "name": "Ilario Monterisi",
+                "short": "Monterisi"
+              }
+            },
+            {
+              "minute": 78,
+              "in": {
+                "number": 71,
+                "name": "Aleksa Terzic",
+                "short": "Terzic"
+              },
+              "out": {
+                "number": 79,
+                "name": "Gabriele Bracaglia",
+                "short": "Bracaglia"
+              }
+            },
+            {
+              "minute": 78,
+              "in": {
+                "number": 70,
+                "name": "Luis Hasa",
+                "short": "Hasa"
+              },
+              "out": {
+                "number": 10,
+                "name": "Romano Schmid",
+                "short": "Schmid"
+              }
+            },
+            {
+              "minute": 89,
+              "in": {
+                "number": 16,
+                "name": "Matteo Cichella",
+                "short": "Cichella"
+              },
+              "out": {
+                "number": 73,
+                "name": "Patrizio Masini",
+                "short": "Masini"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 49,
+              "name": "Ivan Provedel",
+              "short": "Provedel"
+            },
+            {
+              "number": 6,
+              "name": "John Stones",
+              "short": "Stones"
+            },
+            {
+              "number": 30,
+              "name": "Carlos Augusto",
+              "short": "Augusto"
+            },
+            {
+              "number": 25,
+              "name": "Manuel Akanji",
+              "short": "Akanji"
+            },
+            {
+              "number": 7,
+              "name": "Piotr Zielinski",
+              "short": "Zielinski"
+            },
+            {
+              "number": 23,
+              "name": "Nicolò Barella",
+              "short": "Barella"
+            },
+            {
+              "number": 8,
+              "name": "Petar Sucic",
+              "short": "Sucic"
+            },
+            {
+              "number": 32,
+              "name": "Federico Dimarco",
+              "short": "Dimarco"
+            },
+            {
+              "number": 99,
+              "name": "Djed Spence",
+              "short": "Spence"
+            },
+            {
+              "number": 10,
+              "name": "Lautaro Martínez",
+              "short": "Martínez"
+            },
+            {
+              "number": 9,
+              "name": "Marcus Thuram",
+              "short": "Thuram"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 56,
+              "in": {
+                "number": 94,
+                "name": "Pio Esposito",
+                "short": "Esposito"
+              },
+              "out": {
+                "number": 32,
+                "name": "Federico Dimarco",
+                "short": "Dimarco"
+              }
+            },
+            {
+              "minute": 56,
+              "in": {
+                "number": 21,
+                "name": "Curtis Jones",
+                "short": "Jones"
+              },
+              "out": {
+                "number": 7,
+                "name": "Piotr Zielinski",
+                "short": "Zielinski"
+              }
+            },
+            {
+              "minute": 76,
+              "in": {
+                "number": 14,
+                "name": "Ange-Yoan Bonny",
+                "short": "Bonny"
+              },
+              "out": {
+                "number": 9,
+                "name": "Marcus Thuram",
+                "short": "Thuram"
+              }
+            },
+            {
+              "minute": 76,
+              "in": {
+                "number": 17,
+                "name": "Andy Diouf",
+                "short": "Diouf"
+              },
+              "out": {
+                "number": 23,
+                "name": "Nicolò Barella",
+                "short": "Barella"
+              }
+            },
+            {
+              "minute": 83,
+              "in": {
+                "number": 11,
+                "name": "Luis Henrique"
+              },
+              "out": {
+                "number": 10,
+                "name": "Lautaro Martínez",
+                "short": "Martínez"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "serie-a-2026-27-558508",
@@ -43774,7 +44110,7 @@
       "title": "Napoli - Lecce",
       "session": "match",
       "startsAt": "2026-12-05T19:45:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "113",
         "name": "SSC Napoli",
