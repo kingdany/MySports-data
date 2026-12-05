@@ -1,6 +1,308 @@
 {
-  "generatedAt": "2026-12-05T21:01:16.5724237+00:00",
+  "generatedAt": "2026-12-05T23:01:23.1027013+00:00",
   "events": [
+    {
+      "id": "serie-a-2026-27-558508",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 14,
+      "title": "Napoli - Lecce",
+      "session": "match",
+      "startsAt": "2026-12-05T19:45:00+00:00",
+      "status": "finished",
+      "homeTeam": {
+        "id": "113",
+        "name": "SSC Napoli",
+        "shortName": "Napoli",
+        "logoUrl": "https://crests.football-data.org/113.png"
+      },
+      "awayTeam": {
+        "id": "5890",
+        "name": "US Lecce",
+        "shortName": "Lecce",
+        "logoUrl": "https://crests.football-data.org/5890.png"
+      },
+      "homeScore": 0,
+      "awayScore": 1,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 8,
+            "type": "yellow",
+            "side": "away",
+            "player": "Kialonda Gaspar",
+            "short": "Gaspar"
+          },
+          {
+            "minute": 9,
+            "type": "missedPenalty",
+            "side": "home",
+            "player": "Scott McTominay",
+            "short": "McTominay"
+          },
+          {
+            "minute": 10,
+            "type": "goal",
+            "side": "away",
+            "player": "Willem Geubbels",
+            "short": "Geubbels"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 32,
+              "name": "Vanja Milinkovic-Savic",
+              "short": "Milinkovic-Savic"
+            },
+            {
+              "number": 13,
+              "name": "Amir Rrahmani",
+              "short": "Rrahmani"
+            },
+            {
+              "number": 31,
+              "name": "Sam Beukema",
+              "short": "Beukema"
+            },
+            {
+              "number": 17,
+              "name": "Mathías Olivera",
+              "short": "Olivera"
+            },
+            {
+              "number": 22,
+              "name": "Giovanni Di Lorenzo",
+              "short": "Di Lorenzo"
+            },
+            {
+              "number": 6,
+              "name": "Billy Gilmour",
+              "short": "Gilmour"
+            },
+            {
+              "number": 8,
+              "name": "Scott McTominay",
+              "short": "McTominay"
+            },
+            {
+              "number": 99,
+              "name": "Frank Anguissa",
+              "short": "Anguissa"
+            },
+            {
+              "number": 19,
+              "name": "Rasmus Højlund",
+              "short": "Højlund"
+            },
+            {
+              "number": 70,
+              "name": "Noa Lang",
+              "short": "Lang"
+            },
+            {
+              "number": 2,
+              "name": "Costantino Favasuli",
+              "short": "Favasuli"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "in": {
+                "number": 21,
+                "name": "Matteo Politano",
+                "short": "Politano"
+              },
+              "out": {
+                "number": 2,
+                "name": "Costantino Favasuli",
+                "short": "Favasuli"
+              }
+            },
+            {
+              "minute": 61,
+              "in": {
+                "number": 20,
+                "name": "Lorenzo Lucca",
+                "short": "Lucca"
+              },
+              "out": {
+                "number": 99,
+                "name": "Frank Anguissa",
+                "short": "Anguissa"
+              }
+            },
+            {
+              "minute": 61,
+              "in": {
+                "number": 7,
+                "name": "David Neres",
+                "short": "Neres"
+              },
+              "out": {
+                "number": 70,
+                "name": "Noa Lang",
+                "short": "Lang"
+              }
+            },
+            {
+              "minute": 72,
+              "in": {
+                "number": 23,
+                "name": "Giovane"
+              },
+              "out": {
+                "number": 17,
+                "name": "Mathías Olivera",
+                "short": "Olivera"
+              }
+            },
+            {
+              "minute": 78,
+              "in": {
+                "number": 35,
+                "name": "Luca Marianucci",
+                "short": "Marianucci"
+              },
+              "out": {
+                "number": 6,
+                "name": "Billy Gilmour",
+                "short": "Gilmour"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 30,
+              "name": "Wladimiro Falcone",
+              "short": "Falcone"
+            },
+            {
+              "number": 5,
+              "name": "Jamil Siebert",
+              "short": "Siebert"
+            },
+            {
+              "number": 4,
+              "name": "Kialonda Gaspar",
+              "short": "Gaspar"
+            },
+            {
+              "number": 25,
+              "name": "Antonino Gallo",
+              "short": "Gallo"
+            },
+            {
+              "number": 2,
+              "name": "Ali Dembélé",
+              "short": "Dembélé"
+            },
+            {
+              "number": 79,
+              "name": "Oumar Ngom",
+              "short": "Ngom"
+            },
+            {
+              "number": 10,
+              "name": "Medon Berisha",
+              "short": "Berisha"
+            },
+            {
+              "number": 29,
+              "name": "Lassana Coulibaly",
+              "short": "Coulibaly"
+            },
+            {
+              "number": 69,
+              "name": "Willem Geubbels",
+              "short": "Geubbels"
+            },
+            {
+              "number": 14,
+              "name": "Youssef Maleh",
+              "short": "Maleh"
+            },
+            {
+              "number": 11,
+              "name": "Konan N’Dri",
+              "short": "N’Dri"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 28,
+              "in": {
+                "number": 8,
+                "name": "Sadik Fofana",
+                "short": "Fofana"
+              },
+              "out": {
+                "number": 10,
+                "name": "Medon Berisha",
+                "short": "Berisha"
+              }
+            },
+            {
+              "minute": 45,
+              "in": {
+                "number": 3,
+                "name": "Corrie Ndaba",
+                "short": "Ndaba"
+              },
+              "out": {
+                "number": 25,
+                "name": "Antonino Gallo",
+                "short": "Gallo"
+              }
+            },
+            {
+              "minute": 72,
+              "in": {
+                "number": 99,
+                "name": "Joel Monteiro",
+                "short": "Almada Monteiro"
+              },
+              "out": {
+                "number": 69,
+                "name": "Willem Geubbels",
+                "short": "Geubbels"
+              }
+            },
+            {
+              "minute": 85,
+              "in": {
+                "number": 9,
+                "name": "Nikola Stulic",
+                "short": "Stulic"
+              },
+              "out": {
+                "number": 11,
+                "name": "Konan N’Dri",
+                "short": "N’Dri"
+              }
+            },
+            {
+              "minute": 85,
+              "in": {
+                "number": 18,
+                "name": "Gaby Jean",
+                "short": "Jean"
+              },
+              "out": {
+                "number": 2,
+                "name": "Ali Dembélé",
+                "short": "Dembélé"
+              }
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "serie-a-2026-27-558501",
       "competition": "serie-a",
@@ -24,7 +326,16 @@
       },
       "homeScore": 4,
       "awayScore": 4,
-      "videos": [],
+      "videos": [
+        {
+          "videoId": "siiKzbyoDQk",
+          "title": "ZERBIN quasi eroico, ma ESPOSITO la rimonta: Frosinone-Inter 4-4 | Serie A Enilive | DAZN Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/siiKzbyoDQk/hqdefault.jpg",
+          "publishedAt": "2026-12-05T21:57:10+00:00",
+          "source": "DAZN",
+          "duration": "4:01"
+        }
+      ],
       "details": {
         "version": 2,
         "incidents": [
@@ -631,7 +942,16 @@
       },
       "homeScore": 2,
       "awayScore": 0,
-      "videos": [],
+      "videos": [
+        {
+          "videoId": "M5WLxtRPwWU",
+          "title": "IL MONZA travolge il COMO e vince il derby: Monza-Como 2-0 | Serie A Enilive | DAZN Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/M5WLxtRPwWU/hqdefault.jpg",
+          "publishedAt": "2026-12-05T19:45:59+00:00",
+          "source": "DAZN",
+          "duration": "4:15"
+        }
+      ],
       "details": {
         "version": 2,
         "incidents": [
