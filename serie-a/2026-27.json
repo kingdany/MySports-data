@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-12-05T17:01:20.9859266+00:00",
+  "generatedAt": "2026-12-05T19:01:24.6671723+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -43751,7 +43751,7 @@
       "title": "Frosinone - Inter",
       "session": "match",
       "startsAt": "2026-12-05T17:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "470",
         "name": "Frosinone Calcio",
@@ -49674,10 +49674,10 @@
           "posText": "3",
           "name": "Inter",
           "code": "INT",
-          "points": 32,
+          "points": 33,
           "wins": 10,
-          "played": 13,
-          "draws": 2,
+          "played": 14,
+          "draws": 3,
           "losses": 1,
           "goalDifference": 19,
           "zone": "champions"
@@ -49713,10 +49713,10 @@
           "posText": "6",
           "name": "Frosinone",
           "code": "FRO",
-          "points": 23,
+          "points": 24,
           "wins": 7,
-          "played": 13,
-          "draws": 2,
+          "played": 14,
+          "draws": 3,
           "losses": 4,
           "goalDifference": 8,
           "zone": "conference"
@@ -49915,62 +49915,62 @@
         {
           "pos": 3,
           "posText": "3",
-          "name": "Nikola Krstović",
-          "team": "Atalanta",
-          "points": 8
-        },
-        {
-          "pos": 3,
-          "posText": "3",
-          "name": "Antonio Raimondo",
-          "team": "Frosinone",
-          "points": 8
-        },
-        {
-          "pos": 3,
-          "posText": "3",
           "name": "Marcus Thuram-Ulien",
+          "team": "Inter",
+          "points": 9
+        },
+        {
+          "pos": 4,
+          "posText": "4",
+          "name": "Francesco Esposito",
           "team": "Inter",
           "points": 8
         },
         {
           "pos": 4,
           "posText": "4",
+          "name": "Nikola Krstović",
+          "team": "Atalanta",
+          "points": 8
+        },
+        {
+          "pos": 4,
+          "posText": "4",
+          "name": "Antonio Raimondo",
+          "team": "Frosinone",
+          "points": 8
+        },
+        {
+          "pos": 5,
+          "posText": "5",
           "name": "Anastasios Douvikas",
           "team": "Como",
           "points": 7
         },
         {
-          "pos": 5,
-          "posText": "5",
-          "name": "Francesco Esposito",
-          "team": "Inter",
-          "points": 6
-        },
-        {
-          "pos": 5,
-          "posText": "5",
+          "pos": 6,
+          "posText": "6",
           "name": "Alphadjo Cisse",
           "team": "Milan",
           "points": 6
         },
         {
-          "pos": 5,
-          "posText": "5",
+          "pos": 6,
+          "posText": "6",
           "name": "Adrien Rabiot",
           "team": "Milan",
           "points": 6
         },
         {
-          "pos": 5,
-          "posText": "5",
+          "pos": 6,
+          "posText": "6",
           "name": "Milutin Osmajić",
           "team": "Genoa",
           "points": 6
         },
         {
-          "pos": 5,
-          "posText": "5",
+          "pos": 6,
+          "posText": "6",
           "name": "Tijjani Noslin",
           "team": "Lazio",
           "points": 6

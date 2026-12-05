@@ -1,7 +1,7 @@
 {
   "competition": "f1",
   "season": "2026",
-  "generatedAt": "2026-12-05T17:01:20.9859266+00:00",
+  "generatedAt": "2026-12-05T19:01:24.6671723+00:00",
   "events": [
     {
       "id": "f1-2026-1-fp1",
@@ -14488,6 +14488,231 @@
       "city": "Abu Dhabi",
       "country": "UAE",
       "status": "finished",
+      "result": [
+        {
+          "pos": 1,
+          "number": "6",
+          "driver": "Isack Hadjar",
+          "code": "HAD",
+          "team": "Red Bull",
+          "teamColor": "#00007D",
+          "q1": "1:24.544",
+          "q2": "1:24.110",
+          "q3": "1:23.956"
+        },
+        {
+          "pos": 2,
+          "number": "12",
+          "driver": "Andrea Kimi Antonelli",
+          "code": "ANT",
+          "team": "Mercedes",
+          "teamColor": "#C0C0C0",
+          "q1": "1:25.142",
+          "q2": "1:24.692",
+          "q3": "1:24.073"
+        },
+        {
+          "pos": 3,
+          "number": "63",
+          "driver": "George Russell",
+          "code": "RUS",
+          "team": "Mercedes",
+          "teamColor": "#C0C0C0",
+          "q1": "1:24.965",
+          "q2": "1:24.495",
+          "q3": "1:24.160"
+        },
+        {
+          "pos": 4,
+          "number": "3",
+          "driver": "Max Verstappen",
+          "code": "VER",
+          "team": "Red Bull",
+          "teamColor": "#00007D",
+          "q1": "1:24.635",
+          "q2": "1:24.171",
+          "q3": "1:24.164"
+        },
+        {
+          "pos": 5,
+          "number": "81",
+          "driver": "Oscar Piastri",
+          "code": "PIA",
+          "team": "McLaren",
+          "teamColor": "#FF9900",
+          "q1": "1:25.028",
+          "q2": "1:24.360",
+          "q3": "1:24.222"
+        },
+        {
+          "pos": 6,
+          "number": "44",
+          "driver": "Lewis Hamilton",
+          "code": "HAM",
+          "team": "Ferrari",
+          "teamColor": "#CC0000",
+          "q1": "1:25.000",
+          "q2": "1:24.578",
+          "q3": "1:24.225"
+        },
+        {
+          "pos": 7,
+          "number": "1",
+          "driver": "Lando Norris",
+          "code": "NOR",
+          "team": "McLaren",
+          "teamColor": "#FF9900",
+          "q1": "1:25.303",
+          "q2": "1:24.534",
+          "q3": "1:24.309"
+        },
+        {
+          "pos": 8,
+          "number": "16",
+          "driver": "Charles Leclerc",
+          "code": "LEC",
+          "team": "Ferrari",
+          "teamColor": "#CC0000",
+          "q1": "1:24.980",
+          "q2": "1:24.648",
+          "q3": "1:24.390"
+        },
+        {
+          "pos": 9,
+          "number": "41",
+          "driver": "Arvid Lindblad",
+          "code": "LIN",
+          "team": "RB F1 Team",
+          "teamColor": "#FFFFFF",
+          "q1": "1:25.171",
+          "q2": "1:24.713",
+          "q3": "1:24.966"
+        },
+        {
+          "pos": 10,
+          "number": "30",
+          "driver": "Liam Lawson",
+          "code": "LAW",
+          "team": "RB F1 Team",
+          "teamColor": "#FFFFFF",
+          "q1": "1:25.375",
+          "q2": "1:25.053",
+          "q3": "1:25.219"
+        },
+        {
+          "pos": 11,
+          "number": "10",
+          "driver": "Pierre Gasly",
+          "code": "GAS",
+          "team": "Alpine F1 Team",
+          "teamColor": "#FF6088",
+          "q1": "1:25.503",
+          "q2": "1:25.169"
+        },
+        {
+          "pos": 12,
+          "number": "27",
+          "driver": "Nico Hülkenberg",
+          "code": "HUL",
+          "team": "Audi",
+          "teamColor": "#8F8F8F",
+          "q1": "1:25.414",
+          "q2": "1:25.210"
+        },
+        {
+          "pos": 13,
+          "number": "43",
+          "driver": "Franco Colapinto",
+          "code": "COL",
+          "team": "Alpine F1 Team",
+          "teamColor": "#FF6088",
+          "q1": "1:25.738",
+          "q2": "1:25.320"
+        },
+        {
+          "pos": 14,
+          "number": "87",
+          "driver": "Oliver Bearman",
+          "code": "BEA",
+          "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
+          "q1": "1:25.602",
+          "q2": "1:25.548"
+        },
+        {
+          "pos": 15,
+          "number": "55",
+          "driver": "Carlos Sainz",
+          "code": "SAI",
+          "team": "Williams",
+          "teamColor": "#1C39BB",
+          "q1": "1:26.051",
+          "q2": "1:25.801"
+        },
+        {
+          "pos": 16,
+          "number": "5",
+          "driver": "Gabriel Bortoleto",
+          "code": "BOR",
+          "team": "Audi",
+          "teamColor": "#8F8F8F",
+          "q1": "1:25.476"
+        },
+        {
+          "pos": 17,
+          "number": "23",
+          "driver": "Alexander Albon",
+          "code": "ALB",
+          "team": "Williams",
+          "teamColor": "#1C39BB",
+          "q1": "1:26.102"
+        },
+        {
+          "pos": 18,
+          "number": "51",
+          "driver": "Rafael Camara",
+          "code": "CAM",
+          "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
+          "q1": "1:26.458"
+        },
+        {
+          "pos": 19,
+          "number": "14",
+          "driver": "Fernando Alonso",
+          "code": "ALO",
+          "team": "Aston Martin",
+          "teamColor": "#01796F",
+          "q1": "1:26.513"
+        },
+        {
+          "pos": 20,
+          "number": "18",
+          "driver": "Lance Stroll",
+          "code": "STR",
+          "team": "Aston Martin",
+          "teamColor": "#01796F",
+          "q1": "1:26.810"
+        },
+        {
+          "pos": 21,
+          "number": "77",
+          "driver": "Valtteri Bottas",
+          "code": "BOT",
+          "team": "Cadillac F1 Team",
+          "teamColor": "#000000",
+          "q1": "1:26.851"
+        },
+        {
+          "pos": 22,
+          "number": "11",
+          "driver": "Sergio Pérez",
+          "code": "PER",
+          "team": "Cadillac F1 Team",
+          "teamColor": "#000000",
+          "q1": "1:26.994"
+        }
+      ],
       "videos": [
         {
           "videoId": "_KBOVx0wZi8",
