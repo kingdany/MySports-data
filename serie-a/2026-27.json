@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-12-06T13:01:16.8868468+00:00",
+  "generatedAt": "2026-12-06T15:01:20.4165701+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -43448,7 +43448,7 @@
       "title": "Monza - Como",
       "session": "match",
       "startsAt": "2026-12-05T14:00:00+00:00",
-      "status": "finished",
+      "status": "scheduled",
       "homeTeam": {
         "id": "5911",
         "name": "AC Monza",
@@ -43461,18 +43461,7 @@
         "shortName": "Como",
         "logoUrl": "https://crests.football-data.org/7397.png"
       },
-      "homeScore": 2,
-      "awayScore": 0,
-      "videos": [
-        {
-          "videoId": "M5WLxtRPwWU",
-          "title": "IL MONZA travolge il COMO e vince il derby: Monza-Como 2-0 | Serie A Enilive | DAZN Highlights",
-          "thumbnailUrl": "https://i.ytimg.com/vi/M5WLxtRPwWU/hqdefault.jpg",
-          "publishedAt": "2026-12-05T19:45:59+00:00",
-          "source": "DAZN",
-          "duration": "4:15"
-        }
-      ],
+      "videos": [],
       "details": {
         "version": 2,
         "incidents": [
@@ -43760,7 +43749,7 @@
       "title": "Frosinone - Inter",
       "session": "match",
       "startsAt": "2026-12-05T17:00:00+00:00",
-      "status": "finished",
+      "status": "scheduled",
       "homeTeam": {
         "id": "470",
         "name": "Frosinone Calcio",
@@ -43773,18 +43762,7 @@
         "shortName": "Inter",
         "logoUrl": "https://crests.football-data.org/108.png"
       },
-      "homeScore": 4,
-      "awayScore": 4,
-      "videos": [
-        {
-          "videoId": "siiKzbyoDQk",
-          "title": "ZERBIN quasi eroico, ma ESPOSITO la rimonta: Frosinone-Inter 4-4 | Serie A Enilive | DAZN Highlights",
-          "thumbnailUrl": "https://i.ytimg.com/vi/siiKzbyoDQk/hqdefault.jpg",
-          "publishedAt": "2026-12-05T21:57:10+00:00",
-          "source": "DAZN",
-          "duration": "4:01"
-        }
-      ],
+      "videos": [],
       "details": {
         "version": 2,
         "incidents": [
@@ -44128,7 +44106,7 @@
       "title": "Napoli - Lecce",
       "session": "match",
       "startsAt": "2026-12-05T19:45:00+00:00",
-      "status": "finished",
+      "status": "scheduled",
       "homeTeam": {
         "id": "113",
         "name": "SSC Napoli",
@@ -44141,18 +44119,7 @@
         "shortName": "Lecce",
         "logoUrl": "https://crests.football-data.org/5890.png"
       },
-      "homeScore": 0,
-      "awayScore": 1,
-      "videos": [
-        {
-          "videoId": "-w_cg4lzd4o",
-          "title": "TONFO NAPOLI, MCTOMINAY sbaglia il RIGORE: Napoli-Lecce 0-1 | Serie A EniLive | DAZN Highlights",
-          "thumbnailUrl": "https://i.ytimg.com/vi/-w_cg4lzd4o/hqdefault.jpg",
-          "publishedAt": "2026-12-06T00:45:08+00:00",
-          "source": "DAZN",
-          "duration": "4:08"
-        }
-      ],
+      "videos": [],
       "details": {
         "version": 2,
         "incidents": [
@@ -44439,7 +44406,7 @@
       "title": "Genoa - Torino",
       "session": "match",
       "startsAt": "2026-12-06T11:30:00+00:00",
-      "status": "live",
+      "status": "scheduled",
       "homeTeam": {
         "id": "107",
         "name": "Genoa CFC",
@@ -50416,10 +50383,10 @@
           "posText": "11",
           "name": "Genoa",
           "code": "GEN",
-          "points": 16,
+          "points": 17,
           "wins": 5,
-          "played": 13,
-          "draws": 1,
+          "played": 14,
+          "draws": 2,
           "losses": 7,
           "goalDifference": -7
         },
@@ -50440,10 +50407,10 @@
           "posText": "13",
           "name": "Torino",
           "code": "TOR",
-          "points": 14,
+          "points": 15,
           "wins": 4,
-          "played": 13,
-          "draws": 2,
+          "played": 14,
+          "draws": 3,
           "losses": 7,
           "goalDifference": -4
         },
@@ -50557,6 +50524,13 @@
         {
           "pos": 3,
           "posText": "3",
+          "name": "Nikola Krstović",
+          "team": "Atalanta",
+          "points": 9
+        },
+        {
+          "pos": 3,
+          "posText": "3",
           "name": "Marcus Thuram-Ulien",
           "team": "Inter",
           "points": 9
@@ -50566,13 +50540,6 @@
           "posText": "4",
           "name": "Francesco Esposito",
           "team": "Inter",
-          "points": 8
-        },
-        {
-          "pos": 4,
-          "posText": "4",
-          "name": "Nikola Krstović",
-          "team": "Atalanta",
           "points": 8
         },
         {
