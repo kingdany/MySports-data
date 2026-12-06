@@ -1,7 +1,7 @@
 {
   "competition": "f1",
   "season": "2026",
-  "generatedAt": "2026-12-06T15:01:20.4165701+00:00",
+  "generatedAt": "2026-12-06T17:01:22.7663818+00:00",
   "events": [
     {
       "id": "f1-2026-1-fp1",
@@ -2792,7 +2792,7 @@
       "round": 4,
       "title": "Miami Grand Prix",
       "session": "race",
-      "startsAt": "2026-05-03T20:00:00+00:00",
+      "startsAt": "2026-05-03T17:00:00+00:00",
       "venue": "Miami International Autodrome",
       "city": "Miami",
       "country": "USA",
@@ -14735,8 +14735,17 @@
       "venue": "Yas Marina Circuit",
       "city": "Abu Dhabi",
       "country": "UAE",
-      "status": "live",
-      "videos": []
+      "status": "finished",
+      "videos": [
+        {
+          "videoId": "7dRlrEMmW1A",
+          "title": "F1, GP di Abu Dhabi: gli highlights dell'ultima gara della stagione di F1 2026",
+          "thumbnailUrl": "https://i.ytimg.com/vi/7dRlrEMmW1A/hqdefault.jpg",
+          "publishedAt": "2026-12-06T15:57:45+00:00",
+          "source": "Sky Sport F1",
+          "duration": "3:36"
+        }
+      ]
     }
   ],
   "standings": [
