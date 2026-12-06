@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-12-06T21:01:12.7242147+00:00",
+  "generatedAt": "2026-12-06T23:01:15.4270807+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -45385,7 +45385,7 @@
       "title": "Milan - Parma",
       "session": "match",
       "startsAt": "2026-12-06T19:45:00+00:00",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "98",
         "name": "AC Milan",
@@ -45398,7 +45398,295 @@
         "shortName": "Parma",
         "logoUrl": "https://crests.football-data.org/112.png"
       },
-      "videos": []
+      "homeScore": 1,
+      "awayScore": 0,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 49,
+            "type": "yellow",
+            "side": "away",
+            "player": "Abdoulaye Ndiaye",
+            "short": "Ndiaye"
+          },
+          {
+            "minute": 70,
+            "type": "yellow",
+            "side": "away",
+            "player": "Giovanni Fabbian",
+            "short": "Fabbian"
+          },
+          {
+            "minute": 83,
+            "type": "goal",
+            "side": "home",
+            "player": "Ardon Jashari",
+            "short": "Jashari"
+          },
+          {
+            "minute": 90,
+            "addedTime": 5,
+            "type": "red",
+            "side": "away",
+            "player": "Giovanni Fabbian",
+            "short": "Fabbian"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 16,
+              "name": "Mike Maignan",
+              "short": "Maignan"
+            },
+            {
+              "number": 5,
+              "name": "Koni De Winter",
+              "short": "De Winter"
+            },
+            {
+              "number": 13,
+              "name": "Sankhoun Diawara",
+              "short": "Diawara"
+            },
+            {
+              "number": 23,
+              "name": "Fikayo Tomori",
+              "short": "Tomori"
+            },
+            {
+              "number": 80,
+              "name": "Yunus Musah",
+              "short": "Musah"
+            },
+            {
+              "number": 14,
+              "name": "Luka Modric",
+              "short": "Modric"
+            },
+            {
+              "number": 33,
+              "name": "Davide Bartesaghi",
+              "short": "Bartesaghi"
+            },
+            {
+              "number": 22,
+              "name": "Diego Moreira",
+              "short": "Moreira"
+            },
+            {
+              "number": 9,
+              "name": "Gonçalo Ramos",
+              "short": "Ramos"
+            },
+            {
+              "number": 11,
+              "name": "Christian Pulisic",
+              "short": "Pulisic"
+            },
+            {
+              "number": 12,
+              "name": "Adrien Rabiot",
+              "short": "Rabiot"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 56,
+              "in": {
+                "number": 70,
+                "name": "Alphadjo Cissè",
+                "short": "Cissè"
+              },
+              "out": {
+                "number": 80,
+                "name": "Yunus Musah",
+                "short": "Musah"
+              }
+            },
+            {
+              "minute": 57,
+              "in": {
+                "number": 20,
+                "name": "Omari Hutchinson",
+                "short": "Hutchinson"
+              },
+              "out": {
+                "number": 33,
+                "name": "Davide Bartesaghi",
+                "short": "Bartesaghi"
+              }
+            },
+            {
+              "minute": 68,
+              "in": {
+                "number": 30,
+                "name": "Ardon Jashari",
+                "short": "Jashari"
+              },
+              "out": {
+                "number": 12,
+                "name": "Adrien Rabiot",
+                "short": "Rabiot"
+              }
+            },
+            {
+              "minute": 82,
+              "in": {
+                "number": 73,
+                "name": "Francesco Camarda",
+                "short": "Camarda"
+              },
+              "out": {
+                "number": 11,
+                "name": "Christian Pulisic",
+                "short": "Pulisic"
+              }
+            },
+            {
+              "minute": 82,
+              "in": {
+                "number": 31,
+                "name": "Strahinja Pavlovic",
+                "short": "Pavlovic"
+              },
+              "out": {
+                "number": 23,
+                "name": "Fikayo Tomori",
+                "short": "Tomori"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 30,
+              "name": "Giovanni Daffara",
+              "short": "Daffara"
+            },
+            {
+              "number": 37,
+              "name": "Mariano Troilo",
+              "short": "Troilo"
+            },
+            {
+              "number": 3,
+              "name": "Abdoulaye Ndiaye",
+              "short": "Ndiaye"
+            },
+            {
+              "number": 34,
+              "name": "Diego Carlos",
+              "short": "Carlos"
+            },
+            {
+              "number": 16,
+              "name": "Mandela Keita",
+              "short": "Keita"
+            },
+            {
+              "number": 32,
+              "name": "Christian Ordoñez",
+              "short": "Ordoñez"
+            },
+            {
+              "number": 41,
+              "name": "Hans Nicolussi Caviglia",
+              "short": "Nicolussi Caviglia"
+            },
+            {
+              "number": 14,
+              "name": "Emanuele Valeri",
+              "short": "Valeri"
+            },
+            {
+              "number": 15,
+              "name": "Enrico Del Prato",
+              "short": "Del Prato"
+            },
+            {
+              "number": 76,
+              "name": "Simone Lontani",
+              "short": "Lontani"
+            },
+            {
+              "number": 23,
+              "name": "Nesta Elphege",
+              "short": "Elphege"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 58,
+              "in": {
+                "number": 80,
+                "name": "Giovanni Fabbian",
+                "short": "Fabbian"
+              },
+              "out": {
+                "number": 76,
+                "name": "Simone Lontani",
+                "short": "Lontani"
+              }
+            },
+            {
+              "minute": 68,
+              "in": {
+                "number": 19,
+                "name": "El Bilal Toure",
+                "short": "Toure"
+              },
+              "out": {
+                "number": 32,
+                "name": "Christian Ordoñez",
+                "short": "Ordoñez"
+              }
+            },
+            {
+              "minute": 68,
+              "in": {
+                "number": 4,
+                "name": "Vincent Sierro",
+                "short": "Sierro"
+              },
+              "out": {
+                "number": 41,
+                "name": "Hans Nicolussi Caviglia",
+                "short": "Nicolussi Caviglia"
+              }
+            },
+            {
+              "minute": 85,
+              "in": {
+                "number": 20,
+                "name": "Matija Frigan",
+                "short": "Frigan"
+              },
+              "out": {
+                "number": 23,
+                "name": "Nesta Elphege",
+                "short": "Elphege"
+              }
+            },
+            {
+              "minute": 85,
+              "in": {
+                "number": 11,
+                "name": "Pontus Almqvist",
+                "short": "Almqvist"
+              },
+              "out": {
+                "number": 34,
+                "name": "Diego Carlos",
+                "short": "Carlos"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "serie-a-2026-27-558506",
@@ -51206,12 +51494,12 @@
           "posText": "4",
           "name": "Milan",
           "code": "MIL",
-          "points": 30,
-          "wins": 9,
-          "played": 13,
+          "points": 33,
+          "wins": 10,
+          "played": 14,
           "draws": 3,
           "losses": 1,
-          "goalDifference": 15,
+          "goalDifference": 16,
           "zone": "champions"
         },
         {
@@ -51392,10 +51680,10 @@
           "code": "PAR",
           "points": 8,
           "wins": 2,
-          "played": 13,
+          "played": 14,
           "draws": 2,
-          "losses": 9,
-          "goalDifference": -15,
+          "losses": 10,
+          "goalDifference": -16,
           "zone": "relegation"
         },
         {
