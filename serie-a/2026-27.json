@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-12-06T17:01:22.7663818+00:00",
+  "generatedAt": "2026-12-06T19:01:23.959124+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -45062,7 +45062,7 @@
       "title": "Juventus - Udinese",
       "session": "match",
       "startsAt": "2026-12-06T17:00:00+00:00",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "109",
         "name": "Juventus FC",
@@ -45075,7 +45075,307 @@
         "shortName": "Udinese",
         "logoUrl": "https://crests.football-data.org/115.png"
       },
-      "videos": []
+      "homeScore": 4,
+      "awayScore": 0,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 17,
+            "type": "ownGoal",
+            "side": "home",
+            "player": "Christian Kabasele",
+            "short": "Kabasele"
+          },
+          {
+            "minute": 24,
+            "type": "yellow",
+            "side": "away",
+            "player": "Hassane Kamara",
+            "short": "Kamara"
+          },
+          {
+            "minute": 51,
+            "type": "goal",
+            "side": "home",
+            "player": "Nick Woltemade",
+            "short": "Woltemade"
+          },
+          {
+            "minute": 58,
+            "type": "yellow",
+            "side": "away",
+            "player": "Bayo Youssouf",
+            "short": "Youssouf"
+          },
+          {
+            "minute": 77,
+            "type": "goal",
+            "side": "home",
+            "player": "Kerim Alajbegovic",
+            "short": "Alajbegovic"
+          },
+          {
+            "minute": 80,
+            "type": "goal",
+            "side": "home",
+            "player": "Jérémie Boga",
+            "short": "Boga"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 25,
+              "name": "Guglielmo Vicario",
+              "short": "Vicario"
+            },
+            {
+              "number": 3,
+              "name": "Bremer"
+            },
+            {
+              "number": 6,
+              "name": "Lloyd Kelly",
+              "short": "Kelly"
+            },
+            {
+              "number": 15,
+              "name": "Pierre Kalulu",
+              "short": "Kalulu"
+            },
+            {
+              "number": 8,
+              "name": "Teun Koopmeiners",
+              "short": "Koopmeiners"
+            },
+            {
+              "number": 22,
+              "name": "Weston McKennie",
+              "short": "McKennie"
+            },
+            {
+              "number": 20,
+              "name": "Andrea Cambiaso",
+              "short": "Cambiaso"
+            },
+            {
+              "number": 2,
+              "name": "Zeki Çelik",
+              "short": "Çelik"
+            },
+            {
+              "number": 27,
+              "name": "Nick Woltemade",
+              "short": "Woltemade"
+            },
+            {
+              "number": 17,
+              "name": "Kerim Alajbegovic",
+              "short": "Alajbegovic"
+            },
+            {
+              "number": 7,
+              "name": "Francisco Conceição",
+              "short": "Conceição"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 70,
+              "in": {
+                "number": 4,
+                "name": "Federico Gatti",
+                "short": "Gatti"
+              },
+              "out": {
+                "number": 20,
+                "name": "Andrea Cambiaso",
+                "short": "Cambiaso"
+              }
+            },
+            {
+              "minute": 70,
+              "in": {
+                "number": 31,
+                "name": "Nico González",
+                "short": "González"
+              },
+              "out": {
+                "number": 7,
+                "name": "Francisco Conceição",
+                "short": "Conceição"
+              }
+            },
+            {
+              "minute": 78,
+              "in": {
+                "number": 13,
+                "name": "Jérémie Boga",
+                "short": "Boga"
+              },
+              "out": {
+                "number": 27,
+                "name": "Nick Woltemade",
+                "short": "Woltemade"
+              }
+            },
+            {
+              "minute": 83,
+              "in": {
+                "number": 29,
+                "name": "Pape Matar Sarr",
+                "short": "Sarr"
+              },
+              "out": {
+                "number": 8,
+                "name": "Teun Koopmeiners",
+                "short": "Koopmeiners"
+              }
+            },
+            {
+              "minute": 83,
+              "in": {
+                "number": 18,
+                "name": "Jeff Ekhator",
+                "short": "Ekhator"
+              },
+              "out": {
+                "number": 17,
+                "name": "Kerim Alajbegovic",
+                "short": "Alajbegovic"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 40,
+              "name": "Maduka Okoye",
+              "short": "Okoye"
+            },
+            {
+              "number": 27,
+              "name": "Christian Kabasele",
+              "short": "Kabasele"
+            },
+            {
+              "number": 28,
+              "name": "Oumar Solet",
+              "short": "Solet"
+            },
+            {
+              "number": 14,
+              "name": "James Abankwah",
+              "short": "Abankwah"
+            },
+            {
+              "number": 6,
+              "name": "Oier Zarraga",
+              "short": "Zarraga"
+            },
+            {
+              "number": 4,
+              "name": "Sandi Lovric",
+              "short": "Lovric"
+            },
+            {
+              "number": 8,
+              "name": "Jesper Karlström",
+              "short": "Karlström"
+            },
+            {
+              "number": 11,
+              "name": "Hassane Kamara",
+              "short": "Kamara"
+            },
+            {
+              "number": 23,
+              "name": "Mërgim Vojvoda",
+              "short": "Vojvoda"
+            },
+            {
+              "number": 32,
+              "name": "Jurgen Ekkelenkamp",
+              "short": "Ekkelenkamp"
+            },
+            {
+              "number": 10,
+              "name": "Nicolò Zaniolo",
+              "short": "Zaniolo"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "in": {
+                "number": 15,
+                "name": "Bayo Youssouf",
+                "short": "Youssouf"
+              },
+              "out": {
+                "number": 6,
+                "name": "Oier Zarraga",
+                "short": "Zarraga"
+              }
+            },
+            {
+              "minute": 61,
+              "in": {
+                "number": 20,
+                "name": "Juan David Arizala",
+                "short": "Arizala"
+              },
+              "out": {
+                "number": 11,
+                "name": "Hassane Kamara",
+                "short": "Kamara"
+              }
+            },
+            {
+              "minute": 61,
+              "in": {
+                "number": 5,
+                "name": "David Alaba",
+                "short": "Alaba"
+              },
+              "out": {
+                "number": 8,
+                "name": "Jesper Karlström",
+                "short": "Karlström"
+              }
+            },
+            {
+              "minute": 72,
+              "in": {
+                "number": 46,
+                "name": "Unai Gómez",
+                "short": "Gómez"
+              },
+              "out": {
+                "number": 4,
+                "name": "Sandi Lovric",
+                "short": "Lovric"
+              }
+            },
+            {
+              "minute": 83,
+              "in": {
+                "number": 16,
+                "name": "Matteo Palma",
+                "short": "Palma"
+              },
+              "out": {
+                "number": 23,
+                "name": "Mërgim Vojvoda",
+                "short": "Vojvoda"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "serie-a-2026-27-558505",
@@ -50943,6 +51243,18 @@
         {
           "pos": 7,
           "posText": "7",
+          "name": "Juventus",
+          "code": "JUV",
+          "points": 24,
+          "wins": 7,
+          "played": 14,
+          "draws": 3,
+          "losses": 4,
+          "goalDifference": 8
+        },
+        {
+          "pos": 8,
+          "posText": "8",
           "name": "Bologna",
           "code": "BOL",
           "points": 22,
@@ -50951,18 +51263,6 @@
           "draws": 4,
           "losses": 4,
           "goalDifference": 3
-        },
-        {
-          "pos": 8,
-          "posText": "8",
-          "name": "Juventus",
-          "code": "JUV",
-          "points": 21,
-          "wins": 6,
-          "played": 13,
-          "draws": 3,
-          "losses": 4,
-          "goalDifference": 4
         },
         {
           "pos": 9,
@@ -51063,18 +51363,6 @@
         {
           "pos": 17,
           "posText": "17",
-          "name": "Udinese",
-          "code": "UDI",
-          "points": 9,
-          "wins": 2,
-          "played": 13,
-          "draws": 3,
-          "losses": 8,
-          "goalDifference": -12
-        },
-        {
-          "pos": 18,
-          "posText": "18",
           "name": "Sassuolo",
           "code": "SAS",
           "points": 9,
@@ -51082,7 +51370,19 @@
           "played": 13,
           "draws": 3,
           "losses": 8,
-          "goalDifference": -15,
+          "goalDifference": -15
+        },
+        {
+          "pos": 18,
+          "posText": "18",
+          "name": "Udinese",
+          "code": "UDI",
+          "points": 9,
+          "wins": 2,
+          "played": 14,
+          "draws": 3,
+          "losses": 9,
+          "goalDifference": -16,
           "zone": "relegation"
         },
         {

@@ -1,6 +1,329 @@
 {
-  "generatedAt": "2026-12-06T17:01:22.7663818+00:00",
+  "generatedAt": "2026-12-06T19:01:23.959124+00:00",
   "events": [
+    {
+      "id": "serie-a-2026-27-558500",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 14,
+      "title": "Juventus - Udinese",
+      "session": "match",
+      "startsAt": "2026-12-06T17:00:00+00:00",
+      "status": "finished",
+      "homeTeam": {
+        "id": "109",
+        "name": "Juventus FC",
+        "shortName": "Juventus",
+        "logoUrl": "https://crests.football-data.org/109.png"
+      },
+      "awayTeam": {
+        "id": "115",
+        "name": "Udinese Calcio",
+        "shortName": "Udinese",
+        "logoUrl": "https://crests.football-data.org/115.png"
+      },
+      "homeScore": 4,
+      "awayScore": 0,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 17,
+            "type": "ownGoal",
+            "side": "home",
+            "player": "Christian Kabasele",
+            "short": "Kabasele"
+          },
+          {
+            "minute": 24,
+            "type": "yellow",
+            "side": "away",
+            "player": "Hassane Kamara",
+            "short": "Kamara"
+          },
+          {
+            "minute": 51,
+            "type": "goal",
+            "side": "home",
+            "player": "Nick Woltemade",
+            "short": "Woltemade"
+          },
+          {
+            "minute": 58,
+            "type": "yellow",
+            "side": "away",
+            "player": "Bayo Youssouf",
+            "short": "Youssouf"
+          },
+          {
+            "minute": 77,
+            "type": "goal",
+            "side": "home",
+            "player": "Kerim Alajbegovic",
+            "short": "Alajbegovic"
+          },
+          {
+            "minute": 80,
+            "type": "goal",
+            "side": "home",
+            "player": "Jérémie Boga",
+            "short": "Boga"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 25,
+              "name": "Guglielmo Vicario",
+              "short": "Vicario"
+            },
+            {
+              "number": 3,
+              "name": "Bremer"
+            },
+            {
+              "number": 6,
+              "name": "Lloyd Kelly",
+              "short": "Kelly"
+            },
+            {
+              "number": 15,
+              "name": "Pierre Kalulu",
+              "short": "Kalulu"
+            },
+            {
+              "number": 8,
+              "name": "Teun Koopmeiners",
+              "short": "Koopmeiners"
+            },
+            {
+              "number": 22,
+              "name": "Weston McKennie",
+              "short": "McKennie"
+            },
+            {
+              "number": 20,
+              "name": "Andrea Cambiaso",
+              "short": "Cambiaso"
+            },
+            {
+              "number": 2,
+              "name": "Zeki Çelik",
+              "short": "Çelik"
+            },
+            {
+              "number": 27,
+              "name": "Nick Woltemade",
+              "short": "Woltemade"
+            },
+            {
+              "number": 17,
+              "name": "Kerim Alajbegovic",
+              "short": "Alajbegovic"
+            },
+            {
+              "number": 7,
+              "name": "Francisco Conceição",
+              "short": "Conceição"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 70,
+              "in": {
+                "number": 4,
+                "name": "Federico Gatti",
+                "short": "Gatti"
+              },
+              "out": {
+                "number": 20,
+                "name": "Andrea Cambiaso",
+                "short": "Cambiaso"
+              }
+            },
+            {
+              "minute": 70,
+              "in": {
+                "number": 31,
+                "name": "Nico González",
+                "short": "González"
+              },
+              "out": {
+                "number": 7,
+                "name": "Francisco Conceição",
+                "short": "Conceição"
+              }
+            },
+            {
+              "minute": 78,
+              "in": {
+                "number": 13,
+                "name": "Jérémie Boga",
+                "short": "Boga"
+              },
+              "out": {
+                "number": 27,
+                "name": "Nick Woltemade",
+                "short": "Woltemade"
+              }
+            },
+            {
+              "minute": 83,
+              "in": {
+                "number": 29,
+                "name": "Pape Matar Sarr",
+                "short": "Sarr"
+              },
+              "out": {
+                "number": 8,
+                "name": "Teun Koopmeiners",
+                "short": "Koopmeiners"
+              }
+            },
+            {
+              "minute": 83,
+              "in": {
+                "number": 18,
+                "name": "Jeff Ekhator",
+                "short": "Ekhator"
+              },
+              "out": {
+                "number": 17,
+                "name": "Kerim Alajbegovic",
+                "short": "Alajbegovic"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 40,
+              "name": "Maduka Okoye",
+              "short": "Okoye"
+            },
+            {
+              "number": 27,
+              "name": "Christian Kabasele",
+              "short": "Kabasele"
+            },
+            {
+              "number": 28,
+              "name": "Oumar Solet",
+              "short": "Solet"
+            },
+            {
+              "number": 14,
+              "name": "James Abankwah",
+              "short": "Abankwah"
+            },
+            {
+              "number": 6,
+              "name": "Oier Zarraga",
+              "short": "Zarraga"
+            },
+            {
+              "number": 4,
+              "name": "Sandi Lovric",
+              "short": "Lovric"
+            },
+            {
+              "number": 8,
+              "name": "Jesper Karlström",
+              "short": "Karlström"
+            },
+            {
+              "number": 11,
+              "name": "Hassane Kamara",
+              "short": "Kamara"
+            },
+            {
+              "number": 23,
+              "name": "Mërgim Vojvoda",
+              "short": "Vojvoda"
+            },
+            {
+              "number": 32,
+              "name": "Jurgen Ekkelenkamp",
+              "short": "Ekkelenkamp"
+            },
+            {
+              "number": 10,
+              "name": "Nicolò Zaniolo",
+              "short": "Zaniolo"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "in": {
+                "number": 15,
+                "name": "Bayo Youssouf",
+                "short": "Youssouf"
+              },
+              "out": {
+                "number": 6,
+                "name": "Oier Zarraga",
+                "short": "Zarraga"
+              }
+            },
+            {
+              "minute": 61,
+              "in": {
+                "number": 20,
+                "name": "Juan David Arizala",
+                "short": "Arizala"
+              },
+              "out": {
+                "number": 11,
+                "name": "Hassane Kamara",
+                "short": "Kamara"
+              }
+            },
+            {
+              "minute": 61,
+              "in": {
+                "number": 5,
+                "name": "David Alaba",
+                "short": "Alaba"
+              },
+              "out": {
+                "number": 8,
+                "name": "Jesper Karlström",
+                "short": "Karlström"
+              }
+            },
+            {
+              "minute": 72,
+              "in": {
+                "number": 46,
+                "name": "Unai Gómez",
+                "short": "Gómez"
+              },
+              "out": {
+                "number": 4,
+                "name": "Sandi Lovric",
+                "short": "Lovric"
+              }
+            },
+            {
+              "minute": 83,
+              "in": {
+                "number": 16,
+                "name": "Matteo Palma",
+                "short": "Palma"
+              },
+              "out": {
+                "number": 23,
+                "name": "Mërgim Vojvoda",
+                "short": "Vojvoda"
+              }
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "serie-a-2026-27-558504",
       "competition": "serie-a",
@@ -351,6 +674,228 @@
       "city": "Abu Dhabi",
       "country": "UAE",
       "status": "finished",
+      "result": [
+        {
+          "pos": 1,
+          "number": "3",
+          "driver": "Max Verstappen",
+          "code": "VER",
+          "team": "Red Bull",
+          "teamColor": "#00007D",
+          "time": "1:27:36.635",
+          "points": 25
+        },
+        {
+          "pos": 2,
+          "number": "81",
+          "driver": "Oscar Piastri",
+          "code": "PIA",
+          "team": "McLaren",
+          "teamColor": "#FF9900",
+          "time": "+1.672",
+          "points": 18
+        },
+        {
+          "pos": 3,
+          "number": "12",
+          "driver": "Andrea Kimi Antonelli",
+          "code": "ANT",
+          "team": "Mercedes",
+          "teamColor": "#C0C0C0",
+          "time": "+2.315",
+          "points": 15
+        },
+        {
+          "pos": 4,
+          "number": "1",
+          "driver": "Lando Norris",
+          "code": "NOR",
+          "team": "McLaren",
+          "teamColor": "#FF9900",
+          "time": "+8.790",
+          "points": 12
+        },
+        {
+          "pos": 5,
+          "number": "63",
+          "driver": "George Russell",
+          "code": "RUS",
+          "team": "Mercedes",
+          "teamColor": "#C0C0C0",
+          "time": "+9.533",
+          "points": 10
+        },
+        {
+          "pos": 6,
+          "number": "44",
+          "driver": "Lewis Hamilton",
+          "code": "HAM",
+          "team": "Ferrari",
+          "teamColor": "#CC0000",
+          "time": "+15.802",
+          "points": 8
+        },
+        {
+          "pos": 7,
+          "number": "16",
+          "driver": "Charles Leclerc",
+          "code": "LEC",
+          "team": "Ferrari",
+          "teamColor": "#CC0000",
+          "time": "+17.050",
+          "points": 6
+        },
+        {
+          "pos": 8,
+          "number": "6",
+          "driver": "Isack Hadjar",
+          "code": "HAD",
+          "team": "Red Bull",
+          "teamColor": "#00007D",
+          "time": "+23.772",
+          "points": 4
+        },
+        {
+          "pos": 9,
+          "number": "10",
+          "driver": "Pierre Gasly",
+          "code": "GAS",
+          "team": "Alpine F1 Team",
+          "teamColor": "#FF6088",
+          "time": "+1:14.443",
+          "points": 2
+        },
+        {
+          "pos": 10,
+          "number": "87",
+          "driver": "Oliver Bearman",
+          "code": "BEA",
+          "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
+          "time": "+1:23.174",
+          "points": 1
+        },
+        {
+          "pos": 11,
+          "number": "43",
+          "driver": "Franco Colapinto",
+          "code": "COL",
+          "team": "Alpine F1 Team",
+          "teamColor": "#FF6088",
+          "time": "+1:25.366",
+          "points": 0
+        },
+        {
+          "pos": 12,
+          "number": "27",
+          "driver": "Nico Hülkenberg",
+          "code": "HUL",
+          "team": "Audi",
+          "teamColor": "#8F8F8F",
+          "time": "+1:26.310",
+          "points": 0
+        },
+        {
+          "pos": 13,
+          "number": "30",
+          "driver": "Liam Lawson",
+          "code": "LAW",
+          "team": "RB F1 Team",
+          "teamColor": "#FFFFFF",
+          "time": "+1:26.852",
+          "points": 0
+        },
+        {
+          "pos": 14,
+          "number": "55",
+          "driver": "Carlos Sainz",
+          "code": "SAI",
+          "team": "Williams",
+          "teamColor": "#1C39BB",
+          "time": "+25.512",
+          "points": 0
+        },
+        {
+          "pos": 15,
+          "number": "51",
+          "driver": "Rafael Camara",
+          "code": "CAM",
+          "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
+          "time": "+27.573",
+          "points": 0
+        },
+        {
+          "pos": 16,
+          "number": "14",
+          "driver": "Fernando Alonso",
+          "code": "ALO",
+          "team": "Aston Martin",
+          "teamColor": "#01796F",
+          "time": "+28.556",
+          "points": 0
+        },
+        {
+          "pos": 17,
+          "number": "23",
+          "driver": "Alexander Albon",
+          "code": "ALB",
+          "team": "Williams",
+          "teamColor": "#1C39BB",
+          "time": "+29.295",
+          "points": 0
+        },
+        {
+          "pos": 18,
+          "number": "18",
+          "driver": "Lance Stroll",
+          "code": "STR",
+          "team": "Aston Martin",
+          "teamColor": "#01796F",
+          "time": "+47.508",
+          "points": 0
+        },
+        {
+          "pos": 19,
+          "number": "11",
+          "driver": "Sergio Pérez",
+          "code": "PER",
+          "team": "Cadillac F1 Team",
+          "teamColor": "#000000",
+          "time": "+11.733",
+          "points": 0
+        },
+        {
+          "pos": 20,
+          "number": "5",
+          "driver": "Gabriel Bortoleto",
+          "code": "BOR",
+          "team": "Audi",
+          "teamColor": "#8F8F8F",
+          "time": "Retired",
+          "points": 0
+        },
+        {
+          "pos": 21,
+          "number": "77",
+          "driver": "Valtteri Bottas",
+          "code": "BOT",
+          "team": "Cadillac F1 Team",
+          "teamColor": "#000000",
+          "time": "Retired",
+          "points": 0
+        },
+        {
+          "pos": 22,
+          "number": "41",
+          "driver": "Arvid Lindblad",
+          "code": "LIN",
+          "team": "RB F1 Team",
+          "teamColor": "#FFFFFF",
+          "time": "Retired",
+          "points": 0
+        }
+      ],
       "videos": [
         {
           "videoId": "7dRlrEMmW1A",
@@ -26066,47 +26611,6 @@
           ]
         }
       }
-    },
-    {
-      "id": "atp-finals-2026-187529",
-      "competition": "atp-finals",
-      "season": "2026",
-      "stage": "final",
-      "title": "A. Zverev - C. Alcaraz",
-      "session": "match",
-      "startsAt": "2026-11-22T17:15:00+00:00",
-      "venue": "Inalpi Arena",
-      "city": "Torino",
-      "country": "Italia",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-2375",
-        "name": "Alexander Zverev",
-        "shortName": "A. Zverev",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
-      },
-      "awayTeam": {
-        "id": "espn-3782",
-        "name": "Carlos Alcaraz",
-        "shortName": "C. Alcaraz",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
-      },
-      "homeScore": 0,
-      "awayScore": 2,
-      "videos": [],
-      "sets": [
-        {
-          "home": 2,
-          "away": 6
-        },
-        {
-          "home": 6,
-          "away": 7,
-          "homeTiebreak": 7,
-          "awayTiebreak": 9
-        }
-      ],
-      "winner": "away"
     }
   ]
 }
