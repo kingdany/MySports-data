@@ -1,6 +1,328 @@
 {
-  "generatedAt": "2026-12-07T21:01:27.5864382+00:00",
+  "generatedAt": "2026-12-07T23:01:26.1513323+00:00",
   "events": [
+    {
+      "id": "serie-a-2026-27-558503",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 14,
+      "title": "Fiorentina - Cagliari",
+      "session": "match",
+      "startsAt": "2026-12-07T19:45:00+00:00",
+      "status": "finished",
+      "homeTeam": {
+        "id": "99",
+        "name": "ACF Fiorentina",
+        "shortName": "Fiorentina",
+        "logoUrl": "https://crests.football-data.org/99.png"
+      },
+      "awayTeam": {
+        "id": "104",
+        "name": "Cagliari Calcio",
+        "shortName": "Cagliari",
+        "logoUrl": "https://crests.football-data.org/104.png"
+      },
+      "homeScore": 3,
+      "awayScore": 1,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 14,
+            "type": "goal",
+            "side": "away",
+            "player": "Michel Adopo",
+            "short": "Adopo"
+          },
+          {
+            "minute": 39,
+            "type": "goal",
+            "side": "home",
+            "player": "Mateo Pellegrino",
+            "short": "Pellegrino"
+          },
+          {
+            "minute": 44,
+            "type": "goal",
+            "side": "home",
+            "player": "Mateo Pellegrino",
+            "short": "Pellegrino"
+          },
+          {
+            "minute": 52,
+            "type": "yellow",
+            "side": "away",
+            "player": "Alessandro Deiola",
+            "short": "Deiola"
+          },
+          {
+            "minute": 65,
+            "type": "yellow",
+            "side": "home",
+            "player": "Pedro Gonçalves",
+            "short": "Gonçalves"
+          },
+          {
+            "minute": 70,
+            "type": "yellow",
+            "side": "away",
+            "player": "Alessandro Romano",
+            "short": "Romano"
+          },
+          {
+            "minute": 87,
+            "type": "red",
+            "side": "away",
+            "player": "Paul Mendy",
+            "short": "Mendy"
+          },
+          {
+            "minute": 90,
+            "addedTime": 2,
+            "type": "goal",
+            "side": "home",
+            "player": "Christ Inao Oulaï",
+            "short": "Inao Oulaï"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 43,
+              "name": "David de Gea",
+              "short": "de Gea"
+            },
+            {
+              "number": 6,
+              "name": "Luca Ranieri",
+              "short": "Ranieri"
+            },
+            {
+              "number": 3,
+              "name": "Radu Dragusin",
+              "short": "Dragusin"
+            },
+            {
+              "number": 21,
+              "name": "Víctor Valdepeñas",
+              "short": "Valdepeñas"
+            },
+            {
+              "number": 20,
+              "name": "Álex Jiménez",
+              "short": "Jiménez"
+            },
+            {
+              "number": 42,
+              "name": "Christ Inao Oulaï",
+              "short": "Inao Oulaï"
+            },
+            {
+              "number": 4,
+              "name": "Marco Brescianini",
+              "short": "Brescianini"
+            },
+            {
+              "number": 27,
+              "name": "Cher Ndour",
+              "short": "Ndour"
+            },
+            {
+              "number": 32,
+              "name": "Mateo Pellegrino",
+              "short": "Pellegrino"
+            },
+            {
+              "number": 28,
+              "name": "Pedro Gonçalves",
+              "short": "Gonçalves"
+            },
+            {
+              "number": 30,
+              "name": "Franco Mastantuono",
+              "short": "Mastantuono"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 30,
+              "in": {
+                "number": 17,
+                "name": "João Mário"
+              },
+              "out": {
+                "number": 21,
+                "name": "Víctor Valdepeñas",
+                "short": "Valdepeñas"
+              }
+            },
+            {
+              "minute": 76,
+              "in": {
+                "number": 14,
+                "name": "Arthur Atta",
+                "short": "Atta"
+              },
+              "out": {
+                "number": 30,
+                "name": "Franco Mastantuono",
+                "short": "Mastantuono"
+              }
+            },
+            {
+              "minute": 76,
+              "in": {
+                "number": 25,
+                "name": "Alieu Njie",
+                "short": "Njie"
+              },
+              "out": {
+                "number": 28,
+                "name": "Pedro Gonçalves",
+                "short": "Gonçalves"
+              }
+            },
+            {
+              "minute": 88,
+              "in": {
+                "number": 23,
+                "name": "Beto"
+              },
+              "out": {
+                "number": 32,
+                "name": "Mateo Pellegrino",
+                "short": "Pellegrino"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 1,
+              "name": "Elia Caprile",
+              "short": "Caprile"
+            },
+            {
+              "number": 15,
+              "name": "Juan Rodríguez",
+              "short": "Rodríguez"
+            },
+            {
+              "number": 14,
+              "name": "Alessandro Deiola",
+              "short": "Deiola"
+            },
+            {
+              "number": 33,
+              "name": "Adam Obert",
+              "short": "Obert"
+            },
+            {
+              "number": 2,
+              "name": "Zé Pedro"
+            },
+            {
+              "number": 6,
+              "name": "Harry Winks",
+              "short": "Winks"
+            },
+            {
+              "number": 4,
+              "name": "Alessandro Romano",
+              "short": "Romano"
+            },
+            {
+              "number": 8,
+              "name": "Michel Adopo",
+              "short": "Adopo"
+            },
+            {
+              "number": 31,
+              "name": "Paul Mendy",
+              "short": "Mendy"
+            },
+            {
+              "number": 70,
+              "name": "Daniel Maldini",
+              "short": "Maldini"
+            },
+            {
+              "number": 10,
+              "name": "Jacopo Fazzini",
+              "short": "Fazzini"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "in": {
+                "number": 36,
+                "name": "Nicola Grandu",
+                "short": "Grandu"
+              },
+              "out": {
+                "number": 15,
+                "name": "Juan Rodríguez",
+                "short": "Rodríguez"
+              }
+            },
+            {
+              "minute": 63,
+              "in": {
+                "number": 3,
+                "name": "Riyad Idrissi",
+                "short": "Idrissi"
+              },
+              "out": {
+                "number": 10,
+                "name": "Jacopo Fazzini",
+                "short": "Fazzini"
+              }
+            },
+            {
+              "minute": 81,
+              "in": {
+                "number": 39,
+                "name": "Alieu Fadera",
+                "short": "Fadera"
+              },
+              "out": {
+                "number": 4,
+                "name": "Alessandro Romano",
+                "short": "Romano"
+              }
+            },
+            {
+              "minute": 81,
+              "in": {
+                "number": 21,
+                "name": "Roberto Gagliardini",
+                "short": "Gagliardini"
+              },
+              "out": {
+                "number": 6,
+                "name": "Harry Winks",
+                "short": "Winks"
+              }
+            },
+            {
+              "minute": 89,
+              "in": {
+                "number": 9,
+                "name": "Kevin Carlos"
+              },
+              "out": {
+                "number": 14,
+                "name": "Alessandro Deiola",
+                "short": "Deiola"
+              }
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "serie-a-2026-27-558506",
       "competition": "serie-a",
@@ -24,7 +346,16 @@
       },
       "homeScore": 2,
       "awayScore": 1,
-      "videos": [],
+      "videos": [
+        {
+          "videoId": "2ICQ0iFjw6g",
+          "title": "ADORANTE da IMPAZZIRE, BOWIE GOL e ROSSO: Venezia-Sassuolo 2-1 | Serie A Enilive | DAZN Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/2ICQ0iFjw6g/hqdefault.jpg",
+          "publishedAt": "2026-12-07T22:28:08+00:00",
+          "source": "DAZN",
+          "duration": "4:06"
+        }
+      ],
       "details": {
         "version": 2,
         "incidents": [
