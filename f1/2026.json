@@ -1,7 +1,7 @@
 {
   "competition": "f1",
   "season": "2026",
-  "generatedAt": "2026-12-06T23:01:15.4270807+00:00",
+  "generatedAt": "2026-12-07T03:01:25.807465+00:00",
   "events": [
     {
       "id": "f1-2026-1-fp1",
@@ -14769,22 +14769,22 @@
         },
         {
           "pos": 4,
-          "number": "1",
-          "driver": "Lando Norris",
-          "code": "NOR",
-          "team": "McLaren",
-          "teamColor": "#FF9900",
-          "time": "+8.790",
-          "points": 12
-        },
-        {
-          "pos": 5,
           "number": "63",
           "driver": "George Russell",
           "code": "RUS",
           "team": "Mercedes",
           "teamColor": "#C0C0C0",
           "time": "+9.533",
+          "points": 12
+        },
+        {
+          "pos": 5,
+          "number": "1",
+          "driver": "Lando Norris",
+          "code": "NOR",
+          "team": "McLaren",
+          "teamColor": "#FF9900",
+          "time": "+13.790",
           "points": 10
         },
         {
@@ -15002,7 +15002,7 @@
           "code": "RUS",
           "team": "Mercedes",
           "teamColor": "#C0C0C0",
-          "points": 292,
+          "points": 294,
           "wins": 3
         },
         {
@@ -15012,7 +15012,7 @@
           "code": "NOR",
           "team": "McLaren",
           "teamColor": "#FF9900",
-          "points": 286,
+          "points": 284,
           "wins": 3
         },
         {
@@ -15236,7 +15236,7 @@
           "posText": "1",
           "name": "Mercedes",
           "teamColor": "#C0C0C0",
-          "points": 734,
+          "points": 736,
           "wins": 13
         },
         {
@@ -15250,18 +15250,18 @@
         {
           "pos": 3,
           "posText": "3",
-          "name": "McLaren",
-          "teamColor": "#FF9900",
-          "points": 486,
-          "wins": 3
-        },
-        {
-          "pos": 4,
-          "posText": "4",
           "name": "Red Bull",
           "teamColor": "#00007D",
           "points": 485,
           "wins": 5
+        },
+        {
+          "pos": 4,
+          "posText": "4",
+          "name": "McLaren",
+          "teamColor": "#FF9900",
+          "points": 484,
+          "wins": 3
         },
         {
           "pos": 5,
