@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-12-07T19:01:24.392118+00:00",
+  "generatedAt": "2026-12-07T21:01:27.5864382+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -45760,7 +45760,7 @@
       "title": "Venezia - Sassuolo",
       "session": "match",
       "startsAt": "2026-12-07T17:30:00+00:00",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "454",
         "name": "Venezia FC",
@@ -45773,7 +45773,343 @@
         "shortName": "Sassuolo",
         "logoUrl": "https://crests.football-data.org/471.png"
       },
-      "videos": []
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 11,
+            "type": "goal",
+            "side": "away",
+            "player": "Kieron Bowie",
+            "short": "Bowie"
+          },
+          {
+            "minute": 18,
+            "type": "red",
+            "side": "away",
+            "player": "Kieron Bowie",
+            "short": "Bowie"
+          },
+          {
+            "minute": 22,
+            "type": "yellow",
+            "side": "home",
+            "player": "Simon Sohm",
+            "short": "Sohm"
+          },
+          {
+            "minute": 45,
+            "type": "yellow",
+            "side": "home",
+            "player": "Matías Moreno",
+            "short": "Moreno"
+          },
+          {
+            "minute": 48,
+            "type": "goal",
+            "side": "home",
+            "player": "Andrea Adorante",
+            "short": "Adorante"
+          },
+          {
+            "minute": 49,
+            "type": "yellow",
+            "side": "home",
+            "player": "Enrique Perez",
+            "short": "Perez"
+          },
+          {
+            "minute": 64,
+            "type": "yellow",
+            "side": "away",
+            "player": "Armand Laurienté",
+            "short": "Laurienté"
+          },
+          {
+            "minute": 66,
+            "type": "yellow",
+            "side": "home",
+            "player": "Gianluca Busio",
+            "short": "Busio"
+          },
+          {
+            "minute": 73,
+            "type": "goal",
+            "side": "home",
+            "player": "Andrea Adorante",
+            "short": "Adorante"
+          },
+          {
+            "minute": 79,
+            "type": "yellow",
+            "side": "away",
+            "player": "Duje Caleta-Car",
+            "short": "Caleta-Car"
+          },
+          {
+            "minute": 90,
+            "addedTime": 6,
+            "type": "yellow",
+            "side": "home",
+            "player": "Antoine Hainaut",
+            "short": "Hainaut"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 1,
+              "name": "Filip Stankovic",
+              "short": "Stankovic"
+            },
+            {
+              "number": 2,
+              "name": "Matías Moreno",
+              "short": "Moreno"
+            },
+            {
+              "number": 15,
+              "name": "Juan Jesus",
+              "short": "Jesus"
+            },
+            {
+              "number": 25,
+              "name": "Redouane Halhal",
+              "short": "Halhal"
+            },
+            {
+              "number": 6,
+              "name": "Gianluca Busio",
+              "short": "Busio"
+            },
+            {
+              "number": 71,
+              "name": "Enrique Perez",
+              "short": "Perez"
+            },
+            {
+              "number": 19,
+              "name": "Simon Sohm",
+              "short": "Sohm"
+            },
+            {
+              "number": 5,
+              "name": "Ridgeciano Haps",
+              "short": "Haps"
+            },
+            {
+              "number": 18,
+              "name": "Antoine Hainaut",
+              "short": "Hainaut"
+            },
+            {
+              "number": 45,
+              "name": "Akor Adams",
+              "short": "Adams"
+            },
+            {
+              "number": 10,
+              "name": "John Yeboah",
+              "short": "Yeboah"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "in": {
+                "number": 9,
+                "name": "Andrea Adorante",
+                "short": "Adorante"
+              },
+              "out": {
+                "number": 2,
+                "name": "Matías Moreno",
+                "short": "Moreno"
+              }
+            },
+            {
+              "minute": 45,
+              "in": {
+                "number": 30,
+                "name": "Matteo Dagasso",
+                "short": "Dagasso"
+              },
+              "out": {
+                "number": 19,
+                "name": "Simon Sohm",
+                "short": "Sohm"
+              }
+            },
+            {
+              "minute": 53,
+              "in": {
+                "number": 26,
+                "name": "Toma Basic",
+                "short": "Basic"
+              },
+              "out": {
+                "number": 71,
+                "name": "Enrique Perez",
+                "short": "Perez"
+              }
+            },
+            {
+              "minute": 70,
+              "in": {
+                "number": 77,
+                "name": "Toni Fernández",
+                "short": "Fernández"
+              },
+              "out": {
+                "number": 6,
+                "name": "Gianluca Busio",
+                "short": "Busio"
+              }
+            },
+            {
+              "minute": 83,
+              "in": {
+                "number": 70,
+                "name": "Pasquale Mazzocchi",
+                "short": "Mazzocchi"
+              },
+              "out": {
+                "number": 45,
+                "name": "Akor Adams",
+                "short": "Adams"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 49,
+              "name": "Arijanet Muric",
+              "short": "Muric"
+            },
+            {
+              "number": 15,
+              "name": "Duje Caleta-Car",
+              "short": "Caleta-Car"
+            },
+            {
+              "number": 21,
+              "name": "Jay Idzes",
+              "short": "Idzes"
+            },
+            {
+              "number": 3,
+              "name": "Josh Doig",
+              "short": "Doig"
+            },
+            {
+              "number": 6,
+              "name": "Sebastian Walukiewicz",
+              "short": "Walukiewicz"
+            },
+            {
+              "number": 18,
+              "name": "Nemanja Matic",
+              "short": "Matic"
+            },
+            {
+              "number": 42,
+              "name": "Kristian Thorstvedt",
+              "short": "Thorstvedt"
+            },
+            {
+              "number": 50,
+              "name": "Darryl Bakola",
+              "short": "Bakola"
+            },
+            {
+              "number": 9,
+              "name": "Kieron Bowie",
+              "short": "Bowie"
+            },
+            {
+              "number": 45,
+              "name": "Armand Laurienté",
+              "short": "Laurienté"
+            },
+            {
+              "number": 10,
+              "name": "Domenico Berardi",
+              "short": "Berardi"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "in": {
+                "number": 20,
+                "name": "Ignace van der Brempt",
+                "short": "van der Brempt"
+              },
+              "out": {
+                "number": 50,
+                "name": "Darryl Bakola",
+                "short": "Bakola"
+              }
+            },
+            {
+              "minute": 71,
+              "in": {
+                "number": 55,
+                "name": "Sulemana"
+              },
+              "out": {
+                "number": 45,
+                "name": "Armand Laurienté",
+                "short": "Laurienté"
+              }
+            },
+            {
+              "minute": 81,
+              "in": {
+                "number": 94,
+                "name": "Sebastiano Esposito",
+                "short": "Esposito"
+              },
+              "out": {
+                "number": 6,
+                "name": "Sebastian Walukiewicz",
+                "short": "Walukiewicz"
+              }
+            },
+            {
+              "minute": 82,
+              "in": {
+                "number": 25,
+                "name": "Benjamín Domínguez",
+                "short": "Domínguez"
+              },
+              "out": {
+                "number": 42,
+                "name": "Kristian Thorstvedt",
+                "short": "Thorstvedt"
+              }
+            },
+            {
+              "minute": 82,
+              "in": {
+                "number": 33,
+                "name": "Rafael Obrador",
+                "short": "Obrador"
+              },
+              "out": {
+                "number": 3,
+                "name": "Josh Doig",
+                "short": "Doig"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "serie-a-2026-27-558503",
@@ -45783,7 +46119,7 @@
       "title": "Fiorentina - Cagliari",
       "session": "match",
       "startsAt": "2026-12-07T19:45:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "99",
         "name": "ACF Fiorentina",
@@ -51703,6 +52039,18 @@
         {
           "pos": 16,
           "posText": "16",
+          "name": "Venezia",
+          "code": "VEN",
+          "points": 10,
+          "wins": 3,
+          "played": 14,
+          "draws": 1,
+          "losses": 10,
+          "goalDifference": -16
+        },
+        {
+          "pos": 17,
+          "posText": "17",
           "name": "Fiorentina",
           "code": "FIO",
           "points": 9,
@@ -51713,22 +52061,10 @@
           "goalDifference": -12
         },
         {
-          "pos": 17,
-          "posText": "17",
-          "name": "Sassuolo",
-          "code": "SAS",
-          "points": 9,
-          "wins": 2,
-          "played": 13,
-          "draws": 3,
-          "losses": 8,
-          "goalDifference": -15
-        },
-        {
           "pos": 18,
           "posText": "18",
-          "name": "Udinese",
-          "code": "UDI",
+          "name": "Sassuolo",
+          "code": "SAS",
           "points": 9,
           "wins": 2,
           "played": 14,
@@ -51740,6 +52076,19 @@
         {
           "pos": 19,
           "posText": "19",
+          "name": "Udinese",
+          "code": "UDI",
+          "points": 9,
+          "wins": 2,
+          "played": 14,
+          "draws": 3,
+          "losses": 9,
+          "goalDifference": -16,
+          "zone": "relegation"
+        },
+        {
+          "pos": 20,
+          "posText": "20",
           "name": "Parma",
           "code": "PAR",
           "points": 8,
@@ -51748,19 +52097,6 @@
           "draws": 2,
           "losses": 10,
           "goalDifference": -16,
-          "zone": "relegation"
-        },
-        {
-          "pos": 20,
-          "posText": "20",
-          "name": "Venezia",
-          "code": "VEN",
-          "points": 7,
-          "wins": 2,
-          "played": 13,
-          "draws": 1,
-          "losses": 10,
-          "goalDifference": -17,
           "zone": "relegation"
         }
       ]
@@ -51837,6 +52173,13 @@
           "posText": "6",
           "name": "Milutin Osmajić",
           "team": "Genoa",
+          "points": 6
+        },
+        {
+          "pos": 6,
+          "posText": "6",
+          "name": "Mateo Pellegrino",
+          "team": "Fiorentina",
           "points": 6
         },
         {
