@@ -1,7 +1,7 @@
 {
   "competition": "champions-league",
   "season": "2026-27",
-  "generatedAt": "2026-12-08T21:01:27.0470961+00:00",
+  "generatedAt": "2026-12-08T23:01:30.6814772+00:00",
   "events": [
     {
       "id": "champions-league-2026-27-575323",
@@ -29803,7 +29803,7 @@
       "title": "Villarreal - Sabah",
       "session": "match",
       "startsAt": "2026-12-08T17:45:00+00:00",
-      "status": "finished",
+      "status": "scheduled",
       "homeTeam": {
         "id": "94",
         "name": "Villarreal CF",
@@ -29816,18 +29816,7 @@
         "shortName": "Sabah",
         "logoUrl": "https://crests.football-data.org/10233.png"
       },
-      "homeScore": 4,
-      "awayScore": 2,
-      "videos": [
-        {
-          "videoId": "28fk0NGOfnQ",
-          "title": "Villarreal-Sabah 4-2: gol e highlights | Champions League",
-          "thumbnailUrl": "https://i.ytimg.com/vi/28fk0NGOfnQ/hqdefault.jpg",
-          "publishedAt": "2026-12-08T20:25:12+00:00",
-          "source": "Sky Sport",
-          "duration": "5:51"
-        }
-      ],
+      "videos": [],
       "details": {
         "version": 2,
         "incidents": [
@@ -30157,7 +30146,7 @@
       "title": "Viking - Feyenoord",
       "session": "match",
       "startsAt": "2026-12-08T17:45:00+00:00",
-      "status": "finished",
+      "status": "scheduled",
       "homeTeam": {
         "id": "5720",
         "name": "Viking FK",
@@ -30170,18 +30159,7 @@
         "shortName": "Feyenoord",
         "logoUrl": "https://crests.football-data.org/675.png"
       },
-      "homeScore": 3,
-      "awayScore": 2,
-      "videos": [
-        {
-          "videoId": "30RUi_dO61s",
-          "title": "Viking-Feyenoord 3-2: gol e highlights | Champions League",
-          "thumbnailUrl": "https://i.ytimg.com/vi/30RUi_dO61s/hqdefault.jpg",
-          "publishedAt": "2026-12-08T20:17:00+00:00",
-          "source": "Sky Sport",
-          "duration": "4:11"
-        }
-      ],
+      "videos": [],
       "details": {
         "version": 2,
         "incidents": [
@@ -30498,7 +30476,7 @@
       "title": "Barcellona - Man City",
       "session": "match",
       "startsAt": "2026-12-08T20:00:00+00:00",
-      "status": "live",
+      "status": "scheduled",
       "homeTeam": {
         "id": "81",
         "name": "FC Barcelona",
@@ -30521,7 +30499,7 @@
       "title": "Aston Villa - PSG",
       "session": "match",
       "startsAt": "2026-12-08T20:00:00+00:00",
-      "status": "live",
+      "status": "scheduled",
       "homeTeam": {
         "id": "58",
         "name": "Aston Villa FC",
@@ -30544,7 +30522,7 @@
       "title": "Bayern - Slavia Praga",
       "session": "match",
       "startsAt": "2026-12-08T20:00:00+00:00",
-      "status": "live",
+      "status": "scheduled",
       "homeTeam": {
         "id": "5",
         "name": "FC Bayern München",
@@ -30567,7 +30545,7 @@
       "title": "Napoli - Club Brugge",
       "session": "match",
       "startsAt": "2026-12-08T20:00:00+00:00",
-      "status": "live",
+      "status": "scheduled",
       "homeTeam": {
         "id": "113",
         "name": "SSC Napoli",
@@ -30590,7 +30568,7 @@
       "title": "Roma - Sporting",
       "session": "match",
       "startsAt": "2026-12-08T20:00:00+00:00",
-      "status": "live",
+      "status": "scheduled",
       "homeTeam": {
         "id": "100",
         "name": "AS Roma",
@@ -30613,7 +30591,7 @@
       "title": "Manchester United - Lipsia",
       "session": "match",
       "startsAt": "2026-12-08T20:00:00+00:00",
-      "status": "live",
+      "status": "scheduled",
       "homeTeam": {
         "id": "66",
         "name": "Manchester United FC",
@@ -30636,7 +30614,7 @@
       "title": "AEK Atene - Galatasaray",
       "session": "match",
       "startsAt": "2026-12-08T20:00:00+00:00",
-      "status": "live",
+      "status": "scheduled",
       "homeTeam": {
         "id": "1899",
         "name": "PAE AEK",
@@ -31695,6 +31673,19 @@
         {
           "pos": 1,
           "posText": "1",
+          "name": "Barcellona",
+          "code": "FCB",
+          "points": 15,
+          "wins": 5,
+          "played": 6,
+          "draws": 0,
+          "losses": 1,
+          "goalDifference": 12,
+          "zone": "round_of_16"
+        },
+        {
+          "pos": 2,
+          "posText": "2",
           "name": "Real Madrid",
           "code": "RMA",
           "points": 15,
@@ -31706,21 +31697,21 @@
           "zone": "round_of_16"
         },
         {
-          "pos": 2,
-          "posText": "2",
+          "pos": 3,
+          "posText": "3",
           "name": "PSG",
           "code": "PSG",
-          "points": 13,
+          "points": 14,
           "wins": 4,
-          "played": 5,
-          "draws": 1,
+          "played": 6,
+          "draws": 2,
           "losses": 0,
           "goalDifference": 15,
           "zone": "round_of_16"
         },
         {
-          "pos": 3,
-          "posText": "3",
+          "pos": 4,
+          "posText": "4",
           "name": "Como",
           "code": "COM",
           "points": 12,
@@ -31729,19 +31720,6 @@
           "draws": 0,
           "losses": 1,
           "goalDifference": 14,
-          "zone": "round_of_16"
-        },
-        {
-          "pos": 4,
-          "posText": "4",
-          "name": "Barcellona",
-          "code": "FCB",
-          "points": 12,
-          "wins": 4,
-          "played": 5,
-          "draws": 0,
-          "losses": 1,
-          "goalDifference": 11,
           "zone": "round_of_16"
         },
         {
@@ -31786,32 +31764,45 @@
         {
           "pos": 8,
           "posText": "8",
-          "name": "Man City",
-          "code": "MCI",
-          "points": 10,
+          "name": "Sporting",
+          "code": "SPO",
+          "points": 11,
           "wins": 3,
-          "played": 5,
-          "draws": 1,
+          "played": 6,
+          "draws": 2,
           "losses": 1,
-          "goalDifference": 5,
+          "goalDifference": 4,
           "zone": "round_of_16"
         },
         {
           "pos": 9,
           "posText": "9",
-          "name": "Sporting",
-          "code": "SPO",
+          "name": "Aston Villa",
+          "code": "AVL",
           "points": 10,
           "wins": 3,
-          "played": 5,
+          "played": 6,
           "draws": 1,
-          "losses": 1,
-          "goalDifference": 4,
+          "losses": 2,
+          "goalDifference": 5,
           "zone": "playoff"
         },
         {
           "pos": 10,
           "posText": "10",
+          "name": "Man City",
+          "code": "MCI",
+          "points": 10,
+          "wins": 3,
+          "played": 6,
+          "draws": 1,
+          "losses": 2,
+          "goalDifference": 4,
+          "zone": "playoff"
+        },
+        {
+          "pos": 11,
+          "posText": "11",
           "name": "Dortmund",
           "code": "BVB",
           "points": 10,
@@ -31823,21 +31814,21 @@
           "zone": "playoff"
         },
         {
-          "pos": 11,
-          "posText": "11",
-          "name": "Aston Villa",
-          "code": "AVL",
-          "points": 9,
+          "pos": 12,
+          "posText": "12",
+          "name": "Galatasaray",
+          "code": "GAL",
+          "points": 10,
           "wins": 3,
-          "played": 5,
-          "draws": 0,
+          "played": 6,
+          "draws": 1,
           "losses": 2,
-          "goalDifference": 5,
+          "goalDifference": 0,
           "zone": "playoff"
         },
         {
-          "pos": 12,
-          "posText": "12",
+          "pos": 13,
+          "posText": "13",
           "name": "Inter",
           "code": "INT",
           "points": 9,
@@ -31849,28 +31840,15 @@
           "zone": "playoff"
         },
         {
-          "pos": 13,
-          "posText": "13",
+          "pos": 14,
+          "posText": "14",
           "name": "Club Brugge",
           "code": "BRU",
           "points": 9,
           "wins": 3,
-          "played": 5,
+          "played": 6,
           "draws": 0,
-          "losses": 2,
-          "goalDifference": 1,
-          "zone": "playoff"
-        },
-        {
-          "pos": 14,
-          "posText": "14",
-          "name": "Galatasaray",
-          "code": "GAL",
-          "points": 9,
-          "wins": 3,
-          "played": 5,
-          "draws": 0,
-          "losses": 2,
+          "losses": 3,
           "goalDifference": 0,
           "zone": "playoff"
         },
@@ -31894,15 +31872,28 @@
           "code": "FCB",
           "points": 8,
           "wins": 2,
-          "played": 5,
+          "played": 6,
           "draws": 2,
-          "losses": 1,
-          "goalDifference": 6,
+          "losses": 2,
+          "goalDifference": 4,
           "zone": "playoff"
         },
         {
           "pos": 17,
           "posText": "17",
+          "name": "Manchester United",
+          "code": "MUN",
+          "points": 8,
+          "wins": 2,
+          "played": 6,
+          "draws": 2,
+          "losses": 2,
+          "goalDifference": 0,
+          "zone": "playoff"
+        },
+        {
+          "pos": 18,
+          "posText": "18",
           "name": "Fenerbahçe",
           "code": "FEN",
           "points": 8,
@@ -31914,8 +31905,8 @@
           "zone": "playoff"
         },
         {
-          "pos": 18,
-          "posText": "18",
+          "pos": 19,
+          "posText": "19",
           "name": "Stoccarda",
           "code": "VFB",
           "points": 7,
@@ -31927,8 +31918,8 @@
           "zone": "playoff"
         },
         {
-          "pos": 19,
-          "posText": "19",
+          "pos": 20,
+          "posText": "20",
           "name": "Atletico Madrid",
           "code": "ATL",
           "points": 7,
@@ -31937,19 +31928,6 @@
           "draws": 1,
           "losses": 2,
           "goalDifference": 1,
-          "zone": "playoff"
-        },
-        {
-          "pos": 20,
-          "posText": "20",
-          "name": "Manchester United",
-          "code": "MUN",
-          "points": 7,
-          "wins": 2,
-          "played": 5,
-          "draws": 1,
-          "losses": 2,
-          "goalDifference": 0,
           "zone": "playoff"
         },
         {
@@ -31968,6 +31946,32 @@
         {
           "pos": 22,
           "posText": "22",
+          "name": "Napoli",
+          "code": "NAP",
+          "points": 7,
+          "wins": 2,
+          "played": 6,
+          "draws": 1,
+          "losses": 3,
+          "goalDifference": -4,
+          "zone": "playoff"
+        },
+        {
+          "pos": 23,
+          "posText": "23",
+          "name": "Lipsia",
+          "code": "RBL",
+          "points": 7,
+          "wins": 2,
+          "played": 6,
+          "draws": 1,
+          "losses": 3,
+          "goalDifference": -4,
+          "zone": "playoff"
+        },
+        {
+          "pos": 24,
+          "posText": "24",
           "name": "Bodø/Glimt",
           "code": "FK",
           "points": 7,
@@ -31979,8 +31983,20 @@
           "zone": "playoff"
         },
         {
-          "pos": 23,
-          "posText": "23",
+          "pos": 25,
+          "posText": "25",
+          "name": "Roma",
+          "code": "ROM",
+          "points": 6,
+          "wins": 1,
+          "played": 6,
+          "draws": 3,
+          "losses": 2,
+          "goalDifference": 2
+        },
+        {
+          "pos": 26,
+          "posText": "26",
           "name": "LASK",
           "code": "LIN",
           "points": 6,
@@ -31988,12 +32004,11 @@
           "played": 5,
           "draws": 0,
           "losses": 3,
-          "goalDifference": 0,
-          "zone": "playoff"
+          "goalDifference": 0
         },
         {
-          "pos": 24,
-          "posText": "24",
+          "pos": 27,
+          "posText": "27",
           "name": "Porto",
           "code": "FCP",
           "points": 6,
@@ -32001,36 +32016,11 @@
           "played": 5,
           "draws": 0,
           "losses": 3,
-          "goalDifference": 0,
-          "zone": "playoff"
+          "goalDifference": 0
         },
         {
-          "pos": 25,
-          "posText": "25",
-          "name": "Lipsia",
-          "code": "RBL",
-          "points": 6,
-          "wins": 2,
-          "played": 5,
-          "draws": 0,
-          "losses": 3,
-          "goalDifference": -4
-        },
-        {
-          "pos": 26,
-          "posText": "26",
-          "name": "Roma",
-          "code": "ROM",
-          "points": 5,
-          "wins": 1,
-          "played": 5,
-          "draws": 2,
-          "losses": 2,
-          "goalDifference": 2
-        },
-        {
-          "pos": 27,
-          "posText": "27",
+          "pos": 28,
+          "posText": "28",
           "name": "Shakhtar Donetsk",
           "code": "SHD",
           "points": 4,
@@ -32041,20 +32031,20 @@
           "goalDifference": -1
         },
         {
-          "pos": 28,
-          "posText": "28",
-          "name": "Napoli",
-          "code": "NAP",
-          "points": 4,
-          "wins": 1,
-          "played": 5,
-          "draws": 1,
-          "losses": 3,
-          "goalDifference": -5
-        },
-        {
           "pos": 29,
           "posText": "29",
+          "name": "Slavia Praga",
+          "code": "SLP",
+          "points": 4,
+          "wins": 1,
+          "played": 6,
+          "draws": 1,
+          "losses": 4,
+          "goalDifference": -3
+        },
+        {
+          "pos": 30,
+          "posText": "30",
           "name": "Lilla",
           "code": "LIL",
           "points": 4,
@@ -32065,8 +32055,8 @@
           "goalDifference": -5
         },
         {
-          "pos": 30,
-          "posText": "30",
+          "pos": 31,
+          "posText": "31",
           "name": "PSV",
           "code": "PSV",
           "points": 4,
@@ -32077,20 +32067,20 @@
           "goalDifference": -5
         },
         {
-          "pos": 31,
-          "posText": "31",
+          "pos": 32,
+          "posText": "32",
           "name": "AEK Atene",
           "code": "AEK",
-          "points": 3,
+          "points": 4,
           "wins": 1,
-          "played": 5,
-          "draws": 0,
+          "played": 6,
+          "draws": 1,
           "losses": 4,
           "goalDifference": -7
         },
         {
-          "pos": 32,
-          "posText": "32",
+          "pos": 33,
+          "posText": "33",
           "name": "Feyenoord",
           "code": "FEY",
           "points": 3,
@@ -32101,8 +32091,8 @@
           "goalDifference": -9
         },
         {
-          "pos": 33,
-          "posText": "33",
+          "pos": 34,
+          "posText": "34",
           "name": "Sabah",
           "code": "SAB",
           "points": 3,
@@ -32113,8 +32103,8 @@
           "goalDifference": -11
         },
         {
-          "pos": 34,
-          "posText": "34",
+          "pos": 35,
+          "posText": "35",
           "name": "Lens",
           "code": "RCL",
           "points": 3,
@@ -32123,18 +32113,6 @@
           "draws": 0,
           "losses": 4,
           "goalDifference": -14
-        },
-        {
-          "pos": 35,
-          "posText": "35",
-          "name": "Slavia Praga",
-          "code": "SLP",
-          "points": 1,
-          "wins": 0,
-          "played": 5,
-          "draws": 1,
-          "losses": 4,
-          "goalDifference": -5
         },
         {
           "pos": 36,
@@ -32171,6 +32149,13 @@
         {
           "pos": 1,
           "posText": "1",
+          "name": "Erling Haaland",
+          "team": "Man City",
+          "points": 6
+        },
+        {
+          "pos": 1,
+          "posText": "1",
           "name": "Luis Suárez",
           "team": "Sporting",
           "points": 6
@@ -32185,8 +32170,8 @@
         {
           "pos": 2,
           "posText": "2",
-          "name": "Erling Haaland",
-          "team": "Man City",
+          "name": "Raphinha",
+          "team": "Barcellona",
           "points": 5
         },
         {
@@ -32201,13 +32186,6 @@
           "posText": "3",
           "name": "Sehrou Guirassy",
           "team": "Dortmund",
-          "points": 4
-        },
-        {
-          "pos": 3,
-          "posText": "3",
-          "name": "Raphinha",
-          "team": "Barcellona",
           "points": 4
         },
         {
