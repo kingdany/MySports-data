@@ -1,52 +1,6 @@
 {
-  "generatedAt": "2026-12-08T19:01:24.8446082+00:00",
+  "generatedAt": "2026-12-08T21:01:27.0470961+00:00",
   "events": [
-    {
-      "id": "champions-league-2026-27-575413",
-      "competition": "champions-league",
-      "season": "2026-27",
-      "round": 6,
-      "title": "Villarreal - Sabah",
-      "session": "match",
-      "startsAt": "2026-12-08T17:45:00+00:00",
-      "status": "live",
-      "homeTeam": {
-        "id": "94",
-        "name": "Villarreal CF",
-        "shortName": "Villarreal",
-        "logoUrl": "https://crests.football-data.org/94.png"
-      },
-      "awayTeam": {
-        "id": "10233",
-        "name": "Sabah FK",
-        "shortName": "Sabah",
-        "logoUrl": "https://crests.football-data.org/10233.png"
-      },
-      "videos": []
-    },
-    {
-      "id": "champions-league-2026-27-575414",
-      "competition": "champions-league",
-      "season": "2026-27",
-      "round": 6,
-      "title": "Viking - Feyenoord",
-      "session": "match",
-      "startsAt": "2026-12-08T17:45:00+00:00",
-      "status": "live",
-      "homeTeam": {
-        "id": "5720",
-        "name": "Viking FK",
-        "shortName": "Viking",
-        "logoUrl": "https://crests.football-data.org/5720.png"
-      },
-      "awayTeam": {
-        "id": "675",
-        "name": "Feyenoord Rotterdam",
-        "shortName": "Feyenoord",
-        "logoUrl": "https://crests.football-data.org/675.png"
-      },
-      "videos": []
-    },
     {
       "id": "champions-league-2026-27-575415",
       "competition": "champions-league",
@@ -55,7 +9,7 @@
       "title": "Barcellona - Man City",
       "session": "match",
       "startsAt": "2026-12-08T20:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "81",
         "name": "FC Barcelona",
@@ -78,7 +32,7 @@
       "title": "Aston Villa - PSG",
       "session": "match",
       "startsAt": "2026-12-08T20:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "58",
         "name": "Aston Villa FC",
@@ -101,7 +55,7 @@
       "title": "Bayern - Slavia Praga",
       "session": "match",
       "startsAt": "2026-12-08T20:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "5",
         "name": "FC Bayern München",
@@ -124,7 +78,7 @@
       "title": "Napoli - Club Brugge",
       "session": "match",
       "startsAt": "2026-12-08T20:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "113",
         "name": "SSC Napoli",
@@ -147,7 +101,7 @@
       "title": "Roma - Sporting",
       "session": "match",
       "startsAt": "2026-12-08T20:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "100",
         "name": "AS Roma",
@@ -170,7 +124,7 @@
       "title": "Manchester United - Lipsia",
       "session": "match",
       "startsAt": "2026-12-08T20:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "66",
         "name": "Manchester United FC",
@@ -193,7 +147,7 @@
       "title": "AEK Atene - Galatasaray",
       "session": "match",
       "startsAt": "2026-12-08T20:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "1899",
         "name": "PAE AEK",
@@ -2230,6 +2184,29 @@
         "name": "SSC Napoli",
         "shortName": "Napoli",
         "logoUrl": "https://crests.football-data.org/113.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "supercoppa-italiana-2026-27-401928184",
+      "competition": "supercoppa-italiana",
+      "season": "2026-27",
+      "stage": "final",
+      "title": "Inter - Lazio",
+      "session": "match",
+      "startsAt": "2026-12-22T20:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-110",
+        "name": "Internazionale",
+        "shortName": "Inter",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png"
+      },
+      "awayTeam": {
+        "id": "espn-112",
+        "name": "Lazio",
+        "shortName": "Lazio",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png"
       },
       "videos": []
     }
