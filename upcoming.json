@@ -1,6 +1,623 @@
 {
-  "generatedAt": "2026-12-09T21:01:25.4682549+00:00",
+  "generatedAt": "2026-12-09T23:01:38.006066+00:00",
   "events": [
+    {
+      "id": "champions-league-2026-27-575422",
+      "competition": "champions-league",
+      "season": "2026-27",
+      "round": 6,
+      "title": "Real Betis - Como",
+      "session": "match",
+      "startsAt": "2026-12-09T17:45:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "90",
+        "name": "Real Betis Balompié",
+        "shortName": "Real Betis",
+        "logoUrl": "https://crests.football-data.org/90.png"
+      },
+      "awayTeam": {
+        "id": "7397",
+        "name": "Como 1907",
+        "shortName": "Como",
+        "logoUrl": "https://crests.football-data.org/7397.png"
+      },
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 24,
+            "type": "yellow",
+            "side": "home",
+            "player": "Aitor Ruibal",
+            "short": "Ruibal"
+          },
+          {
+            "minute": 43,
+            "type": "yellow",
+            "side": "away",
+            "player": "Nico Paz",
+            "short": "Paz"
+          },
+          {
+            "minute": 55,
+            "type": "yellow",
+            "side": "away",
+            "player": "Assane Diao",
+            "short": "Diao"
+          },
+          {
+            "minute": 74,
+            "type": "yellow",
+            "side": "away",
+            "player": "Ivan Smolcic",
+            "short": "Smolcic"
+          },
+          {
+            "minute": 79,
+            "type": "yellow",
+            "side": "home",
+            "player": "Abde Ezzalzouli",
+            "short": "Ezzalzouli"
+          },
+          {
+            "minute": 90,
+            "addedTime": 3,
+            "type": "yellow",
+            "side": "home",
+            "player": "Cucho Hernández",
+            "short": "Hernández"
+          },
+          {
+            "minute": 90,
+            "addedTime": 7,
+            "type": "yellow",
+            "side": "home",
+            "player": "Facundo Bernal",
+            "short": "Bernal"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 1,
+              "name": "Álvaro Valles",
+              "short": "Valles"
+            },
+            {
+              "number": 4,
+              "name": "Natan"
+            },
+            {
+              "number": 3,
+              "name": "Diego Llorente",
+              "short": "Llorente"
+            },
+            {
+              "number": 11,
+              "name": "Fran García",
+              "short": "García"
+            },
+            {
+              "number": 24,
+              "name": "Aitor Ruibal",
+              "short": "Ruibal"
+            },
+            {
+              "number": 22,
+              "name": "Isco"
+            },
+            {
+              "number": 25,
+              "name": "Dani Ceballos",
+              "short": "Ceballos"
+            },
+            {
+              "number": 6,
+              "name": "Facundo Bernal",
+              "short": "Bernal"
+            },
+            {
+              "number": 19,
+              "name": "Troy Parrott",
+              "short": "Parrott"
+            },
+            {
+              "number": 10,
+              "name": "Abde Ezzalzouli",
+              "short": "Ezzalzouli"
+            },
+            {
+              "number": 7,
+              "name": "Antony"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "in": {
+                "number": 12,
+                "name": "Ángel Ortiz",
+                "short": "Ortiz"
+              },
+              "out": {
+                "number": 24,
+                "name": "Aitor Ruibal",
+                "short": "Ruibal"
+              }
+            },
+            {
+              "minute": 49,
+              "in": {
+                "number": 17,
+                "name": "Rodrigo Riquelme",
+                "short": "Riquelme"
+              },
+              "out": {
+                "number": 7,
+                "name": "Antony"
+              }
+            },
+            {
+              "minute": 61,
+              "in": {
+                "number": 9,
+                "name": "Cucho Hernández",
+                "short": "Hernández"
+              },
+              "out": {
+                "number": 19,
+                "name": "Troy Parrott",
+                "short": "Parrott"
+              }
+            },
+            {
+              "minute": 61,
+              "in": {
+                "number": 8,
+                "name": "Pablo Fornals",
+                "short": "Fornals"
+              },
+              "out": {
+                "number": 25,
+                "name": "Dani Ceballos",
+                "short": "Ceballos"
+              }
+            },
+            {
+              "minute": 79,
+              "in": {
+                "number": 16,
+                "name": "Valentín Gómez",
+                "short": "Gómez"
+              },
+              "out": {
+                "number": 4,
+                "name": "Natan"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 1,
+              "name": "Jean Butez",
+              "short": "Butez"
+            },
+            {
+              "number": 2,
+              "name": "Marc-Oliver Kempf",
+              "short": "Kempf"
+            },
+            {
+              "number": 4,
+              "name": "Jacobo Ramón",
+              "short": "Ramón"
+            },
+            {
+              "number": 3,
+              "name": "Álex Valle",
+              "short": "Valle"
+            },
+            {
+              "number": 99,
+              "name": "Trevoh Chalobah",
+              "short": "Chalobah"
+            },
+            {
+              "number": 10,
+              "name": "Nico Paz",
+              "short": "Paz"
+            },
+            {
+              "number": 7,
+              "name": "Lucas Da Cunha",
+              "short": "Da Cunha"
+            },
+            {
+              "number": 5,
+              "name": "Máximo Perrone",
+              "short": "Perrone"
+            },
+            {
+              "number": 11,
+              "name": "Assane Diao",
+              "short": "Diao"
+            },
+            {
+              "number": 8,
+              "name": "Maxence Caqueret",
+              "short": "Caqueret"
+            },
+            {
+              "number": 27,
+              "name": "Yan Couto",
+              "short": "Couto"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 60,
+              "in": {
+                "number": 9,
+                "name": "Tasos Douvikas",
+                "short": "Douvikas"
+              },
+              "out": {
+                "number": 27,
+                "name": "Yan Couto",
+                "short": "Couto"
+              }
+            },
+            {
+              "minute": 70,
+              "in": {
+                "number": 28,
+                "name": "Ivan Smolcic",
+                "short": "Smolcic"
+              },
+              "out": {
+                "number": 11,
+                "name": "Assane Diao",
+                "short": "Diao"
+              }
+            },
+            {
+              "minute": 70,
+              "in": {
+                "number": 20,
+                "name": "Martin Baturina",
+                "short": "Baturina"
+              },
+              "out": {
+                "number": 8,
+                "name": "Maxence Caqueret",
+                "short": "Caqueret"
+              }
+            },
+            {
+              "minute": 86,
+              "in": {
+                "number": 21,
+                "name": "Samuele Ricci",
+                "short": "Ricci"
+              },
+              "out": {
+                "number": 5,
+                "name": "Máximo Perrone",
+                "short": "Perrone"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "champions-league-2026-27-575423",
+      "competition": "champions-league",
+      "season": "2026-27",
+      "round": 6,
+      "title": "Slovan Bratislava - Shakhtar Donetsk",
+      "session": "match",
+      "startsAt": "2026-12-09T17:45:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "7509",
+        "name": "ŠK Slovan Bratislava",
+        "shortName": "Slovan Bratislava",
+        "logoUrl": "https://crests.football-data.org/7509.png"
+      },
+      "awayTeam": {
+        "id": "1887",
+        "name": "FK Shakhtar Donetsk",
+        "shortName": "Shakhtar Donetsk",
+        "logoUrl": "https://crests.football-data.org/1887.png"
+      },
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 4,
+            "type": "goal",
+            "side": "away",
+            "player": "Alisson Santana",
+            "short": "Santana"
+          },
+          {
+            "minute": 44,
+            "type": "yellow",
+            "side": "away",
+            "player": "Alisson Santana",
+            "short": "Santana"
+          },
+          {
+            "minute": 55,
+            "type": "goal",
+            "side": "away",
+            "player": "Marlon Gomes",
+            "short": "Gomes"
+          },
+          {
+            "minute": 59,
+            "type": "goal",
+            "side": "away",
+            "player": "Luca Meirelles",
+            "short": "Meirelles"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 1,
+              "name": "Aleksander Popovic",
+              "short": "Popovic"
+            },
+            {
+              "number": 15,
+              "name": "Svetozar Markovic",
+              "short": "Markovic"
+            },
+            {
+              "number": 12,
+              "name": "Kenan Bajric",
+              "short": "Bajric"
+            },
+            {
+              "number": 57,
+              "name": "Sandro Cruz",
+              "short": "Cruz"
+            },
+            {
+              "number": 88,
+              "name": "Daiki Matsuoka",
+              "short": "Matsuoka"
+            },
+            {
+              "number": 5,
+              "name": "Rahim Ibrahim",
+              "short": "Ibrahim"
+            },
+            {
+              "number": 8,
+              "name": "Artur Gajdos",
+              "short": "Gajdos"
+            },
+            {
+              "number": 3,
+              "name": "Peter Pokorny",
+              "short": "Pokorny"
+            },
+            {
+              "number": 30,
+              "name": "Adam Griger",
+              "short": "Griger"
+            },
+            {
+              "number": 10,
+              "name": "Nino Marcelli",
+              "short": "Marcelli"
+            },
+            {
+              "number": 21,
+              "name": "Suleiman Camara",
+              "short": "Camara"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 60,
+              "in": {
+                "number": 11,
+                "name": "Tigran Barseghyan",
+                "short": "Barseghyan"
+              },
+              "out": {
+                "number": 21,
+                "name": "Suleiman Camara",
+                "short": "Camara"
+              }
+            },
+            {
+              "minute": 60,
+              "in": {
+                "number": 28,
+                "name": "César Blackman",
+                "short": "Blackman"
+              },
+              "out": {
+                "number": 5,
+                "name": "Rahim Ibrahim",
+                "short": "Ibrahim"
+              }
+            },
+            {
+              "minute": 60,
+              "in": {
+                "number": 13,
+                "name": "Roman Cerepkai",
+                "short": "Cerepkai"
+              },
+              "out": {
+                "number": 30,
+                "name": "Adam Griger",
+                "short": "Griger"
+              }
+            },
+            {
+              "minute": 73,
+              "in": {
+                "number": 70,
+                "name": "Cristian Martínez",
+                "short": "Martínez"
+              },
+              "out": {
+                "number": 8,
+                "name": "Artur Gajdos",
+                "short": "Gajdos"
+              }
+            },
+            {
+              "minute": 80,
+              "in": {
+                "number": 29,
+                "name": "Alexej Maros",
+                "short": "Maros"
+              },
+              "out": {
+                "number": 10,
+                "name": "Nino Marcelli",
+                "short": "Marcelli"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 31,
+              "name": "Dmytro Riznyk",
+              "short": "Riznyk"
+            },
+            {
+              "number": 22,
+              "name": "Mykola Matviyenko",
+              "short": "Matviyenko"
+            },
+            {
+              "number": 18,
+              "name": "Alaa Ghram",
+              "short": "Ghram"
+            },
+            {
+              "number": 29,
+              "name": "Yehor Nazaryna",
+              "short": "Nazaryna"
+            },
+            {
+              "number": 13,
+              "name": "Pedrinho"
+            },
+            {
+              "number": 17,
+              "name": "Vinícius Tobias"
+            },
+            {
+              "number": 6,
+              "name": "Marlon Gomes",
+              "short": "Gomes"
+            },
+            {
+              "number": 27,
+              "name": "Oleh Ocheretko",
+              "short": "Ocheretko"
+            },
+            {
+              "number": 77,
+              "name": "Gleiker Mendoza",
+              "short": "Mendoza"
+            },
+            {
+              "number": 30,
+              "name": "Alisson Santana",
+              "short": "Santana"
+            },
+            {
+              "number": 49,
+              "name": "Luca Meirelles",
+              "short": "Meirelles"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 67,
+              "in": {
+                "number": 11,
+                "name": "Newertton"
+              },
+              "out": {
+                "number": 77,
+                "name": "Gleiker Mendoza",
+                "short": "Mendoza"
+              }
+            },
+            {
+              "minute": 80,
+              "in": {
+                "number": 14,
+                "name": "Isaque"
+              },
+              "out": {
+                "number": 30,
+                "name": "Alisson Santana",
+                "short": "Santana"
+              }
+            },
+            {
+              "minute": 80,
+              "in": {
+                "number": 68,
+                "name": "Prosper Obah",
+                "short": "Obah"
+              },
+              "out": {
+                "number": 29,
+                "name": "Yehor Nazaryna",
+                "short": "Nazaryna"
+              }
+            },
+            {
+              "minute": 89,
+              "in": {
+                "number": 8,
+                "name": "Dmytro Kryskiv",
+                "short": "Kryskiv"
+              },
+              "out": {
+                "number": 6,
+                "name": "Marlon Gomes",
+                "short": "Gomes"
+              }
+            },
+            {
+              "minute": 89,
+              "in": {
+                "number": 2,
+                "name": "Lassina Traoré",
+                "short": "Traoré"
+              },
+              "out": {
+                "number": 49,
+                "name": "Luca Meirelles",
+                "short": "Meirelles"
+              }
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "champions-league-2026-27-575280",
       "competition": "champions-league",
@@ -9,7 +626,7 @@
       "title": "Arsenal - Real Madrid",
       "session": "match",
       "startsAt": "2026-12-09T20:00:00+00:00",
-      "status": "live",
+      "status": "scheduled",
       "homeTeam": {
         "id": "57",
         "name": "Arsenal FC",
@@ -32,7 +649,7 @@
       "title": "Dortmund - Inter",
       "session": "match",
       "startsAt": "2026-12-09T20:00:00+00:00",
-      "status": "live",
+      "status": "scheduled",
       "homeTeam": {
         "id": "4",
         "name": "Borussia Dortmund",
@@ -55,7 +672,7 @@
       "title": "PSV - Atletico Madrid",
       "session": "match",
       "startsAt": "2026-12-09T20:00:00+00:00",
-      "status": "live",
+      "status": "scheduled",
       "homeTeam": {
         "id": "674",
         "name": "PSV",
@@ -78,7 +695,7 @@
       "title": "Liverpool - Porto",
       "session": "match",
       "startsAt": "2026-12-09T20:00:00+00:00",
-      "status": "live",
+      "status": "scheduled",
       "homeTeam": {
         "id": "64",
         "name": "Liverpool FC",
@@ -101,7 +718,7 @@
       "title": "Lens - Bodø/Glimt",
       "session": "match",
       "startsAt": "2026-12-09T20:00:00+00:00",
-      "status": "live",
+      "status": "scheduled",
       "homeTeam": {
         "id": "546",
         "name": "Racing Club de Lens",
@@ -124,7 +741,7 @@
       "title": "LASK - Fenerbahçe",
       "session": "match",
       "startsAt": "2026-12-09T20:00:00+00:00",
-      "status": "live",
+      "status": "scheduled",
       "homeTeam": {
         "id": "2016",
         "name": "LASK Linz",
@@ -147,7 +764,7 @@
       "title": "Stoccarda - Lilla",
       "session": "match",
       "startsAt": "2026-12-09T20:00:00+00:00",
-      "status": "live",
+      "status": "scheduled",
       "homeTeam": {
         "id": "10",
         "name": "VfB Stuttgart",

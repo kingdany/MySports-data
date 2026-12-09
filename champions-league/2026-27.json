@@ -1,7 +1,7 @@
 {
   "competition": "champions-league",
   "season": "2026-27",
-  "generatedAt": "2026-12-09T21:01:25.4682549+00:00",
+  "generatedAt": "2026-12-09T23:01:38.006066+00:00",
   "events": [
     {
       "id": "champions-league-2026-27-575323",
@@ -32813,7 +32813,7 @@
       "title": "Real Betis - Como",
       "session": "match",
       "startsAt": "2026-12-09T17:45:00+00:00",
-      "status": "finished",
+      "status": "scheduled",
       "homeTeam": {
         "id": "90",
         "name": "Real Betis Balompié",
@@ -32826,18 +32826,7 @@
         "shortName": "Como",
         "logoUrl": "https://crests.football-data.org/7397.png"
       },
-      "homeScore": 0,
-      "awayScore": 0,
-      "videos": [
-        {
-          "videoId": "XPR-FgOnQfU",
-          "title": "REAL BETIS - COMO gol e highlights | UEFA Champions League",
-          "thumbnailUrl": "https://i.ytimg.com/vi/XPR-FgOnQfU/hqdefault.jpg",
-          "publishedAt": "2026-12-09T20:51:00+00:00",
-          "source": "Prime Video",
-          "duration": "3:08"
-        }
-      ],
+      "videos": [],
       "details": {
         "version": 2,
         "incidents": [
@@ -33137,7 +33126,7 @@
       "title": "Slovan Bratislava - Shakhtar Donetsk",
       "session": "match",
       "startsAt": "2026-12-09T17:45:00+00:00",
-      "status": "finished",
+      "status": "scheduled",
       "homeTeam": {
         "id": "7509",
         "name": "ŠK Slovan Bratislava",
@@ -33150,20 +33139,7 @@
         "shortName": "Shakhtar Donetsk",
         "logoUrl": "https://crests.football-data.org/1887.png"
       },
-      "homeScore": 0,
-      "awayScore": 3,
-      "videos": [
-        {
-          "videoId": "1146416",
-          "title": "Slovan Bratislava-Shakhtar Donetsk 0-3: gol e highlights",
-          "thumbnailUrl": "https://videoplatform.sky.it/captures/494/2026/12/09/1146416/1146416_1796845627633_thumb_494.0000001.jpg",
-          "publishedAt": "2026-12-09T20:47:09+01:00",
-          "source": "Sky Video",
-          "duration": "1:32",
-          "embeddable": false,
-          "url": "https://video.sky.it/sport/calcio/champions-league/video/slovan-bratislava-shakhtar-donetsk-gol-highlights-champions-1146416"
-        }
-      ],
+      "videos": [],
       "details": {
         "version": 2,
         "incidents": [
@@ -33454,7 +33430,7 @@
       "title": "Arsenal - Real Madrid",
       "session": "match",
       "startsAt": "2026-12-09T20:00:00+00:00",
-      "status": "live",
+      "status": "scheduled",
       "homeTeam": {
         "id": "57",
         "name": "Arsenal FC",
@@ -33477,7 +33453,7 @@
       "title": "Dortmund - Inter",
       "session": "match",
       "startsAt": "2026-12-09T20:00:00+00:00",
-      "status": "live",
+      "status": "scheduled",
       "homeTeam": {
         "id": "4",
         "name": "Borussia Dortmund",
@@ -33500,7 +33476,7 @@
       "title": "PSV - Atletico Madrid",
       "session": "match",
       "startsAt": "2026-12-09T20:00:00+00:00",
-      "status": "live",
+      "status": "scheduled",
       "homeTeam": {
         "id": "674",
         "name": "PSV",
@@ -33523,7 +33499,7 @@
       "title": "Liverpool - Porto",
       "session": "match",
       "startsAt": "2026-12-09T20:00:00+00:00",
-      "status": "live",
+      "status": "scheduled",
       "homeTeam": {
         "id": "64",
         "name": "Liverpool FC",
@@ -33546,7 +33522,7 @@
       "title": "Lens - Bodø/Glimt",
       "session": "match",
       "startsAt": "2026-12-09T20:00:00+00:00",
-      "status": "live",
+      "status": "scheduled",
       "homeTeam": {
         "id": "546",
         "name": "Racing Club de Lens",
@@ -33569,7 +33545,7 @@
       "title": "LASK - Fenerbahçe",
       "session": "match",
       "startsAt": "2026-12-09T20:00:00+00:00",
-      "status": "live",
+      "status": "scheduled",
       "homeTeam": {
         "id": "2016",
         "name": "LASK Linz",
@@ -33592,7 +33568,7 @@
       "title": "Stoccarda - Lilla",
       "session": "match",
       "startsAt": "2026-12-09T20:00:00+00:00",
-      "status": "live",
+      "status": "scheduled",
       "homeTeam": {
         "id": "10",
         "name": "VfB Stuttgart",
@@ -34444,6 +34420,19 @@
         {
           "pos": 1,
           "posText": "1",
+          "name": "Real Madrid",
+          "code": "RMA",
+          "points": 18,
+          "wins": 6,
+          "played": 6,
+          "draws": 0,
+          "losses": 0,
+          "goalDifference": 12,
+          "zone": "round_of_16"
+        },
+        {
+          "pos": 2,
+          "posText": "2",
           "name": "Barcellona",
           "code": "FCB",
           "points": 15,
@@ -34452,19 +34441,6 @@
           "draws": 0,
           "losses": 1,
           "goalDifference": 12,
-          "zone": "round_of_16"
-        },
-        {
-          "pos": 2,
-          "posText": "2",
-          "name": "Real Madrid",
-          "code": "RMA",
-          "points": 15,
-          "wins": 5,
-          "played": 5,
-          "draws": 0,
-          "losses": 0,
-          "goalDifference": 10,
           "zone": "round_of_16"
         },
         {
@@ -34509,27 +34485,27 @@
         {
           "pos": 6,
           "posText": "6",
-          "name": "Liverpool",
-          "code": "LIV",
-          "points": 12,
+          "name": "Dortmund",
+          "code": "BVB",
+          "points": 13,
           "wins": 4,
-          "played": 5,
-          "draws": 0,
+          "played": 6,
+          "draws": 1,
           "losses": 1,
-          "goalDifference": 7,
+          "goalDifference": 3,
           "zone": "round_of_16"
         },
         {
           "pos": 7,
           "posText": "7",
-          "name": "Arsenal",
-          "code": "ARS",
-          "points": 11,
-          "wins": 3,
-          "played": 5,
-          "draws": 2,
-          "losses": 0,
-          "goalDifference": 5,
+          "name": "Liverpool",
+          "code": "LIV",
+          "points": 12,
+          "wins": 4,
+          "played": 6,
+          "draws": 0,
+          "losses": 2,
+          "goalDifference": 6,
           "zone": "round_of_16"
         },
         {
@@ -34548,6 +34524,19 @@
         {
           "pos": 9,
           "posText": "9",
+          "name": "Arsenal",
+          "code": "ARS",
+          "points": 11,
+          "wins": 3,
+          "played": 6,
+          "draws": 2,
+          "losses": 1,
+          "goalDifference": 3,
+          "zone": "playoff"
+        },
+        {
+          "pos": 10,
+          "posText": "10",
           "name": "Aston Villa",
           "code": "AVL",
           "points": 10,
@@ -34559,8 +34548,8 @@
           "zone": "playoff"
         },
         {
-          "pos": 10,
-          "posText": "10",
+          "pos": 11,
+          "posText": "11",
           "name": "Man City",
           "code": "MCI",
           "points": 10,
@@ -34569,19 +34558,6 @@
           "draws": 1,
           "losses": 2,
           "goalDifference": 4,
-          "zone": "playoff"
-        },
-        {
-          "pos": 11,
-          "posText": "11",
-          "name": "Dortmund",
-          "code": "BVB",
-          "points": 10,
-          "wins": 3,
-          "played": 5,
-          "draws": 1,
-          "losses": 1,
-          "goalDifference": 2,
           "zone": "playoff"
         },
         {
@@ -34604,15 +34580,28 @@
           "code": "INT",
           "points": 9,
           "wins": 3,
-          "played": 5,
+          "played": 6,
           "draws": 0,
-          "losses": 2,
-          "goalDifference": 4,
+          "losses": 3,
+          "goalDifference": 3,
           "zone": "playoff"
         },
         {
           "pos": 14,
           "posText": "14",
+          "name": "Porto",
+          "code": "FCP",
+          "points": 9,
+          "wins": 3,
+          "played": 6,
+          "draws": 0,
+          "losses": 3,
+          "goalDifference": 1,
+          "zone": "playoff"
+        },
+        {
+          "pos": 15,
+          "posText": "15",
           "name": "Club Brugge",
           "code": "BRU",
           "points": 9,
@@ -34624,8 +34613,8 @@
           "zone": "playoff"
         },
         {
-          "pos": 15,
-          "posText": "15",
+          "pos": 16,
+          "posText": "16",
           "name": "Villarreal",
           "code": "VIL",
           "points": 9,
@@ -34637,8 +34626,21 @@
           "zone": "playoff"
         },
         {
-          "pos": 16,
-          "posText": "16",
+          "pos": 17,
+          "posText": "17",
+          "name": "Fenerbahçe",
+          "code": "FEN",
+          "points": 9,
+          "wins": 2,
+          "played": 6,
+          "draws": 3,
+          "losses": 1,
+          "goalDifference": -4,
+          "zone": "playoff"
+        },
+        {
+          "pos": 18,
+          "posText": "18",
           "name": "Bayern",
           "code": "FCB",
           "points": 8,
@@ -34650,8 +34652,21 @@
           "zone": "playoff"
         },
         {
-          "pos": 17,
-          "posText": "17",
+          "pos": 19,
+          "posText": "19",
+          "name": "Atletico Madrid",
+          "code": "ATL",
+          "points": 8,
+          "wins": 2,
+          "played": 6,
+          "draws": 2,
+          "losses": 2,
+          "goalDifference": 1,
+          "zone": "playoff"
+        },
+        {
+          "pos": 20,
+          "posText": "20",
           "name": "Manchester United",
           "code": "MUN",
           "points": 8,
@@ -34663,21 +34678,8 @@
           "zone": "playoff"
         },
         {
-          "pos": 18,
-          "posText": "18",
-          "name": "Fenerbahçe",
-          "code": "FEN",
-          "points": 8,
-          "wins": 2,
-          "played": 5,
-          "draws": 2,
-          "losses": 1,
-          "goalDifference": -4,
-          "zone": "playoff"
-        },
-        {
-          "pos": 19,
-          "posText": "19",
+          "pos": 21,
+          "posText": "21",
           "name": "Shakhtar Donetsk",
           "code": "SHD",
           "points": 7,
@@ -34689,34 +34691,34 @@
           "zone": "playoff"
         },
         {
-          "pos": 20,
-          "posText": "20",
+          "pos": 22,
+          "posText": "22",
+          "name": "LASK",
+          "code": "LIN",
+          "points": 7,
+          "wins": 2,
+          "played": 6,
+          "draws": 1,
+          "losses": 3,
+          "goalDifference": 0,
+          "zone": "playoff"
+        },
+        {
+          "pos": 23,
+          "posText": "23",
           "name": "Stoccarda",
           "code": "VFB",
           "points": 7,
           "wins": 2,
-          "played": 5,
+          "played": 6,
           "draws": 1,
-          "losses": 2,
-          "goalDifference": 1,
+          "losses": 3,
+          "goalDifference": 0,
           "zone": "playoff"
         },
         {
-          "pos": 21,
-          "posText": "21",
-          "name": "Atletico Madrid",
-          "code": "ATL",
-          "points": 7,
-          "wins": 2,
-          "played": 5,
-          "draws": 1,
-          "losses": 2,
-          "goalDifference": 1,
-          "zone": "playoff"
-        },
-        {
-          "pos": 22,
-          "posText": "22",
+          "pos": 24,
+          "posText": "24",
           "name": "Viking",
           "code": "VIK",
           "points": 7,
@@ -34728,8 +34730,8 @@
           "zone": "playoff"
         },
         {
-          "pos": 23,
-          "posText": "23",
+          "pos": 25,
+          "posText": "25",
           "name": "Napoli",
           "code": "NAP",
           "points": 7,
@@ -34737,12 +34739,11 @@
           "played": 6,
           "draws": 1,
           "losses": 3,
-          "goalDifference": -4,
-          "zone": "playoff"
+          "goalDifference": -4
         },
         {
-          "pos": 24,
-          "posText": "24",
+          "pos": 26,
+          "posText": "26",
           "name": "Lipsia",
           "code": "RBL",
           "points": 7,
@@ -34750,24 +34751,35 @@
           "played": 6,
           "draws": 1,
           "losses": 3,
-          "goalDifference": -4,
-          "zone": "playoff"
+          "goalDifference": -4
         },
         {
-          "pos": 25,
-          "posText": "25",
+          "pos": 27,
+          "posText": "27",
+          "name": "Lilla",
+          "code": "LIL",
+          "points": 7,
+          "wins": 2,
+          "played": 6,
+          "draws": 1,
+          "losses": 3,
+          "goalDifference": -4
+        },
+        {
+          "pos": 28,
+          "posText": "28",
           "name": "Bodø/Glimt",
           "code": "FK",
           "points": 7,
           "wins": 2,
-          "played": 5,
+          "played": 6,
           "draws": 1,
-          "losses": 2,
-          "goalDifference": -4
+          "losses": 3,
+          "goalDifference": -8
         },
         {
-          "pos": 26,
-          "posText": "26",
+          "pos": 29,
+          "posText": "29",
           "name": "Roma",
           "code": "ROM",
           "points": 6,
@@ -34778,32 +34790,32 @@
           "goalDifference": 2
         },
         {
-          "pos": 27,
-          "posText": "27",
-          "name": "LASK",
-          "code": "LIN",
+          "pos": 30,
+          "posText": "30",
+          "name": "Lens",
+          "code": "RCL",
           "points": 6,
           "wins": 2,
-          "played": 5,
+          "played": 6,
           "draws": 0,
-          "losses": 3,
-          "goalDifference": 0
+          "losses": 4,
+          "goalDifference": -10
         },
         {
-          "pos": 28,
-          "posText": "28",
-          "name": "Porto",
-          "code": "FCP",
-          "points": 6,
-          "wins": 2,
-          "played": 5,
-          "draws": 0,
+          "pos": 31,
+          "posText": "31",
+          "name": "PSV",
+          "code": "PSV",
+          "points": 5,
+          "wins": 1,
+          "played": 6,
+          "draws": 2,
           "losses": 3,
-          "goalDifference": 0
+          "goalDifference": -5
         },
         {
-          "pos": 29,
-          "posText": "29",
+          "pos": 32,
+          "posText": "32",
           "name": "Slavia Praga",
           "code": "SLP",
           "points": 4,
@@ -34814,32 +34826,8 @@
           "goalDifference": -3
         },
         {
-          "pos": 30,
-          "posText": "30",
-          "name": "Lilla",
-          "code": "LIL",
-          "points": 4,
-          "wins": 1,
-          "played": 5,
-          "draws": 1,
-          "losses": 3,
-          "goalDifference": -5
-        },
-        {
-          "pos": 31,
-          "posText": "31",
-          "name": "PSV",
-          "code": "PSV",
-          "points": 4,
-          "wins": 1,
-          "played": 5,
-          "draws": 1,
-          "losses": 3,
-          "goalDifference": -5
-        },
-        {
-          "pos": 32,
-          "posText": "32",
+          "pos": 33,
+          "posText": "33",
           "name": "AEK Atene",
           "code": "AEK",
           "points": 4,
@@ -34850,8 +34838,8 @@
           "goalDifference": -7
         },
         {
-          "pos": 33,
-          "posText": "33",
+          "pos": 34,
+          "posText": "34",
           "name": "Feyenoord",
           "code": "FEY",
           "points": 3,
@@ -34862,8 +34850,8 @@
           "goalDifference": -9
         },
         {
-          "pos": 34,
-          "posText": "34",
+          "pos": 35,
+          "posText": "35",
           "name": "Sabah",
           "code": "SAB",
           "points": 3,
@@ -34872,18 +34860,6 @@
           "draws": 0,
           "losses": 5,
           "goalDifference": -11
-        },
-        {
-          "pos": 35,
-          "posText": "35",
-          "name": "Lens",
-          "code": "RCL",
-          "points": 3,
-          "wins": 1,
-          "played": 5,
-          "draws": 0,
-          "losses": 4,
-          "goalDifference": -14
         },
         {
           "pos": 36,
@@ -34941,6 +34917,13 @@
         {
           "pos": 3,
           "posText": "3",
+          "name": "Sehrou Guirassy",
+          "team": "Dortmund",
+          "points": 5
+        },
+        {
+          "pos": 3,
+          "posText": "3",
           "name": "Raphinha",
           "team": "Barcellona",
           "points": 5
@@ -34951,13 +34934,6 @@
           "name": "Donyell Malen",
           "team": "Roma",
           "points": 5
-        },
-        {
-          "pos": 4,
-          "posText": "4",
-          "name": "Sehrou Guirassy",
-          "team": "Dortmund",
-          "points": 4
         },
         {
           "pos": 4,
