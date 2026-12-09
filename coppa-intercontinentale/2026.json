@@ -1,7 +1,7 @@
 {
   "competition": "coppa-intercontinentale",
   "season": "2026",
-  "generatedAt": "2026-12-09T17:04:20.0086252+00:00",
+  "generatedAt": "2026-12-09T19:01:30.7404426+00:00",
   "events": [
     {
       "id": "coppa-intercontinentale-2026-401909659",
@@ -670,7 +670,7 @@
       "title": "Palmeiras - Toluca",
       "session": "match",
       "startsAt": "2026-12-09T17:00:00+00:00",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-2029",
         "name": "Palmeiras",
@@ -683,17 +683,284 @@
         "shortName": "Toluca",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/223.png"
       },
-      "videos": []
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 13,
+            "type": "goal",
+            "side": "home",
+            "player": "José Manuel López",
+            "short": "López"
+          },
+          {
+            "minute": 18,
+            "type": "goal",
+            "side": "away",
+            "player": "Nicolás Castro",
+            "short": "Castro"
+          },
+          {
+            "minute": 33,
+            "type": "yellow",
+            "side": "away",
+            "player": "Jesús Gallardo",
+            "short": "Gallardo"
+          },
+          {
+            "minute": 66,
+            "type": "yellow",
+            "side": "home",
+            "player": "Lucas Evangelista",
+            "short": "Evangelista"
+          },
+          {
+            "minute": 79,
+            "type": "yellow",
+            "side": "away",
+            "player": "Federico Viñas",
+            "short": "Viñas"
+          },
+          {
+            "minute": 79,
+            "type": "yellow",
+            "side": "away",
+            "player": "Antonio Briseño",
+            "short": "Briseño"
+          },
+          {
+            "minute": 81,
+            "type": "goal",
+            "side": "home",
+            "player": "Ramón Sosa",
+            "short": "Sosa"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 1,
+              "name": "Carlos Miguel"
+            },
+            {
+              "number": 15,
+              "name": "Gustavo Gómez",
+              "short": "Gómez"
+            },
+            {
+              "number": 2,
+              "name": "Alexander Barboza",
+              "short": "Barboza"
+            },
+            {
+              "number": 26,
+              "name": "Murilo"
+            },
+            {
+              "number": 30,
+              "name": "Lucas Evangelista",
+              "short": "Evangelista"
+            },
+            {
+              "number": 17,
+              "name": "Marlon Freitas",
+              "short": "Freitas"
+            },
+            {
+              "number": 56,
+              "name": "Arthur Gabriel"
+            },
+            {
+              "number": 4,
+              "name": "Agustín Giay",
+              "short": "Giay"
+            },
+            {
+              "number": 19,
+              "name": "Ramón Sosa",
+              "short": "Sosa"
+            },
+            {
+              "number": 11,
+              "name": "Jhon Arias",
+              "short": "Arias"
+            },
+            {
+              "number": 42,
+              "name": "José Manuel López",
+              "short": "López"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 69,
+              "in": {
+                "number": 8,
+                "name": "Andreas Pereira",
+                "short": "Pereira"
+              },
+              "out": {
+                "number": 30,
+                "name": "Lucas Evangelista",
+                "short": "Evangelista"
+              }
+            },
+            {
+              "minute": 69,
+              "in": {
+                "number": 18,
+                "name": "Maurício"
+              },
+              "out": {
+                "number": 42,
+                "name": "José Manuel López",
+                "short": "López"
+              }
+            },
+            {
+              "minute": 88,
+              "in": {
+                "number": 9,
+                "name": "Vitor Roque",
+                "short": "Roque"
+              },
+              "out": {
+                "number": 11,
+                "name": "Jhon Arias",
+                "short": "Arias"
+              }
+            },
+            {
+              "minute": 88,
+              "in": {
+                "number": 7,
+                "name": "Felipe Anderson"
+              },
+              "out": {
+                "number": 19,
+                "name": "Ramón Sosa",
+                "short": "Sosa"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 1,
+              "name": "Hugo González",
+              "short": "González"
+            },
+            {
+              "number": 6,
+              "name": "Federico Pereira",
+              "short": "Pereira"
+            },
+            {
+              "number": 25,
+              "name": "Everardo López",
+              "short": "López"
+            },
+            {
+              "number": 4,
+              "name": "Bruno Méndez",
+              "short": "Méndez"
+            },
+            {
+              "number": 20,
+              "name": "Jesús Gallardo",
+              "short": "Gallardo"
+            },
+            {
+              "number": 19,
+              "name": "Santiago Simón",
+              "short": "Simón"
+            },
+            {
+              "number": 8,
+              "name": "Nicolás Castro",
+              "short": "Castro"
+            },
+            {
+              "number": 5,
+              "name": "Franco Romero",
+              "short": "Romero"
+            },
+            {
+              "number": 9,
+              "name": "Alexis Vega",
+              "short": "Vega"
+            },
+            {
+              "number": 11,
+              "name": "Helinho"
+            },
+            {
+              "number": 26,
+              "name": "Paulinho"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 58,
+              "in": {
+                "number": 35,
+                "name": "Érick Gutiérrez",
+                "short": "Gutiérrez"
+              },
+              "out": {
+                "number": 9,
+                "name": "Alexis Vega",
+                "short": "Vega"
+              }
+            },
+            {
+              "minute": 75,
+              "in": {
+                "number": 16,
+                "name": "Federico Viñas",
+                "short": "Viñas"
+              },
+              "out": {
+                "number": 26,
+                "name": "Paulinho"
+              }
+            },
+            {
+              "minute": 84,
+              "in": {
+                "number": 29,
+                "name": "Jorge Díaz",
+                "short": "Díaz"
+              },
+              "out": {
+                "number": 25,
+                "name": "Everardo López",
+                "short": "López"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "coppa-intercontinentale-2026-401931575",
       "competition": "coppa-intercontinentale",
       "season": "2026",
       "stage": "challenger",
-      "title": "Da definire - Mamelodi Sundowns",
+      "title": "Palmeiras - Mamelodi Sundowns",
       "session": "match",
       "startsAt": "2026-12-12T17:00:00+00:00",
       "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-2029",
+        "name": "Palmeiras",
+        "shortName": "Palmeiras",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2029.png"
+      },
       "awayTeam": {
         "id": "espn-7084",
         "name": "Mamelodi Sundowns",

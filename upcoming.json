@@ -1,29 +1,6 @@
 {
-  "generatedAt": "2026-12-09T17:04:20.0086252+00:00",
+  "generatedAt": "2026-12-09T19:01:30.7404426+00:00",
   "events": [
-    {
-      "id": "coppa-intercontinentale-2026-401931552",
-      "competition": "coppa-intercontinentale",
-      "season": "2026",
-      "stage": "round_2",
-      "title": "Palmeiras - Toluca",
-      "session": "match",
-      "startsAt": "2026-12-09T17:00:00+00:00",
-      "status": "scheduled",
-      "homeTeam": {
-        "id": "espn-2029",
-        "name": "Palmeiras",
-        "shortName": "Palmeiras",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2029.png"
-      },
-      "awayTeam": {
-        "id": "espn-223",
-        "name": "Toluca",
-        "shortName": "Toluca",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/223.png"
-      },
-      "videos": []
-    },
     {
       "id": "champions-league-2026-27-575422",
       "competition": "champions-league",
@@ -32,7 +9,7 @@
       "title": "Real Betis - Como",
       "session": "match",
       "startsAt": "2026-12-09T17:45:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "90",
         "name": "Real Betis Balompié",
@@ -55,7 +32,7 @@
       "title": "Slovan Bratislava - Shakhtar Donetsk",
       "session": "match",
       "startsAt": "2026-12-09T17:45:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "7509",
         "name": "ŠK Slovan Bratislava",
@@ -1146,10 +1123,16 @@
       "competition": "coppa-intercontinentale",
       "season": "2026",
       "stage": "challenger",
-      "title": "Da definire - Mamelodi Sundowns",
+      "title": "Palmeiras - Mamelodi Sundowns",
       "session": "match",
       "startsAt": "2026-12-12T17:00:00+00:00",
       "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-2029",
+        "name": "Palmeiras",
+        "shortName": "Palmeiras",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2029.png"
+      },
       "awayTeam": {
         "id": "espn-7084",
         "name": "Mamelodi Sundowns",
