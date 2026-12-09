@@ -1,52 +1,6 @@
 {
-  "generatedAt": "2026-12-09T19:01:30.7404426+00:00",
+  "generatedAt": "2026-12-09T21:01:25.4682549+00:00",
   "events": [
-    {
-      "id": "champions-league-2026-27-575422",
-      "competition": "champions-league",
-      "season": "2026-27",
-      "round": 6,
-      "title": "Real Betis - Como",
-      "session": "match",
-      "startsAt": "2026-12-09T17:45:00+00:00",
-      "status": "live",
-      "homeTeam": {
-        "id": "90",
-        "name": "Real Betis Balompié",
-        "shortName": "Real Betis",
-        "logoUrl": "https://crests.football-data.org/90.png"
-      },
-      "awayTeam": {
-        "id": "7397",
-        "name": "Como 1907",
-        "shortName": "Como",
-        "logoUrl": "https://crests.football-data.org/7397.png"
-      },
-      "videos": []
-    },
-    {
-      "id": "champions-league-2026-27-575423",
-      "competition": "champions-league",
-      "season": "2026-27",
-      "round": 6,
-      "title": "Slovan Bratislava - Shakhtar Donetsk",
-      "session": "match",
-      "startsAt": "2026-12-09T17:45:00+00:00",
-      "status": "live",
-      "homeTeam": {
-        "id": "7509",
-        "name": "ŠK Slovan Bratislava",
-        "shortName": "Slovan Bratislava",
-        "logoUrl": "https://crests.football-data.org/7509.png"
-      },
-      "awayTeam": {
-        "id": "1887",
-        "name": "FK Shakhtar Donetsk",
-        "shortName": "Shakhtar Donetsk",
-        "logoUrl": "https://crests.football-data.org/1887.png"
-      },
-      "videos": []
-    },
     {
       "id": "champions-league-2026-27-575280",
       "competition": "champions-league",
@@ -55,7 +9,7 @@
       "title": "Arsenal - Real Madrid",
       "session": "match",
       "startsAt": "2026-12-09T20:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "57",
         "name": "Arsenal FC",
@@ -78,7 +32,7 @@
       "title": "Dortmund - Inter",
       "session": "match",
       "startsAt": "2026-12-09T20:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "4",
         "name": "Borussia Dortmund",
@@ -101,7 +55,7 @@
       "title": "PSV - Atletico Madrid",
       "session": "match",
       "startsAt": "2026-12-09T20:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "674",
         "name": "PSV",
@@ -124,7 +78,7 @@
       "title": "Liverpool - Porto",
       "session": "match",
       "startsAt": "2026-12-09T20:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "64",
         "name": "Liverpool FC",
@@ -147,7 +101,7 @@
       "title": "Lens - Bodø/Glimt",
       "session": "match",
       "startsAt": "2026-12-09T20:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "546",
         "name": "Racing Club de Lens",
@@ -170,7 +124,7 @@
       "title": "LASK - Fenerbahçe",
       "session": "match",
       "startsAt": "2026-12-09T20:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "2016",
         "name": "LASK Linz",
@@ -193,7 +147,7 @@
       "title": "Stoccarda - Lilla",
       "session": "match",
       "startsAt": "2026-12-09T20:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "10",
         "name": "VfB Stuttgart",
