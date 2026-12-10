@@ -1,7 +1,7 @@
 {
   "competition": "f1",
   "season": "2026",
-  "generatedAt": "2026-12-10T21:01:28.5402113+00:00",
+  "generatedAt": "2026-12-10T23:01:36.6364331+00:00",
   "events": [
     {
       "id": "f1-2026-1-fp1",
@@ -14007,7 +14007,10 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Mercedes",
-          "teamColor": "#C0C0C0"
+          "teamColor": "#C0C0C0",
+          "q1": "1:22.557",
+          "q2": "1:22.079",
+          "q3": "1:21.695"
         },
         {
           "pos": 2,
@@ -14015,7 +14018,10 @@
           "driver": "Andrea Kimi Antonelli",
           "code": "ANT",
           "team": "Mercedes",
-          "teamColor": "#C0C0C0"
+          "teamColor": "#C0C0C0",
+          "q1": "1:22.708",
+          "q2": "1:22.373",
+          "q3": "1:21.823"
         },
         {
           "pos": 3,
@@ -14023,7 +14029,10 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
-          "teamColor": "#FF9900"
+          "teamColor": "#FF9900",
+          "q1": "1:22.993",
+          "q2": "1:22.540",
+          "q3": "1:22.175"
         },
         {
           "pos": 4,
@@ -14031,7 +14040,10 @@
           "driver": "Oscar Piastri",
           "code": "PIA",
           "team": "McLaren",
-          "teamColor": "#FF9900"
+          "teamColor": "#FF9900",
+          "q1": "1:23.165",
+          "q2": "1:22.615",
+          "q3": "1:22.245"
         },
         {
           "pos": 5,
@@ -14039,7 +14051,10 @@
           "driver": "Isack Hadjar",
           "code": "HAD",
           "team": "Red Bull",
-          "teamColor": "#00007D"
+          "teamColor": "#00007D",
+          "q1": "1:22.858",
+          "q2": "1:22.344",
+          "q3": "1:22.291"
         },
         {
           "pos": 6,
@@ -14047,7 +14062,10 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
-          "teamColor": "#00007D"
+          "teamColor": "#00007D",
+          "q1": "1:22.833",
+          "q2": "1:22.435",
+          "q3": "1:22.332"
         },
         {
           "pos": 7,
@@ -14055,7 +14073,10 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
-          "teamColor": "#CC0000"
+          "teamColor": "#CC0000",
+          "q1": "1:23.369",
+          "q2": "1:23.005",
+          "q3": "1:22.955"
         },
         {
           "pos": 8,
@@ -14063,7 +14084,10 @@
           "driver": "Arvid Lindblad",
           "code": "LIN",
           "team": "RB F1 Team",
-          "teamColor": "#FFFFFF"
+          "teamColor": "#FFFFFF",
+          "q1": "1:23.438",
+          "q2": "1:23.071",
+          "q3": "1:23.032"
         },
         {
           "pos": 9,
@@ -14071,7 +14095,10 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Ferrari",
-          "teamColor": "#CC0000"
+          "teamColor": "#CC0000",
+          "q1": "1:23.550",
+          "q2": "1:23.118",
+          "q3": "1:23.108"
         },
         {
           "pos": 10,
@@ -14079,7 +14106,10 @@
           "driver": "Liam Lawson",
           "code": "LAW",
           "team": "RB F1 Team",
-          "teamColor": "#FFFFFF"
+          "teamColor": "#FFFFFF",
+          "q1": "1:24.100",
+          "q2": "1:23.127",
+          "q3": "1:23.134"
         },
         {
           "pos": 11,
@@ -14087,7 +14117,9 @@
           "driver": "Oliver Bearman",
           "code": "BEA",
           "team": "Haas F1 Team",
-          "teamColor": "#FFFFFF"
+          "teamColor": "#FFFFFF",
+          "q1": "1:23.819",
+          "q2": "1:23.367"
         },
         {
           "pos": 12,
@@ -14095,7 +14127,9 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "Alpine F1 Team",
-          "teamColor": "#FF6088"
+          "teamColor": "#FF6088",
+          "q1": "1:23.675",
+          "q2": "1:23.568"
         },
         {
           "pos": 13,
@@ -14103,7 +14137,9 @@
           "driver": "Gabriel Bortoleto",
           "code": "BOR",
           "team": "Audi",
-          "teamColor": "#8F8F8F"
+          "teamColor": "#8F8F8F",
+          "q1": "1:23.985",
+          "q2": "1:23.654"
         },
         {
           "pos": 14,
@@ -14111,7 +14147,9 @@
           "driver": "Franco Colapinto",
           "code": "COL",
           "team": "Alpine F1 Team",
-          "teamColor": "#FF6088"
+          "teamColor": "#FF6088",
+          "q1": "1:24.274",
+          "q2": "1:23.659"
         },
         {
           "pos": 15,
@@ -14119,7 +14157,9 @@
           "driver": "Rafael Camara",
           "code": "CAM",
           "team": "Haas F1 Team",
-          "teamColor": "#FFFFFF"
+          "teamColor": "#FFFFFF",
+          "q1": "1:24.026",
+          "q2": "1:23.863"
         },
         {
           "pos": 16,
@@ -14127,7 +14167,9 @@
           "driver": "Nico Hülkenberg",
           "code": "HUL",
           "team": "Audi",
-          "teamColor": "#8F8F8F"
+          "teamColor": "#8F8F8F",
+          "q1": "1:23.867",
+          "q2": "1:23.899"
         },
         {
           "pos": 17,
@@ -14135,7 +14177,8 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "Williams",
-          "teamColor": "#1C39BB"
+          "teamColor": "#1C39BB",
+          "q1": "1:24.370"
         },
         {
           "pos": 18,
@@ -14143,7 +14186,8 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Williams",
-          "teamColor": "#1C39BB"
+          "teamColor": "#1C39BB",
+          "q1": "1:24.552"
         },
         {
           "pos": 19,
@@ -14151,7 +14195,8 @@
           "driver": "Fernando Alonso",
           "code": "ALO",
           "team": "Aston Martin",
-          "teamColor": "#01796F"
+          "teamColor": "#01796F",
+          "q1": "1:24.710"
         },
         {
           "pos": 20,
@@ -14159,7 +14204,8 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Aston Martin",
-          "teamColor": "#01796F"
+          "teamColor": "#01796F",
+          "q1": "1:25.250"
         },
         {
           "pos": 21,
@@ -14167,7 +14213,8 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Cadillac F1 Team",
-          "teamColor": "#000000"
+          "teamColor": "#000000",
+          "q1": "1:25.363"
         },
         {
           "pos": 22,
@@ -14175,7 +14222,8 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Cadillac F1 Team",
-          "teamColor": "#000000"
+          "teamColor": "#000000",
+          "q1": "1:25.799"
         }
       ],
       "videos": [

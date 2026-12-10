@@ -1,7 +1,7 @@
 {
   "competition": "conference-league",
   "season": "2026-27",
-  "generatedAt": "2026-12-10T21:01:28.5402113+00:00",
+  "generatedAt": "2026-12-10T23:01:36.6364331+00:00",
   "events": [
     {
       "id": "conference-league-2026-27-401915855",
@@ -26315,7 +26315,7 @@
       "title": "Aarhus - Twente",
       "session": "match",
       "startsAt": "2026-12-10T20:00:00+00:00",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-7853",
         "name": "AGF",
@@ -26328,7 +26328,283 @@
         "shortName": "Twente",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png"
       },
-      "videos": []
+      "homeScore": 1,
+      "awayScore": 0,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 7,
+            "type": "yellow",
+            "side": "away",
+            "player": "Robin Pröpper",
+            "short": "Pröpper"
+          },
+          {
+            "minute": 50,
+            "type": "yellow",
+            "side": "home",
+            "player": "Eric Kahl",
+            "short": "Kahl"
+          },
+          {
+            "minute": 59,
+            "type": "yellow",
+            "side": "home",
+            "player": "James Bogere",
+            "short": "Bogere"
+          },
+          {
+            "minute": 71,
+            "type": "goal",
+            "side": "home",
+            "player": "Frederik Emmery",
+            "short": "Emmery"
+          },
+          {
+            "minute": 90,
+            "type": "yellow",
+            "side": "home",
+            "player": "Daniel Grétarsson",
+            "short": "Grétarsson"
+          },
+          {
+            "minute": 90,
+            "addedTime": 1,
+            "type": "yellow",
+            "side": "away",
+            "player": "Michal Rosiak",
+            "short": "Rosiak"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 21,
+              "name": "Mads Hedenstad Christiansen",
+              "short": "Christiansen"
+            },
+            {
+              "number": 25,
+              "name": "Colin Rösler",
+              "short": "Rösler"
+            },
+            {
+              "number": 19,
+              "name": "Eric Kahl",
+              "short": "Kahl"
+            },
+            {
+              "number": 33,
+              "name": "Luka Callo",
+              "short": "Callo"
+            },
+            {
+              "number": 11,
+              "name": "Gift Links",
+              "short": "Links"
+            },
+            {
+              "number": 26,
+              "name": "Jacob Andersen",
+              "short": "Andersen"
+            },
+            {
+              "number": 4,
+              "name": "Magnus Knudsen",
+              "short": "Knudsen"
+            },
+            {
+              "number": 10,
+              "name": "Kristian Malt Arnstad",
+              "short": "Arnstad"
+            },
+            {
+              "number": 7,
+              "name": "Markus Solbakken",
+              "short": "Solbakken"
+            },
+            {
+              "number": 28,
+              "name": "James Bogere",
+              "short": "Bogere"
+            },
+            {
+              "number": 31,
+              "name": "Tobias Bech",
+              "short": "Bech"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 62,
+              "in": {
+                "number": 39,
+                "name": "Frederik Emmery",
+                "short": "Emmery"
+              },
+              "out": {
+                "number": 28,
+                "name": "James Bogere",
+                "short": "Bogere"
+              }
+            },
+            {
+              "minute": 62,
+              "in": {
+                "number": 27,
+                "name": "Stefen Tchamche",
+                "short": "Tchamche"
+              },
+              "out": {
+                "number": 11,
+                "name": "Gift Links",
+                "short": "Links"
+              }
+            },
+            {
+              "minute": 71,
+              "in": {
+                "number": 18,
+                "name": "Callum McCowatt",
+                "short": "McCowatt"
+              },
+              "out": {
+                "number": 7,
+                "name": "Markus Solbakken",
+                "short": "Solbakken"
+              }
+            },
+            {
+              "minute": 88,
+              "in": {
+                "number": 29,
+                "name": "Rasmus Carstensen",
+                "short": "Carstensen"
+              },
+              "out": {
+                "number": 26,
+                "name": "Jacob Andersen",
+                "short": "Andersen"
+              }
+            },
+            {
+              "minute": 88,
+              "in": {
+                "number": 3,
+                "name": "Daniel Grétarsson",
+                "short": "Grétarsson"
+              },
+              "out": {
+                "number": 19,
+                "name": "Eric Kahl",
+                "short": "Kahl"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 16,
+              "name": "Joel Drommel",
+              "short": "Drommel"
+            },
+            {
+              "number": 3,
+              "name": "Robin Pröpper",
+              "short": "Pröpper"
+            },
+            {
+              "number": 23,
+              "name": "Stav Lemkin",
+              "short": "Lemkin"
+            },
+            {
+              "number": 24,
+              "name": "Krzysztof Kurowski",
+              "short": "Kurowski"
+            },
+            {
+              "number": 2,
+              "name": "Michal Rosiak",
+              "short": "Rosiak"
+            },
+            {
+              "number": 10,
+              "name": "Younes Taha",
+              "short": "Taha"
+            },
+            {
+              "number": 8,
+              "name": "Daouda Weidmann",
+              "short": "Weidmann"
+            },
+            {
+              "number": 6,
+              "name": "Ramiz Zerrouki",
+              "short": "Zerrouki"
+            },
+            {
+              "number": 25,
+              "name": "Lucas Vennegoor Of Hesselink",
+              "short": "Vennegoor Of Hesselink"
+            },
+            {
+              "number": 27,
+              "name": "Sondre Ørjasaeter",
+              "short": "Ørjasaeter"
+            },
+            {
+              "number": 11,
+              "name": "Daan Rots",
+              "short": "Rots"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 62,
+              "in": {
+                "number": 14,
+                "name": "Kristian Hlynsson",
+                "short": "Hlynsson"
+              },
+              "out": {
+                "number": 10,
+                "name": "Younes Taha",
+                "short": "Taha"
+              }
+            },
+            {
+              "minute": 74,
+              "in": {
+                "number": 18,
+                "name": "Jordy Bawuah",
+                "short": "Bawuah"
+              },
+              "out": {
+                "number": 23,
+                "name": "Stav Lemkin",
+                "short": "Lemkin"
+              }
+            },
+            {
+              "minute": 78,
+              "in": {
+                "number": 7,
+                "name": "Marko Pjaca",
+                "short": "Pjaca"
+              },
+              "out": {
+                "number": 24,
+                "name": "Krzysztof Kurowski",
+                "short": "Kurowski"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "conference-league-2026-27-401915732",
@@ -26338,7 +26614,7 @@
       "title": "Brighton - Monaco",
       "session": "match",
       "startsAt": "2026-12-10T20:00:00+00:00",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-331",
         "name": "Brighton & Hove Albion",
@@ -26351,7 +26627,294 @@
         "shortName": "Monaco",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png"
       },
-      "videos": []
+      "homeScore": 2,
+      "awayScore": 2,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 6,
+            "type": "goal",
+            "side": "home",
+            "player": "Ibrahim Osman",
+            "short": "Osman"
+          },
+          {
+            "minute": 54,
+            "type": "goal",
+            "side": "home",
+            "player": "Yasin Ayari",
+            "short": "Ayari"
+          },
+          {
+            "minute": 67,
+            "type": "yellow",
+            "side": "home",
+            "player": "Olivier Boscagli",
+            "short": "Boscagli"
+          },
+          {
+            "minute": 73,
+            "type": "goal",
+            "side": "away",
+            "player": "Edan Diop",
+            "short": "Diop"
+          },
+          {
+            "minute": 75,
+            "type": "goal",
+            "side": "away",
+            "player": "Edan Diop",
+            "short": "Diop"
+          },
+          {
+            "minute": 90,
+            "addedTime": 4,
+            "type": "yellow",
+            "side": "away",
+            "player": "Mamadou Coulibaly",
+            "short": "Coulibaly"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 1,
+              "name": "Bart Verbruggen",
+              "short": "Verbruggen"
+            },
+            {
+              "number": 30,
+              "name": "Michael Svoboda",
+              "short": "Svoboda"
+            },
+            {
+              "number": 44,
+              "name": "Luka Vuskovic",
+              "short": "Vuskovic"
+            },
+            {
+              "number": 21,
+              "name": "Olivier Boscagli",
+              "short": "Boscagli"
+            },
+            {
+              "number": 24,
+              "name": "Ferdi Kadioglu",
+              "short": "Kadioglu"
+            },
+            {
+              "number": 8,
+              "name": "Jack Hinshelwood",
+              "short": "Hinshelwood"
+            },
+            {
+              "number": 13,
+              "name": "Pascal Gross",
+              "short": "Gross"
+            },
+            {
+              "number": 14,
+              "name": "Chema Andrés",
+              "short": "Andrés"
+            },
+            {
+              "number": 10,
+              "name": "Georginio Rutter",
+              "short": "Rutter"
+            },
+            {
+              "number": 15,
+              "name": "Ibrahim Osman",
+              "short": "Osman"
+            },
+            {
+              "number": 26,
+              "name": "Yasin Ayari",
+              "short": "Ayari"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 63,
+              "in": {
+                "number": 4,
+                "name": "Pascal Struijk",
+                "short": "Struijk"
+              },
+              "out": {
+                "number": 44,
+                "name": "Luka Vuskovic",
+                "short": "Vuskovic"
+              }
+            },
+            {
+              "minute": 63,
+              "in": {
+                "number": 3,
+                "name": "Jaouen Hadjam",
+                "short": "Hadjam"
+              },
+              "out": {
+                "number": 13,
+                "name": "Pascal Gross",
+                "short": "Gross"
+              }
+            },
+            {
+              "minute": 75,
+              "in": {
+                "number": 19,
+                "name": "Charalambos Kostoulas",
+                "short": "Kostoulas"
+              },
+              "out": {
+                "number": 10,
+                "name": "Georginio Rutter",
+                "short": "Rutter"
+              }
+            },
+            {
+              "minute": 75,
+              "in": {
+                "number": 25,
+                "name": "Diego Gómez",
+                "short": "Gómez"
+              },
+              "out": {
+                "number": 15,
+                "name": "Ibrahim Osman",
+                "short": "Osman"
+              }
+            },
+            {
+              "minute": 80,
+              "in": {
+                "number": 29,
+                "name": "Maxim De Cuyper",
+                "short": "De Cuyper"
+              },
+              "out": {
+                "number": 21,
+                "name": "Olivier Boscagli",
+                "short": "Boscagli"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 1,
+              "name": "Lukas Hradecky",
+              "short": "Hradecky"
+            },
+            {
+              "number": 15,
+              "name": "Eric Dier",
+              "short": "Dier"
+            },
+            {
+              "number": 13,
+              "name": "Christian Mawissa",
+              "short": "Mawissa"
+            },
+            {
+              "number": 4,
+              "name": "Jordan Teze",
+              "short": "Teze"
+            },
+            {
+              "number": 6,
+              "name": "Denis Zakaria",
+              "short": "Zakaria"
+            },
+            {
+              "number": 8,
+              "name": "Lamine Camara",
+              "short": "Camara"
+            },
+            {
+              "number": 20,
+              "name": "Názinho"
+            },
+            {
+              "number": 2,
+              "name": "Vanderson"
+            },
+            {
+              "number": 9,
+              "name": "Folarin Balogun",
+              "short": "Balogun"
+            },
+            {
+              "number": 11,
+              "name": "Matthis Abline",
+              "short": "Abline"
+            },
+            {
+              "number": 46,
+              "name": "Anis Soubeir",
+              "short": "Soubeir"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 52,
+              "in": {
+                "number": 18,
+                "name": "Takumi Minamino",
+                "short": "Minamino"
+              },
+              "out": {
+                "number": 46,
+                "name": "Anis Soubeir",
+                "short": "Soubeir"
+              }
+            },
+            {
+              "minute": 64,
+              "in": {
+                "number": 28,
+                "name": "Mamadou Coulibaly",
+                "short": "Coulibaly"
+              },
+              "out": {
+                "number": 8,
+                "name": "Lamine Camara",
+                "short": "Camara"
+              }
+            },
+            {
+              "minute": 64,
+              "in": {
+                "number": 72,
+                "name": "Sadibou Sané",
+                "short": "Sané"
+              },
+              "out": {
+                "number": 15,
+                "name": "Eric Dier",
+                "short": "Dier"
+              }
+            },
+            {
+              "minute": 64,
+              "in": {
+                "number": 37,
+                "name": "Edan Diop",
+                "short": "Diop"
+              },
+              "out": {
+                "number": 11,
+                "name": "Matthis Abline",
+                "short": "Abline"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "conference-league-2026-27-401915629",
@@ -26361,7 +26924,7 @@
       "title": "Egnatia - Kauno Žalgiris",
       "session": "match",
       "startsAt": "2026-12-10T20:00:00+00:00",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-21943",
         "name": "Egnatia",
@@ -26374,7 +26937,337 @@
         "shortName": "Kauno Žalgiris",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/20028.png"
       },
-      "videos": []
+      "homeScore": 3,
+      "awayScore": 1,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 7,
+            "type": "red",
+            "side": "away",
+            "player": "Lirim Kastrati",
+            "short": "Kastrati"
+          },
+          {
+            "minute": 23,
+            "type": "goal",
+            "side": "home",
+            "player": "Daniel Claude Junior Adjessa",
+            "short": "Adjessa"
+          },
+          {
+            "minute": 30,
+            "type": "yellow",
+            "side": "home",
+            "player": "Altin Kryeziu",
+            "short": "Kryeziu"
+          },
+          {
+            "minute": 45,
+            "type": "yellow",
+            "side": "away",
+            "player": "Aldayr Hernández",
+            "short": "Hernández"
+          },
+          {
+            "minute": 57,
+            "type": "yellow",
+            "side": "home",
+            "player": "Daniel Claude Junior Adjessa",
+            "short": "Adjessa"
+          },
+          {
+            "minute": 59,
+            "type": "ownGoal",
+            "side": "home",
+            "player": "Motiejus Burba",
+            "short": "Burba"
+          },
+          {
+            "minute": 63,
+            "type": "yellow",
+            "side": "home",
+            "player": "Guillem Jaime",
+            "short": "Jaime"
+          },
+          {
+            "minute": 63,
+            "type": "yellow",
+            "side": "away",
+            "player": "Anthony Kalik",
+            "short": "Kalik"
+          },
+          {
+            "minute": 66,
+            "type": "goal",
+            "side": "away",
+            "player": "Gabriel Debeljuh",
+            "short": "Debeljuh"
+          },
+          {
+            "minute": 90,
+            "addedTime": 4,
+            "type": "goal",
+            "side": "home",
+            "player": "Geralb Smajli",
+            "short": "Smajli"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 98,
+              "name": "Mario Dajsinani",
+              "short": "Dajsinani"
+            },
+            {
+              "number": 24,
+              "name": "Numan Ajetovikj",
+              "short": "Ajetovikj"
+            },
+            {
+              "number": 33,
+              "name": "Enea Bitri",
+              "short": "Bitri"
+            },
+            {
+              "number": 29,
+              "name": "Andrey Yago",
+              "short": "Yago"
+            },
+            {
+              "number": 22,
+              "name": "Guillem Jaime",
+              "short": "Jaime"
+            },
+            {
+              "number": 77,
+              "name": "Ildi Gruda",
+              "short": "Gruda"
+            },
+            {
+              "number": 6,
+              "name": "Albano Aleksi",
+              "short": "Aleksi"
+            },
+            {
+              "number": 10,
+              "name": "Alessandro Albanese",
+              "short": "Albanese"
+            },
+            {
+              "number": 7,
+              "name": "Fernando Medeiros",
+              "short": "Medeiros"
+            },
+            {
+              "number": 17,
+              "name": "Altin Kryeziu",
+              "short": "Kryeziu"
+            },
+            {
+              "number": 2,
+              "name": "Daniel Claude Junior Adjessa",
+              "short": "Adjessa"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 62,
+              "in": {
+                "number": 20,
+                "name": "Karim Loukili",
+                "short": "Loukili"
+              },
+              "out": {
+                "number": 77,
+                "name": "Ildi Gruda",
+                "short": "Gruda"
+              }
+            },
+            {
+              "minute": 78,
+              "in": {
+                "number": 80,
+                "name": "Ledio Beqja",
+                "short": "Beqja"
+              },
+              "out": {
+                "number": 17,
+                "name": "Altin Kryeziu",
+                "short": "Kryeziu"
+              }
+            },
+            {
+              "minute": 78,
+              "in": {
+                "number": 8,
+                "name": "Ibrahim Diabaté",
+                "short": "Diabaté"
+              },
+              "out": {
+                "number": 7,
+                "name": "Fernando Medeiros",
+                "short": "Medeiros"
+              }
+            },
+            {
+              "minute": 89,
+              "in": {
+                "number": 55,
+                "name": "Geralb Smajli",
+                "short": "Smajli"
+              },
+              "out": {
+                "number": 22,
+                "name": "Guillem Jaime",
+                "short": "Jaime"
+              }
+            },
+            {
+              "minute": 89,
+              "in": {
+                "number": 4,
+                "name": "Zamiq Aliyev",
+                "short": "Aliyev"
+              },
+              "out": {
+                "number": 2,
+                "name": "Daniel Claude Junior Adjessa",
+                "short": "Adjessa"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 55,
+              "name": "Tomas Svedkauskas",
+              "short": "Svedkauskas"
+            },
+            {
+              "number": 23,
+              "name": "Aldayr Hernández",
+              "short": "Hernández"
+            },
+            {
+              "number": 77,
+              "name": "Rokas Lekiatas",
+              "short": "Lekiatas"
+            },
+            {
+              "number": 8,
+              "name": "Yukiyoshi Karashima",
+              "short": "Karashima"
+            },
+            {
+              "number": 37,
+              "name": "Nosa Iyobosa Edokpolor",
+              "short": "Iyobosa Edokpolor"
+            },
+            {
+              "number": 62,
+              "name": "Lirim Kastrati",
+              "short": "Kastrati"
+            },
+            {
+              "number": 14,
+              "name": "Vykintas Slivka",
+              "short": "Slivka"
+            },
+            {
+              "number": 20,
+              "name": "Anthony Kalik",
+              "short": "Kalik"
+            },
+            {
+              "number": 24,
+              "name": "Motiejus Burba",
+              "short": "Burba"
+            },
+            {
+              "number": 45,
+              "name": "Joris Moutachy",
+              "short": "Moutachy"
+            },
+            {
+              "number": 27,
+              "name": "Gabriel Debeljuh",
+              "short": "Debeljuh"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 65,
+              "in": {
+                "number": 33,
+                "name": "Marko Konatar",
+                "short": "Konatar"
+              },
+              "out": {
+                "number": 24,
+                "name": "Motiejus Burba",
+                "short": "Burba"
+              }
+            },
+            {
+              "minute": 78,
+              "in": {
+                "number": 19,
+                "name": "Renan Oliveira",
+                "short": "Oliveira"
+              },
+              "out": {
+                "number": 27,
+                "name": "Gabriel Debeljuh",
+                "short": "Debeljuh"
+              }
+            },
+            {
+              "minute": 78,
+              "in": {
+                "number": 17,
+                "name": "Ivan Fiolic",
+                "short": "Fiolic"
+              },
+              "out": {
+                "number": 8,
+                "name": "Yukiyoshi Karashima",
+                "short": "Karashima"
+              }
+            },
+            {
+              "minute": 85,
+              "in": {
+                "number": 3,
+                "name": "Anton Tolordava",
+                "short": "Tolordava"
+              },
+              "out": {
+                "number": 37,
+                "name": "Nosa Iyobosa Edokpolor",
+                "short": "Iyobosa Edokpolor"
+              }
+            },
+            {
+              "minute": 85,
+              "in": {
+                "number": 47,
+                "name": "Vėjas Pocius",
+                "short": "Pocius"
+              },
+              "out": {
+                "number": 14,
+                "name": "Vykintas Slivka",
+                "short": "Slivka"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "conference-league-2026-27-401915794",
@@ -26384,7 +27277,7 @@
       "title": "Thun - Gent",
       "session": "match",
       "startsAt": "2026-12-10T20:00:00+00:00",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-3024",
         "name": "FC Thun",
@@ -26397,7 +27290,308 @@
         "shortName": "Gent",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png"
       },
-      "videos": []
+      "homeScore": 2,
+      "awayScore": 3,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 16,
+            "type": "yellow",
+            "side": "away",
+            "player": "Siebe van der Heyden",
+            "short": "van der Heyden"
+          },
+          {
+            "minute": 21,
+            "type": "goal",
+            "side": "home",
+            "player": "Nils Reichmuth",
+            "short": "Reichmuth"
+          },
+          {
+            "minute": 30,
+            "type": "goal",
+            "side": "home",
+            "player": "Nils Reichmuth",
+            "short": "Reichmuth"
+          },
+          {
+            "minute": 34,
+            "type": "goal",
+            "side": "away",
+            "player": "Ibrahima Cisse",
+            "short": "Cisse"
+          },
+          {
+            "minute": 36,
+            "type": "goal",
+            "side": "away",
+            "player": "Tiago Araújo",
+            "short": "Alves Araújo"
+          },
+          {
+            "minute": 74,
+            "type": "goal",
+            "side": "away",
+            "player": "Siebe van der Heyden",
+            "short": "van der Heyden"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 1,
+              "name": "Niklas Steffen",
+              "short": "Steffen"
+            },
+            {
+              "number": 23,
+              "name": "Marco Bürki",
+              "short": "Bürki"
+            },
+            {
+              "number": 5,
+              "name": "Nicolas Bürgy",
+              "short": "Bürgy"
+            },
+            {
+              "number": 18,
+              "name": "Tom Strannegard",
+              "short": "Strannegard"
+            },
+            {
+              "number": 47,
+              "name": "Fabio Fehr",
+              "short": "Fehr"
+            },
+            {
+              "number": 13,
+              "name": "Nassim Zoukit",
+              "short": "Zoukit"
+            },
+            {
+              "number": 16,
+              "name": "Justin Roth",
+              "short": "Roth"
+            },
+            {
+              "number": 30,
+              "name": "Nico Maier",
+              "short": "Maier"
+            },
+            {
+              "number": 70,
+              "name": "Nils Reichmuth",
+              "short": "Reichmuth"
+            },
+            {
+              "number": 9,
+              "name": "Furkan Dursun",
+              "short": "Dursun"
+            },
+            {
+              "number": 96,
+              "name": "Brighton Labeau",
+              "short": "Labeau"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "in": {
+                "number": 14,
+                "name": "Mattias Käit",
+                "short": "Käit"
+              },
+              "out": {
+                "number": 16,
+                "name": "Justin Roth",
+                "short": "Roth"
+              }
+            },
+            {
+              "minute": 61,
+              "in": {
+                "number": 20,
+                "name": "Riccardo Braschi",
+                "short": "Braschi"
+              },
+              "out": {
+                "number": 9,
+                "name": "Furkan Dursun",
+                "short": "Dursun"
+              }
+            },
+            {
+              "minute": 71,
+              "in": {
+                "number": 15,
+                "name": "Patrik Kristal",
+                "short": "Kristal"
+              },
+              "out": {
+                "number": 70,
+                "name": "Nils Reichmuth",
+                "short": "Reichmuth"
+              }
+            },
+            {
+              "minute": 79,
+              "in": {
+                "number": 33,
+                "name": "Marc Gutbub",
+                "short": "Gutbub"
+              },
+              "out": {
+                "number": 30,
+                "name": "Nico Maier",
+                "short": "Maier"
+              }
+            },
+            {
+              "minute": 79,
+              "in": {
+                "number": 2,
+                "name": "Olivier Mambwa",
+                "short": "Mambwa"
+              },
+              "out": {
+                "number": 18,
+                "name": "Tom Strannegard",
+                "short": "Strannegard"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 33,
+              "name": "Davy Roef",
+              "short": "Roef"
+            },
+            {
+              "number": 44,
+              "name": "Siebe van der Heyden",
+              "short": "van der Heyden"
+            },
+            {
+              "number": 3,
+              "name": "Maksim Paskotši",
+              "short": "Paskotši"
+            },
+            {
+              "number": 20,
+              "name": "Tiago Araújo",
+              "short": "Alves Araújo"
+            },
+            {
+              "number": 18,
+              "name": "Matisse Samoise",
+              "short": "Samoise"
+            },
+            {
+              "number": 37,
+              "name": "Abdelkahar Kadri",
+              "short": "Kadri"
+            },
+            {
+              "number": 17,
+              "name": "Mathias Delorge-Knieper",
+              "short": "Delorge-Knieper"
+            },
+            {
+              "number": 22,
+              "name": "Leo Da Silva Lopes",
+              "short": "Da Silva Lopes"
+            },
+            {
+              "number": 75,
+              "name": "Ibrahima Cisse",
+              "short": "Cisse"
+            },
+            {
+              "number": 11,
+              "name": "Momodou Sonko",
+              "short": "Sonko"
+            },
+            {
+              "number": 45,
+              "name": "Hyllarion Goore",
+              "short": "Goore"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 61,
+              "in": {
+                "number": 59,
+                "name": "El Hadji Seck",
+                "short": "Seck"
+              },
+              "out": {
+                "number": 37,
+                "name": "Abdelkahar Kadri",
+                "short": "Kadri"
+              }
+            },
+            {
+              "minute": 61,
+              "in": {
+                "number": 47,
+                "name": "Josué Yamir Vergara Ortega",
+                "short": "Vergara Ortega"
+              },
+              "out": {
+                "number": 75,
+                "name": "Ibrahima Cisse",
+                "short": "Cisse"
+              }
+            },
+            {
+              "minute": 80,
+              "in": {
+                "number": 35,
+                "name": "Gilles De Meyer",
+                "short": "De Meyer"
+              },
+              "out": {
+                "number": 18,
+                "name": "Matisse Samoise",
+                "short": "Samoise"
+              }
+            },
+            {
+              "minute": 80,
+              "in": {
+                "number": 57,
+                "name": "Matties Volckaert",
+                "short": "Volckaert"
+              },
+              "out": {
+                "number": 45,
+                "name": "Hyllarion Goore",
+                "short": "Goore"
+              }
+            },
+            {
+              "minute": 90,
+              "in": {
+                "number": 39,
+                "name": "Abdul Ayinde",
+                "short": "Ayinde"
+              },
+              "out": {
+                "number": 20,
+                "name": "Tiago Araújo",
+                "short": "Alves Araújo"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "conference-league-2026-27-401915792",
@@ -26407,7 +27601,7 @@
       "title": "Hajduk Spalato - Nordsjælland",
       "session": "match",
       "startsAt": "2026-12-10T20:00:00+00:00",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-489",
         "name": "Hajduk Split",
@@ -26420,7 +27614,340 @@
         "shortName": "Nordsjælland",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3101.png"
       },
-      "videos": []
+      "homeScore": 0,
+      "awayScore": 4,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 15,
+            "type": "yellow",
+            "side": "home",
+            "player": "Dennis Hadzikadunic",
+            "short": "Hadzikadunic"
+          },
+          {
+            "minute": 24,
+            "type": "yellow",
+            "side": "away",
+            "player": "Noah Markmann",
+            "short": "Markmann"
+          },
+          {
+            "minute": 29,
+            "type": "yellow",
+            "side": "away",
+            "player": "Ibrahim Adel",
+            "short": "Adel"
+          },
+          {
+            "minute": 34,
+            "type": "goal",
+            "side": "away",
+            "player": "Mark Brink Christensen",
+            "short": "Brink Christensen"
+          },
+          {
+            "minute": 45,
+            "addedTime": 1,
+            "type": "yellow",
+            "side": "home",
+            "player": "Michele Sego",
+            "short": "Sego"
+          },
+          {
+            "minute": 45,
+            "addedTime": 2,
+            "type": "secondYellow",
+            "side": "home",
+            "player": "Dennis Hadzikadunic",
+            "short": "Hadzikadunic"
+          },
+          {
+            "minute": 45,
+            "addedTime": 3,
+            "type": "yellow",
+            "side": "home",
+            "player": "Dario Maresic",
+            "short": "Maresic"
+          },
+          {
+            "minute": 45,
+            "addedTime": 4,
+            "type": "penalty",
+            "side": "away",
+            "player": "Ibrahim Adel",
+            "short": "Adel"
+          },
+          {
+            "minute": 68,
+            "type": "goal",
+            "side": "away",
+            "player": "Hjalte Boe Rasmussen",
+            "short": "Boe Rasmussen"
+          },
+          {
+            "minute": 75,
+            "type": "goal",
+            "side": "away",
+            "player": "Runar Norheim",
+            "short": "Norheim"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 44,
+              "name": "Dante Stipica",
+              "short": "Stipica"
+            },
+            {
+              "number": 15,
+              "name": "Dario Maresic",
+              "short": "Maresic"
+            },
+            {
+              "number": 6,
+              "name": "Dennis Hadzikadunic",
+              "short": "Hadzikadunic"
+            },
+            {
+              "number": 32,
+              "name": "Simun Hrgovic",
+              "short": "Hrgovic"
+            },
+            {
+              "number": 22,
+              "name": "Mathieu Acapandié",
+              "short": "Acapandié"
+            },
+            {
+              "number": 9,
+              "name": "Dali",
+              "short": "De Almeida"
+            },
+            {
+              "number": 8,
+              "name": "Khalil Fayad",
+              "short": "Fayad"
+            },
+            {
+              "number": 20,
+              "name": "Alberto Del Moral",
+              "short": "Del Moral"
+            },
+            {
+              "number": 11,
+              "name": "Michele Sego",
+              "short": "Sego"
+            },
+            {
+              "number": 23,
+              "name": "Marin Soticek",
+              "short": "Soticek"
+            },
+            {
+              "number": 7,
+              "name": "Abdoulie Sanyang",
+              "short": "Sanyang"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "in": {
+                "number": 14,
+                "name": "Ron Raqi",
+                "short": "Raqi"
+              },
+              "out": {
+                "number": 9,
+                "name": "Dali",
+                "short": "De Almeida"
+              }
+            },
+            {
+              "minute": 45,
+              "in": {
+                "number": 26,
+                "name": "Adam Abdelilah Guram",
+                "short": "Guram"
+              },
+              "out": {
+                "number": 23,
+                "name": "Marin Soticek",
+                "short": "Soticek"
+              }
+            },
+            {
+              "minute": 69,
+              "in": {
+                "number": 77,
+                "name": "Carlos Martín",
+                "short": "Martín"
+              },
+              "out": {
+                "number": 11,
+                "name": "Michele Sego",
+                "short": "Sego"
+              }
+            },
+            {
+              "minute": 69,
+              "in": {
+                "number": 17,
+                "name": "Dario Melnjak",
+                "short": "Melnjak"
+              },
+              "out": {
+                "number": 7,
+                "name": "Abdoulie Sanyang",
+                "short": "Sanyang"
+              }
+            },
+            {
+              "minute": 75,
+              "in": {
+                "number": 18,
+                "name": "Leander Dendoncker",
+                "short": "Dendoncker"
+              },
+              "out": {
+                "number": 8,
+                "name": "Khalil Fayad",
+                "short": "Fayad"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 13,
+              "name": "Andreas Hansen",
+              "short": "Hansen"
+            },
+            {
+              "number": 25,
+              "name": "Victor Nelsson",
+              "short": "Nelsson"
+            },
+            {
+              "number": 4,
+              "name": "Noah Markmann",
+              "short": "Markmann"
+            },
+            {
+              "number": 3,
+              "name": "Tobias Salquist",
+              "short": "Salquist"
+            },
+            {
+              "number": 6,
+              "name": "Mark Brink Christensen",
+              "short": "Brink Christensen"
+            },
+            {
+              "number": 18,
+              "name": "Justin Janssen",
+              "short": "Janssen"
+            },
+            {
+              "number": 14,
+              "name": "Ibrahim Adel",
+              "short": "Adel"
+            },
+            {
+              "number": 5,
+              "name": "Juho Lähteenmäki",
+              "short": "Lähteenmäki"
+            },
+            {
+              "number": 2,
+              "name": "Peter Ankersen",
+              "short": "Ankersen"
+            },
+            {
+              "number": 40,
+              "name": "Hjalte Boe Rasmussen",
+              "short": "Boe Rasmussen"
+            },
+            {
+              "number": 23,
+              "name": "Runar Norheim",
+              "short": "Norheim"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 54,
+              "in": {
+                "number": 28,
+                "name": "Markus Walker",
+                "short": "Walker"
+              },
+              "out": {
+                "number": 4,
+                "name": "Noah Markmann",
+                "short": "Markmann"
+              }
+            },
+            {
+              "minute": 77,
+              "in": {
+                "number": 8,
+                "name": "Nicklas Rojkjaer",
+                "short": "Rojkjaer"
+              },
+              "out": {
+                "number": 5,
+                "name": "Juho Lähteenmäki",
+                "short": "Lähteenmäki"
+              }
+            },
+            {
+              "minute": 77,
+              "in": {
+                "number": 37,
+                "name": "Mamadou Sadio",
+                "short": "Sadio"
+              },
+              "out": {
+                "number": 14,
+                "name": "Ibrahim Adel",
+                "short": "Adel"
+              }
+            },
+            {
+              "minute": 77,
+              "in": {
+                "number": 29,
+                "name": "Villum Berthelsen",
+                "short": "Berthelsen"
+              },
+              "out": {
+                "number": 18,
+                "name": "Justin Janssen",
+                "short": "Janssen"
+              }
+            },
+            {
+              "minute": 84,
+              "in": {
+                "number": 21,
+                "name": "Malte Heyde",
+                "short": "Heyde"
+              },
+              "out": {
+                "number": 6,
+                "name": "Mark Brink Christensen",
+                "short": "Brink Christensen"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "conference-league-2026-27-401915793",
@@ -26430,7 +27957,7 @@
       "title": "Hearts - Borac Banja Luka",
       "session": "match",
       "startsAt": "2026-12-10T20:00:00+00:00",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-262",
         "name": "Heart of Midlothian",
@@ -26443,7 +27970,297 @@
         "shortName": "Borac Banja Luka",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/20710.png"
       },
-      "videos": []
+      "homeScore": 1,
+      "awayScore": 0,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 42,
+            "type": "yellow",
+            "side": "away",
+            "player": "Bart Meijers",
+            "short": "Meijers"
+          },
+          {
+            "minute": 42,
+            "type": "yellow",
+            "side": "home",
+            "player": "Joshua McPake",
+            "short": "McPake"
+          },
+          {
+            "minute": 72,
+            "type": "yellow",
+            "side": "away",
+            "player": "David Vukovic",
+            "short": "Vukovic"
+          },
+          {
+            "minute": 78,
+            "type": "yellow",
+            "side": "home",
+            "player": "Stuart Findlay",
+            "short": "Findlay"
+          },
+          {
+            "minute": 88,
+            "type": "yellow",
+            "side": "home",
+            "player": "Oisin McEntee",
+            "short": "McEntee"
+          },
+          {
+            "minute": 90,
+            "addedTime": 3,
+            "type": "goal",
+            "side": "home",
+            "player": "Joshua McPake",
+            "short": "McPake"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 1,
+              "name": "Beau Reus",
+              "short": "Reus"
+            },
+            {
+              "number": 17,
+              "name": "Stuart Findlay",
+              "short": "Findlay"
+            },
+            {
+              "number": 5,
+              "name": "Jamie McCart",
+              "short": "McCart"
+            },
+            {
+              "number": 2,
+              "name": "Christian Borchgrevink",
+              "short": "Borchgrevink"
+            },
+            {
+              "number": 23,
+              "name": "Jordi Altena",
+              "short": "Altena"
+            },
+            {
+              "number": 78,
+              "name": "Laurent Mendy",
+              "short": "Mendy"
+            },
+            {
+              "number": 16,
+              "name": "Blair Spittal",
+              "short": "Spittal"
+            },
+            {
+              "number": 15,
+              "name": "Joshua McPake",
+              "short": "McPake"
+            },
+            {
+              "number": 29,
+              "name": "Sabah Kerjota",
+              "short": "Kerjota"
+            },
+            {
+              "number": 11,
+              "name": "Pierre Landry Kabore",
+              "short": "Kabore"
+            },
+            {
+              "number": 10,
+              "name": "Cláudio Braga",
+              "short": "Braga"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 58,
+              "in": {
+                "number": 19,
+                "name": "Severin Sabri Guendouz",
+                "short": "Guendouz"
+              },
+              "out": {
+                "number": 29,
+                "name": "Sabah Kerjota",
+                "short": "Kerjota"
+              }
+            },
+            {
+              "minute": 58,
+              "in": {
+                "number": 6,
+                "name": "Oisin McEntee",
+                "short": "McEntee"
+              },
+              "out": {
+                "number": 78,
+                "name": "Laurent Mendy",
+                "short": "Mendy"
+              }
+            },
+            {
+              "minute": 77,
+              "in": {
+                "number": 22,
+                "name": "Tómas Magnússon",
+                "short": "Magnússon"
+              },
+              "out": {
+                "number": 16,
+                "name": "Blair Spittal",
+                "short": "Spittal"
+              }
+            },
+            {
+              "minute": 77,
+              "in": {
+                "number": 74,
+                "name": "Rogers Mato",
+                "short": "Mato"
+              },
+              "out": {
+                "number": 23,
+                "name": "Jordi Altena",
+                "short": "Altena"
+              }
+            },
+            {
+              "minute": 83,
+              "in": {
+                "number": 9,
+                "name": "Jerome Williams",
+                "short": "Williams"
+              },
+              "out": {
+                "number": 11,
+                "name": "Pierre Landry Kabore",
+                "short": "Kabore"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 72,
+              "name": "Mladen Jurkas",
+              "short": "Jurkas"
+            },
+            {
+              "number": 6,
+              "name": "Sinisa Sanicanin",
+              "short": "Sanicanin"
+            },
+            {
+              "number": 2,
+              "name": "Bart Meijers",
+              "short": "Meijers"
+            },
+            {
+              "number": 20,
+              "name": "Erik Riđan",
+              "short": "Riđan"
+            },
+            {
+              "number": 4,
+              "name": "Branimir Cipetic",
+              "short": "Cipetic"
+            },
+            {
+              "number": 18,
+              "name": "Milos Jojic",
+              "short": "Jojic"
+            },
+            {
+              "number": 12,
+              "name": "Amer Hiros",
+              "short": "Hiros"
+            },
+            {
+              "number": 10,
+              "name": "David Vukovic",
+              "short": "Vukovic"
+            },
+            {
+              "number": 44,
+              "name": "Ante Roguljic",
+              "short": "Roguljic"
+            },
+            {
+              "number": 89,
+              "name": "Matej Deket",
+              "short": "Deket"
+            },
+            {
+              "number": 7,
+              "name": "Luka Juricic",
+              "short": "Juricic"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 6,
+              "in": {
+                "number": 98,
+                "name": "Sandi Ogrinec",
+                "short": "Ogrinec"
+              },
+              "out": {
+                "number": 7,
+                "name": "Luka Juricic",
+                "short": "Juricic"
+              }
+            },
+            {
+              "minute": 80,
+              "in": {
+                "number": 23,
+                "name": "Stojan Vranjes",
+                "short": "Vranjes"
+              },
+              "out": {
+                "number": 44,
+                "name": "Ante Roguljic",
+                "short": "Roguljic"
+              }
+            },
+            {
+              "minute": 80,
+              "in": {
+                "number": 17,
+                "name": "Omar Sijaric",
+                "short": "Sijaric"
+              },
+              "out": {
+                "number": 89,
+                "name": "Matej Deket",
+                "short": "Deket"
+              }
+            },
+            {
+              "minute": 90,
+              "addedTime": 2,
+              "in": {
+                "number": 15,
+                "name": "Srdjan Grahovac",
+                "short": "Grahovac"
+              },
+              "out": {
+                "number": 10,
+                "name": "David Vukovic",
+                "short": "Vukovic"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "conference-league-2026-27-401915628",
@@ -26453,7 +28270,7 @@
       "title": "Mjällby - Pafos",
       "session": "match",
       "startsAt": "2026-12-10T20:00:00+00:00",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-20301",
         "name": "Mjällby AIF",
@@ -26466,7 +28283,241 @@
         "shortName": "Pafos",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/22281.png"
       },
-      "videos": []
+      "homeScore": 0,
+      "awayScore": 1,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 9,
+            "type": "yellow",
+            "side": "away",
+            "player": "David Luiz",
+            "short": "Luiz"
+          },
+          {
+            "minute": 21,
+            "type": "goal",
+            "side": "away",
+            "player": "Anderson Silva",
+            "short": "Silva"
+          },
+          {
+            "minute": 30,
+            "type": "yellow",
+            "side": "home",
+            "player": "Jeppe Kjaer Jensen",
+            "short": "Jensen"
+          },
+          {
+            "minute": 50,
+            "type": "yellow",
+            "side": "away",
+            "player": "Alexandre Brito",
+            "short": "Soares Carvalho Brito"
+          },
+          {
+            "minute": 57,
+            "type": "yellow",
+            "side": "home",
+            "player": "Martin Agnarsson",
+            "short": "Agnarsson"
+          },
+          {
+            "minute": 75,
+            "type": "yellow",
+            "side": "away",
+            "player": "Gabriel Teixeira",
+            "short": "Teixeira"
+          },
+          {
+            "minute": 86,
+            "type": "yellow",
+            "side": "away",
+            "player": "David Goldar",
+            "short": "Goldar"
+          },
+          {
+            "minute": 90,
+            "addedTime": 1,
+            "type": "yellow",
+            "side": "away",
+            "player": "Radoslaw Majecki",
+            "short": "Majecki"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 35,
+              "name": "Alexander Lundin",
+              "short": "Lundin"
+            },
+            {
+              "number": 4,
+              "name": "Axel Norén",
+              "short": "Norén"
+            },
+            {
+              "number": 24,
+              "name": "Tom Pettersson",
+              "short": "Pettersson"
+            },
+            {
+              "number": 5,
+              "name": "Abdullah Iqbal",
+              "short": "Iqbal"
+            },
+            {
+              "number": 3,
+              "name": "Martin Agnarsson",
+              "short": "Agnarsson"
+            },
+            {
+              "number": 14,
+              "name": "Villiam Granath",
+              "short": "Granath"
+            },
+            {
+              "number": 22,
+              "name": "Jesper Gustavsson",
+              "short": "Gustavsson"
+            },
+            {
+              "number": 7,
+              "name": "Viktor Gustafson",
+              "short": "Gustafson"
+            },
+            {
+              "number": 6,
+              "name": "Mads Enggård",
+              "short": "Enggård"
+            },
+            {
+              "number": 9,
+              "name": "Ali Youssef",
+              "short": "Youssef"
+            },
+            {
+              "number": 10,
+              "name": "Jeppe Kjaer Jensen",
+              "short": "Jensen"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 63,
+              "in": {
+                "number": 18,
+                "name": "Jacob Bergstrom",
+                "short": "Bergstrom"
+              },
+              "out": {
+                "number": 6,
+                "name": "Mads Enggård",
+                "short": "Enggård"
+              }
+            },
+            {
+              "minute": 73,
+              "in": {
+                "number": 25,
+                "name": "Max Nielsen",
+                "short": "Nielsen"
+              },
+              "out": {
+                "number": 3,
+                "name": "Martin Agnarsson",
+                "short": "Agnarsson"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 99,
+              "name": "Radoslaw Majecki",
+              "short": "Majecki"
+            },
+            {
+              "number": 4,
+              "name": "David Luiz",
+              "short": "Luiz"
+            },
+            {
+              "number": 3,
+              "name": "Samy Mmaee",
+              "short": "Mmaee"
+            },
+            {
+              "number": 12,
+              "name": "Ken Sema",
+              "short": "Sema"
+            },
+            {
+              "number": 5,
+              "name": "David Goldar",
+              "short": "Goldar"
+            },
+            {
+              "number": 33,
+              "name": "Anderson Silva",
+              "short": "Silva"
+            },
+            {
+              "number": 88,
+              "name": "Pêpê"
+            },
+            {
+              "number": 50,
+              "name": "Alexandre Brito",
+              "short": "Soares Carvalho Brito"
+            },
+            {
+              "number": 18,
+              "name": "Lelê"
+            },
+            {
+              "number": 20,
+              "name": "Gabriel Teixeira",
+              "short": "Teixeira"
+            },
+            {
+              "number": 77,
+              "name": "João Correia",
+              "short": "Correia"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 64,
+              "in": {
+                "number": 6,
+                "name": "Guga"
+              },
+              "out": {
+                "number": 50,
+                "name": "Alexandre Brito",
+                "short": "Soares Carvalho Brito"
+              }
+            },
+            {
+              "minute": 64,
+              "in": {
+                "number": 8,
+                "name": "Domingos Quina",
+                "short": "Quina"
+              },
+              "out": {
+                "number": 18,
+                "name": "Lelê"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "conference-league-2026-27-401915630",
@@ -26476,7 +28527,7 @@
       "title": "Sint-Truiden - Ajax",
       "session": "match",
       "startsAt": "2026-12-10T20:00:00+00:00",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-936",
         "name": "Sint-Truidense",
@@ -26489,7 +28540,324 @@
         "shortName": "Ajax",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png"
       },
-      "videos": []
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 27,
+            "type": "yellow",
+            "side": "home",
+            "player": "Ilias Sebaoui",
+            "short": "Sebaoui"
+          },
+          {
+            "minute": 40,
+            "type": "yellow",
+            "side": "home",
+            "player": "Robert-Jan Vanwesemael",
+            "short": "Vanwesemael"
+          },
+          {
+            "minute": 52,
+            "type": "goal",
+            "side": "home",
+            "player": "Samed Bazdar",
+            "short": "Bazdar"
+          },
+          {
+            "minute": 54,
+            "type": "yellow",
+            "side": "away",
+            "player": "Davy Klaassen",
+            "short": "Klaassen"
+          },
+          {
+            "minute": 65,
+            "type": "yellow",
+            "side": "away",
+            "player": "Abdellah Ouazane",
+            "short": "Ouazane"
+          },
+          {
+            "minute": 82,
+            "type": "goal",
+            "side": "home",
+            "player": "Samed Bazdar",
+            "short": "Bazdar"
+          },
+          {
+            "minute": 90,
+            "addedTime": 3,
+            "type": "yellow",
+            "side": "home",
+            "player": "Joederik Pupe",
+            "short": "Pupe"
+          },
+          {
+            "minute": 90,
+            "addedTime": 4,
+            "type": "yellow",
+            "side": "away",
+            "player": "Anton Gaaei",
+            "short": "Gaaei"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 16,
+              "name": "Leo Brian Kokubo",
+              "short": "Kokubo"
+            },
+            {
+              "number": 26,
+              "name": "Visar Musliu",
+              "short": "Musliu"
+            },
+            {
+              "number": 5,
+              "name": "Shogo Taniguchi",
+              "short": "Taniguchi"
+            },
+            {
+              "number": 23,
+              "name": "Joederik Pupe",
+              "short": "Pupe"
+            },
+            {
+              "number": 60,
+              "name": "Robert-Jan Vanwesemael",
+              "short": "Vanwesemael"
+            },
+            {
+              "number": 99,
+              "name": "Shion Shinkawa",
+              "short": "Shinkawa"
+            },
+            {
+              "number": 18,
+              "name": "Nelson Ishiwatari",
+              "short": "Ishiwatari"
+            },
+            {
+              "number": 8,
+              "name": "Abdoulage Sissako",
+              "short": "Sissako"
+            },
+            {
+              "number": 9,
+              "name": "Samed Bazdar",
+              "short": "Bazdar"
+            },
+            {
+              "number": 10,
+              "name": "Ilias Sebaoui",
+              "short": "Sebaoui"
+            },
+            {
+              "number": 11,
+              "name": "Nathanaël Mbuku",
+              "short": "Mbuku"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 67,
+              "in": {
+                "number": 38,
+                "name": "Kaito Matsuzawa",
+                "short": "Matsuzawa"
+              },
+              "out": {
+                "number": 11,
+                "name": "Nathanaël Mbuku",
+                "short": "Mbuku"
+              }
+            },
+            {
+              "minute": 67,
+              "in": {
+                "number": 7,
+                "name": "Arbnor Muja",
+                "short": "Muja"
+              },
+              "out": {
+                "number": 99,
+                "name": "Shion Shinkawa",
+                "short": "Shinkawa"
+              }
+            },
+            {
+              "minute": 79,
+              "in": {
+                "number": 14,
+                "name": "Ryan Merlen",
+                "short": "Merlen"
+              },
+              "out": {
+                "number": 18,
+                "name": "Nelson Ishiwatari",
+                "short": "Ishiwatari"
+              }
+            },
+            {
+              "minute": 90,
+              "in": {
+                "number": 77,
+                "name": "Oumar Diouf",
+                "short": "Diouf"
+              },
+              "out": {
+                "number": 10,
+                "name": "Ilias Sebaoui",
+                "short": "Sebaoui"
+              }
+            },
+            {
+              "minute": 90,
+              "in": {
+                "number": 71,
+                "name": "Ryotaro Araki",
+                "short": "Araki"
+              },
+              "out": {
+                "number": 9,
+                "name": "Samed Bazdar",
+                "short": "Bazdar"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 26,
+              "name": "Maarten Paes",
+              "short": "Paes"
+            },
+            {
+              "number": 15,
+              "name": "Youri Baas",
+              "short": "Baas"
+            },
+            {
+              "number": 6,
+              "name": "Thilo Kehrer",
+              "short": "Kehrer"
+            },
+            {
+              "number": 21,
+              "name": "Jofre Torrents",
+              "short": "Torrents"
+            },
+            {
+              "number": 3,
+              "name": "Anton Gaaei",
+              "short": "Gaaei"
+            },
+            {
+              "number": 8,
+              "name": "Julian Brandt",
+              "short": "Brandt"
+            },
+            {
+              "number": 4,
+              "name": "Sofyan Amrabat",
+              "short": "Amrabat"
+            },
+            {
+              "number": 18,
+              "name": "Davy Klaassen",
+              "short": "Klaassen"
+            },
+            {
+              "number": 99,
+              "name": "Tolu Arokodare",
+              "short": "Arokodare"
+            },
+            {
+              "number": 68,
+              "name": "Abdellah Ouazane",
+              "short": "Ouazane"
+            },
+            {
+              "number": 11,
+              "name": "Viktor Tsygankov",
+              "short": "Tsygankov"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 64,
+              "in": {
+                "number": 43,
+                "name": "Rayane Bounida",
+                "short": "Bounida"
+              },
+              "out": {
+                "number": 8,
+                "name": "Julian Brandt",
+                "short": "Brandt"
+              }
+            },
+            {
+              "minute": 64,
+              "in": {
+                "number": 10,
+                "name": "Oscar Gloukh",
+                "short": "Gloukh"
+              },
+              "out": {
+                "number": 11,
+                "name": "Viktor Tsygankov",
+                "short": "Tsygankov"
+              }
+            },
+            {
+              "minute": 72,
+              "in": {
+                "number": 20,
+                "name": "Oliver Edvardsen",
+                "short": "Edvardsen"
+              },
+              "out": {
+                "number": 68,
+                "name": "Abdellah Ouazane",
+                "short": "Ouazane"
+              }
+            },
+            {
+              "minute": 78,
+              "in": {
+                "number": 30,
+                "name": "Aaron Bouwman",
+                "short": "Bouwman"
+              },
+              "out": {
+                "number": 21,
+                "name": "Jofre Torrents",
+                "short": "Torrents"
+              }
+            },
+            {
+              "minute": 78,
+              "in": {
+                "number": 7,
+                "name": "Simon Adingra",
+                "short": "Adingra"
+              },
+              "out": {
+                "number": 18,
+                "name": "Davy Klaassen",
+                "short": "Klaassen"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "conference-league-2026-27-401915731",
@@ -26916,10 +29284,10 @@
           "posText": "1",
           "name": "Monaco",
           "code": "MON",
-          "points": 12,
+          "points": 13,
           "wins": 4,
-          "played": 4,
-          "draws": 0,
+          "played": 5,
+          "draws": 1,
           "losses": 0,
           "goalDifference": 7,
           "zone": "round_of_16"
@@ -26927,6 +29295,19 @@
         {
           "pos": 2,
           "posText": "2",
+          "name": "Sint-Truiden",
+          "code": "STVV",
+          "points": 13,
+          "wins": 4,
+          "played": 5,
+          "draws": 1,
+          "losses": 0,
+          "goalDifference": 7,
+          "zone": "round_of_16"
+        },
+        {
+          "pos": 3,
+          "posText": "3",
           "name": "Trabzonspor",
           "code": "TRAB",
           "points": 12,
@@ -26938,8 +29319,8 @@
           "zone": "round_of_16"
         },
         {
-          "pos": 3,
-          "posText": "3",
+          "pos": 4,
+          "posText": "4",
           "name": "Friburgo",
           "code": "SCF",
           "points": 12,
@@ -26951,21 +29332,21 @@
           "zone": "round_of_16"
         },
         {
-          "pos": 4,
-          "posText": "4",
+          "pos": 5,
+          "posText": "5",
           "name": "Brighton",
           "code": "BHA",
-          "points": 10,
+          "points": 11,
           "wins": 3,
-          "played": 4,
-          "draws": 1,
+          "played": 5,
+          "draws": 2,
           "losses": 0,
           "goalDifference": 9,
           "zone": "round_of_16"
         },
         {
-          "pos": 5,
-          "posText": "5",
+          "pos": 6,
+          "posText": "6",
           "name": "Atalanta",
           "code": "ATA",
           "points": 10,
@@ -26977,8 +29358,8 @@
           "zone": "round_of_16"
         },
         {
-          "pos": 6,
-          "posText": "6",
+          "pos": 7,
+          "posText": "7",
           "name": "Lugano",
           "code": "LUG",
           "points": 10,
@@ -26986,19 +29367,6 @@
           "played": 5,
           "draws": 1,
           "losses": 1,
-          "goalDifference": 5,
-          "zone": "round_of_16"
-        },
-        {
-          "pos": 7,
-          "posText": "7",
-          "name": "Sint-Truiden",
-          "code": "STVV",
-          "points": 10,
-          "wins": 3,
-          "played": 4,
-          "draws": 1,
-          "losses": 0,
           "goalDifference": 5,
           "zone": "round_of_16"
         },
@@ -27035,28 +29403,15 @@
           "code": "AJA",
           "points": 9,
           "wins": 3,
-          "played": 4,
+          "played": 5,
           "draws": 0,
-          "losses": 1,
-          "goalDifference": 10,
+          "losses": 2,
+          "goalDifference": 8,
           "zone": "playoff"
         },
         {
           "pos": 11,
           "posText": "11",
-          "name": "Twente",
-          "code": "TWE",
-          "points": 9,
-          "wins": 3,
-          "played": 4,
-          "draws": 0,
-          "losses": 1,
-          "goalDifference": 5,
-          "zone": "playoff"
-        },
-        {
-          "pos": 12,
-          "posText": "12",
           "name": "Panathinaikos",
           "code": "PAO",
           "points": 9,
@@ -27068,8 +29423,47 @@
           "zone": "playoff"
         },
         {
+          "pos": 12,
+          "posText": "12",
+          "name": "Twente",
+          "code": "TWE",
+          "points": 9,
+          "wins": 3,
+          "played": 5,
+          "draws": 0,
+          "losses": 2,
+          "goalDifference": 4,
+          "zone": "playoff"
+        },
+        {
           "pos": 13,
           "posText": "13",
+          "name": "Nordsjælland",
+          "code": "FCN",
+          "points": 8,
+          "wins": 2,
+          "played": 5,
+          "draws": 2,
+          "losses": 1,
+          "goalDifference": 3,
+          "zone": "playoff"
+        },
+        {
+          "pos": 14,
+          "posText": "14",
+          "name": "Aarhus",
+          "code": "AGF",
+          "points": 8,
+          "wins": 2,
+          "played": 5,
+          "draws": 2,
+          "losses": 1,
+          "goalDifference": 3,
+          "zone": "playoff"
+        },
+        {
+          "pos": 15,
+          "posText": "15",
           "name": "Copenaghen",
           "code": "KBH",
           "points": 8,
@@ -27081,8 +29475,8 @@
           "zone": "playoff"
         },
         {
-          "pos": 14,
-          "posText": "14",
+          "pos": 16,
+          "posText": "16",
           "name": "Stella Rossa",
           "code": "RSB",
           "points": 8,
@@ -27094,21 +29488,34 @@
           "zone": "playoff"
         },
         {
-          "pos": 15,
-          "posText": "15",
-          "name": "Mjällby",
-          "code": "MJA",
-          "points": 7,
+          "pos": 17,
+          "posText": "17",
+          "name": "Egnatia",
+          "code": "EGN",
+          "points": 8,
           "wins": 2,
-          "played": 4,
-          "draws": 1,
+          "played": 5,
+          "draws": 2,
           "losses": 1,
-          "goalDifference": 3,
+          "goalDifference": 1,
           "zone": "playoff"
         },
         {
-          "pos": 16,
-          "posText": "16",
+          "pos": 18,
+          "posText": "18",
+          "name": "Gent",
+          "code": "GENT",
+          "points": 8,
+          "wins": 2,
+          "played": 5,
+          "draws": 2,
+          "losses": 1,
+          "goalDifference": 0,
+          "zone": "playoff"
+        },
+        {
+          "pos": 19,
+          "posText": "19",
           "name": "Braga",
           "code": "SCB",
           "points": 7,
@@ -27120,8 +29527,21 @@
           "zone": "playoff"
         },
         {
-          "pos": 17,
-          "posText": "17",
+          "pos": 20,
+          "posText": "20",
+          "name": "Mjällby",
+          "code": "MJA",
+          "points": 7,
+          "wins": 2,
+          "played": 5,
+          "draws": 1,
+          "losses": 2,
+          "goalDifference": 2,
+          "zone": "playoff"
+        },
+        {
+          "pos": 21,
+          "posText": "21",
           "name": "Midtjylland",
           "code": "MID",
           "points": 7,
@@ -27133,47 +29553,21 @@
           "zone": "playoff"
         },
         {
-          "pos": 18,
-          "posText": "18",
+          "pos": 22,
+          "posText": "22",
           "name": "Hajduk Spalato",
           "code": "HAJ",
           "points": 6,
           "wins": 2,
-          "played": 4,
+          "played": 5,
           "draws": 0,
-          "losses": 2,
-          "goalDifference": -1,
+          "losses": 3,
+          "goalDifference": -5,
           "zone": "playoff"
         },
         {
-          "pos": 19,
-          "posText": "19",
-          "name": "Aarhus",
-          "code": "AGF",
-          "points": 5,
-          "wins": 1,
-          "played": 4,
-          "draws": 2,
-          "losses": 1,
-          "goalDifference": 2,
-          "zone": "playoff"
-        },
-        {
-          "pos": 20,
-          "posText": "20",
-          "name": "Nordsjælland",
-          "code": "FCN",
-          "points": 5,
-          "wins": 1,
-          "played": 4,
-          "draws": 2,
-          "losses": 1,
-          "goalDifference": -1,
-          "zone": "playoff"
-        },
-        {
-          "pos": 21,
-          "posText": "21",
+          "pos": 23,
+          "posText": "23",
           "name": "Jablonec",
           "code": "JABL",
           "points": 5,
@@ -27181,32 +29575,6 @@
           "played": 5,
           "draws": 2,
           "losses": 2,
-          "goalDifference": -1,
-          "zone": "playoff"
-        },
-        {
-          "pos": 22,
-          "posText": "22",
-          "name": "Egnatia",
-          "code": "EGN",
-          "points": 5,
-          "wins": 1,
-          "played": 4,
-          "draws": 2,
-          "losses": 1,
-          "goalDifference": -1,
-          "zone": "playoff"
-        },
-        {
-          "pos": 23,
-          "posText": "23",
-          "name": "Gent",
-          "code": "GENT",
-          "points": 5,
-          "wins": 1,
-          "played": 4,
-          "draws": 2,
-          "losses": 1,
           "goalDifference": -1,
           "zone": "playoff"
         },
@@ -27262,30 +29630,54 @@
         {
           "pos": 28,
           "posText": "28",
-          "name": "Borac Banja Luka",
-          "code": "BBL",
-          "points": 3,
+          "name": "Hearts",
+          "code": "HOM",
+          "points": 4,
           "wins": 1,
-          "played": 4,
-          "draws": 0,
-          "losses": 3,
-          "goalDifference": -2
-        },
-        {
-          "pos": 29,
-          "posText": "29",
-          "name": "Thun",
-          "code": "THUN",
-          "points": 3,
-          "wins": 1,
-          "played": 4,
-          "draws": 0,
+          "played": 5,
+          "draws": 1,
           "losses": 3,
           "goalDifference": -4
         },
         {
+          "pos": 29,
+          "posText": "29",
+          "name": "Pafos",
+          "code": "PAF",
+          "points": 4,
+          "wins": 1,
+          "played": 5,
+          "draws": 1,
+          "losses": 3,
+          "goalDifference": -5
+        },
+        {
           "pos": 30,
           "posText": "30",
+          "name": "Borac Banja Luka",
+          "code": "BBL",
+          "points": 3,
+          "wins": 1,
+          "played": 5,
+          "draws": 0,
+          "losses": 4,
+          "goalDifference": -3
+        },
+        {
+          "pos": 31,
+          "posText": "31",
+          "name": "Thun",
+          "code": "THUN",
+          "points": 3,
+          "wins": 1,
+          "played": 5,
+          "draws": 0,
+          "losses": 4,
+          "goalDifference": -5
+        },
+        {
+          "pos": 32,
+          "posText": "32",
           "name": "Inter Club d'Escaldes",
           "code": "IDE",
           "points": 3,
@@ -27296,8 +29688,8 @@
           "goalDifference": -6
         },
         {
-          "pos": 31,
-          "posText": "31",
+          "pos": 33,
+          "posText": "33",
           "name": "Riga FC",
           "code": "RIG",
           "points": 3,
@@ -27308,8 +29700,8 @@
           "goalDifference": -7
         },
         {
-          "pos": 32,
-          "posText": "32",
+          "pos": 34,
+          "posText": "34",
           "name": "Lincoln Red Imps",
           "code": "LRI",
           "points": 3,
@@ -27320,40 +29712,16 @@
           "goalDifference": -8
         },
         {
-          "pos": 33,
-          "posText": "33",
+          "pos": 35,
+          "posText": "35",
           "name": "Kauno Žalgiris",
           "code": "ZAL",
           "points": 3,
           "wins": 1,
-          "played": 4,
+          "played": 5,
           "draws": 0,
-          "losses": 3,
-          "goalDifference": -8
-        },
-        {
-          "pos": 34,
-          "posText": "34",
-          "name": "Hearts",
-          "code": "HOM",
-          "points": 1,
-          "wins": 0,
-          "played": 4,
-          "draws": 1,
-          "losses": 3,
-          "goalDifference": -5
-        },
-        {
-          "pos": 35,
-          "posText": "35",
-          "name": "Pafos",
-          "code": "PAF",
-          "points": 1,
-          "wins": 0,
-          "played": 4,
-          "draws": 1,
-          "losses": 3,
-          "goalDifference": -6
+          "losses": 4,
+          "goalDifference": -10
         },
         {
           "pos": 36,
