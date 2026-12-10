@@ -1,7 +1,7 @@
 {
   "competition": "wwe",
   "season": "2023",
-  "generatedAt": "2026-12-09T16:58:46.7572587+00:00",
+  "generatedAt": "2026-12-10T15:59:53.9677031+00:00",
   "events": [
     {
       "id": "wwe-2023-royal-rumble-2023",
@@ -168,7 +168,16 @@
       "venue": "SoFi Stadium",
       "city": "Inglewood, California",
       "status": "finished",
-      "videos": [],
+      "videos": [
+        {
+          "videoId": "-8wAcpNYSas",
+          "title": "Full WrestleMania 39 Sunday Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/-8wAcpNYSas/hqdefault.jpg",
+          "publishedAt": "2023-04-03T06:12:10+00:00",
+          "source": "WWE",
+          "duration": "22:42"
+        }
+      ],
       "card": [
         {
           "match": "Brock Lesnar defeated Omos (with MVP) by pinfall",
@@ -399,7 +408,16 @@
       "venue": "Ford Field",
       "city": "Detroit, Michigan",
       "status": "finished",
-      "videos": [],
+      "videos": [
+        {
+          "videoId": "zBkaUNLy_j4",
+          "title": "Full SummerSlam 2023 Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/zBkaUNLy_j4/hqdefault.jpg",
+          "publishedAt": "2023-08-06T07:58:21+00:00",
+          "source": "WWE",
+          "duration": "12:29"
+        }
+      ],
       "card": [
         {
           "match": "Logan Paul defeated Ricochet by pinfall",

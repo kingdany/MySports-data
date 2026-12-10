@@ -1,7 +1,7 @@
 {
   "competition": "wwe",
   "season": "2025",
-  "generatedAt": "2026-12-09T16:58:46.7572587+00:00",
+  "generatedAt": "2026-12-10T15:59:53.9677031+00:00",
   "events": [
     {
       "id": "wwe-2025-royal-rumble-2025",
@@ -552,7 +552,16 @@
       "venue": "Paris La Défense Arena",
       "city": "La Défense, Nanterre, France",
       "status": "finished",
-      "videos": [],
+      "videos": [
+        {
+          "videoId": "gaDsv1NqqCg",
+          "title": "Full highlights: Clash in Paris 2025",
+          "thumbnailUrl": "https://i.ytimg.com/vi/gaDsv1NqqCg/hqdefault.jpg",
+          "publishedAt": "2025-08-31T23:51:11+00:00",
+          "source": "WWE",
+          "duration": "19:21"
+        }
+      ],
       "card": [
         {
           "match": "Roman Reigns defeated Bronson Reed (with Paul Heyman) by pinfall",

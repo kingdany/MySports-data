@@ -1,7 +1,7 @@
 {
   "competition": "wwe",
   "season": "2024",
-  "generatedAt": "2026-12-09T16:58:46.7572587+00:00",
+  "generatedAt": "2026-12-10T15:59:53.9677031+00:00",
   "events": [
     {
       "id": "wwe-2024-royal-rumble-2024",
@@ -278,7 +278,16 @@
       "venue": "Jeddah Super Dome",
       "city": "Jeddah, Saudi Arabia",
       "status": "finished",
-      "videos": [],
+      "videos": [
+        {
+          "videoId": "znwA6h7pG7E",
+          "title": "Full King and Queen of the Ring 2024 highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/znwA6h7pG7E/hqdefault.jpg",
+          "publishedAt": "2024-05-25T20:42:25+00:00",
+          "source": "WWE",
+          "duration": "8:28"
+        }
+      ],
       "card": [
         {
           "match": "Bianca Belair and Jade Cargill (c) defeated Candice LeRae and Indi Hartwell by pinfall",

@@ -1,55 +1,8 @@
 {
   "competition": "wwe",
   "season": "2020",
-  "generatedAt": "2026-12-04T16:44:50.5174954+00:00",
+  "generatedAt": "2026-12-10T15:59:53.9677031+00:00",
   "events": [
-    {
-      "id": "wwe-2020-worlds-collide-2020",
-      "competition": "wwe",
-      "season": "2020",
-      "title": "Worlds Collide",
-      "session": "ple",
-      "startsAt": "2020-01-25T12:00:00+00:00",
-      "dateOnly": true,
-      "venue": "Toyota Center",
-      "city": "Houston, Texas",
-      "status": "finished",
-      "videos": [],
-      "card": [
-        {
-          "match": "Kay Lee Ray defeated Mia Yim by pinfall",
-          "stipulation": "Singles match",
-          "time": "9:15",
-          "note": "pre-show"
-        },
-        {
-          "match": "Finn Bálor defeated Ilja Dragunov by pinfall",
-          "stipulation": "Singles match",
-          "time": "14:00"
-        },
-        {
-          "match": "Jordan Devlin defeated Angel Garza (c), Isaiah \"Swerve\" Scott, and Travis Banks by pinfall",
-          "stipulation": "Fatal four-way match for the NXT Cruiserweight Championship",
-          "time": "12:05"
-        },
-        {
-          "match": "#DIY (Johnny Gargano and Tommaso Ciampa) defeated Moustache Mountain (Trent Seven and Tyler Bate) by pinfall",
-          "stipulation": "Tag team match",
-          "time": "22:55"
-        },
-        {
-          "match": "Rhea Ripley (c) defeated Toni Storm by pinfall",
-          "stipulation": "Singles match for the NXT Women's Championship",
-          "time": "10:15"
-        },
-        {
-          "match": "Imperium (Walter, Fabian Aichner, Marcel Barthel, and Alexander Wolfe) defeated The Undisputed Era (Adam Cole, Kyle O'Reilly, Bobby Fish, and Roderick Strong) by pinfall",
-          "stipulation": "Eight-man tag team match",
-          "time": "29:50"
-        }
-      ],
-      "posterUrl": "https://en.wikipedia.org/wiki/Special:FilePath/Worlds_Collide_2k20_Poster.jpg"
-    },
     {
       "id": "wwe-2020-royal-rumble-2020",
       "competition": "wwe",
@@ -626,7 +579,16 @@
       "venue": "Amway Center",
       "city": "Orlando, Florida",
       "status": "finished",
-      "videos": [],
+      "videos": [
+        {
+          "videoId": "lLkHYB3IgCU",
+          "title": "Full Survivor Series 2020 Highlights: (WWE Network Exclusive)",
+          "thumbnailUrl": "https://i.ytimg.com/vi/lLkHYB3IgCU/hqdefault.jpg",
+          "publishedAt": "2020-11-23T05:03:52+00:00",
+          "source": "WWE",
+          "duration": "3:28"
+        }
+      ],
       "card": [
         {
           "match": "The Miz won by last eliminating Dominik Mysterio",
