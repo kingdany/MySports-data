@@ -1,7 +1,7 @@
 {
   "competition": "conference-league",
   "season": "2026-27",
-  "generatedAt": "2026-12-10T17:01:32.4184636+00:00",
+  "generatedAt": "2026-12-10T19:01:34.0259984+00:00",
   "events": [
     {
       "id": "conference-league-2026-27-401915855",
@@ -23114,7 +23114,7 @@
       "title": "Kairat Almaty - Universitatea Craiova",
       "session": "match",
       "startsAt": "2026-12-10T15:30:00+00:00",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-2528",
         "name": "Kairat Almaty",
@@ -23127,7 +23127,292 @@
         "shortName": "Universitatea Craiova",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/8089.png"
       },
-      "videos": []
+      "homeScore": 0,
+      "awayScore": 3,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 6,
+            "type": "goal",
+            "side": "away",
+            "player": "Stefan Baiaram",
+            "short": "Baiaram"
+          },
+          {
+            "minute": 12,
+            "type": "goal",
+            "side": "away",
+            "player": "Nikola Stevanovic",
+            "short": "Stevanovic"
+          },
+          {
+            "minute": 78,
+            "type": "goal",
+            "side": "away",
+            "player": "Carlos Mora",
+            "short": "Mora"
+          },
+          {
+            "minute": 80,
+            "type": "yellow",
+            "side": "away",
+            "player": "Oleksandr Romanchuk",
+            "short": "Romanchuk"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 1,
+              "name": "Temirlan Anarbekov",
+              "short": "Anarbekov"
+            },
+            {
+              "number": 14,
+              "name": "Alyaksandr Martynovich",
+              "short": "Martynovich"
+            },
+            {
+              "number": 4,
+              "name": "Damir Kasabulat",
+              "short": "Kasabulat"
+            },
+            {
+              "number": 25,
+              "name": "Aleksandr Shirobokov",
+              "short": "Shirobokov"
+            },
+            {
+              "number": 13,
+              "name": "Jaakko Oksanen",
+              "short": "Oksanen"
+            },
+            {
+              "number": 22,
+              "name": "Gustavo Mendonça",
+              "short": "Mendonça"
+            },
+            {
+              "number": 3,
+              "name": "Luis Mata",
+              "short": "Mata"
+            },
+            {
+              "number": 24,
+              "name": "Aleksandr Mrynskiy",
+              "short": "Mrynskiy"
+            },
+            {
+              "number": 9,
+              "name": "Edmilson"
+            },
+            {
+              "number": 28,
+              "name": "Marc Gual",
+              "short": "Gual"
+            },
+            {
+              "number": 19,
+              "name": "Oiva Jukkola",
+              "short": "Jukkola"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 66,
+              "in": {
+                "number": 17,
+                "name": "Azamat Tuyakbayev",
+                "short": "Tuyakbayev"
+              },
+              "out": {
+                "number": 19,
+                "name": "Oiva Jukkola",
+                "short": "Jukkola"
+              }
+            },
+            {
+              "minute": 79,
+              "in": {
+                "number": 81,
+                "name": "Ismail Bekbolat",
+                "short": "Bekbolat"
+              },
+              "out": {
+                "number": 24,
+                "name": "Aleksandr Mrynskiy",
+                "short": "Mrynskiy"
+              }
+            },
+            {
+              "minute": 84,
+              "in": {
+                "number": 8,
+                "name": "Olzhas Baybek",
+                "short": "Baybek"
+              },
+              "out": {
+                "number": 22,
+                "name": "Gustavo Mendonça",
+                "short": "Mendonça"
+              }
+            },
+            {
+              "minute": 85,
+              "in": {
+                "number": 15,
+                "name": "Mansur Birkurmanov",
+                "short": "Birkurmanov"
+              },
+              "out": {
+                "number": 9,
+                "name": "Edmilson"
+              }
+            },
+            {
+              "minute": 85,
+              "in": {
+                "number": 27,
+                "name": "Mukhamedali Abish",
+                "short": "Abish"
+              },
+              "out": {
+                "number": 13,
+                "name": "Jaakko Oksanen",
+                "short": "Oksanen"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 21,
+              "name": "Laurentiu Popescu",
+              "short": "Popescu"
+            },
+            {
+              "number": 24,
+              "name": "Nikola Stevanovic",
+              "short": "Stevanovic"
+            },
+            {
+              "number": 3,
+              "name": "Oleksandr Romanchuk",
+              "short": "Romanchuk"
+            },
+            {
+              "number": 28,
+              "name": "Adrian Rus",
+              "short": "Rus"
+            },
+            {
+              "number": 20,
+              "name": "Alexandru Cicaldau",
+              "short": "Cicaldau"
+            },
+            {
+              "number": 8,
+              "name": "Tudor Baluta",
+              "short": "Baluta"
+            },
+            {
+              "number": 11,
+              "name": "Nicusor Bancu",
+              "short": "Bancu"
+            },
+            {
+              "number": 17,
+              "name": "Carlos Mora",
+              "short": "Mora"
+            },
+            {
+              "number": 9,
+              "name": "Assad Al-Hamlawi",
+              "short": "Al-Hamlawi"
+            },
+            {
+              "number": 10,
+              "name": "Stefan Baiaram",
+              "short": "Baiaram"
+            },
+            {
+              "number": 12,
+              "name": "Monday Etim",
+              "short": "Etim"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "in": {
+                "number": 16,
+                "name": "João Lameira",
+                "short": "Santos Lameira"
+              },
+              "out": {
+                "number": 20,
+                "name": "Alexandru Cicaldau",
+                "short": "Cicaldau"
+              }
+            },
+            {
+              "minute": 68,
+              "in": {
+                "number": 23,
+                "name": "Teles",
+                "short": "Pereira Nunes Silva"
+              },
+              "out": {
+                "number": 12,
+                "name": "Monday Etim",
+                "short": "Etim"
+              }
+            },
+            {
+              "minute": 68,
+              "in": {
+                "number": 22,
+                "name": "Simon Elisor",
+                "short": "Elisor"
+              },
+              "out": {
+                "number": 9,
+                "name": "Assad Al-Hamlawi",
+                "short": "Al-Hamlawi"
+              }
+            },
+            {
+              "minute": 84,
+              "in": {
+                "number": 30,
+                "name": "David Matei",
+                "short": "Matei"
+              },
+              "out": {
+                "number": 10,
+                "name": "Stefan Baiaram",
+                "short": "Baiaram"
+              }
+            },
+            {
+              "minute": 87,
+              "in": {
+                "number": 4,
+                "name": "Alexandru Cretu",
+                "short": "Cretu"
+              },
+              "out": {
+                "number": 8,
+                "name": "Tudor Baluta",
+                "short": "Baluta"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "conference-league-2026-27-401915800",
@@ -23137,7 +23422,7 @@
       "title": "Copenaghen - Lugano",
       "session": "match",
       "startsAt": "2026-12-10T17:45:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-909",
         "name": "F.C. København",
@@ -23160,7 +23445,7 @@
       "title": "Getafe - Inter Club d'Escaldes",
       "session": "match",
       "startsAt": "2026-12-10T17:45:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-2922",
         "name": "Getafe",
@@ -23183,7 +23468,7 @@
       "title": "Iberia 1999 - Stella Rossa",
       "session": "match",
       "startsAt": "2026-12-10T17:45:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-20025",
         "name": "Iberia 1999",
@@ -23206,7 +23491,7 @@
       "title": "KuPS - CSKA Sofia",
       "session": "match",
       "startsAt": "2026-12-10T17:45:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-8169",
         "name": "KuPS Kuopio",
@@ -23229,7 +23514,7 @@
       "title": "Lincoln Red Imps - Midtjylland",
       "session": "match",
       "startsAt": "2026-12-10T17:45:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-17856",
         "name": "Lincoln Red Imps",
@@ -23252,7 +23537,7 @@
       "title": "Riga FC - Atalanta",
       "session": "match",
       "startsAt": "2026-12-10T17:45:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-19246",
         "name": "Riga FC",
@@ -23275,7 +23560,7 @@
       "title": "Friburgo - Panathinaikos",
       "session": "match",
       "startsAt": "2026-12-10T17:45:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-126",
         "name": "SC Freiburg",
@@ -23298,7 +23583,7 @@
       "title": "Brann - Braga",
       "session": "match",
       "startsAt": "2026-12-10T17:45:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-620",
         "name": "SK Brann",
@@ -23321,7 +23606,7 @@
       "title": "Trabzonspor - Jablonec",
       "session": "match",
       "startsAt": "2026-12-10T17:45:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-997",
         "name": "Trabzonspor",
@@ -23982,6 +24267,19 @@
         {
           "pos": 4,
           "posText": "4",
+          "name": "Universitatea Craiova",
+          "code": "CRA",
+          "points": 10,
+          "wins": 3,
+          "played": 5,
+          "draws": 1,
+          "losses": 1,
+          "goalDifference": 3,
+          "zone": "round_of_16"
+        },
+        {
+          "pos": 5,
+          "posText": "5",
           "name": "Ajax",
           "code": "AJA",
           "points": 9,
@@ -23993,8 +24291,8 @@
           "zone": "round_of_16"
         },
         {
-          "pos": 5,
-          "posText": "5",
+          "pos": 6,
+          "posText": "6",
           "name": "Panathinaikos",
           "code": "PAO",
           "points": 9,
@@ -24006,8 +24304,8 @@
           "zone": "round_of_16"
         },
         {
-          "pos": 6,
-          "posText": "6",
+          "pos": 7,
+          "posText": "7",
           "name": "Lugano",
           "code": "LUG",
           "points": 9,
@@ -24019,8 +24317,8 @@
           "zone": "round_of_16"
         },
         {
-          "pos": 7,
-          "posText": "7",
+          "pos": 8,
+          "posText": "8",
           "name": "Twente",
           "code": "TWE",
           "points": 9,
@@ -24032,8 +24330,8 @@
           "zone": "round_of_16"
         },
         {
-          "pos": 8,
-          "posText": "8",
+          "pos": 9,
+          "posText": "9",
           "name": "Trabzonspor",
           "code": "TRAB",
           "points": 9,
@@ -24042,11 +24340,11 @@
           "draws": 0,
           "losses": 1,
           "goalDifference": 4,
-          "zone": "round_of_16"
+          "zone": "playoff"
         },
         {
-          "pos": 9,
-          "posText": "9",
+          "pos": 10,
+          "posText": "10",
           "name": "Friburgo",
           "code": "SCF",
           "points": 9,
@@ -24058,8 +24356,8 @@
           "zone": "playoff"
         },
         {
-          "pos": 10,
-          "posText": "10",
+          "pos": 11,
+          "posText": "11",
           "name": "Braga",
           "code": "SCB",
           "points": 7,
@@ -24071,8 +24369,8 @@
           "zone": "playoff"
         },
         {
-          "pos": 11,
-          "posText": "11",
+          "pos": 12,
+          "posText": "12",
           "name": "Mjällby",
           "code": "MJA",
           "points": 7,
@@ -24084,8 +24382,8 @@
           "zone": "playoff"
         },
         {
-          "pos": 12,
-          "posText": "12",
+          "pos": 13,
+          "posText": "13",
           "name": "Copenaghen",
           "code": "KBH",
           "points": 7,
@@ -24097,8 +24395,8 @@
           "zone": "playoff"
         },
         {
-          "pos": 13,
-          "posText": "13",
+          "pos": 14,
+          "posText": "14",
           "name": "Brann",
           "code": "SKBR",
           "points": 7,
@@ -24110,8 +24408,8 @@
           "zone": "playoff"
         },
         {
-          "pos": 14,
-          "posText": "14",
+          "pos": 15,
+          "posText": "15",
           "name": "Atalanta",
           "code": "ATA",
           "points": 7,
@@ -24120,19 +24418,6 @@
           "draws": 1,
           "losses": 1,
           "goalDifference": 1,
-          "zone": "playoff"
-        },
-        {
-          "pos": 15,
-          "posText": "15",
-          "name": "Universitatea Craiova",
-          "code": "CRA",
-          "points": 7,
-          "wins": 2,
-          "played": 4,
-          "draws": 1,
-          "losses": 1,
-          "goalDifference": 0,
           "zone": "playoff"
         },
         {
@@ -24233,10 +24518,10 @@
           "code": "KAI",
           "points": 5,
           "wins": 1,
-          "played": 4,
+          "played": 5,
           "draws": 2,
-          "losses": 1,
-          "goalDifference": -3,
+          "losses": 2,
+          "goalDifference": -6,
           "zone": "playoff"
         },
         {
