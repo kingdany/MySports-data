@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:01:27.8411149+00:00",
+  "generatedAt": "2026-12-11T23:01:40.1805676+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558491",
@@ -3495,6 +3495,31 @@
         "name": "Miami Heat",
         "shortName": "Heat",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401909099",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Lakers - 76ers",
+      "session": "match",
+      "startsAt": "2026-12-25T22:00:00+00:00",
+      "venue": "crypto.com Arena",
+      "city": "Los Angeles",
+      "country": "Stati Uniti",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-13",
+        "name": "Los Angeles Lakers",
+        "shortName": "Lakers",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+      },
+      "awayTeam": {
+        "id": "espn-20",
+        "name": "Philadelphia 76ers",
+        "shortName": "76ers",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
       },
       "videos": []
     }
