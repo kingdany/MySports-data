@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T03:01:28.6953007+00:00",
+  "generatedAt": "2026-12-12T07:01:29.4877875+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558491",
@@ -21,32 +21,6 @@
         "name": "Frosinone Calcio",
         "shortName": "Frosinone",
         "logoUrl": "https://crests.football-data.org/470.png"
-      },
-      "videos": []
-    },
-    {
-      "id": "nba-2026-27-401909456",
-      "competition": "nba",
-      "season": "2026-27",
-      "stage": "cup_final",
-      "title": "Celtics - Spurs",
-      "session": "match",
-      "startsAt": "2026-12-12T01:00:00+00:00",
-      "venue": "Hinkle Fieldhouse",
-      "city": "Indianapolis",
-      "country": "Stati Uniti",
-      "status": "live",
-      "homeTeam": {
-        "id": "espn-2",
-        "name": "Boston Celtics",
-        "shortName": "Celtics",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
-      },
-      "awayTeam": {
-        "id": "espn-24",
-        "name": "San Antonio Spurs",
-        "shortName": "Spurs",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
       },
       "videos": []
     },
@@ -3545,6 +3519,31 @@
         "name": "Oklahoma City Thunder",
         "shortName": "Thunder",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401909101",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Warriors - Nuggets",
+      "session": "match",
+      "startsAt": "2026-12-26T03:30:00+00:00",
+      "venue": "Chase Center",
+      "city": "San Francisco",
+      "country": "Stati Uniti",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-9",
+        "name": "Golden State Warriors",
+        "shortName": "Warriors",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+      },
+      "awayTeam": {
+        "id": "espn-7",
+        "name": "Denver Nuggets",
+        "shortName": "Nuggets",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
       },
       "videos": []
     }

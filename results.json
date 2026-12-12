@@ -1,6 +1,34 @@
 {
-  "generatedAt": "2026-12-12T03:01:28.6953007+00:00",
+  "generatedAt": "2026-12-12T07:01:29.4877875+00:00",
   "events": [
+    {
+      "id": "nba-2026-27-401909456",
+      "competition": "nba",
+      "season": "2026-27",
+      "stage": "cup_final",
+      "title": "Celtics - Spurs",
+      "session": "match",
+      "startsAt": "2026-12-12T01:00:00+00:00",
+      "venue": "Hinkle Fieldhouse",
+      "city": "Indianapolis",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2",
+        "name": "Boston Celtics",
+        "shortName": "Celtics",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+      },
+      "awayTeam": {
+        "id": "espn-24",
+        "name": "San Antonio Spurs",
+        "shortName": "Spurs",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+      },
+      "homeScore": 94,
+      "awayScore": 84,
+      "videos": []
+    },
     {
       "id": "nba-2026-27-401937117",
       "competition": "nba",
