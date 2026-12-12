@@ -1,7 +1,7 @@
 {
   "competition": "wwe",
   "season": "2026",
-  "generatedAt": "2026-12-12T15:01:21.7800728+00:00",
+  "generatedAt": "2026-12-12T17:01:28.7020316+00:00",
   "events": [
     {
       "id": "wwe-2026-royal-rumble-2026",
@@ -640,7 +640,16 @@
       "venue": "RAC Arena",
       "city": "Perth, Western Australia, Australia",
       "status": "finished",
-      "videos": [],
+      "videos": [
+        {
+          "videoId": "RL05iATQo5o",
+          "title": "Full Wrestlepalooza: Perth highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/RL05iATQo5o/hqdefault.jpg",
+          "publishedAt": "2026-12-12T16:20:06+00:00",
+          "source": "WWE",
+          "duration": "13:40"
+        }
+      ],
       "card": [
         {
           "match": "Sami Zayn (c) (with Johnny Gargano and Candice LeRae) defeated Kevin Owens by pinfall",
