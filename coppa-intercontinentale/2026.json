@@ -1,7 +1,7 @@
 {
   "competition": "coppa-intercontinentale",
   "season": "2026",
-  "generatedAt": "2026-12-12T19:01:31.8267875+00:00",
+  "generatedAt": "2026-12-12T21:01:29.0463983+00:00",
   "events": [
     {
       "id": "coppa-intercontinentale-2026-401909659",
@@ -963,7 +963,7 @@
       "title": "Palmeiras - Mamelodi Sundowns",
       "session": "match",
       "startsAt": "2026-12-12T17:00:00+00:00",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-2029",
         "name": "Palmeiras",
@@ -976,14 +976,328 @@
         "shortName": "Mamelodi Sundowns",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7084.png"
       },
-      "videos": []
+      "homeScore": 0,
+      "awayScore": 0,
+      "homePenalties": 4,
+      "awayPenalties": 5,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 22,
+            "type": "yellow",
+            "side": "home",
+            "player": "Murilo"
+          },
+          {
+            "minute": 44,
+            "type": "yellow",
+            "side": "away",
+            "player": "Mothobi Mvala",
+            "short": "Mvala"
+          },
+          {
+            "minute": 83,
+            "type": "yellow",
+            "side": "home",
+            "player": "Alexander Barboza",
+            "short": "Barboza"
+          },
+          {
+            "minute": 90,
+            "type": "yellow",
+            "side": "away",
+            "player": "Teboho Mokoena",
+            "short": "Mokoena"
+          },
+          {
+            "minute": 120,
+            "addedTime": 1,
+            "type": "yellow",
+            "side": "away",
+            "player": "Bathusi Jurry Aubaas",
+            "short": "Aubaas"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 1,
+              "name": "Carlos Miguel"
+            },
+            {
+              "number": 15,
+              "name": "Gustavo Gómez",
+              "short": "Gómez"
+            },
+            {
+              "number": 2,
+              "name": "Alexander Barboza",
+              "short": "Barboza"
+            },
+            {
+              "number": 26,
+              "name": "Murilo"
+            },
+            {
+              "number": 30,
+              "name": "Lucas Evangelista",
+              "short": "Evangelista"
+            },
+            {
+              "number": 17,
+              "name": "Marlon Freitas",
+              "short": "Freitas"
+            },
+            {
+              "number": 56,
+              "name": "Arthur Gabriel"
+            },
+            {
+              "number": 4,
+              "name": "Agustín Giay",
+              "short": "Giay"
+            },
+            {
+              "number": 19,
+              "name": "Ramón Sosa",
+              "short": "Sosa"
+            },
+            {
+              "number": 11,
+              "name": "Jhon Arias",
+              "short": "Arias"
+            },
+            {
+              "number": 42,
+              "name": "José Manuel López",
+              "short": "López"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 67,
+              "in": {
+                "number": 8,
+                "name": "Andreas Pereira",
+                "short": "Pereira"
+              },
+              "out": {
+                "number": 30,
+                "name": "Lucas Evangelista",
+                "short": "Evangelista"
+              }
+            },
+            {
+              "minute": 67,
+              "in": {
+                "number": 18,
+                "name": "Maurício"
+              },
+              "out": {
+                "number": 19,
+                "name": "Ramón Sosa",
+                "short": "Sosa"
+              }
+            },
+            {
+              "minute": 76,
+              "in": {
+                "number": 3,
+                "name": "Bruno Fuchs",
+                "short": "Fuchs"
+              },
+              "out": {
+                "number": 26,
+                "name": "Murilo"
+              }
+            },
+            {
+              "minute": 76,
+              "in": {
+                "number": 9,
+                "name": "Vitor Roque",
+                "short": "Roque"
+              },
+              "out": {
+                "number": 42,
+                "name": "José Manuel López",
+                "short": "López"
+              }
+            },
+            {
+              "minute": 105,
+              "in": {
+                "number": 7,
+                "name": "Felipe Anderson"
+              },
+              "out": {
+                "number": 11,
+                "name": "Jhon Arias",
+                "short": "Arias"
+              }
+            },
+            {
+              "minute": 105,
+              "in": {
+                "number": 12,
+                "name": "Khellven"
+              },
+              "out": {
+                "number": 4,
+                "name": "Agustín Giay",
+                "short": "Giay"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 30,
+              "name": "Ronwen Williams",
+              "short": "Williams"
+            },
+            {
+              "number": 40,
+              "name": "Mothobi Mvala",
+              "short": "Mvala"
+            },
+            {
+              "number": 3,
+              "name": "Khulumani Ndamane",
+              "short": "Ndamane"
+            },
+            {
+              "number": 42,
+              "name": "Malibongwe Khoza",
+              "short": "Khoza"
+            },
+            {
+              "number": 15,
+              "name": "Bathusi Jurry Aubaas",
+              "short": "Aubaas"
+            },
+            {
+              "number": 4,
+              "name": "Teboho Mokoena",
+              "short": "Mokoena"
+            },
+            {
+              "number": 11,
+              "name": "Marcelo Allende",
+              "short": "Allende"
+            },
+            {
+              "number": 6,
+              "name": "Aubrey Modiba",
+              "short": "Modiba"
+            },
+            {
+              "number": 22,
+              "name": "Thabang Matuludi",
+              "short": "Matuludi"
+            },
+            {
+              "number": 29,
+              "name": "Antonio Van Wyk",
+              "short": "Van Wyk"
+            },
+            {
+              "number": 7,
+              "name": "Percy Tau",
+              "short": "Tau"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 62,
+              "in": {
+                "number": 9,
+                "name": "Arthur"
+              },
+              "out": {
+                "number": 29,
+                "name": "Antonio Van Wyk",
+                "short": "Van Wyk"
+              }
+            },
+            {
+              "minute": 62,
+              "in": {
+                "number": 13,
+                "name": "Iqraam Rayners",
+                "short": "Rayners"
+              },
+              "out": {
+                "number": 7,
+                "name": "Percy Tau",
+                "short": "Tau"
+              }
+            },
+            {
+              "minute": 62,
+              "in": {
+                "number": 5,
+                "name": "Divine Lunga",
+                "short": "Lunga"
+              },
+              "out": {
+                "number": 6,
+                "name": "Aubrey Modiba",
+                "short": "Modiba"
+              }
+            },
+            {
+              "minute": 90,
+              "in": {
+                "number": 27,
+                "name": "Thapelo Morena",
+                "short": "Morena"
+              },
+              "out": {
+                "number": 22,
+                "name": "Thabang Matuludi",
+                "short": "Matuludi"
+              }
+            },
+            {
+              "minute": 99,
+              "in": {
+                "number": 20,
+                "name": "Grant Kekana",
+                "short": "Kekana"
+              },
+              "out": {
+                "number": 3,
+                "name": "Khulumani Ndamane",
+                "short": "Ndamane"
+              }
+            },
+            {
+              "minute": 99,
+              "in": {
+                "number": 18,
+                "name": "Themba Zwane",
+                "short": "Zwane"
+              },
+              "out": {
+                "number": 4,
+                "name": "Teboho Mokoena",
+                "short": "Mokoena"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "coppa-intercontinentale-2026-401931554",
       "competition": "coppa-intercontinentale",
       "season": "2026",
       "stage": "final",
-      "title": "PSG - Da definire",
+      "title": "PSG - Mamelodi Sundowns",
       "session": "match",
       "startsAt": "2026-12-16T16:00:00+00:00",
       "status": "scheduled",
@@ -992,6 +1306,12 @@
         "name": "Paris Saint-Germain",
         "shortName": "PSG",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png"
+      },
+      "awayTeam": {
+        "id": "espn-7084",
+        "name": "Mamelodi Sundowns",
+        "shortName": "Mamelodi Sundowns",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7084.png"
       },
       "videos": []
     }

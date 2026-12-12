@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T19:01:31.8267875+00:00",
+  "generatedAt": "2026-12-12T21:01:29.0463983+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558491",
@@ -357,351 +357,6 @@
       }
     },
     {
-      "id": "serie-a-2026-27-558494",
-      "competition": "serie-a",
-      "season": "2026-27",
-      "round": 15,
-      "title": "Cagliari - Venezia",
-      "session": "match",
-      "startsAt": "2026-12-12T14:00:00+00:00",
-      "status": "scheduled",
-      "homeTeam": {
-        "id": "104",
-        "name": "Cagliari Calcio",
-        "shortName": "Cagliari",
-        "logoUrl": "https://crests.football-data.org/104.png"
-      },
-      "awayTeam": {
-        "id": "454",
-        "name": "Venezia FC",
-        "shortName": "Venezia",
-        "logoUrl": "https://crests.football-data.org/454.png"
-      },
-      "videos": [],
-      "details": {
-        "version": 2,
-        "incidents": [
-          {
-            "minute": 60,
-            "type": "yellow",
-            "side": "away",
-            "player": "Redouane Halhal",
-            "short": "Halhal"
-          },
-          {
-            "minute": 60,
-            "type": "yellow",
-            "side": "home",
-            "player": "Daniel Maldini",
-            "short": "Maldini"
-          },
-          {
-            "minute": 71,
-            "type": "yellow",
-            "side": "away",
-            "player": "Toma Basic",
-            "short": "Basic"
-          }
-        ],
-        "home": {
-          "starters": [
-            {
-              "number": 1,
-              "name": "Elia Caprile",
-              "short": "Caprile"
-            },
-            {
-              "number": 15,
-              "name": "Juan Rodríguez",
-              "short": "Rodríguez"
-            },
-            {
-              "number": 33,
-              "name": "Adam Obert",
-              "short": "Obert"
-            },
-            {
-              "number": 2,
-              "name": "Zé Pedro"
-            },
-            {
-              "number": 8,
-              "name": "Michel Adopo",
-              "short": "Adopo"
-            },
-            {
-              "number": 4,
-              "name": "Alessandro Romano",
-              "short": "Romano"
-            },
-            {
-              "number": 6,
-              "name": "Harry Winks",
-              "short": "Winks"
-            },
-            {
-              "number": 36,
-              "name": "Nicola Grandu",
-              "short": "Grandu"
-            },
-            {
-              "number": 28,
-              "name": "Yukinari Sugawara",
-              "short": "Sugawara"
-            },
-            {
-              "number": 70,
-              "name": "Daniel Maldini",
-              "short": "Maldini"
-            },
-            {
-              "number": 18,
-              "name": "M'Bala Nzola",
-              "short": "Nzola"
-            }
-          ],
-          "substitutions": [
-            {
-              "minute": 71,
-              "in": {
-                "number": 10,
-                "name": "Jacopo Fazzini",
-                "short": "Fazzini"
-              },
-              "out": {
-                "number": 4,
-                "name": "Alessandro Romano",
-                "short": "Romano"
-              }
-            },
-            {
-              "minute": 81,
-              "in": {
-                "number": 79,
-                "name": "Yanis Massolin",
-                "short": "Massolin"
-              },
-              "out": {
-                "number": 70,
-                "name": "Daniel Maldini",
-                "short": "Maldini"
-              }
-            },
-            {
-              "minute": 81,
-              "in": {
-                "number": 35,
-                "name": "Alessandro Sugamele",
-                "short": "Sugamele"
-              },
-              "out": {
-                "number": 18,
-                "name": "M'Bala Nzola",
-                "short": "Nzola"
-              }
-            },
-            {
-              "minute": 89,
-              "in": {
-                "number": 39,
-                "name": "Alieu Fadera",
-                "short": "Fadera"
-              },
-              "out": {
-                "number": 36,
-                "name": "Nicola Grandu",
-                "short": "Grandu"
-              }
-            },
-            {
-              "minute": 89,
-              "in": {
-                "number": 9,
-                "name": "Kevin Carlos"
-              },
-              "out": {
-                "number": 8,
-                "name": "Michel Adopo",
-                "short": "Adopo"
-              }
-            }
-          ]
-        },
-        "away": {
-          "starters": [
-            {
-              "number": 1,
-              "name": "Filip Stankovic",
-              "short": "Stankovic"
-            },
-            {
-              "number": 17,
-              "name": "Armel Bella-Kotchap",
-              "short": "Bella-Kotchap"
-            },
-            {
-              "number": 15,
-              "name": "Juan Jesus",
-              "short": "Jesus"
-            },
-            {
-              "number": 25,
-              "name": "Redouane Halhal",
-              "short": "Halhal"
-            },
-            {
-              "number": 6,
-              "name": "Gianluca Busio",
-              "short": "Busio"
-            },
-            {
-              "number": 26,
-              "name": "Toma Basic",
-              "short": "Basic"
-            },
-            {
-              "number": 19,
-              "name": "Simon Sohm",
-              "short": "Sohm"
-            },
-            {
-              "number": 70,
-              "name": "Pasquale Mazzocchi",
-              "short": "Mazzocchi"
-            },
-            {
-              "number": 18,
-              "name": "Antoine Hainaut",
-              "short": "Hainaut"
-            },
-            {
-              "number": 45,
-              "name": "Akor Adams",
-              "short": "Adams"
-            },
-            {
-              "number": 10,
-              "name": "John Yeboah",
-              "short": "Yeboah"
-            }
-          ],
-          "substitutions": [
-            {
-              "minute": 45,
-              "in": {
-                "number": 30,
-                "name": "Matteo Dagasso",
-                "short": "Dagasso"
-              },
-              "out": {
-                "number": 19,
-                "name": "Simon Sohm",
-                "short": "Sohm"
-              }
-            },
-            {
-              "minute": 66,
-              "in": {
-                "number": 14,
-                "name": "Thierry Correia",
-                "short": "Correia"
-              },
-              "out": {
-                "number": 18,
-                "name": "Antoine Hainaut",
-                "short": "Hainaut"
-              }
-            },
-            {
-              "minute": 66,
-              "in": {
-                "number": 9,
-                "name": "Andrea Adorante",
-                "short": "Adorante"
-              },
-              "out": {
-                "number": 10,
-                "name": "John Yeboah",
-                "short": "Yeboah"
-              }
-            },
-            {
-              "minute": 72,
-              "in": {
-                "number": 71,
-                "name": "Enrique Perez",
-                "short": "Perez"
-              },
-              "out": {
-                "number": 26,
-                "name": "Toma Basic",
-                "short": "Basic"
-              }
-            },
-            {
-              "minute": 79,
-              "in": {
-                "number": 2,
-                "name": "Matías Moreno",
-                "short": "Moreno"
-              },
-              "out": {
-                "number": 17,
-                "name": "Armel Bella-Kotchap",
-                "short": "Bella-Kotchap"
-              }
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "serie-a-2026-27-558492",
-      "competition": "serie-a",
-      "season": "2026-27",
-      "round": 15,
-      "title": "Lecce - Sassuolo",
-      "session": "match",
-      "startsAt": "2026-12-12T17:00:00+00:00",
-      "status": "scheduled",
-      "homeTeam": {
-        "id": "5890",
-        "name": "US Lecce",
-        "shortName": "Lecce",
-        "logoUrl": "https://crests.football-data.org/5890.png"
-      },
-      "awayTeam": {
-        "id": "471",
-        "name": "US Sassuolo Calcio",
-        "shortName": "Sassuolo",
-        "logoUrl": "https://crests.football-data.org/471.png"
-      },
-      "videos": []
-    },
-    {
-      "id": "coppa-intercontinentale-2026-401931575",
-      "competition": "coppa-intercontinentale",
-      "season": "2026",
-      "stage": "challenger",
-      "title": "Palmeiras - Mamelodi Sundowns",
-      "session": "match",
-      "startsAt": "2026-12-12T17:00:00+00:00",
-      "status": "live",
-      "homeTeam": {
-        "id": "espn-2029",
-        "name": "Palmeiras",
-        "shortName": "Palmeiras",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2029.png"
-      },
-      "awayTeam": {
-        "id": "espn-7084",
-        "name": "Mamelodi Sundowns",
-        "shortName": "Mamelodi Sundowns",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7084.png"
-      },
-      "videos": []
-    },
-    {
       "id": "serie-a-2026-27-558490",
       "competition": "serie-a",
       "season": "2026-27",
@@ -709,7 +364,7 @@
       "title": "Como - Bologna",
       "session": "match",
       "startsAt": "2026-12-12T19:45:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "7397",
         "name": "Como 1907",
@@ -1565,7 +1220,7 @@
       "competition": "coppa-intercontinentale",
       "season": "2026",
       "stage": "final",
-      "title": "PSG - Da definire",
+      "title": "PSG - Mamelodi Sundowns",
       "session": "match",
       "startsAt": "2026-12-16T16:00:00+00:00",
       "status": "scheduled",
@@ -1574,6 +1229,12 @@
         "name": "Paris Saint-Germain",
         "shortName": "PSG",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png"
+      },
+      "awayTeam": {
+        "id": "espn-7084",
+        "name": "Mamelodi Sundowns",
+        "shortName": "Mamelodi Sundowns",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7084.png"
       },
       "videos": []
     },
@@ -4164,6 +3825,31 @@
         "name": "Portland Trail Blazers",
         "shortName": "Trail Blazers",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910188",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Hawks - Hornets",
+      "session": "match",
+      "startsAt": "2026-12-26T20:30:00+00:00",
+      "venue": "State Farm Arena",
+      "city": "Atlanta",
+      "country": "Stati Uniti",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-1",
+        "name": "Atlanta Hawks",
+        "shortName": "Hawks",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+      },
+      "awayTeam": {
+        "id": "espn-30",
+        "name": "Charlotte Hornets",
+        "shortName": "Hornets",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
       },
       "videos": []
     }

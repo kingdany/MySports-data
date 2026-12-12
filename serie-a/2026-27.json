@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-12-12T19:01:31.8267875+00:00",
+  "generatedAt": "2026-12-12T21:01:29.0463983+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -46814,7 +46814,7 @@
       "title": "Cagliari - Venezia",
       "session": "match",
       "startsAt": "2026-12-12T14:00:00+00:00",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "104",
         "name": "Cagliari Calcio",
@@ -46827,6 +46827,8 @@
         "shortName": "Venezia",
         "logoUrl": "https://crests.football-data.org/454.png"
       },
+      "homeScore": 0,
+      "awayScore": 0,
       "videos": [],
       "details": {
         "version": 2,
@@ -47113,7 +47115,7 @@
       "title": "Lecce - Sassuolo",
       "session": "match",
       "startsAt": "2026-12-12T17:00:00+00:00",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "5890",
         "name": "US Lecce",
@@ -47126,7 +47128,287 @@
         "shortName": "Sassuolo",
         "logoUrl": "https://crests.football-data.org/471.png"
       },
-      "videos": []
+      "homeScore": 0,
+      "awayScore": 1,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 10,
+            "type": "yellow",
+            "side": "home",
+            "player": "Konan N’Dri",
+            "short": "N’Dri"
+          },
+          {
+            "minute": 19,
+            "type": "yellow",
+            "side": "home",
+            "player": "Joel Monteiro",
+            "short": "Almada Monteiro"
+          },
+          {
+            "minute": 30,
+            "type": "yellow",
+            "side": "home",
+            "player": "Danilo Veiga",
+            "short": "Veiga"
+          },
+          {
+            "minute": 34,
+            "type": "goal",
+            "side": "away",
+            "player": "Kristian Thorstvedt",
+            "short": "Thorstvedt"
+          },
+          {
+            "minute": 40,
+            "type": "yellow",
+            "side": "away",
+            "player": "Ignace van der Brempt",
+            "short": "van der Brempt"
+          },
+          {
+            "minute": 66,
+            "type": "yellow",
+            "side": "away",
+            "player": "Rafael Obrador",
+            "short": "Obrador"
+          },
+          {
+            "minute": 75,
+            "type": "yellow",
+            "side": "away",
+            "player": "Benjamín Domínguez",
+            "short": "Domínguez"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 30,
+              "name": "Wladimiro Falcone",
+              "short": "Falcone"
+            },
+            {
+              "number": 44,
+              "name": "Tiago Gabriel"
+            },
+            {
+              "number": 5,
+              "name": "Jamil Siebert",
+              "short": "Siebert"
+            },
+            {
+              "number": 25,
+              "name": "Antonino Gallo",
+              "short": "Gallo"
+            },
+            {
+              "number": 17,
+              "name": "Danilo Veiga",
+              "short": "Veiga"
+            },
+            {
+              "number": 79,
+              "name": "Oumar Ngom",
+              "short": "Ngom"
+            },
+            {
+              "number": 14,
+              "name": "Youssef Maleh",
+              "short": "Maleh"
+            },
+            {
+              "number": 29,
+              "name": "Lassana Coulibaly",
+              "short": "Coulibaly"
+            },
+            {
+              "number": 69,
+              "name": "Willem Geubbels",
+              "short": "Geubbels"
+            },
+            {
+              "number": 99,
+              "name": "Joel Monteiro",
+              "short": "Almada Monteiro"
+            },
+            {
+              "number": 11,
+              "name": "Konan N’Dri",
+              "short": "N’Dri"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "in": {
+                "number": 7,
+                "name": "Amar Ahmed",
+                "short": "Ahmed"
+              },
+              "out": {
+                "number": 99,
+                "name": "Joel Monteiro",
+                "short": "Almada Monteiro"
+              }
+            },
+            {
+              "minute": 69,
+              "in": {
+                "number": 8,
+                "name": "Sadik Fofana",
+                "short": "Fofana"
+              },
+              "out": {
+                "number": 79,
+                "name": "Oumar Ngom",
+                "short": "Ngom"
+              }
+            },
+            {
+              "minute": 74,
+              "in": {
+                "number": 22,
+                "name": "Francisco Esteban Sánchez",
+                "short": "Esteban Sánchez"
+              },
+              "out": {
+                "number": 29,
+                "name": "Lassana Coulibaly",
+                "short": "Coulibaly"
+              }
+            },
+            {
+              "minute": 74,
+              "in": {
+                "number": 9,
+                "name": "Nikola Stulic",
+                "short": "Stulic"
+              },
+              "out": {
+                "number": 69,
+                "name": "Willem Geubbels",
+                "short": "Geubbels"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 49,
+              "name": "Arijanet Muric",
+              "short": "Muric"
+            },
+            {
+              "number": 15,
+              "name": "Duje Caleta-Car",
+              "short": "Caleta-Car"
+            },
+            {
+              "number": 21,
+              "name": "Jay Idzes",
+              "short": "Idzes"
+            },
+            {
+              "number": 33,
+              "name": "Rafael Obrador",
+              "short": "Obrador"
+            },
+            {
+              "number": 20,
+              "name": "Ignace van der Brempt",
+              "short": "van der Brempt"
+            },
+            {
+              "number": 18,
+              "name": "Nemanja Matic",
+              "short": "Matic"
+            },
+            {
+              "number": 42,
+              "name": "Kristian Thorstvedt",
+              "short": "Thorstvedt"
+            },
+            {
+              "number": 55,
+              "name": "Sulemana"
+            },
+            {
+              "number": 94,
+              "name": "Sebastiano Esposito",
+              "short": "Esposito"
+            },
+            {
+              "number": 45,
+              "name": "Armand Laurienté",
+              "short": "Laurienté"
+            },
+            {
+              "number": 10,
+              "name": "Domenico Berardi",
+              "short": "Berardi"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 72,
+              "in": {
+                "number": 3,
+                "name": "Josh Doig",
+                "short": "Doig"
+              },
+              "out": {
+                "number": 33,
+                "name": "Rafael Obrador",
+                "short": "Obrador"
+              }
+            },
+            {
+              "minute": 72,
+              "in": {
+                "number": 25,
+                "name": "Benjamín Domínguez",
+                "short": "Domínguez"
+              },
+              "out": {
+                "number": 45,
+                "name": "Armand Laurienté",
+                "short": "Laurienté"
+              }
+            },
+            {
+              "minute": 78,
+              "in": {
+                "number": 46,
+                "name": "Simone Cinquegrano",
+                "short": "Cinquegrano"
+              },
+              "out": {
+                "number": 10,
+                "name": "Domenico Berardi",
+                "short": "Berardi"
+              }
+            },
+            {
+              "minute": 88,
+              "in": {
+                "number": 35,
+                "name": "Luca Lipani",
+                "short": "Lipani"
+              },
+              "out": {
+                "number": 18,
+                "name": "Nemanja Matic",
+                "short": "Matic"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "serie-a-2026-27-558490",
@@ -47136,7 +47418,7 @@
       "title": "Como - Bologna",
       "session": "match",
       "startsAt": "2026-12-12T19:45:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "7397",
         "name": "Como 1907",
