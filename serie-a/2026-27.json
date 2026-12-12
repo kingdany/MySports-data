@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-12-12T21:01:29.0463983+00:00",
+  "generatedAt": "2026-12-12T23:01:29.9102278+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -47418,7 +47418,7 @@
       "title": "Como - Bologna",
       "session": "match",
       "startsAt": "2026-12-12T19:45:00+00:00",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "7397",
         "name": "Como 1907",
@@ -47431,7 +47431,314 @@
         "shortName": "Bologna",
         "logoUrl": "https://crests.football-data.org/103.png"
       },
-      "videos": []
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 31,
+            "type": "goal",
+            "side": "away",
+            "player": "Lewis Ferguson",
+            "short": "Ferguson"
+          },
+          {
+            "minute": 34,
+            "type": "yellow",
+            "side": "away",
+            "player": "Nicoló Casale",
+            "short": "Casale"
+          },
+          {
+            "minute": 51,
+            "type": "yellow",
+            "side": "home",
+            "player": "Jayden Addai",
+            "short": "Addai"
+          },
+          {
+            "minute": 66,
+            "type": "yellow",
+            "side": "away",
+            "player": "Tommaso Pobega",
+            "short": "Pobega"
+          },
+          {
+            "minute": 70,
+            "type": "goal",
+            "side": "home",
+            "player": "Jacobo Ramón",
+            "short": "Ramón"
+          },
+          {
+            "minute": 76,
+            "type": "goal",
+            "side": "home",
+            "player": "Álex Valle",
+            "short": "Valle"
+          },
+          {
+            "minute": 90,
+            "addedTime": 2,
+            "type": "yellow",
+            "side": "away",
+            "player": "Arthur Theate",
+            "short": "Theate"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 1,
+              "name": "Jean Butez",
+              "short": "Butez"
+            },
+            {
+              "number": 2,
+              "name": "Marc-Oliver Kempf",
+              "short": "Kempf"
+            },
+            {
+              "number": 4,
+              "name": "Jacobo Ramón",
+              "short": "Ramón"
+            },
+            {
+              "number": 16,
+              "name": "Kaiki"
+            },
+            {
+              "number": 99,
+              "name": "Trevoh Chalobah",
+              "short": "Chalobah"
+            },
+            {
+              "number": 10,
+              "name": "Nico Paz",
+              "short": "Paz"
+            },
+            {
+              "number": 21,
+              "name": "Samuele Ricci",
+              "short": "Ricci"
+            },
+            {
+              "number": 7,
+              "name": "Lucas Da Cunha",
+              "short": "Da Cunha"
+            },
+            {
+              "number": 9,
+              "name": "Tasos Douvikas",
+              "short": "Douvikas"
+            },
+            {
+              "number": 20,
+              "name": "Martin Baturina",
+              "short": "Baturina"
+            },
+            {
+              "number": 42,
+              "name": "Jayden Addai",
+              "short": "Addai"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "in": {
+                "number": 3,
+                "name": "Álex Valle",
+                "short": "Valle"
+              },
+              "out": {
+                "number": 16,
+                "name": "Kaiki"
+              }
+            },
+            {
+              "minute": 45,
+              "in": {
+                "number": 27,
+                "name": "Yan Couto",
+                "short": "Couto"
+              },
+              "out": {
+                "number": 20,
+                "name": "Martin Baturina",
+                "short": "Baturina"
+              }
+            },
+            {
+              "minute": 53,
+              "in": {
+                "number": 11,
+                "name": "Assane Diao",
+                "short": "Diao"
+              },
+              "out": {
+                "number": 42,
+                "name": "Jayden Addai",
+                "short": "Addai"
+              }
+            },
+            {
+              "minute": 63,
+              "in": {
+                "number": 5,
+                "name": "Máximo Perrone",
+                "short": "Perrone"
+              },
+              "out": {
+                "number": 21,
+                "name": "Samuele Ricci",
+                "short": "Ricci"
+              }
+            },
+            {
+              "minute": 89,
+              "in": {
+                "number": 28,
+                "name": "Ivan Smolcic",
+                "short": "Smolcic"
+              },
+              "out": {
+                "number": 10,
+                "name": "Nico Paz",
+                "short": "Paz"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 1,
+              "name": "Lukasz Skorupski",
+              "short": "Skorupski"
+            },
+            {
+              "number": 16,
+              "name": "Nicoló Casale",
+              "short": "Casale"
+            },
+            {
+              "number": 3,
+              "name": "Arthur Theate",
+              "short": "Theate"
+            },
+            {
+              "number": 36,
+              "name": "Matteo Darmian",
+              "short": "Darmian"
+            },
+            {
+              "number": 4,
+              "name": "Tommaso Pobega",
+              "short": "Pobega"
+            },
+            {
+              "number": 19,
+              "name": "Lewis Ferguson",
+              "short": "Ferguson"
+            },
+            {
+              "number": 33,
+              "name": "Juan Miranda",
+              "short": "Miranda"
+            },
+            {
+              "number": 20,
+              "name": "Nadir Zortea",
+              "short": "Zortea"
+            },
+            {
+              "number": 21,
+              "name": "Jens Odgaard",
+              "short": "Odgaard"
+            },
+            {
+              "number": 28,
+              "name": "Nicolò Cambiaghi",
+              "short": "Cambiaghi"
+            },
+            {
+              "number": 7,
+              "name": "Riccardo Orsolini",
+              "short": "Orsolini"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 60,
+              "in": {
+                "number": 5,
+                "name": "Eivind Helland",
+                "short": "Helland"
+              },
+              "out": {
+                "number": 16,
+                "name": "Nicoló Casale",
+                "short": "Casale"
+              }
+            },
+            {
+              "minute": 60,
+              "in": {
+                "number": 10,
+                "name": "Federico Bernardeschi",
+                "short": "Bernardeschi"
+              },
+              "out": {
+                "number": 7,
+                "name": "Riccardo Orsolini",
+                "short": "Orsolini"
+              }
+            },
+            {
+              "minute": 70,
+              "in": {
+                "number": 23,
+                "name": "Rahim Alhassane",
+                "short": "Alhassane"
+              },
+              "out": {
+                "number": 33,
+                "name": "Juan Miranda",
+                "short": "Miranda"
+              }
+            },
+            {
+              "minute": 70,
+              "in": {
+                "number": 6,
+                "name": "Nikola Moro",
+                "short": "Moro"
+              },
+              "out": {
+                "number": 4,
+                "name": "Tommaso Pobega",
+                "short": "Pobega"
+              }
+            },
+            {
+              "minute": 83,
+              "in": {
+                "number": 18,
+                "name": "Marco Libra",
+                "short": "Libra"
+              },
+              "out": {
+                "number": 19,
+                "name": "Lewis Ferguson",
+                "short": "Ferguson"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "serie-a-2026-27-558498",
@@ -53114,12 +53421,12 @@
           "posText": "5",
           "name": "Como",
           "code": "COM",
-          "points": 29,
-          "wins": 9,
-          "played": 14,
+          "points": 32,
+          "wins": 10,
+          "played": 15,
           "draws": 2,
           "losses": 3,
-          "goalDifference": 11,
+          "goalDifference": 12,
           "zone": "europa"
         },
         {
@@ -53154,10 +53461,10 @@
           "code": "BOL",
           "points": 22,
           "wins": 6,
-          "played": 14,
+          "played": 15,
           "draws": 4,
-          "losses": 4,
-          "goalDifference": 3
+          "losses": 5,
+          "goalDifference": 2
         },
         {
           "pos": 9,
