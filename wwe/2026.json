@@ -1,7 +1,7 @@
 {
   "competition": "wwe",
   "season": "2026",
-  "generatedAt": "2026-12-12T13:01:22.5852076+00:00",
+  "generatedAt": "2026-12-12T15:01:21.7800728+00:00",
   "events": [
     {
       "id": "wwe-2026-royal-rumble-2026",
@@ -639,8 +639,36 @@
       "dateOnly": true,
       "venue": "RAC Arena",
       "city": "Perth, Western Australia, Australia",
-      "status": "scheduled",
-      "videos": []
+      "status": "finished",
+      "videos": [],
+      "card": [
+        {
+          "match": "Sami Zayn (c) (with Johnny Gargano and Candice LeRae) defeated Kevin Owens by pinfall",
+          "stipulation": "Singles match for the Undisputed WWE Championship",
+          "time": "15:00"
+        },
+        {
+          "match": "Chad Gable defeated Ethan Page (c) by submission",
+          "stipulation": "Singles match for the WWE Intercontinental Championship",
+          "time": "12:00"
+        },
+        {
+          "match": "\"The Demon\" Finn Bálor defeated Gunther by pinfall",
+          "stipulation": "Demon Rules match",
+          "time": "15:30"
+        },
+        {
+          "match": "Tiffany Stratton (c) defeated Chelsea Green by pinfall",
+          "stipulation": "Singles match for the WWE Women's Championship",
+          "time": "11:30"
+        },
+        {
+          "match": "The 946 (Carmelo Hayes and Cruz Montana) (with Royce Keys, Bronco Nima, Lucien Price, and Jaida Parker) defeated Seth Rollins and CM Punk by pinfall",
+          "stipulation": "Tag team match",
+          "time": "30:00"
+        }
+      ],
+      "posterUrl": "https://en.wikipedia.org/wiki/Special:FilePath/WWE_Wrestlepalooza_2026_Poster.jpeg"
     }
   ],
   "standings": []

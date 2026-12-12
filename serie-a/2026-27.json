@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-12-12T13:01:22.5852076+00:00",
+  "generatedAt": "2026-12-12T15:01:21.7800728+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -46459,7 +46459,7 @@
       "title": "Udinese - Frosinone",
       "session": "match",
       "startsAt": "2026-12-11T19:45:00+00:00",
-      "status": "finished",
+      "status": "scheduled",
       "homeTeam": {
         "id": "115",
         "name": "Udinese Calcio",
@@ -46472,18 +46472,7 @@
         "shortName": "Frosinone",
         "logoUrl": "https://crests.football-data.org/470.png"
       },
-      "homeScore": 2,
-      "awayScore": 3,
-      "videos": [
-        {
-          "videoId": "V-s4PCJb5CI",
-          "title": "MONTERISI ALLO SCADERE, ALVINI travolge ZANETTI: Udinese-Frosinone 2-3 | Serie A Enilive | DAZN",
-          "thumbnailUrl": "https://i.ytimg.com/vi/V-s4PCJb5CI/hqdefault.jpg",
-          "publishedAt": "2026-12-12T00:45:06+00:00",
-          "source": "DAZN",
-          "duration": "4:05"
-        }
-      ],
+      "videos": [],
       "details": {
         "version": 2,
         "incidents": [
@@ -46825,7 +46814,7 @@
       "title": "Cagliari - Venezia",
       "session": "match",
       "startsAt": "2026-12-12T14:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "104",
         "name": "Cagliari Calcio",

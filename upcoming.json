@@ -1,18 +1,360 @@
 {
-  "generatedAt": "2026-12-12T13:01:22.5852076+00:00",
+  "generatedAt": "2026-12-12T15:01:21.7800728+00:00",
   "events": [
     {
-      "id": "wwe-2026-wrestlepalooza-2026",
-      "competition": "wwe",
-      "season": "2026",
-      "title": "Wrestlepalooza",
-      "session": "ple",
-      "startsAt": "2026-12-12T12:00:00+00:00",
-      "dateOnly": true,
-      "venue": "RAC Arena",
-      "city": "Perth, Western Australia, Australia",
+      "id": "serie-a-2026-27-558491",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 15,
+      "title": "Udinese - Frosinone",
+      "session": "match",
+      "startsAt": "2026-12-11T19:45:00+00:00",
       "status": "scheduled",
-      "videos": []
+      "homeTeam": {
+        "id": "115",
+        "name": "Udinese Calcio",
+        "shortName": "Udinese",
+        "logoUrl": "https://crests.football-data.org/115.png"
+      },
+      "awayTeam": {
+        "id": "470",
+        "name": "Frosinone Calcio",
+        "shortName": "Frosinone",
+        "logoUrl": "https://crests.football-data.org/470.png"
+      },
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 3,
+            "type": "goal",
+            "side": "away",
+            "player": "Farès Ghedjemis",
+            "short": "Ghedjemis"
+          },
+          {
+            "minute": 10,
+            "type": "goal",
+            "side": "away",
+            "player": "Romano Schmid",
+            "short": "Schmid"
+          },
+          {
+            "minute": 32,
+            "type": "goal",
+            "side": "home",
+            "player": "James Abankwah",
+            "short": "Abankwah"
+          },
+          {
+            "minute": 42,
+            "type": "yellow",
+            "side": "away",
+            "player": "Ilario Monterisi",
+            "short": "Monterisi"
+          },
+          {
+            "minute": 50,
+            "type": "yellow",
+            "side": "away",
+            "player": "Gabriele Bracaglia",
+            "short": "Bracaglia"
+          },
+          {
+            "minute": 56,
+            "type": "yellow",
+            "side": "away",
+            "player": "Giorgio Cittadini",
+            "short": "Cittadini"
+          },
+          {
+            "minute": 66,
+            "type": "yellow",
+            "side": "away",
+            "player": "Omar Fayed",
+            "short": "Fayed"
+          },
+          {
+            "minute": 75,
+            "type": "goal",
+            "side": "home",
+            "player": "Nicolò Zaniolo",
+            "short": "Zaniolo"
+          },
+          {
+            "minute": 81,
+            "type": "yellow",
+            "side": "home",
+            "player": "James Abankwah",
+            "short": "Abankwah"
+          },
+          {
+            "minute": 85,
+            "type": "yellow",
+            "side": "home",
+            "player": "Nicolò Zaniolo",
+            "short": "Zaniolo"
+          },
+          {
+            "minute": 90,
+            "addedTime": 3,
+            "type": "goal",
+            "side": "away",
+            "player": "Ilario Monterisi",
+            "short": "Monterisi"
+          },
+          {
+            "minute": 90,
+            "addedTime": 7,
+            "type": "yellow",
+            "side": "away",
+            "player": "Patrizio Masini",
+            "short": "Masini"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 40,
+              "name": "Maduka Okoye",
+              "short": "Okoye"
+            },
+            {
+              "number": 5,
+              "name": "David Alaba",
+              "short": "Alaba"
+            },
+            {
+              "number": 14,
+              "name": "James Abankwah",
+              "short": "Abankwah"
+            },
+            {
+              "number": 28,
+              "name": "Oumar Solet",
+              "short": "Solet"
+            },
+            {
+              "number": 32,
+              "name": "Jurgen Ekkelenkamp",
+              "short": "Ekkelenkamp"
+            },
+            {
+              "number": 4,
+              "name": "Sandi Lovric",
+              "short": "Lovric"
+            },
+            {
+              "number": 8,
+              "name": "Jesper Karlström",
+              "short": "Karlström"
+            },
+            {
+              "number": 11,
+              "name": "Hassane Kamara",
+              "short": "Kamara"
+            },
+            {
+              "number": 23,
+              "name": "Mërgim Vojvoda",
+              "short": "Vojvoda"
+            },
+            {
+              "number": 15,
+              "name": "Bayo Youssouf",
+              "short": "Youssouf"
+            },
+            {
+              "number": 10,
+              "name": "Nicolò Zaniolo",
+              "short": "Zaniolo"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 62,
+              "in": {
+                "number": 91,
+                "name": "Lazar Jovanovic",
+                "short": "Jovanovic"
+              },
+              "out": {
+                "number": 11,
+                "name": "Hassane Kamara",
+                "short": "Kamara"
+              }
+            },
+            {
+              "minute": 82,
+              "in": {
+                "number": 20,
+                "name": "Juan David Arizala",
+                "short": "Arizala"
+              },
+              "out": {
+                "number": 14,
+                "name": "James Abankwah",
+                "short": "Abankwah"
+              }
+            },
+            {
+              "minute": 86,
+              "in": {
+                "number": 45,
+                "name": "Giulio Vinciati",
+                "short": "Vinciati"
+              },
+              "out": {
+                "number": 10,
+                "name": "Nicolò Zaniolo",
+                "short": "Zaniolo"
+              }
+            },
+            {
+              "minute": 86,
+              "in": {
+                "number": 38,
+                "name": "Lennon Miller",
+                "short": "Miller"
+              },
+              "out": {
+                "number": 4,
+                "name": "Sandi Lovric",
+                "short": "Lovric"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 22,
+              "name": "Lorenzo Palmisani",
+              "short": "Palmisani"
+            },
+            {
+              "number": 2,
+              "name": "Giorgio Cittadini",
+              "short": "Cittadini"
+            },
+            {
+              "number": 30,
+              "name": "Ilario Monterisi",
+              "short": "Monterisi"
+            },
+            {
+              "number": 79,
+              "name": "Gabriele Bracaglia",
+              "short": "Bracaglia"
+            },
+            {
+              "number": 20,
+              "name": "Anthony Oyono",
+              "short": "Oyono"
+            },
+            {
+              "number": 10,
+              "name": "Romano Schmid",
+              "short": "Schmid"
+            },
+            {
+              "number": 14,
+              "name": "Giacomo Calo",
+              "short": "Calo"
+            },
+            {
+              "number": 73,
+              "name": "Patrizio Masini",
+              "short": "Masini"
+            },
+            {
+              "number": 89,
+              "name": "Tomas Bobcek",
+              "short": "Bobcek"
+            },
+            {
+              "number": 24,
+              "name": "Alessio Zerbin",
+              "short": "Zerbin"
+            },
+            {
+              "number": 7,
+              "name": "Farès Ghedjemis",
+              "short": "Ghedjemis"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 59,
+              "in": {
+                "number": 74,
+                "name": "Omar Fayed",
+                "short": "Fayed"
+              },
+              "out": {
+                "number": 2,
+                "name": "Giorgio Cittadini",
+                "short": "Cittadini"
+              }
+            },
+            {
+              "minute": 71,
+              "in": {
+                "number": 40,
+                "name": "Seydou Fini",
+                "short": "Fini"
+              },
+              "out": {
+                "number": 24,
+                "name": "Alessio Zerbin",
+                "short": "Zerbin"
+              }
+            },
+            {
+              "minute": 71,
+              "in": {
+                "number": 9,
+                "name": "Antonio Raimondo",
+                "short": "Raimondo"
+              },
+              "out": {
+                "number": 89,
+                "name": "Tomas Bobcek",
+                "short": "Bobcek"
+              }
+            },
+            {
+              "minute": 90,
+              "addedTime": 5,
+              "in": {
+                "number": 27,
+                "name": "Florian Grillitsch",
+                "short": "Grillitsch"
+              },
+              "out": {
+                "number": 7,
+                "name": "Farès Ghedjemis",
+                "short": "Ghedjemis"
+              }
+            },
+            {
+              "minute": 90,
+              "addedTime": 5,
+              "in": {
+                "number": 3,
+                "name": "Gabriele Calvani",
+                "short": "Calvani"
+              },
+              "out": {
+                "number": 10,
+                "name": "Romano Schmid",
+                "short": "Schmid"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "serie-a-2026-27-558494",
@@ -22,7 +364,7 @@
       "title": "Cagliari - Venezia",
       "session": "match",
       "startsAt": "2026-12-12T14:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "104",
         "name": "Cagliari Calcio",
