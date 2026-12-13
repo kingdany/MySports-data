@@ -1,6 +1,60 @@
 {
-  "generatedAt": "2026-12-12T23:01:29.9102278+00:00",
+  "generatedAt": "2026-12-13T03:01:28.0409392+00:00",
   "events": [
+    {
+      "id": "nba-2026-27-401910091",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Wizards - Hornets",
+      "session": "match",
+      "startsAt": "2026-12-13T00:00:00+00:00",
+      "venue": "Capital One Arena",
+      "city": "Washington",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-27",
+        "name": "Washington Wizards",
+        "shortName": "Wizards",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+      },
+      "awayTeam": {
+        "id": "espn-30",
+        "name": "Charlotte Hornets",
+        "shortName": "Hornets",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+      },
+      "homeScore": 90,
+      "awayScore": 96,
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910090",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Grizzlies - Bucks",
+      "session": "match",
+      "startsAt": "2026-12-12T22:00:00+00:00",
+      "venue": "FedExForum",
+      "city": "Memphis",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-29",
+        "name": "Memphis Grizzlies",
+        "shortName": "Grizzlies",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+      },
+      "awayTeam": {
+        "id": "espn-15",
+        "name": "Milwaukee Bucks",
+        "shortName": "Bucks",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+      },
+      "homeScore": 136,
+      "awayScore": 103,
+      "videos": []
+    },
     {
       "id": "serie-a-2026-27-558490",
       "competition": "serie-a",
@@ -24,7 +78,16 @@
       },
       "homeScore": 2,
       "awayScore": 1,
-      "videos": [],
+      "videos": [
+        {
+          "videoId": "PNzagNKihy8",
+          "title": "RAMON + VALLE, FABREGAS la RIBALTA:  Como-Bologna 2-1 | Serie A Enilive | DAZN Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/PNzagNKihy8/hqdefault.jpg",
+          "publishedAt": "2026-12-13T00:45:06+00:00",
+          "source": "DAZN",
+          "duration": "4:19"
+        }
+      ],
       "details": {
         "version": 2,
         "incidents": [
@@ -354,7 +417,16 @@
       },
       "homeScore": 0,
       "awayScore": 1,
-      "videos": [],
+      "videos": [
+        {
+          "videoId": "gpWc_Qr_DVE",
+          "title": "THORSTVEDT decisivo al VIA DEL MARE: Lecce-Sassuolo 0-1| Serie A Enilive | DAZN Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/gpWc_Qr_DVE/hqdefault.jpg",
+          "publishedAt": "2026-12-12T21:57:11+00:00",
+          "source": "DAZN",
+          "duration": "3:55"
+        }
+      ],
       "details": {
         "version": 2,
         "incidents": [
@@ -1003,7 +1075,16 @@
       },
       "homeScore": 0,
       "awayScore": 0,
-      "videos": [],
+      "videos": [
+        {
+          "videoId": "lFhDvMoIr2g",
+          "title": "STANKOVIC fa tre miracoli e blinda il pari: Cagliari-Venezia 0-0 | Serie A Enilive | DAZN Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/lFhDvMoIr2g/hqdefault.jpg",
+          "publishedAt": "2026-12-12T18:58:10+00:00",
+          "source": "DAZN",
+          "duration": "3:22"
+        }
+      ],
       "details": {
         "version": 2,
         "incidents": [
@@ -1358,6 +1439,372 @@
       "homeScore": 94,
       "awayScore": 84,
       "videos": []
+    },
+    {
+      "id": "serie-a-2026-27-558491",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 15,
+      "title": "Udinese - Frosinone",
+      "session": "match",
+      "startsAt": "2026-12-11T19:45:00+00:00",
+      "status": "finished",
+      "homeTeam": {
+        "id": "115",
+        "name": "Udinese Calcio",
+        "shortName": "Udinese",
+        "logoUrl": "https://crests.football-data.org/115.png"
+      },
+      "awayTeam": {
+        "id": "470",
+        "name": "Frosinone Calcio",
+        "shortName": "Frosinone",
+        "logoUrl": "https://crests.football-data.org/470.png"
+      },
+      "homeScore": 2,
+      "awayScore": 3,
+      "videos": [
+        {
+          "videoId": "V-s4PCJb5CI",
+          "title": "MONTERISI ALLO SCADERE, ALVINI travolge ZANETTI: Udinese-Frosinone 2-3 | Serie A Enilive | DAZN",
+          "thumbnailUrl": "https://i.ytimg.com/vi/V-s4PCJb5CI/hqdefault.jpg",
+          "publishedAt": "2026-12-12T00:45:06+00:00",
+          "source": "DAZN",
+          "duration": "4:05"
+        }
+      ],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 3,
+            "type": "goal",
+            "side": "away",
+            "player": "Farès Ghedjemis",
+            "short": "Ghedjemis"
+          },
+          {
+            "minute": 10,
+            "type": "goal",
+            "side": "away",
+            "player": "Romano Schmid",
+            "short": "Schmid"
+          },
+          {
+            "minute": 32,
+            "type": "goal",
+            "side": "home",
+            "player": "James Abankwah",
+            "short": "Abankwah"
+          },
+          {
+            "minute": 42,
+            "type": "yellow",
+            "side": "away",
+            "player": "Ilario Monterisi",
+            "short": "Monterisi"
+          },
+          {
+            "minute": 50,
+            "type": "yellow",
+            "side": "away",
+            "player": "Gabriele Bracaglia",
+            "short": "Bracaglia"
+          },
+          {
+            "minute": 56,
+            "type": "yellow",
+            "side": "away",
+            "player": "Giorgio Cittadini",
+            "short": "Cittadini"
+          },
+          {
+            "minute": 66,
+            "type": "yellow",
+            "side": "away",
+            "player": "Omar Fayed",
+            "short": "Fayed"
+          },
+          {
+            "minute": 75,
+            "type": "goal",
+            "side": "home",
+            "player": "Nicolò Zaniolo",
+            "short": "Zaniolo"
+          },
+          {
+            "minute": 81,
+            "type": "yellow",
+            "side": "home",
+            "player": "James Abankwah",
+            "short": "Abankwah"
+          },
+          {
+            "minute": 85,
+            "type": "yellow",
+            "side": "home",
+            "player": "Nicolò Zaniolo",
+            "short": "Zaniolo"
+          },
+          {
+            "minute": 90,
+            "addedTime": 3,
+            "type": "goal",
+            "side": "away",
+            "player": "Ilario Monterisi",
+            "short": "Monterisi"
+          },
+          {
+            "minute": 90,
+            "addedTime": 7,
+            "type": "yellow",
+            "side": "away",
+            "player": "Patrizio Masini",
+            "short": "Masini"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 40,
+              "name": "Maduka Okoye",
+              "short": "Okoye"
+            },
+            {
+              "number": 5,
+              "name": "David Alaba",
+              "short": "Alaba"
+            },
+            {
+              "number": 14,
+              "name": "James Abankwah",
+              "short": "Abankwah"
+            },
+            {
+              "number": 28,
+              "name": "Oumar Solet",
+              "short": "Solet"
+            },
+            {
+              "number": 32,
+              "name": "Jurgen Ekkelenkamp",
+              "short": "Ekkelenkamp"
+            },
+            {
+              "number": 4,
+              "name": "Sandi Lovric",
+              "short": "Lovric"
+            },
+            {
+              "number": 8,
+              "name": "Jesper Karlström",
+              "short": "Karlström"
+            },
+            {
+              "number": 11,
+              "name": "Hassane Kamara",
+              "short": "Kamara"
+            },
+            {
+              "number": 23,
+              "name": "Mërgim Vojvoda",
+              "short": "Vojvoda"
+            },
+            {
+              "number": 15,
+              "name": "Bayo Youssouf",
+              "short": "Youssouf"
+            },
+            {
+              "number": 10,
+              "name": "Nicolò Zaniolo",
+              "short": "Zaniolo"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 62,
+              "in": {
+                "number": 91,
+                "name": "Lazar Jovanovic",
+                "short": "Jovanovic"
+              },
+              "out": {
+                "number": 11,
+                "name": "Hassane Kamara",
+                "short": "Kamara"
+              }
+            },
+            {
+              "minute": 82,
+              "in": {
+                "number": 20,
+                "name": "Juan David Arizala",
+                "short": "Arizala"
+              },
+              "out": {
+                "number": 14,
+                "name": "James Abankwah",
+                "short": "Abankwah"
+              }
+            },
+            {
+              "minute": 86,
+              "in": {
+                "number": 45,
+                "name": "Giulio Vinciati",
+                "short": "Vinciati"
+              },
+              "out": {
+                "number": 10,
+                "name": "Nicolò Zaniolo",
+                "short": "Zaniolo"
+              }
+            },
+            {
+              "minute": 86,
+              "in": {
+                "number": 38,
+                "name": "Lennon Miller",
+                "short": "Miller"
+              },
+              "out": {
+                "number": 4,
+                "name": "Sandi Lovric",
+                "short": "Lovric"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 22,
+              "name": "Lorenzo Palmisani",
+              "short": "Palmisani"
+            },
+            {
+              "number": 2,
+              "name": "Giorgio Cittadini",
+              "short": "Cittadini"
+            },
+            {
+              "number": 30,
+              "name": "Ilario Monterisi",
+              "short": "Monterisi"
+            },
+            {
+              "number": 79,
+              "name": "Gabriele Bracaglia",
+              "short": "Bracaglia"
+            },
+            {
+              "number": 20,
+              "name": "Anthony Oyono",
+              "short": "Oyono"
+            },
+            {
+              "number": 10,
+              "name": "Romano Schmid",
+              "short": "Schmid"
+            },
+            {
+              "number": 14,
+              "name": "Giacomo Calo",
+              "short": "Calo"
+            },
+            {
+              "number": 73,
+              "name": "Patrizio Masini",
+              "short": "Masini"
+            },
+            {
+              "number": 89,
+              "name": "Tomas Bobcek",
+              "short": "Bobcek"
+            },
+            {
+              "number": 24,
+              "name": "Alessio Zerbin",
+              "short": "Zerbin"
+            },
+            {
+              "number": 7,
+              "name": "Farès Ghedjemis",
+              "short": "Ghedjemis"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 59,
+              "in": {
+                "number": 74,
+                "name": "Omar Fayed",
+                "short": "Fayed"
+              },
+              "out": {
+                "number": 2,
+                "name": "Giorgio Cittadini",
+                "short": "Cittadini"
+              }
+            },
+            {
+              "minute": 71,
+              "in": {
+                "number": 40,
+                "name": "Seydou Fini",
+                "short": "Fini"
+              },
+              "out": {
+                "number": 24,
+                "name": "Alessio Zerbin",
+                "short": "Zerbin"
+              }
+            },
+            {
+              "minute": 71,
+              "in": {
+                "number": 9,
+                "name": "Antonio Raimondo",
+                "short": "Raimondo"
+              },
+              "out": {
+                "number": 89,
+                "name": "Tomas Bobcek",
+                "short": "Bobcek"
+              }
+            },
+            {
+              "minute": 90,
+              "addedTime": 5,
+              "in": {
+                "number": 27,
+                "name": "Florian Grillitsch",
+                "short": "Grillitsch"
+              },
+              "out": {
+                "number": 7,
+                "name": "Farès Ghedjemis",
+                "short": "Ghedjemis"
+              }
+            },
+            {
+              "minute": 90,
+              "addedTime": 5,
+              "in": {
+                "number": 3,
+                "name": "Gabriele Calvani",
+                "short": "Calvani"
+              },
+              "out": {
+                "number": 10,
+                "name": "Romano Schmid",
+                "short": "Schmid"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "nba-2026-27-401937117",
@@ -28543,87 +28990,6 @@
       "city": "Cheste",
       "country": "Spain",
       "status": "finished",
-      "videos": []
-    },
-    {
-      "id": "nba-2026-27-401910050",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Rockets - 76ers",
-      "session": "match",
-      "startsAt": "2026-11-29T01:30:00+00:00",
-      "venue": "Toyota Center (Houston)",
-      "city": "Houston",
-      "country": "Stati Uniti",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-10",
-        "name": "Houston Rockets",
-        "shortName": "Rockets",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
-      },
-      "awayTeam": {
-        "id": "espn-20",
-        "name": "Philadelphia 76ers",
-        "shortName": "76ers",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
-      },
-      "homeScore": 131,
-      "awayScore": 93,
-      "videos": []
-    },
-    {
-      "id": "nba-2026-27-401910048",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Bulls - Pacers",
-      "session": "match",
-      "startsAt": "2026-11-29T01:00:00+00:00",
-      "venue": "United Center",
-      "city": "Chicago",
-      "country": "Stati Uniti",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-4",
-        "name": "Chicago Bulls",
-        "shortName": "Bulls",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
-      },
-      "awayTeam": {
-        "id": "espn-11",
-        "name": "Indiana Pacers",
-        "shortName": "Pacers",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
-      },
-      "homeScore": 108,
-      "awayScore": 107,
-      "videos": []
-    },
-    {
-      "id": "nba-2026-27-401910049",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Bucks - Thunder",
-      "session": "match",
-      "startsAt": "2026-11-29T01:00:00+00:00",
-      "venue": "Fiserv Forum",
-      "city": "Milwaukee",
-      "country": "Stati Uniti",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-15",
-        "name": "Milwaukee Bucks",
-        "shortName": "Bucks",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
-      },
-      "awayTeam": {
-        "id": "espn-25",
-        "name": "Oklahoma City Thunder",
-        "shortName": "Thunder",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
-      },
-      "homeScore": 119,
-      "awayScore": 111,
       "videos": []
     }
   ]

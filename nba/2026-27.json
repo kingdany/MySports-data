@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-12T23:01:29.9102278+00:00",
+  "generatedAt": "2026-12-13T03:01:28.0409392+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -9692,7 +9692,7 @@
       "venue": "FedExForum",
       "city": "Memphis",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-29",
         "name": "Memphis Grizzlies",
@@ -9705,6 +9705,8 @@
         "shortName": "Bucks",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
       },
+      "homeScore": 136,
+      "awayScore": 103,
       "videos": []
     },
     {
@@ -9717,7 +9719,7 @@
       "venue": "Capital One Arena",
       "city": "Washington",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-27",
         "name": "Washington Wizards",
@@ -9730,6 +9732,8 @@
         "shortName": "Hornets",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
       },
+      "homeScore": 90,
+      "awayScore": 96,
       "videos": []
     },
     {
@@ -9742,7 +9746,7 @@
       "venue": "Xfinity Mobile Arena",
       "city": "Philadelphia",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-20",
         "name": "Philadelphia 76ers",
@@ -9767,7 +9771,7 @@
       "venue": "Rocket Arena",
       "city": "Cleveland",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-5",
         "name": "Cleveland Cavaliers",
@@ -9792,7 +9796,7 @@
       "venue": "Kaseya Center",
       "city": "Miami",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-14",
         "name": "Miami Heat",
@@ -9817,7 +9821,7 @@
       "venue": "Mortgage Matchup Center",
       "city": "Phoenix",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-21",
         "name": "Phoenix Suns",
@@ -9842,7 +9846,7 @@
       "venue": "Delta Center",
       "city": "Salt Lake City",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-26",
         "name": "Utah Jazz",
@@ -31675,7 +31679,7 @@
         {
           "pos": 11,
           "posText": "11",
-          "name": "Wizards",
+          "name": "Pacers",
           "points": 0.375,
           "wins": 9,
           "played": 24,
@@ -31685,11 +31689,11 @@
         {
           "pos": 12,
           "posText": "12",
-          "name": "Pacers",
-          "points": 0.375,
+          "name": "Wizards",
+          "points": 0.36,
           "wins": 9,
-          "played": 24,
-          "losses": 15,
+          "played": 25,
+          "losses": 16,
           "group": "Conference Est"
         },
         {
@@ -31706,9 +31710,9 @@
           "pos": 14,
           "posText": "14",
           "name": "Hornets",
-          "points": 0.227,
-          "wins": 5,
-          "played": 22,
+          "points": 0.261,
+          "wins": 6,
+          "played": 23,
           "losses": 17,
           "group": "Conference Est"
         },
@@ -31716,10 +31720,10 @@
           "pos": 15,
           "posText": "15",
           "name": "Bucks",
-          "points": 0.2,
+          "points": 0.192,
           "wins": 5,
-          "played": 25,
-          "losses": 20,
+          "played": 26,
+          "losses": 21,
           "group": "Conference Est"
         },
         {
@@ -31770,9 +31774,9 @@
           "pos": 5,
           "posText": "5",
           "name": "Grizzlies",
-          "points": 0.64,
-          "wins": 16,
-          "played": 25,
+          "points": 0.654,
+          "wins": 17,
+          "played": 26,
           "losses": 9,
           "zone": "nba_playoffs",
           "group": "Conference Ovest"
