@@ -1,6 +1,382 @@
 {
-  "generatedAt": "2026-12-13T13:01:26.6126327+00:00",
+  "generatedAt": "2026-12-13T15:01:30.4694885+00:00",
   "events": [
+    {
+      "id": "serie-a-2026-27-558498",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 15,
+      "title": "Lazio - Roma",
+      "session": "match",
+      "startsAt": "2026-12-13T11:30:00+00:00",
+      "status": "finished",
+      "homeTeam": {
+        "id": "110",
+        "name": "SS Lazio",
+        "shortName": "Lazio",
+        "logoUrl": "https://crests.football-data.org/110.png"
+      },
+      "awayTeam": {
+        "id": "100",
+        "name": "AS Roma",
+        "shortName": "Roma",
+        "logoUrl": "https://crests.football-data.org/100.png"
+      },
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 4,
+            "type": "goal",
+            "side": "home",
+            "player": "Tijjani Noslin",
+            "short": "Noslin"
+          },
+          {
+            "minute": 31,
+            "type": "goal",
+            "side": "away",
+            "player": "Donyell Malen",
+            "short": "Malen"
+          },
+          {
+            "minute": 39,
+            "type": "yellow",
+            "side": "away",
+            "player": "Paulo Dybala",
+            "short": "Dybala"
+          },
+          {
+            "minute": 42,
+            "type": "yellow",
+            "side": "home",
+            "player": "Diogo Leite",
+            "short": "Leite"
+          },
+          {
+            "minute": 45,
+            "addedTime": 6,
+            "type": "yellow",
+            "side": "away",
+            "player": "Leonardo Balerdi",
+            "short": "Balerdi"
+          },
+          {
+            "minute": 46,
+            "type": "yellow",
+            "side": "away",
+            "player": "Evan Ndicka",
+            "short": "Ndicka"
+          },
+          {
+            "minute": 71,
+            "type": "yellow",
+            "side": "away",
+            "player": "Mile Svilar",
+            "short": "Svilar"
+          },
+          {
+            "minute": 73,
+            "type": "penalty",
+            "side": "home",
+            "player": "Mattia Zaccagni",
+            "short": "Zaccagni"
+          },
+          {
+            "minute": 80,
+            "type": "yellow",
+            "side": "away",
+            "player": "Mario Hermoso",
+            "short": "Hermoso"
+          },
+          {
+            "minute": 84,
+            "type": "yellow",
+            "side": "home",
+            "player": "Oliver Provstgaard",
+            "short": "Provstgaard"
+          },
+          {
+            "minute": 90,
+            "type": "yellow",
+            "side": "home",
+            "player": "Nicolò Rovella",
+            "short": "Rovella"
+          },
+          {
+            "minute": 90,
+            "addedTime": 4,
+            "type": "yellow",
+            "side": "away",
+            "player": "Santiago Castro",
+            "short": "Castro"
+          },
+          {
+            "minute": 90,
+            "addedTime": 4,
+            "type": "yellow",
+            "side": "home",
+            "player": "Luca Pellegrini",
+            "short": "Pellegrini"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 35,
+              "name": "Christos Mandas",
+              "short": "Mandas"
+            },
+            {
+              "number": 25,
+              "name": "Oliver Provstgaard",
+              "short": "Provstgaard"
+            },
+            {
+              "number": 2,
+              "name": "Diogo Leite",
+              "short": "Leite"
+            },
+            {
+              "number": 17,
+              "name": "Nuno Tavares",
+              "short": "Tavares"
+            },
+            {
+              "number": 15,
+              "name": "Romano Floriani",
+              "short": "Floriani"
+            },
+            {
+              "number": 21,
+              "name": "Reda Belahyane",
+              "short": "Belahyane"
+            },
+            {
+              "number": 24,
+              "name": "Kenneth Taylor",
+              "short": "Taylor"
+            },
+            {
+              "number": 16,
+              "name": "Davide Frattesi",
+              "short": "Frattesi"
+            },
+            {
+              "number": 14,
+              "name": "Tijjani Noslin",
+              "short": "Noslin"
+            },
+            {
+              "number": 10,
+              "name": "Mattia Zaccagni",
+              "short": "Zaccagni"
+            },
+            {
+              "number": 11,
+              "name": "Gustav Isaksen",
+              "short": "Isaksen"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "in": {
+                "number": 5,
+                "name": "Danilho Doekhi",
+                "short": "Doekhi"
+              },
+              "out": {
+                "number": 2,
+                "name": "Diogo Leite",
+                "short": "Leite"
+              }
+            },
+            {
+              "minute": 68,
+              "in": {
+                "number": 22,
+                "name": "Matteo Cancellieri",
+                "short": "Cancellieri"
+              },
+              "out": {
+                "number": 11,
+                "name": "Gustav Isaksen",
+                "short": "Isaksen"
+              }
+            },
+            {
+              "minute": 68,
+              "in": {
+                "number": 6,
+                "name": "Nicolò Rovella",
+                "short": "Rovella"
+              },
+              "out": {
+                "number": 24,
+                "name": "Kenneth Taylor",
+                "short": "Taylor"
+              }
+            },
+            {
+              "minute": 78,
+              "in": {
+                "number": 3,
+                "name": "Luca Pellegrini",
+                "short": "Pellegrini"
+              },
+              "out": {
+                "number": 17,
+                "name": "Nuno Tavares",
+                "short": "Tavares"
+              }
+            },
+            {
+              "minute": 78,
+              "in": {
+                "number": 80,
+                "name": "Albert Gudmundsson",
+                "short": "Gudmundsson"
+              },
+              "out": {
+                "number": 10,
+                "name": "Mattia Zaccagni",
+                "short": "Zaccagni"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 99,
+              "name": "Mile Svilar",
+              "short": "Svilar"
+            },
+            {
+              "number": 5,
+              "name": "Evan Ndicka",
+              "short": "Ndicka"
+            },
+            {
+              "number": 22,
+              "name": "Mario Hermoso",
+              "short": "Hermoso"
+            },
+            {
+              "number": 26,
+              "name": "Leonardo Balerdi",
+              "short": "Balerdi"
+            },
+            {
+              "number": 4,
+              "name": "Bryan Cristante",
+              "short": "Cristante"
+            },
+            {
+              "number": 17,
+              "name": "Manu Koné",
+              "short": "Koné"
+            },
+            {
+              "number": 20,
+              "name": "Nahuel Molina",
+              "short": "Molina"
+            },
+            {
+              "number": 77,
+              "name": "Emanuele Lulli",
+              "short": "Lulli"
+            },
+            {
+              "number": 14,
+              "name": "Donyell Malen",
+              "short": "Malen"
+            },
+            {
+              "number": 18,
+              "name": "Matìas Soulè",
+              "short": "Soulè"
+            },
+            {
+              "number": 21,
+              "name": "Paulo Dybala",
+              "short": "Dybala"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "in": {
+                "number": 87,
+                "name": "Daniele Ghilardi",
+                "short": "Ghilardi"
+              },
+              "out": {
+                "number": 20,
+                "name": "Nahuel Molina",
+                "short": "Molina"
+              }
+            },
+            {
+              "minute": 78,
+              "in": {
+                "number": 61,
+                "name": "Niccolò Pisilli",
+                "short": "Pisilli"
+              },
+              "out": {
+                "number": 77,
+                "name": "Emanuele Lulli",
+                "short": "Lulli"
+              }
+            },
+            {
+              "minute": 78,
+              "in": {
+                "number": 15,
+                "name": "Marten de Roon",
+                "short": "de Roon"
+              },
+              "out": {
+                "number": 17,
+                "name": "Manu Koné",
+                "short": "Koné"
+              }
+            },
+            {
+              "minute": 82,
+              "in": {
+                "number": 86,
+                "name": "Rodrigo Mora",
+                "short": "Mora"
+              },
+              "out": {
+                "number": 22,
+                "name": "Mario Hermoso",
+                "short": "Hermoso"
+              }
+            },
+            {
+              "minute": 86,
+              "in": {
+                "number": 9,
+                "name": "Santiago Castro",
+                "short": "Castro"
+              },
+              "out": {
+                "number": 21,
+                "name": "Paulo Dybala",
+                "short": "Dybala"
+              }
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "nba-2026-27-401910097",
       "competition": "nba",
@@ -28320,290 +28696,6 @@
           "duration": "3:00"
         }
       ]
-    },
-    {
-      "id": "serie-a-2026-27-558509",
-      "competition": "serie-a",
-      "season": "2026-27",
-      "round": 13,
-      "title": "Sassuolo - Napoli",
-      "session": "match",
-      "startsAt": "2026-11-29T14:00:00+00:00",
-      "status": "finished",
-      "homeTeam": {
-        "id": "471",
-        "name": "US Sassuolo Calcio",
-        "shortName": "Sassuolo",
-        "logoUrl": "https://crests.football-data.org/471.png"
-      },
-      "awayTeam": {
-        "id": "113",
-        "name": "SSC Napoli",
-        "shortName": "Napoli",
-        "logoUrl": "https://crests.football-data.org/113.png"
-      },
-      "homeScore": 0,
-      "awayScore": 0,
-      "videos": [
-        {
-          "videoId": "USzCTzG1B0s",
-          "title": "Protesta LUCCA per un rigore, MURIC muro: Sassuolo-Napoli 0-0 | Serie A | DAZN Highlights",
-          "thumbnailUrl": "https://i.ytimg.com/vi/USzCTzG1B0s/hqdefault.jpg",
-          "publishedAt": "2026-11-29T18:55:08+00:00",
-          "source": "DAZN",
-          "duration": "4:02",
-          "embeddable": false
-        }
-      ],
-      "details": {
-        "version": 2,
-        "incidents": [
-          {
-            "minute": 35,
-            "type": "yellow",
-            "side": "home",
-            "player": "Jay Idzes",
-            "short": "Idzes"
-          },
-          {
-            "minute": 57,
-            "type": "yellow",
-            "side": "home",
-            "player": "Nemanja Matic",
-            "short": "Matic"
-          },
-          {
-            "minute": 80,
-            "type": "yellow",
-            "side": "away",
-            "player": "David Neres",
-            "short": "Neres"
-          }
-        ],
-        "home": {
-          "starters": [
-            {
-              "number": 49,
-              "name": "Arijanet Muric",
-              "short": "Muric"
-            },
-            {
-              "number": 15,
-              "name": "Duje Caleta-Car",
-              "short": "Caleta-Car"
-            },
-            {
-              "number": 21,
-              "name": "Jay Idzes",
-              "short": "Idzes"
-            },
-            {
-              "number": 3,
-              "name": "Josh Doig",
-              "short": "Doig"
-            },
-            {
-              "number": 6,
-              "name": "Sebastian Walukiewicz",
-              "short": "Walukiewicz"
-            },
-            {
-              "number": 18,
-              "name": "Nemanja Matic",
-              "short": "Matic"
-            },
-            {
-              "number": 42,
-              "name": "Kristian Thorstvedt",
-              "short": "Thorstvedt"
-            },
-            {
-              "number": 55,
-              "name": "Sulemana"
-            },
-            {
-              "number": 9,
-              "name": "Kieron Bowie",
-              "short": "Bowie"
-            },
-            {
-              "number": 45,
-              "name": "Armand Laurienté",
-              "short": "Laurienté"
-            },
-            {
-              "number": 10,
-              "name": "Domenico Berardi",
-              "short": "Berardi"
-            }
-          ],
-          "substitutions": [
-            {
-              "minute": 64,
-              "in": {
-                "number": 94,
-                "name": "Sebastiano Esposito",
-                "short": "Esposito"
-              },
-              "out": {
-                "number": 9,
-                "name": "Kieron Bowie",
-                "short": "Bowie"
-              }
-            },
-            {
-              "minute": 65,
-              "in": {
-                "number": 33,
-                "name": "Rafael Obrador",
-                "short": "Obrador"
-              },
-              "out": {
-                "number": 3,
-                "name": "Josh Doig",
-                "short": "Doig"
-              }
-            },
-            {
-              "minute": 70,
-              "in": {
-                "number": 50,
-                "name": "Darryl Bakola",
-                "short": "Bakola"
-              },
-              "out": {
-                "number": 55,
-                "name": "Sulemana"
-              }
-            },
-            {
-              "minute": 77,
-              "in": {
-                "number": 25,
-                "name": "Benjamín Domínguez",
-                "short": "Domínguez"
-              },
-              "out": {
-                "number": 45,
-                "name": "Armand Laurienté",
-                "short": "Laurienté"
-              }
-            }
-          ]
-        },
-        "away": {
-          "starters": [
-            {
-              "number": 32,
-              "name": "Vanja Milinkovic-Savic",
-              "short": "Milinkovic-Savic"
-            },
-            {
-              "number": 13,
-              "name": "Amir Rrahmani",
-              "short": "Rrahmani"
-            },
-            {
-              "number": 31,
-              "name": "Sam Beukema",
-              "short": "Beukema"
-            },
-            {
-              "number": 17,
-              "name": "Mathías Olivera",
-              "short": "Olivera"
-            },
-            {
-              "number": 37,
-              "name": "Leonardo Spinazzola",
-              "short": "Spinazzola"
-            },
-            {
-              "number": 6,
-              "name": "Billy Gilmour",
-              "short": "Gilmour"
-            },
-            {
-              "number": 8,
-              "name": "Scott McTominay",
-              "short": "McTominay"
-            },
-            {
-              "number": 99,
-              "name": "Frank Anguissa",
-              "short": "Anguissa"
-            },
-            {
-              "number": 19,
-              "name": "Rasmus Højlund",
-              "short": "Højlund"
-            },
-            {
-              "number": 70,
-              "name": "Noa Lang",
-              "short": "Lang"
-            },
-            {
-              "number": 21,
-              "name": "Matteo Politano",
-              "short": "Politano"
-            }
-          ],
-          "substitutions": [
-            {
-              "minute": 62,
-              "in": {
-                "number": 7,
-                "name": "David Neres",
-                "short": "Neres"
-              },
-              "out": {
-                "number": 21,
-                "name": "Matteo Politano",
-                "short": "Politano"
-              }
-            },
-            {
-              "minute": 62,
-              "in": {
-                "number": 2,
-                "name": "Costantino Favasuli",
-                "short": "Favasuli"
-              },
-              "out": {
-                "number": 17,
-                "name": "Mathías Olivera",
-                "short": "Olivera"
-              }
-            },
-            {
-              "minute": 77,
-              "in": {
-                "number": 23,
-                "name": "Giovane"
-              },
-              "out": {
-                "number": 99,
-                "name": "Frank Anguissa",
-                "short": "Anguissa"
-              }
-            },
-            {
-              "minute": 83,
-              "in": {
-                "number": 20,
-                "name": "Lorenzo Lucca",
-                "short": "Lucca"
-              },
-              "out": {
-                "number": 19,
-                "name": "Rasmus Højlund",
-                "short": "Højlund"
-              }
-            }
-          ]
-        }
-      }
     }
   ]
 }

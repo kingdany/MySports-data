@@ -1,29 +1,6 @@
 {
-  "generatedAt": "2026-12-13T13:01:26.6126327+00:00",
+  "generatedAt": "2026-12-13T15:01:30.4694885+00:00",
   "events": [
-    {
-      "id": "serie-a-2026-27-558498",
-      "competition": "serie-a",
-      "season": "2026-27",
-      "round": 15,
-      "title": "Lazio - Roma",
-      "session": "match",
-      "startsAt": "2026-12-13T11:30:00+00:00",
-      "status": "scheduled",
-      "homeTeam": {
-        "id": "110",
-        "name": "SS Lazio",
-        "shortName": "Lazio",
-        "logoUrl": "https://crests.football-data.org/110.png"
-      },
-      "awayTeam": {
-        "id": "100",
-        "name": "AS Roma",
-        "shortName": "Roma",
-        "logoUrl": "https://crests.football-data.org/100.png"
-      },
-      "videos": []
-    },
     {
       "id": "serie-a-2026-27-558495",
       "competition": "serie-a",
@@ -32,7 +9,7 @@
       "title": "Inter - Torino",
       "session": "match",
       "startsAt": "2026-12-13T14:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "108",
         "name": "FC Internazionale Milano",
