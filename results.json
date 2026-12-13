@@ -1,6 +1,337 @@
 {
-  "generatedAt": "2026-12-13T21:01:31.3326437+00:00",
+  "generatedAt": "2026-12-13T23:01:32.102297+00:00",
   "events": [
+    {
+      "id": "nba-2026-27-401910098",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Nets - Celtics",
+      "session": "match",
+      "startsAt": "2026-12-13T20:00:00+00:00",
+      "venue": "Barclays Center",
+      "city": "Brooklyn",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-17",
+        "name": "Brooklyn Nets",
+        "shortName": "Nets",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+      },
+      "awayTeam": {
+        "id": "espn-2",
+        "name": "Boston Celtics",
+        "shortName": "Celtics",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+      },
+      "homeScore": 105,
+      "awayScore": 115,
+      "videos": []
+    },
+    {
+      "id": "serie-a-2026-27-558489",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 15,
+      "title": "Napoli - Milan",
+      "session": "match",
+      "startsAt": "2026-12-13T19:45:00+00:00",
+      "status": "finished",
+      "homeTeam": {
+        "id": "113",
+        "name": "SSC Napoli",
+        "shortName": "Napoli",
+        "logoUrl": "https://crests.football-data.org/113.png"
+      },
+      "awayTeam": {
+        "id": "98",
+        "name": "AC Milan",
+        "shortName": "Milan",
+        "logoUrl": "https://crests.football-data.org/98.png"
+      },
+      "homeScore": 1,
+      "awayScore": 1,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 46,
+            "type": "goal",
+            "side": "away",
+            "player": "Christian Pulisic",
+            "short": "Pulisic"
+          },
+          {
+            "minute": 52,
+            "type": "goal",
+            "side": "home",
+            "player": "Scott McTominay",
+            "short": "McTominay"
+          },
+          {
+            "minute": 73,
+            "type": "yellow",
+            "side": "home",
+            "player": "Mathías Olivera",
+            "short": "Olivera"
+          },
+          {
+            "minute": 90,
+            "addedTime": 2,
+            "type": "yellow",
+            "side": "away",
+            "player": "Luka Modric",
+            "short": "Modric"
+          },
+          {
+            "minute": 90,
+            "addedTime": 4,
+            "type": "yellow",
+            "side": "away",
+            "player": "Gonçalo Ramos",
+            "short": "Ramos"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 32,
+              "name": "Vanja Milinkovic-Savic",
+              "short": "Milinkovic-Savic"
+            },
+            {
+              "number": 13,
+              "name": "Amir Rrahmani",
+              "short": "Rrahmani"
+            },
+            {
+              "number": 17,
+              "name": "Mathías Olivera",
+              "short": "Olivera"
+            },
+            {
+              "number": 31,
+              "name": "Sam Beukema",
+              "short": "Beukema"
+            },
+            {
+              "number": 6,
+              "name": "Billy Gilmour",
+              "short": "Gilmour"
+            },
+            {
+              "number": 8,
+              "name": "Scott McTominay",
+              "short": "McTominay"
+            },
+            {
+              "number": 70,
+              "name": "Noa Lang",
+              "short": "Lang"
+            },
+            {
+              "number": 22,
+              "name": "Giovanni Di Lorenzo",
+              "short": "Di Lorenzo"
+            },
+            {
+              "number": 19,
+              "name": "Rasmus Højlund",
+              "short": "Højlund"
+            },
+            {
+              "number": 11,
+              "name": "Kevin De Bruyne",
+              "short": "De Bruyne"
+            },
+            {
+              "number": 23,
+              "name": "Giovane"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 21,
+              "in": {
+                "number": 5,
+                "name": "Benoît Badiashile",
+                "short": "Badiashile"
+              },
+              "out": {
+                "number": 31,
+                "name": "Sam Beukema",
+                "short": "Beukema"
+              }
+            },
+            {
+              "minute": 45,
+              "in": {
+                "number": 21,
+                "name": "Matteo Politano",
+                "short": "Politano"
+              },
+              "out": {
+                "number": 23,
+                "name": "Giovane"
+              }
+            },
+            {
+              "minute": 61,
+              "in": {
+                "number": 99,
+                "name": "Frank Anguissa",
+                "short": "Anguissa"
+              },
+              "out": {
+                "number": 11,
+                "name": "Kevin De Bruyne",
+                "short": "De Bruyne"
+              }
+            },
+            {
+              "minute": 72,
+              "in": {
+                "number": 27,
+                "name": "Alisson Santos",
+                "short": "Santos"
+              },
+              "out": {
+                "number": 70,
+                "name": "Noa Lang",
+                "short": "Lang"
+              }
+            },
+            {
+              "minute": 72,
+              "in": {
+                "number": 68,
+                "name": "Stanislav Lobotka",
+                "short": "Lobotka"
+              },
+              "out": {
+                "number": 6,
+                "name": "Billy Gilmour",
+                "short": "Gilmour"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 16,
+              "name": "Mike Maignan",
+              "short": "Maignan"
+            },
+            {
+              "number": 5,
+              "name": "Koni De Winter",
+              "short": "De Winter"
+            },
+            {
+              "number": 31,
+              "name": "Strahinja Pavlovic",
+              "short": "Pavlovic"
+            },
+            {
+              "number": 34,
+              "name": "Mario Gila",
+              "short": "Gila"
+            },
+            {
+              "number": 80,
+              "name": "Yunus Musah",
+              "short": "Musah"
+            },
+            {
+              "number": 14,
+              "name": "Luka Modric",
+              "short": "Modric"
+            },
+            {
+              "number": 22,
+              "name": "Diego Moreira",
+              "short": "Moreira"
+            },
+            {
+              "number": 23,
+              "name": "Fikayo Tomori",
+              "short": "Tomori"
+            },
+            {
+              "number": 9,
+              "name": "Gonçalo Ramos",
+              "short": "Ramos"
+            },
+            {
+              "number": 11,
+              "name": "Christian Pulisic",
+              "short": "Pulisic"
+            },
+            {
+              "number": 20,
+              "name": "Omari Hutchinson",
+              "short": "Hutchinson"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 66,
+              "in": {
+                "number": 70,
+                "name": "Alphadjo Cissè",
+                "short": "Cissè"
+              },
+              "out": {
+                "number": 20,
+                "name": "Omari Hutchinson",
+                "short": "Hutchinson"
+              }
+            },
+            {
+              "minute": 66,
+              "in": {
+                "number": 33,
+                "name": "Davide Bartesaghi",
+                "short": "Bartesaghi"
+              },
+              "out": {
+                "number": 23,
+                "name": "Fikayo Tomori",
+                "short": "Tomori"
+              }
+            },
+            {
+              "minute": 80,
+              "in": {
+                "number": 13,
+                "name": "Sankhoun Diawara",
+                "short": "Diawara"
+              },
+              "out": {
+                "number": 34,
+                "name": "Mario Gila",
+                "short": "Gila"
+              }
+            },
+            {
+              "minute": 80,
+              "in": {
+                "number": 30,
+                "name": "Ardon Jashari",
+                "short": "Jashari"
+              },
+              "out": {
+                "number": 80,
+                "name": "Yunus Musah",
+                "short": "Musah"
+              }
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "serie-a-2026-27-558493",
       "competition": "serie-a",
@@ -28241,141 +28572,6 @@
       },
       "homeScore": 105,
       "awayScore": 103,
-      "videos": []
-    },
-    {
-      "id": "nba-2026-27-401910055",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Pistons - Magic",
-      "session": "match",
-      "startsAt": "2026-11-29T23:00:00+00:00",
-      "venue": "Little Caesars Arena",
-      "city": "Detroit",
-      "country": "Stati Uniti",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-8",
-        "name": "Detroit Pistons",
-        "shortName": "Pistons",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
-      },
-      "awayTeam": {
-        "id": "espn-19",
-        "name": "Orlando Magic",
-        "shortName": "Magic",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
-      },
-      "homeScore": 101,
-      "awayScore": 108,
-      "videos": []
-    },
-    {
-      "id": "nba-2026-27-401910056",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Knicks - Hawks",
-      "session": "match",
-      "startsAt": "2026-11-29T23:00:00+00:00",
-      "venue": "Madison Square Garden",
-      "city": "New York",
-      "country": "Stati Uniti",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-18",
-        "name": "New York Knicks",
-        "shortName": "Knicks",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
-      },
-      "awayTeam": {
-        "id": "espn-1",
-        "name": "Atlanta Hawks",
-        "shortName": "Hawks",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
-      },
-      "homeScore": 108,
-      "awayScore": 132,
-      "videos": []
-    },
-    {
-      "id": "nba-2026-27-401910057",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Raptors - Nuggets",
-      "session": "match",
-      "startsAt": "2026-11-29T23:00:00+00:00",
-      "venue": "Scotiabank Arena",
-      "city": "Toronto",
-      "country": "Canada",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-28",
-        "name": "Toronto Raptors",
-        "shortName": "Raptors",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
-      },
-      "awayTeam": {
-        "id": "espn-7",
-        "name": "Denver Nuggets",
-        "shortName": "Nuggets",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
-      },
-      "homeScore": 118,
-      "awayScore": 105,
-      "videos": []
-    },
-    {
-      "id": "nba-2026-27-401910058",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Trail Blazers - Pelicans",
-      "session": "match",
-      "startsAt": "2026-11-29T23:00:00+00:00",
-      "venue": "Moda Center",
-      "city": "Portland",
-      "country": "Stati Uniti",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-22",
-        "name": "Portland Trail Blazers",
-        "shortName": "Trail Blazers",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
-      },
-      "awayTeam": {
-        "id": "espn-3",
-        "name": "New Orleans Pelicans",
-        "shortName": "Pelicans",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
-      },
-      "homeScore": 112,
-      "awayScore": 109,
-      "videos": []
-    },
-    {
-      "id": "nba-2026-27-401910053",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Jazz - Suns",
-      "session": "match",
-      "startsAt": "2026-11-29T22:00:00+00:00",
-      "venue": "Delta Center",
-      "city": "Salt Lake City",
-      "country": "Stati Uniti",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-26",
-        "name": "Utah Jazz",
-        "shortName": "Jazz",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
-      },
-      "awayTeam": {
-        "id": "espn-21",
-        "name": "Phoenix Suns",
-        "shortName": "Suns",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
-      },
-      "homeScore": 112,
-      "awayScore": 105,
       "videos": []
     }
   ]

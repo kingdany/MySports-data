@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-12-13T21:01:31.3326437+00:00",
+  "generatedAt": "2026-12-13T23:01:32.102297+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -48841,7 +48841,7 @@
       "title": "Napoli - Milan",
       "session": "match",
       "startsAt": "2026-12-13T19:45:00+00:00",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "113",
         "name": "SSC Napoli",
@@ -48854,7 +48854,288 @@
         "shortName": "Milan",
         "logoUrl": "https://crests.football-data.org/98.png"
       },
-      "videos": []
+      "homeScore": 1,
+      "awayScore": 1,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 46,
+            "type": "goal",
+            "side": "away",
+            "player": "Christian Pulisic",
+            "short": "Pulisic"
+          },
+          {
+            "minute": 52,
+            "type": "goal",
+            "side": "home",
+            "player": "Scott McTominay",
+            "short": "McTominay"
+          },
+          {
+            "minute": 73,
+            "type": "yellow",
+            "side": "home",
+            "player": "Mathías Olivera",
+            "short": "Olivera"
+          },
+          {
+            "minute": 90,
+            "addedTime": 2,
+            "type": "yellow",
+            "side": "away",
+            "player": "Luka Modric",
+            "short": "Modric"
+          },
+          {
+            "minute": 90,
+            "addedTime": 4,
+            "type": "yellow",
+            "side": "away",
+            "player": "Gonçalo Ramos",
+            "short": "Ramos"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 32,
+              "name": "Vanja Milinkovic-Savic",
+              "short": "Milinkovic-Savic"
+            },
+            {
+              "number": 13,
+              "name": "Amir Rrahmani",
+              "short": "Rrahmani"
+            },
+            {
+              "number": 17,
+              "name": "Mathías Olivera",
+              "short": "Olivera"
+            },
+            {
+              "number": 31,
+              "name": "Sam Beukema",
+              "short": "Beukema"
+            },
+            {
+              "number": 6,
+              "name": "Billy Gilmour",
+              "short": "Gilmour"
+            },
+            {
+              "number": 8,
+              "name": "Scott McTominay",
+              "short": "McTominay"
+            },
+            {
+              "number": 70,
+              "name": "Noa Lang",
+              "short": "Lang"
+            },
+            {
+              "number": 22,
+              "name": "Giovanni Di Lorenzo",
+              "short": "Di Lorenzo"
+            },
+            {
+              "number": 19,
+              "name": "Rasmus Højlund",
+              "short": "Højlund"
+            },
+            {
+              "number": 11,
+              "name": "Kevin De Bruyne",
+              "short": "De Bruyne"
+            },
+            {
+              "number": 23,
+              "name": "Giovane"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 21,
+              "in": {
+                "number": 5,
+                "name": "Benoît Badiashile",
+                "short": "Badiashile"
+              },
+              "out": {
+                "number": 31,
+                "name": "Sam Beukema",
+                "short": "Beukema"
+              }
+            },
+            {
+              "minute": 45,
+              "in": {
+                "number": 21,
+                "name": "Matteo Politano",
+                "short": "Politano"
+              },
+              "out": {
+                "number": 23,
+                "name": "Giovane"
+              }
+            },
+            {
+              "minute": 61,
+              "in": {
+                "number": 99,
+                "name": "Frank Anguissa",
+                "short": "Anguissa"
+              },
+              "out": {
+                "number": 11,
+                "name": "Kevin De Bruyne",
+                "short": "De Bruyne"
+              }
+            },
+            {
+              "minute": 72,
+              "in": {
+                "number": 27,
+                "name": "Alisson Santos",
+                "short": "Santos"
+              },
+              "out": {
+                "number": 70,
+                "name": "Noa Lang",
+                "short": "Lang"
+              }
+            },
+            {
+              "minute": 72,
+              "in": {
+                "number": 68,
+                "name": "Stanislav Lobotka",
+                "short": "Lobotka"
+              },
+              "out": {
+                "number": 6,
+                "name": "Billy Gilmour",
+                "short": "Gilmour"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 16,
+              "name": "Mike Maignan",
+              "short": "Maignan"
+            },
+            {
+              "number": 5,
+              "name": "Koni De Winter",
+              "short": "De Winter"
+            },
+            {
+              "number": 31,
+              "name": "Strahinja Pavlovic",
+              "short": "Pavlovic"
+            },
+            {
+              "number": 34,
+              "name": "Mario Gila",
+              "short": "Gila"
+            },
+            {
+              "number": 80,
+              "name": "Yunus Musah",
+              "short": "Musah"
+            },
+            {
+              "number": 14,
+              "name": "Luka Modric",
+              "short": "Modric"
+            },
+            {
+              "number": 22,
+              "name": "Diego Moreira",
+              "short": "Moreira"
+            },
+            {
+              "number": 23,
+              "name": "Fikayo Tomori",
+              "short": "Tomori"
+            },
+            {
+              "number": 9,
+              "name": "Gonçalo Ramos",
+              "short": "Ramos"
+            },
+            {
+              "number": 11,
+              "name": "Christian Pulisic",
+              "short": "Pulisic"
+            },
+            {
+              "number": 20,
+              "name": "Omari Hutchinson",
+              "short": "Hutchinson"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 66,
+              "in": {
+                "number": 70,
+                "name": "Alphadjo Cissè",
+                "short": "Cissè"
+              },
+              "out": {
+                "number": 20,
+                "name": "Omari Hutchinson",
+                "short": "Hutchinson"
+              }
+            },
+            {
+              "minute": 66,
+              "in": {
+                "number": 33,
+                "name": "Davide Bartesaghi",
+                "short": "Bartesaghi"
+              },
+              "out": {
+                "number": 23,
+                "name": "Fikayo Tomori",
+                "short": "Tomori"
+              }
+            },
+            {
+              "minute": 80,
+              "in": {
+                "number": 13,
+                "name": "Sankhoun Diawara",
+                "short": "Diawara"
+              },
+              "out": {
+                "number": 34,
+                "name": "Mario Gila",
+                "short": "Gila"
+              }
+            },
+            {
+              "minute": 80,
+              "in": {
+                "number": 30,
+                "name": "Ardon Jashari",
+                "short": "Jashari"
+              },
+              "out": {
+                "number": 80,
+                "name": "Yunus Musah",
+                "short": "Musah"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "serie-a-2026-27-558497",
@@ -54417,6 +54698,19 @@
         {
           "pos": 3,
           "posText": "3",
+          "name": "Milan",
+          "code": "MIL",
+          "points": 34,
+          "wins": 10,
+          "played": 15,
+          "draws": 4,
+          "losses": 1,
+          "goalDifference": 16,
+          "zone": "champions"
+        },
+        {
+          "pos": 4,
+          "posText": "4",
           "name": "Roma",
           "code": "ROM",
           "points": 33,
@@ -54425,19 +54719,6 @@
           "draws": 3,
           "losses": 2,
           "goalDifference": 27,
-          "zone": "champions"
-        },
-        {
-          "pos": 4,
-          "posText": "4",
-          "name": "Milan",
-          "code": "MIL",
-          "points": 33,
-          "wins": 10,
-          "played": 14,
-          "draws": 3,
-          "losses": 1,
-          "goalDifference": 16,
           "zone": "champions"
         },
         {
@@ -54495,10 +54776,10 @@
           "posText": "9",
           "name": "Napoli",
           "code": "NAP",
-          "points": 19,
+          "points": 20,
           "wins": 5,
-          "played": 14,
-          "draws": 4,
+          "played": 15,
+          "draws": 5,
           "losses": 5,
           "goalDifference": 4
         },

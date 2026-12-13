@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-13T21:01:31.3326437+00:00",
+  "generatedAt": "2026-12-13T23:01:32.102297+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -9908,7 +9908,7 @@
       "venue": "Barclays Center",
       "city": "Brooklyn",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-17",
         "name": "Brooklyn Nets",
@@ -9921,6 +9921,8 @@
         "shortName": "Celtics",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
       },
+      "homeScore": 105,
+      "awayScore": 115,
       "videos": []
     },
     {
@@ -9958,7 +9960,7 @@
       "venue": "Gainbridge Fieldhouse",
       "city": "Indianapolis",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-11",
         "name": "Indiana Pacers",
@@ -31592,10 +31594,10 @@
         {
           "pos": 2,
           "posText": "2",
-          "name": "Heat",
-          "points": 0.667,
-          "wins": 16,
-          "played": 24,
+          "name": "Celtics",
+          "points": 0.68,
+          "wins": 17,
+          "played": 25,
           "losses": 8,
           "zone": "nba_playoffs",
           "group": "Conference Est"
@@ -31603,7 +31605,7 @@
         {
           "pos": 3,
           "posText": "3",
-          "name": "Celtics",
+          "name": "Heat",
           "points": 0.667,
           "wins": 16,
           "played": 24,
@@ -31712,10 +31714,10 @@
           "pos": 13,
           "posText": "13",
           "name": "Nets",
-          "points": 0.348,
+          "points": 0.333,
           "wins": 8,
-          "played": 23,
-          "losses": 15,
+          "played": 24,
+          "losses": 16,
           "group": "Conference Est"
         },
         {
