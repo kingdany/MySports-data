@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-12-13T17:01:23.1049022+00:00",
+  "generatedAt": "2026-12-13T19:01:26.8178065+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -47786,7 +47786,7 @@
       "title": "Lazio - Roma",
       "session": "match",
       "startsAt": "2026-12-13T11:30:00+00:00",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "110",
         "name": "SS Lazio",
@@ -47799,7 +47799,18 @@
         "shortName": "Roma",
         "logoUrl": "https://crests.football-data.org/100.png"
       },
-      "videos": [],
+      "homeScore": 2,
+      "awayScore": 1,
+      "videos": [
+        {
+          "videoId": "js5ZSbexgOo",
+          "title": "Lazio-Roma 2-1: gol e highlights | Serie A",
+          "thumbnailUrl": "https://i.ytimg.com/vi/js5ZSbexgOo/hqdefault.jpg",
+          "publishedAt": "2026-12-13T16:30:11+00:00",
+          "source": "Sky Sport",
+          "duration": "3:26"
+        }
+      ],
       "details": {
         "version": 2,
         "incidents": [
@@ -48160,7 +48171,7 @@
       "title": "Inter - Torino",
       "session": "match",
       "startsAt": "2026-12-13T14:00:00+00:00",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "108",
         "name": "FC Internazionale Milano",
@@ -48173,7 +48184,326 @@
         "shortName": "Torino",
         "logoUrl": "https://crests.football-data.org/586.png"
       },
-      "videos": []
+      "homeScore": 3,
+      "awayScore": 3,
+      "videos": [
+        {
+          "videoId": "f6mVeJ6qUEM",
+          "title": "Inter-Torino 3-3: gol e highlights | Serie A",
+          "thumbnailUrl": "https://i.ytimg.com/vi/f6mVeJ6qUEM/hqdefault.jpg",
+          "publishedAt": "2026-12-13T18:53:10+00:00",
+          "source": "Sky Sport",
+          "duration": "3:31"
+        }
+      ],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 8,
+            "type": "goal",
+            "side": "away",
+            "player": "Ché Adams",
+            "short": "Adams"
+          },
+          {
+            "minute": 14,
+            "type": "goal",
+            "side": "home",
+            "player": "Nicolò Barella",
+            "short": "Barella"
+          },
+          {
+            "minute": 29,
+            "type": "goal",
+            "side": "away",
+            "player": "Rolando Mandragora",
+            "short": "Mandragora"
+          },
+          {
+            "minute": 50,
+            "type": "goal",
+            "side": "home",
+            "player": "Lautaro Martínez",
+            "short": "Martínez"
+          },
+          {
+            "minute": 60,
+            "type": "goal",
+            "side": "away",
+            "player": "Giovanni Simeone",
+            "short": "Simeone"
+          },
+          {
+            "minute": 62,
+            "type": "yellow",
+            "side": "away",
+            "player": "Pietro Comuzzo",
+            "short": "Comuzzo"
+          },
+          {
+            "minute": 84,
+            "type": "secondYellow",
+            "side": "away",
+            "player": "Pietro Comuzzo",
+            "short": "Comuzzo"
+          },
+          {
+            "minute": 89,
+            "type": "goal",
+            "side": "home",
+            "player": "Lautaro Martínez",
+            "short": "Martínez"
+          },
+          {
+            "minute": 90,
+            "addedTime": 2,
+            "type": "yellow",
+            "side": "home",
+            "player": "Djed Spence",
+            "short": "Spence"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 1,
+              "name": "Josep Martínez",
+              "short": "Martínez"
+            },
+            {
+              "number": 6,
+              "name": "John Stones",
+              "short": "Stones"
+            },
+            {
+              "number": 25,
+              "name": "Manuel Akanji",
+              "short": "Akanji"
+            },
+            {
+              "number": 28,
+              "name": "Benjamin Pavard",
+              "short": "Pavard"
+            },
+            {
+              "number": 8,
+              "name": "Petar Sucic",
+              "short": "Sucic"
+            },
+            {
+              "number": 23,
+              "name": "Nicolò Barella",
+              "short": "Barella"
+            },
+            {
+              "number": 5,
+              "name": "Aleksandar Stankovic",
+              "short": "Stankovic"
+            },
+            {
+              "number": 32,
+              "name": "Federico Dimarco",
+              "short": "Dimarco"
+            },
+            {
+              "number": 17,
+              "name": "Andy Diouf",
+              "short": "Diouf"
+            },
+            {
+              "number": 10,
+              "name": "Lautaro Martínez",
+              "short": "Martínez"
+            },
+            {
+              "number": 94,
+              "name": "Pio Esposito",
+              "short": "Esposito"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "in": {
+                "number": 99,
+                "name": "Djed Spence",
+                "short": "Spence"
+              },
+              "out": {
+                "number": 17,
+                "name": "Andy Diouf",
+                "short": "Diouf"
+              }
+            },
+            {
+              "minute": 69,
+              "in": {
+                "number": 22,
+                "name": "Henrikh Mkhitaryan",
+                "short": "Mkhitaryan"
+              },
+              "out": {
+                "number": 8,
+                "name": "Petar Sucic",
+                "short": "Sucic"
+              }
+            },
+            {
+              "minute": 69,
+              "in": {
+                "number": 21,
+                "name": "Curtis Jones",
+                "short": "Jones"
+              },
+              "out": {
+                "number": 5,
+                "name": "Aleksandar Stankovic",
+                "short": "Stankovic"
+              }
+            },
+            {
+              "minute": 78,
+              "in": {
+                "number": 14,
+                "name": "Ange-Yoan Bonny",
+                "short": "Bonny"
+              },
+              "out": {
+                "number": 28,
+                "name": "Benjamin Pavard",
+                "short": "Pavard"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 20,
+              "name": "Lucas Perri",
+              "short": "Perri"
+            },
+            {
+              "number": 44,
+              "name": "Adrian Ismajli",
+              "short": "Ismajli"
+            },
+            {
+              "number": 15,
+              "name": "Pietro Comuzzo",
+              "short": "Comuzzo"
+            },
+            {
+              "number": 23,
+              "name": "Saúl Coco",
+              "short": "Coco"
+            },
+            {
+              "number": 21,
+              "name": "Daniel Bragança",
+              "short": "Bragança"
+            },
+            {
+              "number": 22,
+              "name": "Cesare Casadei",
+              "short": "Casadei"
+            },
+            {
+              "number": 8,
+              "name": "Rolando Mandragora",
+              "short": "Mandragora"
+            },
+            {
+              "number": 66,
+              "name": "Gvidas Gineitis",
+              "short": "Gineitis"
+            },
+            {
+              "number": 2,
+              "name": "Nathan Patterson",
+              "short": "Patterson"
+            },
+            {
+              "number": 91,
+              "name": "Duván Zapata",
+              "short": "Zapata"
+            },
+            {
+              "number": 19,
+              "name": "Ché Adams",
+              "short": "Adams"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 58,
+              "in": {
+                "number": 18,
+                "name": "Giovanni Simeone",
+                "short": "Simeone"
+              },
+              "out": {
+                "number": 19,
+                "name": "Ché Adams",
+                "short": "Adams"
+              }
+            },
+            {
+              "minute": 59,
+              "in": {
+                "number": 9,
+                "name": "Pietro Pellegri",
+                "short": "Pellegri"
+              },
+              "out": {
+                "number": 91,
+                "name": "Duván Zapata",
+                "short": "Zapata"
+              }
+            },
+            {
+              "minute": 75,
+              "in": {
+                "number": 28,
+                "name": "Kian Fitz-Jim",
+                "short": "Fitz-Jim"
+              },
+              "out": {
+                "number": 21,
+                "name": "Daniel Bragança",
+                "short": "Bragança"
+              }
+            },
+            {
+              "minute": 87,
+              "in": {
+                "number": 29,
+                "name": "Niccolò Fortini",
+                "short": "Fortini"
+              },
+              "out": {
+                "number": 28,
+                "name": "Kian Fitz-Jim",
+                "short": "Fitz-Jim"
+              }
+            },
+            {
+              "minute": 87,
+              "in": {
+                "number": 5,
+                "name": "Eray Cömert",
+                "short": "Cömert"
+              },
+              "out": {
+                "number": 9,
+                "name": "Pietro Pellegri",
+                "short": "Pellegri"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "serie-a-2026-27-558493",
@@ -48183,7 +48513,7 @@
       "title": "Parma - Fiorentina",
       "session": "match",
       "startsAt": "2026-12-13T17:00:00+00:00",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "112",
         "name": "Parma Calcio 1913",
@@ -48196,7 +48526,312 @@
         "shortName": "Fiorentina",
         "logoUrl": "https://crests.football-data.org/99.png"
       },
-      "videos": []
+      "homeScore": 1,
+      "awayScore": 0,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 11,
+            "type": "yellow",
+            "side": "away",
+            "player": "Álex Jiménez",
+            "short": "Jiménez"
+          },
+          {
+            "minute": 38,
+            "type": "goal",
+            "side": "home",
+            "player": "Nesta Elphege",
+            "short": "Elphege"
+          },
+          {
+            "minute": 43,
+            "type": "yellow",
+            "side": "away",
+            "player": "João Mário"
+          },
+          {
+            "minute": 44,
+            "type": "yellow",
+            "side": "home",
+            "player": "Pontus Almqvist",
+            "short": "Almqvist"
+          },
+          {
+            "minute": 67,
+            "type": "yellow",
+            "side": "home",
+            "player": "Abdoulaye Ndiaye",
+            "short": "Ndiaye"
+          },
+          {
+            "minute": 77,
+            "type": "missedPenalty",
+            "side": "away",
+            "player": "Franco Mastantuono",
+            "short": "Mastantuono"
+          },
+          {
+            "minute": 81,
+            "type": "yellow",
+            "side": "home",
+            "player": "Adrián Bernabé",
+            "short": "Bernabé"
+          },
+          {
+            "minute": 87,
+            "type": "yellow",
+            "side": "home",
+            "player": "José Romero",
+            "short": "Romero"
+          },
+          {
+            "minute": 90,
+            "addedTime": 1,
+            "type": "yellow",
+            "side": "home",
+            "player": "Emanuele Valeri",
+            "short": "Valeri"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 30,
+              "name": "Giovanni Daffara",
+              "short": "Daffara"
+            },
+            {
+              "number": 37,
+              "name": "Mariano Troilo",
+              "short": "Troilo"
+            },
+            {
+              "number": 3,
+              "name": "Abdoulaye Ndiaye",
+              "short": "Ndiaye"
+            },
+            {
+              "number": 15,
+              "name": "Enrico Del Prato",
+              "short": "Del Prato"
+            },
+            {
+              "number": 16,
+              "name": "Mandela Keita",
+              "short": "Keita"
+            },
+            {
+              "number": 10,
+              "name": "Adrián Bernabé",
+              "short": "Bernabé"
+            },
+            {
+              "number": 41,
+              "name": "Hans Nicolussi Caviglia",
+              "short": "Nicolussi Caviglia"
+            },
+            {
+              "number": 14,
+              "name": "Emanuele Valeri",
+              "short": "Valeri"
+            },
+            {
+              "number": 11,
+              "name": "Pontus Almqvist",
+              "short": "Almqvist"
+            },
+            {
+              "number": 20,
+              "name": "Matija Frigan",
+              "short": "Frigan"
+            },
+            {
+              "number": 23,
+              "name": "Nesta Elphege",
+              "short": "Elphege"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 58,
+              "in": {
+                "number": 9,
+                "name": "José Romero",
+                "short": "Romero"
+              },
+              "out": {
+                "number": 20,
+                "name": "Matija Frigan",
+                "short": "Frigan"
+              }
+            },
+            {
+              "minute": 69,
+              "in": {
+                "number": 8,
+                "name": "Benjamin Cremaschi",
+                "short": "Cremaschi"
+              },
+              "out": {
+                "number": 11,
+                "name": "Pontus Almqvist",
+                "short": "Almqvist"
+              }
+            },
+            {
+              "minute": 69,
+              "in": {
+                "number": 32,
+                "name": "Christian Ordoñez",
+                "short": "Ordoñez"
+              },
+              "out": {
+                "number": 16,
+                "name": "Mandela Keita",
+                "short": "Keita"
+              }
+            },
+            {
+              "minute": 83,
+              "in": {
+                "number": 4,
+                "name": "Vincent Sierro",
+                "short": "Sierro"
+              },
+              "out": {
+                "number": 41,
+                "name": "Hans Nicolussi Caviglia",
+                "short": "Nicolussi Caviglia"
+              }
+            },
+            {
+              "minute": 83,
+              "in": {
+                "number": 27,
+                "name": "Sascha Britschgi",
+                "short": "Britschgi"
+              },
+              "out": {
+                "number": 10,
+                "name": "Adrián Bernabé",
+                "short": "Bernabé"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 43,
+              "name": "David de Gea",
+              "short": "de Gea"
+            },
+            {
+              "number": 6,
+              "name": "Luca Ranieri",
+              "short": "Ranieri"
+            },
+            {
+              "number": 3,
+              "name": "Radu Dragusin",
+              "short": "Dragusin"
+            },
+            {
+              "number": 17,
+              "name": "João Mário"
+            },
+            {
+              "number": 20,
+              "name": "Álex Jiménez",
+              "short": "Jiménez"
+            },
+            {
+              "number": 42,
+              "name": "Christ Inao Oulaï",
+              "short": "Inao Oulaï"
+            },
+            {
+              "number": 4,
+              "name": "Marco Brescianini",
+              "short": "Brescianini"
+            },
+            {
+              "number": 27,
+              "name": "Cher Ndour",
+              "short": "Ndour"
+            },
+            {
+              "number": 32,
+              "name": "Mateo Pellegrino",
+              "short": "Pellegrino"
+            },
+            {
+              "number": 14,
+              "name": "Arthur Atta",
+              "short": "Atta"
+            },
+            {
+              "number": 30,
+              "name": "Franco Mastantuono",
+              "short": "Mastantuono"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "in": {
+                "number": 25,
+                "name": "Alieu Njie",
+                "short": "Njie"
+              },
+              "out": {
+                "number": 14,
+                "name": "Arthur Atta",
+                "short": "Atta"
+              }
+            },
+            {
+              "minute": 65,
+              "in": {
+                "number": 2,
+                "name": "Dodô"
+              },
+              "out": {
+                "number": 17,
+                "name": "João Mário"
+              }
+            },
+            {
+              "minute": 65,
+              "in": {
+                "number": 29,
+                "name": "Wilfried Gnonto",
+                "short": "Gnonto"
+              },
+              "out": {
+                "number": 27,
+                "name": "Cher Ndour",
+                "short": "Ndour"
+              }
+            },
+            {
+              "minute": 84,
+              "in": {
+                "number": 23,
+                "name": "Beto"
+              },
+              "out": {
+                "number": 30,
+                "name": "Franco Mastantuono",
+                "short": "Mastantuono"
+              }
+            }
+          ]
+        }
+      }
     },
     {
       "id": "serie-a-2026-27-558489",
@@ -53946,10 +54581,10 @@
           "code": "FIO",
           "points": 12,
           "wins": 3,
-          "played": 14,
+          "played": 15,
           "draws": 3,
-          "losses": 8,
-          "goalDifference": -10
+          "losses": 9,
+          "goalDifference": -11
         },
         {
           "pos": 17,
@@ -53966,6 +54601,19 @@
         {
           "pos": 18,
           "posText": "18",
+          "name": "Parma",
+          "code": "PAR",
+          "points": 11,
+          "wins": 3,
+          "played": 15,
+          "draws": 2,
+          "losses": 10,
+          "goalDifference": -15,
+          "zone": "relegation"
+        },
+        {
+          "pos": 19,
+          "posText": "19",
           "name": "Venezia",
           "code": "VEN",
           "points": 11,
@@ -53977,8 +54625,8 @@
           "zone": "relegation"
         },
         {
-          "pos": 19,
-          "posText": "19",
+          "pos": 20,
+          "posText": "20",
           "name": "Udinese",
           "code": "UDI",
           "points": 9,
@@ -53987,19 +54635,6 @@
           "draws": 3,
           "losses": 10,
           "goalDifference": -17,
-          "zone": "relegation"
-        },
-        {
-          "pos": 20,
-          "posText": "20",
-          "name": "Parma",
-          "code": "PAR",
-          "points": 8,
-          "wins": 2,
-          "played": 14,
-          "draws": 2,
-          "losses": 10,
-          "goalDifference": -16,
           "zone": "relegation"
         }
       ]
