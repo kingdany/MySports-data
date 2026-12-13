@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-12-13T15:01:30.4694885+00:00",
+  "generatedAt": "2026-12-13T17:01:23.1049022+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -47786,7 +47786,7 @@
       "title": "Lazio - Roma",
       "session": "match",
       "startsAt": "2026-12-13T11:30:00+00:00",
-      "status": "finished",
+      "status": "scheduled",
       "homeTeam": {
         "id": "110",
         "name": "SS Lazio",
@@ -47799,8 +47799,6 @@
         "shortName": "Roma",
         "logoUrl": "https://crests.football-data.org/100.png"
       },
-      "homeScore": 2,
-      "awayScore": 1,
       "videos": [],
       "details": {
         "version": 2,
@@ -48162,7 +48160,7 @@
       "title": "Inter - Torino",
       "session": "match",
       "startsAt": "2026-12-13T14:00:00+00:00",
-      "status": "live",
+      "status": "scheduled",
       "homeTeam": {
         "id": "108",
         "name": "FC Internazionale Milano",
@@ -53771,6 +53769,19 @@
         {
           "pos": 2,
           "posText": "2",
+          "name": "Inter",
+          "code": "INT",
+          "points": 34,
+          "wins": 10,
+          "played": 15,
+          "draws": 4,
+          "losses": 1,
+          "goalDifference": 19,
+          "zone": "champions"
+        },
+        {
+          "pos": 3,
+          "posText": "3",
           "name": "Roma",
           "code": "ROM",
           "points": 33,
@@ -53779,19 +53790,6 @@
           "draws": 3,
           "losses": 2,
           "goalDifference": 27,
-          "zone": "champions"
-        },
-        {
-          "pos": 3,
-          "posText": "3",
-          "name": "Inter",
-          "code": "INT",
-          "points": 33,
-          "wins": 10,
-          "played": 14,
-          "draws": 3,
-          "losses": 1,
-          "goalDifference": 19,
           "zone": "champions"
         },
         {
@@ -53910,10 +53908,10 @@
           "posText": "13",
           "name": "Torino",
           "code": "TOR",
-          "points": 15,
+          "points": 16,
           "wins": 4,
-          "played": 14,
-          "draws": 3,
+          "played": 15,
+          "draws": 4,
           "losses": 7,
           "goalDifference": -4
         },
@@ -54057,6 +54055,13 @@
           "posText": "5",
           "name": "Anastasios Douvikas",
           "team": "Como",
+          "points": 7
+        },
+        {
+          "pos": 5,
+          "posText": "5",
+          "name": "Lautaro Martínez",
+          "team": "Inter",
           "points": 7
         },
         {
