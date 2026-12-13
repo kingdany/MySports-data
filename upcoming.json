@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:01:26.8178065+00:00",
+  "generatedAt": "2026-12-13T21:01:31.3326437+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558489",
@@ -9,7 +9,7 @@
       "title": "Napoli - Milan",
       "session": "match",
       "startsAt": "2026-12-13T19:45:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "113",
         "name": "SSC Napoli",
@@ -34,7 +34,7 @@
       "venue": "Barclays Center",
       "city": "Brooklyn",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-17",
         "name": "Brooklyn Nets",
@@ -59,7 +59,7 @@
       "venue": "Paycom Center",
       "city": "Oklahoma City",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-25",
         "name": "Oklahoma City Thunder",
@@ -3353,6 +3353,31 @@
         "name": "Memphis Grizzlies",
         "shortName": "Grizzlies",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910195",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Rockets - Thunder",
+      "session": "match",
+      "startsAt": "2026-12-27T20:30:00+00:00",
+      "venue": "Toyota Center (Houston)",
+      "city": "Houston",
+      "country": "Stati Uniti",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-10",
+        "name": "Houston Rockets",
+        "shortName": "Rockets",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+      },
+      "awayTeam": {
+        "id": "espn-25",
+        "name": "Oklahoma City Thunder",
+        "shortName": "Thunder",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
       },
       "videos": []
     }
