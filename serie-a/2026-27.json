@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-12-14T19:01:36.6814415+00:00",
+  "generatedAt": "2026-12-14T21:01:33.2056139+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -49166,7 +49166,7 @@
       "title": "Atalanta - Genoa",
       "session": "match",
       "startsAt": "2026-12-14T17:30:00+00:00",
-      "status": "live",
+      "status": "scheduled",
       "homeTeam": {
         "id": "102",
         "name": "Atalanta BC",
@@ -54795,6 +54795,18 @@
         {
           "pos": 9,
           "posText": "9",
+          "name": "Atalanta",
+          "code": "ATA",
+          "points": 22,
+          "wins": 6,
+          "played": 15,
+          "draws": 4,
+          "losses": 5,
+          "goalDifference": 1
+        },
+        {
+          "pos": 10,
+          "posText": "10",
           "name": "Napoli",
           "code": "NAP",
           "points": 20,
@@ -54805,28 +54817,16 @@
           "goalDifference": 4
         },
         {
-          "pos": 10,
-          "posText": "10",
-          "name": "Atalanta",
-          "code": "ATA",
-          "points": 19,
-          "wins": 5,
-          "played": 14,
-          "draws": 4,
-          "losses": 5,
-          "goalDifference": -2
-        },
-        {
           "pos": 11,
           "posText": "11",
           "name": "Genoa",
           "code": "GEN",
           "points": 17,
           "wins": 5,
-          "played": 14,
+          "played": 15,
           "draws": 2,
-          "losses": 7,
-          "goalDifference": -7
+          "losses": 8,
+          "goalDifference": -10
         },
         {
           "pos": 12,
