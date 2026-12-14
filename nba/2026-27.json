@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-14T03:01:39.9603814+00:00",
+  "generatedAt": "2026-12-14T07:01:19.6171798+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -10043,7 +10043,7 @@
       "venue": "Golden 1 Center",
       "city": "Sacramento",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-23",
         "name": "Sacramento Kings",
@@ -10056,6 +10056,8 @@
         "shortName": "Pelicans",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
       },
+      "homeScore": 110,
+      "awayScore": 122,
       "videos": []
     },
     {
@@ -31872,9 +31874,9 @@
           "pos": 12,
           "posText": "12",
           "name": "Pelicans",
-          "points": 0.28,
-          "wins": 7,
-          "played": 25,
+          "points": 0.308,
+          "wins": 8,
+          "played": 26,
           "losses": 18,
           "group": "Conference Ovest"
         },
@@ -31902,10 +31904,10 @@
           "pos": 15,
           "posText": "15",
           "name": "Kings",
-          "points": 0.13,
+          "points": 0.125,
           "wins": 3,
-          "played": 23,
-          "losses": 20,
+          "played": 24,
+          "losses": 21,
           "group": "Conference Ovest"
         }
       ]
