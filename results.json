@@ -1,6 +1,332 @@
 {
-  "generatedAt": "2026-12-15T21:01:03.1866771+00:00",
+  "generatedAt": "2026-12-15T23:01:08.4190314+00:00",
   "events": [
+    {
+      "id": "coppa-italia-2026-27-401912258",
+      "competition": "coppa-italia",
+      "season": "2026-27",
+      "stage": "last_16",
+      "title": "Bologna - Palermo",
+      "session": "match",
+      "startsAt": "2026-12-15T20:00:00+00:00",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-107",
+        "name": "Bologna",
+        "shortName": "Bologna",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png"
+      },
+      "awayTeam": {
+        "id": "espn-2923",
+        "name": "Palermo",
+        "shortName": "Palermo",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2923.png"
+      },
+      "homeScore": 1,
+      "awayScore": 1,
+      "homePenalties": 2,
+      "awayPenalties": 1,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 35,
+            "type": "goal",
+            "side": "home",
+            "player": "Samuel Mbangula",
+            "short": "Mbangula"
+          },
+          {
+            "minute": 40,
+            "type": "yellow",
+            "side": "home",
+            "player": "Roberto Piccoli",
+            "short": "Piccoli"
+          },
+          {
+            "minute": 45,
+            "addedTime": 1,
+            "type": "yellow",
+            "side": "away",
+            "player": "Pietro Ceccaroni",
+            "short": "Ceccaroni"
+          },
+          {
+            "minute": 62,
+            "type": "goal",
+            "side": "away",
+            "player": "Alessandro Gabrielloni",
+            "short": "Gabrielloni"
+          },
+          {
+            "minute": 81,
+            "type": "yellow",
+            "side": "home",
+            "player": "Nicolò Cambiaghi",
+            "short": "Cambiaghi"
+          },
+          {
+            "minute": 90,
+            "addedTime": 1,
+            "type": "yellow",
+            "side": "home",
+            "player": "Matteo Darmian",
+            "short": "Darmian"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 1,
+              "name": "Lukasz Skorupski",
+              "short": "Skorupski"
+            },
+            {
+              "number": 16,
+              "name": "Nicoló Casale",
+              "short": "Casale"
+            },
+            {
+              "number": 3,
+              "name": "Arthur Theate",
+              "short": "Theate"
+            },
+            {
+              "number": 14,
+              "name": "Torbjørn Heggem",
+              "short": "Heggem"
+            },
+            {
+              "number": 4,
+              "name": "Tommaso Pobega",
+              "short": "Pobega"
+            },
+            {
+              "number": 6,
+              "name": "Nikola Moro",
+              "short": "Moro"
+            },
+            {
+              "number": 36,
+              "name": "Matteo Darmian",
+              "short": "Darmian"
+            },
+            {
+              "number": 20,
+              "name": "Nadir Zortea",
+              "short": "Zortea"
+            },
+            {
+              "number": 91,
+              "name": "Roberto Piccoli",
+              "short": "Piccoli"
+            },
+            {
+              "number": 11,
+              "name": "Samuel Mbangula",
+              "short": "Mbangula"
+            },
+            {
+              "number": 10,
+              "name": "Federico Bernardeschi",
+              "short": "Bernardeschi"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 64,
+              "in": {
+                "number": 21,
+                "name": "Jens Odgaard",
+                "short": "Odgaard"
+              },
+              "out": {
+                "number": 91,
+                "name": "Roberto Piccoli",
+                "short": "Piccoli"
+              }
+            },
+            {
+              "minute": 64,
+              "in": {
+                "number": 7,
+                "name": "Riccardo Orsolini",
+                "short": "Orsolini"
+              },
+              "out": {
+                "number": 10,
+                "name": "Federico Bernardeschi",
+                "short": "Bernardeschi"
+              }
+            },
+            {
+              "minute": 76,
+              "in": {
+                "number": 17,
+                "name": "Oussama El Azzouzi",
+                "short": "El Azzouzi"
+              },
+              "out": {
+                "number": 6,
+                "name": "Nikola Moro",
+                "short": "Moro"
+              }
+            },
+            {
+              "minute": 76,
+              "in": {
+                "number": 28,
+                "name": "Nicolò Cambiaghi",
+                "short": "Cambiaghi"
+              },
+              "out": {
+                "number": 3,
+                "name": "Arthur Theate",
+                "short": "Theate"
+              }
+            },
+            {
+              "minute": 84,
+              "in": {
+                "number": 9,
+                "name": "Artem Dovbyk",
+                "short": "Dovbyk"
+              },
+              "out": {
+                "number": 21,
+                "name": "Jens Odgaard",
+                "short": "Odgaard"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 14,
+              "name": "Mattia Fortin",
+              "short": "Fortin"
+            },
+            {
+              "number": 93,
+              "name": "Federico Barba",
+              "short": "Barba"
+            },
+            {
+              "number": 32,
+              "name": "Pietro Ceccaroni",
+              "short": "Ceccaroni"
+            },
+            {
+              "number": 29,
+              "name": "Patryk Peda",
+              "short": "Peda"
+            },
+            {
+              "number": 6,
+              "name": "Claudio Gomes",
+              "short": "Gomes"
+            },
+            {
+              "number": 8,
+              "name": "Jacopo Segre",
+              "short": "Segre"
+            },
+            {
+              "number": 33,
+              "name": "Andrea Bozzolan",
+              "short": "Bozzolan"
+            },
+            {
+              "number": 84,
+              "name": "Tommaso Cassandro",
+              "short": "Cassandro"
+            },
+            {
+              "number": 99,
+              "name": "Alessandro Gabrielloni",
+              "short": "Gabrielloni"
+            },
+            {
+              "number": 11,
+              "name": "Emmanuel Gyasi",
+              "short": "Gyasi"
+            },
+            {
+              "number": 23,
+              "name": "Hernani"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 66,
+              "in": {
+                "number": 3,
+                "name": "Tommaso Augello",
+                "short": "Augello"
+              },
+              "out": {
+                "number": 33,
+                "name": "Andrea Bozzolan",
+                "short": "Bozzolan"
+              }
+            },
+            {
+              "minute": 66,
+              "in": {
+                "number": 9,
+                "name": "Dominic Vavassori",
+                "short": "Vavassori"
+              },
+              "out": {
+                "number": 93,
+                "name": "Federico Barba",
+                "short": "Barba"
+              }
+            },
+            {
+              "minute": 71,
+              "in": {
+                "number": 10,
+                "name": "Filippo Ranocchia",
+                "short": "Ranocchia"
+              },
+              "out": {
+                "number": 23,
+                "name": "Hernani"
+              }
+            },
+            {
+              "minute": 81,
+              "in": {
+                "number": 96,
+                "name": "Giangiacomo Magnani",
+                "short": "Magnani"
+              },
+              "out": {
+                "number": 6,
+                "name": "Claudio Gomes",
+                "short": "Gomes"
+              }
+            },
+            {
+              "minute": 81,
+              "in": {
+                "number": 20,
+                "name": "Joel Pohjanpalo",
+                "short": "Pohjanpalo"
+              },
+              "out": {
+                "number": 99,
+                "name": "Alessandro Gabrielloni",
+                "short": "Gabrielloni"
+              }
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "nba-2026-27-401910114",
       "competition": "nba",
