@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-14T23:01:27.8842201+00:00",
+  "generatedAt": "2026-12-15T03:01:19.7054595+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -10304,7 +10304,7 @@
       "venue": "Spectrum Center",
       "city": "Charlotte",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-30",
         "name": "Charlotte Hornets",
@@ -10317,6 +10317,8 @@
         "shortName": "Raptors",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
       },
+      "homeScore": 110,
+      "awayScore": 99,
       "videos": []
     },
     {
@@ -10329,7 +10331,7 @@
       "venue": "Little Caesars Arena",
       "city": "Detroit",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-8",
         "name": "Detroit Pistons",
@@ -10342,6 +10344,8 @@
         "shortName": "Nets",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
       },
+      "homeScore": 106,
+      "awayScore": 108,
       "videos": []
     },
     {
@@ -10354,7 +10358,7 @@
       "venue": "Kia Center",
       "city": "Orlando",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-19",
         "name": "Orlando Magic",
@@ -10367,6 +10371,8 @@
         "shortName": "76ers",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
       },
+      "homeScore": 133,
+      "awayScore": 101,
       "videos": []
     },
     {
@@ -10379,7 +10385,7 @@
       "venue": "TD Garden",
       "city": "Boston",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-2",
         "name": "Boston Celtics",
@@ -10392,6 +10398,8 @@
         "shortName": "Wizards",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
       },
+      "homeScore": 134,
+      "awayScore": 103,
       "videos": []
     },
     {
@@ -10404,7 +10412,7 @@
       "venue": "United Center",
       "city": "Chicago",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-4",
         "name": "Chicago Bulls",
@@ -10429,7 +10437,7 @@
       "venue": "American Airlines Center",
       "city": "Dallas",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-6",
         "name": "Dallas Mavericks",
@@ -10454,7 +10462,7 @@
       "venue": "FedExForum",
       "city": "Memphis",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-29",
         "name": "Memphis Grizzlies",
@@ -10479,7 +10487,7 @@
       "venue": "Toyota Center (Houston)",
       "city": "Houston",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-10",
         "name": "Houston Rockets",
@@ -10504,7 +10512,7 @@
       "venue": "Mortgage Matchup Center",
       "city": "Phoenix",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-21",
         "name": "Phoenix Suns",
@@ -10529,7 +10537,7 @@
       "venue": "Delta Center",
       "city": "Salt Lake City",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-26",
         "name": "Utah Jazz",
@@ -31827,7 +31835,7 @@
         {
           "pos": 1,
           "posText": "1",
-          "name": "76ers",
+          "name": "Celtics",
           "points": 0.692,
           "wins": 18,
           "played": 26,
@@ -31838,11 +31846,11 @@
         {
           "pos": 2,
           "posText": "2",
-          "name": "Celtics",
-          "points": 0.68,
-          "wins": 17,
-          "played": 25,
-          "losses": 8,
+          "name": "76ers",
+          "points": 0.667,
+          "wins": 18,
+          "played": 27,
+          "losses": 9,
           "zone": "nba_playoffs",
           "group": "Conference Est"
         },
@@ -31872,10 +31880,10 @@
           "pos": 5,
           "posText": "5",
           "name": "Pistons",
-          "points": 0.625,
+          "points": 0.6,
           "wins": 15,
-          "played": 24,
-          "losses": 9,
+          "played": 25,
+          "losses": 10,
           "zone": "nba_playoffs",
           "group": "Conference Est"
         },
@@ -31883,9 +31891,9 @@
           "pos": 6,
           "posText": "6",
           "name": "Magic",
-          "points": 0.522,
-          "wins": 12,
-          "played": 23,
+          "points": 0.542,
+          "wins": 13,
+          "played": 24,
           "losses": 11,
           "zone": "nba_playoffs",
           "group": "Conference Est"
@@ -31904,7 +31912,7 @@
         {
           "pos": 8,
           "posText": "8",
-          "name": "Raptors",
+          "name": "Bulls",
           "points": 0.417,
           "wins": 10,
           "played": 24,
@@ -31915,18 +31923,18 @@
         {
           "pos": 9,
           "posText": "9",
-          "name": "Bulls",
-          "points": 0.417,
+          "name": "Cavaliers",
+          "points": 0.4,
           "wins": 10,
-          "played": 24,
-          "losses": 14,
+          "played": 25,
+          "losses": 15,
           "zone": "play_in",
           "group": "Conference Est"
         },
         {
           "pos": 10,
           "posText": "10",
-          "name": "Cavaliers",
+          "name": "Pacers",
           "points": 0.4,
           "wins": 10,
           "played": 25,
@@ -31937,7 +31945,7 @@
         {
           "pos": 11,
           "posText": "11",
-          "name": "Pacers",
+          "name": "Raptors",
           "points": 0.4,
           "wins": 10,
           "played": 25,
@@ -31947,7 +31955,7 @@
         {
           "pos": 12,
           "posText": "12",
-          "name": "Wizards",
+          "name": "Nets",
           "points": 0.36,
           "wins": 9,
           "played": 25,
@@ -31957,20 +31965,20 @@
         {
           "pos": 13,
           "posText": "13",
-          "name": "Nets",
-          "points": 0.333,
-          "wins": 8,
-          "played": 24,
-          "losses": 16,
+          "name": "Wizards",
+          "points": 0.346,
+          "wins": 9,
+          "played": 26,
+          "losses": 17,
           "group": "Conference Est"
         },
         {
           "pos": 14,
           "posText": "14",
           "name": "Hornets",
-          "points": 0.261,
-          "wins": 6,
-          "played": 23,
+          "points": 0.292,
+          "wins": 7,
+          "played": 24,
           "losses": 17,
           "group": "Conference Est"
         },
