@@ -1,7 +1,7 @@
 {
   "competition": "coppa-italia",
   "season": "2026-27",
-  "generatedAt": "2026-12-16T21:01:13.5131753+00:00",
+  "generatedAt": "2026-12-16T23:01:16.6300361+00:00",
   "events": [
     {
       "id": "coppa-italia-2026-27-401881688",
@@ -9441,7 +9441,7 @@
       "title": "Napoli - Fiorentina",
       "session": "match",
       "startsAt": "2026-12-16T20:00:00+00:00",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-114",
         "name": "Napoli",
@@ -9454,12 +9454,297 @@
         "shortName": "Fiorentina",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png"
       },
+      "homeScore": 1,
+      "awayScore": 1,
+      "homePenalties": 4,
+      "awayPenalties": 5,
       "videos": [],
-      "broadcasts": [
-        {
-          "name": "Italia 1"
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 24,
+            "type": "goal",
+            "side": "away",
+            "player": "Alieu Njie",
+            "short": "Njie"
+          },
+          {
+            "minute": 38,
+            "type": "yellow",
+            "side": "away",
+            "player": "Beto"
+          },
+          {
+            "minute": 72,
+            "type": "goal",
+            "side": "home",
+            "player": "Costantino Favasuli",
+            "short": "Favasuli"
+          },
+          {
+            "minute": 90,
+            "addedTime": 6,
+            "type": "red",
+            "side": "home",
+            "player": "Scott McTominay",
+            "short": "McTominay"
+          },
+          {
+            "minute": 90,
+            "addedTime": 6,
+            "type": "red",
+            "side": "away",
+            "player": "Viery"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 32,
+              "name": "Vanja Milinkovic-Savic",
+              "short": "Milinkovic-Savic"
+            },
+            {
+              "number": 16,
+              "name": "Rafa Marín",
+              "short": "Marín"
+            },
+            {
+              "number": 5,
+              "name": "Benoît Badiashile",
+              "short": "Badiashile"
+            },
+            {
+              "number": 35,
+              "name": "Luca Marianucci",
+              "short": "Marianucci"
+            },
+            {
+              "number": 68,
+              "name": "Stanislav Lobotka",
+              "short": "Lobotka"
+            },
+            {
+              "number": 99,
+              "name": "Frank Anguissa",
+              "short": "Anguissa"
+            },
+            {
+              "number": 37,
+              "name": "Leonardo Spinazzola",
+              "short": "Spinazzola"
+            },
+            {
+              "number": 22,
+              "name": "Giovanni Di Lorenzo",
+              "short": "Di Lorenzo"
+            },
+            {
+              "number": 20,
+              "name": "Lorenzo Lucca",
+              "short": "Lucca"
+            },
+            {
+              "number": 27,
+              "name": "Alisson Santos",
+              "short": "Santos"
+            },
+            {
+              "number": 23,
+              "name": "Giovane"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 44,
+              "in": {
+                "number": 21,
+                "name": "Matteo Politano",
+                "short": "Politano"
+              },
+              "out": {
+                "number": 23,
+                "name": "Giovane"
+              }
+            },
+            {
+              "minute": 45,
+              "in": {
+                "number": 8,
+                "name": "Scott McTominay",
+                "short": "McTominay"
+              },
+              "out": {
+                "number": 35,
+                "name": "Luca Marianucci",
+                "short": "Marianucci"
+              }
+            },
+            {
+              "minute": 45,
+              "in": {
+                "number": 19,
+                "name": "Rasmus Højlund",
+                "short": "Højlund"
+              },
+              "out": {
+                "number": 20,
+                "name": "Lorenzo Lucca",
+                "short": "Lucca"
+              }
+            },
+            {
+              "minute": 58,
+              "in": {
+                "number": 2,
+                "name": "Costantino Favasuli",
+                "short": "Favasuli"
+              },
+              "out": {
+                "number": 37,
+                "name": "Leonardo Spinazzola",
+                "short": "Spinazzola"
+              }
+            },
+            {
+              "minute": 81,
+              "in": {
+                "number": 6,
+                "name": "Billy Gilmour",
+                "short": "Gilmour"
+              },
+              "out": {
+                "number": 99,
+                "name": "Frank Anguissa",
+                "short": "Anguissa"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 43,
+              "name": "David de Gea",
+              "short": "de Gea"
+            },
+            {
+              "number": 33,
+              "name": "Viery"
+            },
+            {
+              "number": 3,
+              "name": "Radu Dragusin",
+              "short": "Dragusin"
+            },
+            {
+              "number": 20,
+              "name": "Álex Jiménez",
+              "short": "Jiménez"
+            },
+            {
+              "number": 2,
+              "name": "Dodô"
+            },
+            {
+              "number": 44,
+              "name": "Nicolò Fagioli",
+              "short": "Fagioli"
+            },
+            {
+              "number": 14,
+              "name": "Arthur Atta",
+              "short": "Atta"
+            },
+            {
+              "number": 4,
+              "name": "Marco Brescianini",
+              "short": "Brescianini"
+            },
+            {
+              "number": 23,
+              "name": "Beto"
+            },
+            {
+              "number": 25,
+              "name": "Alieu Njie",
+              "short": "Njie"
+            },
+            {
+              "number": 29,
+              "name": "Wilfried Gnonto",
+              "short": "Gnonto"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "in": {
+                "number": 17,
+                "name": "Joao Victor"
+              },
+              "out": {
+                "number": 25,
+                "name": "Alieu Njie",
+                "short": "Njie"
+              }
+            },
+            {
+              "minute": 64,
+              "in": {
+                "number": 27,
+                "name": "Cher Ndour",
+                "short": "Ndour"
+              },
+              "out": {
+                "number": 14,
+                "name": "Arthur Atta",
+                "short": "Atta"
+              }
+            },
+            {
+              "minute": 76,
+              "in": {
+                "number": 42,
+                "name": "Christ Inao Oulaï",
+                "short": "Inao Oulaï"
+              },
+              "out": {
+                "number": 44,
+                "name": "Nicolò Fagioli",
+                "short": "Fagioli"
+              }
+            },
+            {
+              "minute": 76,
+              "in": {
+                "number": 32,
+                "name": "Mateo Pellegrino",
+                "short": "Pellegrino"
+              },
+              "out": {
+                "number": 23,
+                "name": "Beto"
+              }
+            },
+            {
+              "minute": 90,
+              "addedTime": 3,
+              "in": {
+                "number": 28,
+                "name": "Pedro Gonçalves",
+                "short": "Gonçalves"
+              },
+              "out": {
+                "number": 20,
+                "name": "Álex Jiménez",
+                "short": "Jiménez"
+              }
+            }
+          ]
         }
-      ]
+      }
     },
     {
       "id": "coppa-italia-2026-27-401912496",
@@ -9579,11 +9864,17 @@
       "competition": "coppa-italia",
       "season": "2026-27",
       "stage": "quarter_finals",
-      "title": "Da definire - Da definire",
+      "title": "Da definire - Fiorentina",
       "session": "match",
       "startsAt": "2027-02-03T12:00:00+00:00",
       "dateOnly": true,
       "status": "scheduled",
+      "awayTeam": {
+        "id": "espn-109",
+        "name": "Fiorentina",
+        "shortName": "Fiorentina",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png"
+      },
       "videos": [],
       "broadcasts": [
         {
