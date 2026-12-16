@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-12-16T13:01:16.4608982+00:00",
+  "generatedAt": "2026-12-16T15:01:18.4751889+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -50950,43 +50950,13 @@
       ]
     },
     {
-      "id": "serie-a-2026-27-558439",
-      "competition": "serie-a",
-      "season": "2026-27",
-      "round": 20,
-      "title": "Milan - Torino",
-      "session": "match",
-      "startsAt": "2027-01-17T12:00:00+00:00",
-      "dateOnly": true,
-      "status": "scheduled",
-      "homeTeam": {
-        "id": "98",
-        "name": "AC Milan",
-        "shortName": "Milan",
-        "logoUrl": "https://crests.football-data.org/98.png"
-      },
-      "awayTeam": {
-        "id": "586",
-        "name": "Torino FC",
-        "shortName": "Torino",
-        "logoUrl": "https://crests.football-data.org/586.png"
-      },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "DAZN"
-        }
-      ]
-    },
-    {
       "id": "serie-a-2026-27-558440",
       "competition": "serie-a",
       "season": "2026-27",
       "round": 20,
       "title": "Parma - Inter",
       "session": "match",
-      "startsAt": "2027-01-17T12:00:00+00:00",
-      "dateOnly": true,
+      "startsAt": "2027-01-15T17:30:00+00:00",
       "status": "scheduled",
       "homeTeam": {
         "id": "112",
@@ -51008,55 +50978,25 @@
       ]
     },
     {
-      "id": "serie-a-2026-27-558441",
+      "id": "serie-a-2026-27-558448",
       "competition": "serie-a",
       "season": "2026-27",
       "round": 20,
-      "title": "Juventus - Genoa",
+      "title": "Atalanta - Roma",
       "session": "match",
-      "startsAt": "2027-01-17T12:00:00+00:00",
-      "dateOnly": true,
+      "startsAt": "2027-01-15T19:45:00+00:00",
       "status": "scheduled",
       "homeTeam": {
-        "id": "109",
-        "name": "Juventus FC",
-        "shortName": "Juventus",
-        "logoUrl": "https://crests.football-data.org/109.png"
+        "id": "102",
+        "name": "Atalanta BC",
+        "shortName": "Atalanta",
+        "logoUrl": "https://crests.football-data.org/102.png"
       },
       "awayTeam": {
-        "id": "107",
-        "name": "Genoa CFC",
-        "shortName": "Genoa",
-        "logoUrl": "https://crests.football-data.org/107.png"
-      },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "DAZN"
-        }
-      ]
-    },
-    {
-      "id": "serie-a-2026-27-558442",
-      "competition": "serie-a",
-      "season": "2026-27",
-      "round": 20,
-      "title": "Lecce - Udinese",
-      "session": "match",
-      "startsAt": "2027-01-17T12:00:00+00:00",
-      "dateOnly": true,
-      "status": "scheduled",
-      "homeTeam": {
-        "id": "5890",
-        "name": "US Lecce",
-        "shortName": "Lecce",
-        "logoUrl": "https://crests.football-data.org/5890.png"
-      },
-      "awayTeam": {
-        "id": "115",
-        "name": "Udinese Calcio",
-        "shortName": "Udinese",
-        "logoUrl": "https://crests.football-data.org/115.png"
+        "id": "100",
+        "name": "AS Roma",
+        "shortName": "Roma",
+        "logoUrl": "https://crests.football-data.org/100.png"
       },
       "videos": [],
       "broadcasts": [
@@ -51072,8 +51012,7 @@
       "round": 20,
       "title": "Cagliari - Como",
       "session": "match",
-      "startsAt": "2027-01-17T12:00:00+00:00",
-      "dateOnly": true,
+      "startsAt": "2027-01-16T14:00:00+00:00",
       "status": "scheduled",
       "homeTeam": {
         "id": "104",
@@ -51095,72 +51034,13 @@
       ]
     },
     {
-      "id": "serie-a-2026-27-558444",
-      "competition": "serie-a",
-      "season": "2026-27",
-      "round": 20,
-      "title": "Sassuolo - Monza",
-      "session": "match",
-      "startsAt": "2027-01-17T12:00:00+00:00",
-      "dateOnly": true,
-      "status": "scheduled",
-      "homeTeam": {
-        "id": "471",
-        "name": "US Sassuolo Calcio",
-        "shortName": "Sassuolo",
-        "logoUrl": "https://crests.football-data.org/471.png"
-      },
-      "awayTeam": {
-        "id": "5911",
-        "name": "AC Monza",
-        "shortName": "Monza",
-        "logoUrl": "https://crests.football-data.org/5911.png"
-      },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "DAZN"
-        }
-      ]
-    },
-    {
-      "id": "serie-a-2026-27-558445",
-      "competition": "serie-a",
-      "season": "2026-27",
-      "round": 20,
-      "title": "Napoli - Fiorentina",
-      "session": "match",
-      "startsAt": "2027-01-17T12:00:00+00:00",
-      "dateOnly": true,
-      "status": "scheduled",
-      "homeTeam": {
-        "id": "113",
-        "name": "SSC Napoli",
-        "shortName": "Napoli",
-        "logoUrl": "https://crests.football-data.org/113.png"
-      },
-      "awayTeam": {
-        "id": "99",
-        "name": "ACF Fiorentina",
-        "shortName": "Fiorentina",
-        "logoUrl": "https://crests.football-data.org/99.png"
-      },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "DAZN"
-        }
-      ]
-    },
-    {
       "id": "serie-a-2026-27-558446",
       "competition": "serie-a",
       "season": "2026-27",
       "round": 20,
       "title": "Lazio - Bologna",
       "session": "match",
-      "startsAt": "2027-01-17T12:00:00+00:00",
-      "dateOnly": true,
+      "startsAt": "2027-01-16T17:00:00+00:00",
       "status": "scheduled",
       "homeTeam": {
         "id": "110",
@@ -51182,26 +51062,25 @@
       ]
     },
     {
-      "id": "serie-a-2026-27-558447",
+      "id": "serie-a-2026-27-558445",
       "competition": "serie-a",
       "season": "2026-27",
       "round": 20,
-      "title": "Venezia - Frosinone",
+      "title": "Napoli - Fiorentina",
       "session": "match",
-      "startsAt": "2027-01-17T12:00:00+00:00",
-      "dateOnly": true,
+      "startsAt": "2027-01-16T19:45:00+00:00",
       "status": "scheduled",
       "homeTeam": {
-        "id": "454",
-        "name": "Venezia FC",
-        "shortName": "Venezia",
-        "logoUrl": "https://crests.football-data.org/454.png"
+        "id": "113",
+        "name": "SSC Napoli",
+        "shortName": "Napoli",
+        "logoUrl": "https://crests.football-data.org/113.png"
       },
       "awayTeam": {
-        "id": "470",
-        "name": "Frosinone Calcio",
-        "shortName": "Frosinone",
-        "logoUrl": "https://crests.football-data.org/470.png"
+        "id": "99",
+        "name": "ACF Fiorentina",
+        "shortName": "Fiorentina",
+        "logoUrl": "https://crests.football-data.org/99.png"
       },
       "videos": [],
       "broadcasts": [
@@ -51211,194 +51090,19 @@
       ]
     },
     {
-      "id": "serie-a-2026-27-558448",
+      "id": "serie-a-2026-27-558442",
       "competition": "serie-a",
       "season": "2026-27",
       "round": 20,
-      "title": "Atalanta - Roma",
+      "title": "Lecce - Udinese",
       "session": "match",
-      "startsAt": "2027-01-17T12:00:00+00:00",
-      "dateOnly": true,
-      "status": "scheduled",
-      "homeTeam": {
-        "id": "102",
-        "name": "Atalanta BC",
-        "shortName": "Atalanta",
-        "logoUrl": "https://crests.football-data.org/102.png"
-      },
-      "awayTeam": {
-        "id": "100",
-        "name": "AS Roma",
-        "shortName": "Roma",
-        "logoUrl": "https://crests.football-data.org/100.png"
-      },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "DAZN"
-        }
-      ]
-    },
-    {
-      "id": "serie-a-2026-27-558429",
-      "competition": "serie-a",
-      "season": "2026-27",
-      "round": 21,
-      "title": "Lecce - Torino",
-      "session": "match",
-      "startsAt": "2027-01-24T12:00:00+00:00",
-      "dateOnly": true,
+      "startsAt": "2027-01-17T11:30:00+00:00",
       "status": "scheduled",
       "homeTeam": {
         "id": "5890",
         "name": "US Lecce",
         "shortName": "Lecce",
         "logoUrl": "https://crests.football-data.org/5890.png"
-      },
-      "awayTeam": {
-        "id": "586",
-        "name": "Torino FC",
-        "shortName": "Torino",
-        "logoUrl": "https://crests.football-data.org/586.png"
-      },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "DAZN"
-        }
-      ]
-    },
-    {
-      "id": "serie-a-2026-27-558430",
-      "competition": "serie-a",
-      "season": "2026-27",
-      "round": 21,
-      "title": "Juventus - Cagliari",
-      "session": "match",
-      "startsAt": "2027-01-24T12:00:00+00:00",
-      "dateOnly": true,
-      "status": "scheduled",
-      "homeTeam": {
-        "id": "109",
-        "name": "Juventus FC",
-        "shortName": "Juventus",
-        "logoUrl": "https://crests.football-data.org/109.png"
-      },
-      "awayTeam": {
-        "id": "104",
-        "name": "Cagliari Calcio",
-        "shortName": "Cagliari",
-        "logoUrl": "https://crests.football-data.org/104.png"
-      },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "DAZN"
-        }
-      ]
-    },
-    {
-      "id": "serie-a-2026-27-558431",
-      "competition": "serie-a",
-      "season": "2026-27",
-      "round": 21,
-      "title": "Inter - Venezia",
-      "session": "match",
-      "startsAt": "2027-01-24T12:00:00+00:00",
-      "dateOnly": true,
-      "status": "scheduled",
-      "homeTeam": {
-        "id": "108",
-        "name": "FC Internazionale Milano",
-        "shortName": "Inter",
-        "logoUrl": "https://crests.football-data.org/108.png"
-      },
-      "awayTeam": {
-        "id": "454",
-        "name": "Venezia FC",
-        "shortName": "Venezia",
-        "logoUrl": "https://crests.football-data.org/454.png"
-      },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "DAZN"
-        }
-      ]
-    },
-    {
-      "id": "serie-a-2026-27-558432",
-      "competition": "serie-a",
-      "season": "2026-27",
-      "round": 21,
-      "title": "Fiorentina - Sassuolo",
-      "session": "match",
-      "startsAt": "2027-01-24T12:00:00+00:00",
-      "dateOnly": true,
-      "status": "scheduled",
-      "homeTeam": {
-        "id": "99",
-        "name": "ACF Fiorentina",
-        "shortName": "Fiorentina",
-        "logoUrl": "https://crests.football-data.org/99.png"
-      },
-      "awayTeam": {
-        "id": "471",
-        "name": "US Sassuolo Calcio",
-        "shortName": "Sassuolo",
-        "logoUrl": "https://crests.football-data.org/471.png"
-      },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "DAZN"
-        }
-      ]
-    },
-    {
-      "id": "serie-a-2026-27-558433",
-      "competition": "serie-a",
-      "season": "2026-27",
-      "round": 21,
-      "title": "Frosinone - Milan",
-      "session": "match",
-      "startsAt": "2027-01-24T12:00:00+00:00",
-      "dateOnly": true,
-      "status": "scheduled",
-      "homeTeam": {
-        "id": "470",
-        "name": "Frosinone Calcio",
-        "shortName": "Frosinone",
-        "logoUrl": "https://crests.football-data.org/470.png"
-      },
-      "awayTeam": {
-        "id": "98",
-        "name": "AC Milan",
-        "shortName": "Milan",
-        "logoUrl": "https://crests.football-data.org/98.png"
-      },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "DAZN"
-        }
-      ]
-    },
-    {
-      "id": "serie-a-2026-27-558434",
-      "competition": "serie-a",
-      "season": "2026-27",
-      "round": 21,
-      "title": "Roma - Udinese",
-      "session": "match",
-      "startsAt": "2027-01-24T12:00:00+00:00",
-      "dateOnly": true,
-      "status": "scheduled",
-      "homeTeam": {
-        "id": "100",
-        "name": "AS Roma",
-        "shortName": "Roma",
-        "logoUrl": "https://crests.football-data.org/100.png"
       },
       "awayTeam": {
         "id": "115",
@@ -51414,14 +51118,125 @@
       ]
     },
     {
+      "id": "serie-a-2026-27-558444",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 20,
+      "title": "Sassuolo - Monza",
+      "session": "match",
+      "startsAt": "2027-01-17T14:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "471",
+        "name": "US Sassuolo Calcio",
+        "shortName": "Sassuolo",
+        "logoUrl": "https://crests.football-data.org/471.png"
+      },
+      "awayTeam": {
+        "id": "5911",
+        "name": "AC Monza",
+        "shortName": "Monza",
+        "logoUrl": "https://crests.football-data.org/5911.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-2026-27-558439",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 20,
+      "title": "Milan - Torino",
+      "session": "match",
+      "startsAt": "2027-01-17T17:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "98",
+        "name": "AC Milan",
+        "shortName": "Milan",
+        "logoUrl": "https://crests.football-data.org/98.png"
+      },
+      "awayTeam": {
+        "id": "586",
+        "name": "Torino FC",
+        "shortName": "Torino",
+        "logoUrl": "https://crests.football-data.org/586.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-2026-27-558441",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 20,
+      "title": "Juventus - Genoa",
+      "session": "match",
+      "startsAt": "2027-01-17T19:45:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "109",
+        "name": "Juventus FC",
+        "shortName": "Juventus",
+        "logoUrl": "https://crests.football-data.org/109.png"
+      },
+      "awayTeam": {
+        "id": "107",
+        "name": "Genoa CFC",
+        "shortName": "Genoa",
+        "logoUrl": "https://crests.football-data.org/107.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-2026-27-558447",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 20,
+      "title": "Venezia - Frosinone",
+      "session": "match",
+      "startsAt": "2027-01-18T19:45:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "454",
+        "name": "Venezia FC",
+        "shortName": "Venezia",
+        "logoUrl": "https://crests.football-data.org/454.png"
+      },
+      "awayTeam": {
+        "id": "470",
+        "name": "Frosinone Calcio",
+        "shortName": "Frosinone",
+        "logoUrl": "https://crests.football-data.org/470.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
+    },
+    {
       "id": "serie-a-2026-27-558435",
       "competition": "serie-a",
       "season": "2026-27",
       "round": 21,
       "title": "Bologna - Atalanta",
       "session": "match",
-      "startsAt": "2027-01-24T12:00:00+00:00",
-      "dateOnly": true,
+      "startsAt": "2027-01-22T19:45:00+00:00",
       "status": "scheduled",
       "homeTeam": {
         "id": "103",
@@ -51443,14 +51258,41 @@
       ]
     },
     {
+      "id": "serie-a-2026-27-558429",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 21,
+      "title": "Lecce - Torino",
+      "session": "match",
+      "startsAt": "2027-01-23T14:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "5890",
+        "name": "US Lecce",
+        "shortName": "Lecce",
+        "logoUrl": "https://crests.football-data.org/5890.png"
+      },
+      "awayTeam": {
+        "id": "586",
+        "name": "Torino FC",
+        "shortName": "Torino",
+        "logoUrl": "https://crests.football-data.org/586.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
+    },
+    {
       "id": "serie-a-2026-27-558436",
       "competition": "serie-a",
       "season": "2026-27",
       "round": 21,
       "title": "Genoa - Parma",
       "session": "match",
-      "startsAt": "2027-01-24T12:00:00+00:00",
-      "dateOnly": true,
+      "startsAt": "2027-01-23T14:00:00+00:00",
       "status": "scheduled",
       "homeTeam": {
         "id": "107",
@@ -51472,14 +51314,97 @@
       ]
     },
     {
+      "id": "serie-a-2026-27-558431",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 21,
+      "title": "Inter - Venezia",
+      "session": "match",
+      "startsAt": "2027-01-23T17:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "108",
+        "name": "FC Internazionale Milano",
+        "shortName": "Inter",
+        "logoUrl": "https://crests.football-data.org/108.png"
+      },
+      "awayTeam": {
+        "id": "454",
+        "name": "Venezia FC",
+        "shortName": "Venezia",
+        "logoUrl": "https://crests.football-data.org/454.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-2026-27-558434",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 21,
+      "title": "Roma - Udinese",
+      "session": "match",
+      "startsAt": "2027-01-23T19:45:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "100",
+        "name": "AS Roma",
+        "shortName": "Roma",
+        "logoUrl": "https://crests.football-data.org/100.png"
+      },
+      "awayTeam": {
+        "id": "115",
+        "name": "Udinese Calcio",
+        "shortName": "Udinese",
+        "logoUrl": "https://crests.football-data.org/115.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-2026-27-558432",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 21,
+      "title": "Fiorentina - Sassuolo",
+      "session": "match",
+      "startsAt": "2027-01-24T11:30:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "99",
+        "name": "ACF Fiorentina",
+        "shortName": "Fiorentina",
+        "logoUrl": "https://crests.football-data.org/99.png"
+      },
+      "awayTeam": {
+        "id": "471",
+        "name": "US Sassuolo Calcio",
+        "shortName": "Sassuolo",
+        "logoUrl": "https://crests.football-data.org/471.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
+    },
+    {
       "id": "serie-a-2026-27-558437",
       "competition": "serie-a",
       "season": "2026-27",
       "round": 21,
       "title": "Como - Napoli",
       "session": "match",
-      "startsAt": "2027-01-24T12:00:00+00:00",
-      "dateOnly": true,
+      "startsAt": "2027-01-24T14:00:00+00:00",
       "status": "scheduled",
       "homeTeam": {
         "id": "7397",
@@ -51501,14 +51426,69 @@
       ]
     },
     {
+      "id": "serie-a-2026-27-558433",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 21,
+      "title": "Frosinone - Milan",
+      "session": "match",
+      "startsAt": "2027-01-24T17:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "470",
+        "name": "Frosinone Calcio",
+        "shortName": "Frosinone",
+        "logoUrl": "https://crests.football-data.org/470.png"
+      },
+      "awayTeam": {
+        "id": "98",
+        "name": "AC Milan",
+        "shortName": "Milan",
+        "logoUrl": "https://crests.football-data.org/98.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-2026-27-558430",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 21,
+      "title": "Juventus - Cagliari",
+      "session": "match",
+      "startsAt": "2027-01-24T19:45:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "109",
+        "name": "Juventus FC",
+        "shortName": "Juventus",
+        "logoUrl": "https://crests.football-data.org/109.png"
+      },
+      "awayTeam": {
+        "id": "104",
+        "name": "Cagliari Calcio",
+        "shortName": "Cagliari",
+        "logoUrl": "https://crests.football-data.org/104.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
+    },
+    {
       "id": "serie-a-2026-27-558438",
       "competition": "serie-a",
       "season": "2026-27",
       "round": 21,
       "title": "Monza - Lazio",
       "session": "match",
-      "startsAt": "2027-01-24T12:00:00+00:00",
-      "dateOnly": true,
+      "startsAt": "2027-01-25T19:45:00+00:00",
       "status": "scheduled",
       "homeTeam": {
         "id": "5911",
