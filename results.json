@@ -1,6 +1,293 @@
 {
-  "generatedAt": "2026-12-16T17:01:12.8518186+00:00",
+  "generatedAt": "2026-12-16T19:01:25.4529905+00:00",
   "events": [
+    {
+      "id": "coppa-intercontinentale-2026-401931554",
+      "competition": "coppa-intercontinentale",
+      "season": "2026",
+      "stage": "final",
+      "title": "PSG - Mamelodi Sundowns",
+      "session": "match",
+      "startsAt": "2026-12-16T16:00:00+00:00",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-160",
+        "name": "Paris Saint-Germain",
+        "shortName": "PSG",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png"
+      },
+      "awayTeam": {
+        "id": "espn-7084",
+        "name": "Mamelodi Sundowns",
+        "shortName": "Mamelodi Sundowns",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7084.png"
+      },
+      "homeScore": 2,
+      "awayScore": 0,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 44,
+            "type": "goal",
+            "side": "home",
+            "player": "Ferran Torres",
+            "short": "Torres"
+          },
+          {
+            "minute": 45,
+            "addedTime": 1,
+            "type": "yellow",
+            "side": "away",
+            "player": "Thabang Matuludi",
+            "short": "Matuludi"
+          },
+          {
+            "minute": 87,
+            "type": "goal",
+            "side": "home",
+            "player": "Quentin Ndjantou",
+            "short": "Ndjantou"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 39,
+              "name": "Matvei Safonov",
+              "short": "Safonov"
+            },
+            {
+              "number": 51,
+              "name": "Willian Pacho",
+              "short": "Pacho"
+            },
+            {
+              "number": 5,
+              "name": "Marquinhos"
+            },
+            {
+              "number": 25,
+              "name": "Nuno Mendes",
+              "short": "Mendes"
+            },
+            {
+              "number": 2,
+              "name": "Achraf Hakimi",
+              "short": "Hakimi"
+            },
+            {
+              "number": 17,
+              "name": "Vitinha"
+            },
+            {
+              "number": 87,
+              "name": "João Neves",
+              "short": "Neves"
+            },
+            {
+              "number": 33,
+              "name": "Warren Zaïre-Emery",
+              "short": "Zaïre-Emery"
+            },
+            {
+              "number": 24,
+              "name": "Senny Mayulu",
+              "short": "Mayulu"
+            },
+            {
+              "number": 9,
+              "name": "Ferran Torres",
+              "short": "Torres"
+            },
+            {
+              "number": 10,
+              "name": "Ousmane Dembélé",
+              "short": "Dembélé"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 58,
+              "in": {
+                "number": 11,
+                "name": "Maghnes Akliouche",
+                "short": "Akliouche"
+              },
+              "out": {
+                "number": 9,
+                "name": "Ferran Torres",
+                "short": "Torres"
+              }
+            },
+            {
+              "minute": 58,
+              "in": {
+                "number": 22,
+                "name": "Mika Godts",
+                "short": "Godts"
+              },
+              "out": {
+                "number": 10,
+                "name": "Ousmane Dembélé",
+                "short": "Dembélé"
+              }
+            },
+            {
+              "minute": 67,
+              "in": {
+                "number": 8,
+                "name": "Fabián Ruiz",
+                "short": "Ruiz"
+              },
+              "out": {
+                "number": 33,
+                "name": "Warren Zaïre-Emery",
+                "short": "Zaïre-Emery"
+              }
+            },
+            {
+              "minute": 84,
+              "in": {
+                "number": 47,
+                "name": "Quentin Ndjantou",
+                "short": "Ndjantou"
+              },
+              "out": {
+                "number": 24,
+                "name": "Senny Mayulu",
+                "short": "Mayulu"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 30,
+              "name": "Ronwen Williams",
+              "short": "Williams"
+            },
+            {
+              "number": 40,
+              "name": "Mothobi Mvala",
+              "short": "Mvala"
+            },
+            {
+              "number": 3,
+              "name": "Khulumani Ndamane",
+              "short": "Ndamane"
+            },
+            {
+              "number": 42,
+              "name": "Malibongwe Khoza",
+              "short": "Khoza"
+            },
+            {
+              "number": 5,
+              "name": "Divine Lunga",
+              "short": "Lunga"
+            },
+            {
+              "number": 22,
+              "name": "Thabang Matuludi",
+              "short": "Matuludi"
+            },
+            {
+              "number": 4,
+              "name": "Teboho Mokoena",
+              "short": "Mokoena"
+            },
+            {
+              "number": 15,
+              "name": "Bathusi Jurry Aubaas",
+              "short": "Aubaas"
+            },
+            {
+              "number": 27,
+              "name": "Thapelo Morena",
+              "short": "Morena"
+            },
+            {
+              "number": 7,
+              "name": "Percy Tau",
+              "short": "Tau"
+            },
+            {
+              "number": 11,
+              "name": "Marcelo Allende",
+              "short": "Allende"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 19,
+              "in": {
+                "number": 9,
+                "name": "Arthur"
+              },
+              "out": {
+                "number": 7,
+                "name": "Percy Tau",
+                "short": "Tau"
+              }
+            },
+            {
+              "minute": 72,
+              "in": {
+                "number": 18,
+                "name": "Themba Zwane",
+                "short": "Zwane"
+              },
+              "out": {
+                "number": 27,
+                "name": "Thapelo Morena",
+                "short": "Morena"
+              }
+            },
+            {
+              "minute": 83,
+              "in": {
+                "number": 6,
+                "name": "Aubrey Modiba",
+                "short": "Modiba"
+              },
+              "out": {
+                "number": 5,
+                "name": "Divine Lunga",
+                "short": "Lunga"
+              }
+            },
+            {
+              "minute": 83,
+              "in": {
+                "number": 29,
+                "name": "Antonio Van Wyk",
+                "short": "Van Wyk"
+              },
+              "out": {
+                "number": 9,
+                "name": "Arthur"
+              }
+            },
+            {
+              "minute": 83,
+              "in": {
+                "number": 13,
+                "name": "Iqraam Rayners",
+                "short": "Rayners"
+              },
+              "out": {
+                "number": 15,
+                "name": "Bathusi Jurry Aubaas",
+                "short": "Aubaas"
+              }
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "nba-2026-27-401910116",
       "competition": "nba",
@@ -4445,27 +4732,27 @@
         {
           "match": "Sami Zayn (c) (with Johnny Gargano and Candice LeRae) defeated Kevin Owens by pinfall",
           "stipulation": "Singles match for the Undisputed WWE Championship",
-          "time": "15:00"
+          "time": "14:18"
         },
         {
           "match": "Chad Gable defeated Ethan Page (c) by submission",
           "stipulation": "Singles match for the WWE Intercontinental Championship",
-          "time": "12:00"
+          "time": "11:55"
         },
         {
           "match": "\"The Demon\" Finn Bálor defeated Gunther by pinfall",
           "stipulation": "Demon Rules match",
-          "time": "15:30"
+          "time": "15:18"
         },
         {
           "match": "Tiffany Stratton (c) defeated Chelsea Green by pinfall",
           "stipulation": "Singles match for the WWE Women's Championship",
-          "time": "11:30"
+          "time": "11:07"
         },
         {
           "match": "The 946 (Carmelo Hayes and Cruz Montana) (with Royce Keys, Bronco Nima, Lucien Price, and Jaida Parker) defeated Seth Rollins and CM Punk by pinfall",
           "stipulation": "Tag team match",
-          "time": "30:00"
+          "time": "30:51"
         }
       ],
       "posterUrl": "https://en.wikipedia.org/wiki/Special:FilePath/WWE_Wrestlepalooza_2026_Poster.jpeg"
