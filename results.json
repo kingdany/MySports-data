@@ -1,6 +1,60 @@
 {
-  "generatedAt": "2026-12-16T03:01:08.9825045+00:00",
+  "generatedAt": "2026-12-16T07:01:15.9847331+00:00",
   "events": [
+    {
+      "id": "nba-2026-27-401910116",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Trail Blazers - Nuggets",
+      "session": "match",
+      "startsAt": "2026-12-16T04:00:00+00:00",
+      "venue": "Moda Center",
+      "city": "Portland",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-22",
+        "name": "Portland Trail Blazers",
+        "shortName": "Trail Blazers",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+      },
+      "awayTeam": {
+        "id": "espn-7",
+        "name": "Denver Nuggets",
+        "shortName": "Nuggets",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+      },
+      "homeScore": 111,
+      "awayScore": 120,
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910115",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Cavaliers - Spurs",
+      "session": "match",
+      "startsAt": "2026-12-16T01:00:00+00:00",
+      "venue": "Rocket Arena",
+      "city": "Cleveland",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-5",
+        "name": "Cleveland Cavaliers",
+        "shortName": "Cavaliers",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+      },
+      "awayTeam": {
+        "id": "espn-24",
+        "name": "San Antonio Spurs",
+        "shortName": "Spurs",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+      },
+      "homeScore": 113,
+      "awayScore": 117,
+      "videos": []
+    },
     {
       "id": "coppa-italia-2026-27-401912258",
       "competition": "coppa-italia",
@@ -28689,33 +28743,6 @@
           ]
         }
       }
-    },
-    {
-      "id": "nba-2026-27-401910074",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Trail Blazers - Timberwolves",
-      "session": "match",
-      "startsAt": "2026-12-02T04:00:00+00:00",
-      "venue": "Moda Center",
-      "city": "Portland",
-      "country": "Stati Uniti",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-22",
-        "name": "Portland Trail Blazers",
-        "shortName": "Trail Blazers",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
-      },
-      "awayTeam": {
-        "id": "espn-16",
-        "name": "Minnesota Timberwolves",
-        "shortName": "Timberwolves",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
-      },
-      "homeScore": 104,
-      "awayScore": 113,
-      "videos": []
     }
   ]
 }

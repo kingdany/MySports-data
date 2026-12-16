@@ -1,69 +1,6 @@
 {
-  "generatedAt": "2026-12-16T03:01:08.9825045+00:00",
+  "generatedAt": "2026-12-16T07:01:15.9847331+00:00",
   "events": [
-    {
-      "id": "nba-2026-27-401910115",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Cavaliers - Spurs",
-      "session": "match",
-      "startsAt": "2026-12-16T01:00:00+00:00",
-      "venue": "Rocket Arena",
-      "city": "Cleveland",
-      "country": "Stati Uniti",
-      "status": "live",
-      "homeTeam": {
-        "id": "espn-5",
-        "name": "Cleveland Cavaliers",
-        "shortName": "Cavaliers",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
-      },
-      "awayTeam": {
-        "id": "espn-24",
-        "name": "San Antonio Spurs",
-        "shortName": "Spurs",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
-      },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "Sky Sport Uno"
-        },
-        {
-          "name": "Sky Sport Basket"
-        }
-      ]
-    },
-    {
-      "id": "nba-2026-27-401910116",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Trail Blazers - Nuggets",
-      "session": "match",
-      "startsAt": "2026-12-16T04:00:00+00:00",
-      "venue": "Moda Center",
-      "city": "Portland",
-      "country": "Stati Uniti",
-      "status": "scheduled",
-      "homeTeam": {
-        "id": "espn-22",
-        "name": "Portland Trail Blazers",
-        "shortName": "Trail Blazers",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
-      },
-      "awayTeam": {
-        "id": "espn-7",
-        "name": "Denver Nuggets",
-        "shortName": "Nuggets",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
-      },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "Sky Sport Basket"
-        }
-      ]
-    },
     {
       "id": "coppa-intercontinentale-2026-401931554",
       "competition": "coppa-intercontinentale",
@@ -2851,7 +2788,15 @@
         "shortName": "Nuggets",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
       },
-      "videos": []
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport Uno"
+        },
+        {
+          "name": "Sky Sport Basket"
+        }
+      ]
     },
     {
       "id": "nba-2026-27-401910187",
@@ -3650,6 +3595,31 @@
         "name": "Philadelphia 76ers",
         "shortName": "76ers",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910219",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Lakers - Rockets",
+      "session": "match",
+      "startsAt": "2026-12-30T03:30:00+00:00",
+      "venue": "crypto.com Arena",
+      "city": "Los Angeles",
+      "country": "Stati Uniti",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-13",
+        "name": "Los Angeles Lakers",
+        "shortName": "Lakers",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+      },
+      "awayTeam": {
+        "id": "espn-10",
+        "name": "Houston Rockets",
+        "shortName": "Rockets",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
       },
       "videos": []
     }

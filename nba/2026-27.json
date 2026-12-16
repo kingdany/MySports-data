@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-16T03:01:08.9825045+00:00",
+  "generatedAt": "2026-12-16T07:01:15.9847331+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -10601,7 +10601,7 @@
       "venue": "Rocket Arena",
       "city": "Cleveland",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-5",
         "name": "Cleveland Cavaliers",
@@ -10614,15 +10614,9 @@
         "shortName": "Spurs",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
       },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "Sky Sport Uno"
-        },
-        {
-          "name": "Sky Sport Basket"
-        }
-      ]
+      "homeScore": 113,
+      "awayScore": 117,
+      "videos": []
     },
     {
       "id": "nba-2026-27-401910116",
@@ -10634,7 +10628,7 @@
       "venue": "Moda Center",
       "city": "Portland",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-22",
         "name": "Portland Trail Blazers",
@@ -10647,12 +10641,9 @@
         "shortName": "Nuggets",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
       },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "Sky Sport Basket"
-        }
-      ]
+      "homeScore": 111,
+      "awayScore": 120,
+      "videos": []
     },
     {
       "id": "nba-2026-27-401910117",
@@ -12561,7 +12552,15 @@
         "shortName": "Nuggets",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
       },
-      "videos": []
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport Uno"
+        },
+        {
+          "name": "Sky Sport Basket"
+        }
+      ]
     },
     {
       "id": "nba-2026-27-401910187",
@@ -31984,7 +31983,7 @@
         {
           "pos": 9,
           "posText": "9",
-          "name": "Cavaliers",
+          "name": "Bulls",
           "points": 0.4,
           "wins": 10,
           "played": 25,
@@ -31995,7 +31994,7 @@
         {
           "pos": 10,
           "posText": "10",
-          "name": "Bulls",
+          "name": "Pacers",
           "points": 0.4,
           "wins": 10,
           "played": 25,
@@ -32006,11 +32005,11 @@
         {
           "pos": 11,
           "posText": "11",
-          "name": "Pacers",
-          "points": 0.4,
+          "name": "Cavaliers",
+          "points": 0.385,
           "wins": 10,
-          "played": 25,
-          "losses": 15,
+          "played": 26,
+          "losses": 16,
           "group": "Conference Est"
         },
         {
@@ -32057,9 +32056,9 @@
           "pos": 1,
           "posText": "1",
           "name": "Spurs",
-          "points": 0.808,
-          "wins": 21,
-          "played": 26,
+          "points": 0.815,
+          "wins": 22,
+          "played": 27,
           "losses": 5,
           "zone": "nba_playoffs",
           "group": "Conference Ovest"
@@ -32111,10 +32110,10 @@
         {
           "pos": 6,
           "posText": "6",
-          "name": "Trail Blazers",
-          "points": 0.6,
-          "wins": 15,
-          "played": 25,
+          "name": "Mavericks",
+          "points": 0.583,
+          "wins": 14,
+          "played": 24,
           "losses": 10,
           "zone": "nba_playoffs",
           "group": "Conference Ovest"
@@ -32122,7 +32121,7 @@
         {
           "pos": 7,
           "posText": "7",
-          "name": "Mavericks",
+          "name": "Nuggets",
           "points": 0.583,
           "wins": 14,
           "played": 24,
@@ -32133,11 +32132,11 @@
         {
           "pos": 8,
           "posText": "8",
-          "name": "Nuggets",
-          "points": 0.565,
-          "wins": 13,
-          "played": 23,
-          "losses": 10,
+          "name": "Trail Blazers",
+          "points": 0.577,
+          "wins": 15,
+          "played": 26,
+          "losses": 11,
           "zone": "play_in",
           "group": "Conference Ovest"
         },
