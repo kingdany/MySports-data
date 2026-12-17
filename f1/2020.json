@@ -1,7 +1,7 @@
 {
   "competition": "f1",
   "season": "2020",
-  "generatedAt": "2026-11-03T15:08:46.2365035+00:00",
+  "generatedAt": "2026-12-17T13:33:13.1891343+00:00",
   "events": [
     {
       "id": "f1-2020-1-fp1",
@@ -68,6 +68,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:04.111",
           "q2": "1:03.015",
           "q3": "1:02.939"
@@ -78,6 +79,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:04.198",
           "q2": "1:03.096",
           "q3": "1:02.951"
@@ -88,6 +90,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:04.024",
           "q2": "1:04.000",
           "q3": "1:03.477"
@@ -98,6 +101,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:04.606",
           "q2": "1:03.819",
           "q3": "1:03.626"
@@ -108,6 +112,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:04.661",
           "q2": "1:03.746",
           "q3": "1:03.868"
@@ -118,6 +123,7 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:04.543",
           "q2": "1:03.860",
           "q3": "1:03.868"
@@ -128,6 +134,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:04.500",
           "q2": "1:04.041",
           "q3": "1:03.923"
@@ -138,6 +145,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:04.537",
           "q2": "1:03.971",
           "q3": "1:03.971"
@@ -148,6 +156,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:04.309",
           "q2": "1:03.955",
           "q3": "1:04.029"
@@ -158,6 +167,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:04.556",
           "q2": "1:04.023",
           "q3": "1:04.239"
@@ -168,6 +178,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:04.554",
           "q2": "1:04.206"
         },
@@ -177,6 +188,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:04.603",
           "q2": "1:04.305"
         },
@@ -186,6 +198,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:05.031",
           "q2": "1:04.431"
         },
@@ -195,6 +208,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:04.933",
           "q2": "1:04.643"
         },
@@ -204,6 +218,7 @@
           "driver": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "1:05.094",
           "q2": "1:04.691"
         },
@@ -213,6 +228,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "1:05.164"
         },
         {
@@ -221,6 +237,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:05.167"
         },
         {
@@ -229,6 +246,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:05.175"
         },
         {
@@ -237,6 +255,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:05.224"
         },
         {
@@ -245,10 +264,20 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:05.757"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "XBBXsXnKMeA",
+          "title": "2020 Austrian Grand Prix: Qualifying Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/XBBXsXnKMeA/hqdefault.jpg",
+          "publishedAt": "2020-07-04T15:14:45+00:00",
+          "source": "Formula 1",
+          "duration": "7:21"
+        }
+      ]
     },
     {
       "id": "f1-2020-1-race",
@@ -269,6 +298,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "1:30:55.739",
           "points": 25
         },
@@ -278,6 +308,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "+2.700",
           "points": 18
         },
@@ -287,6 +318,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+5.491",
           "points": 16
         },
@@ -296,6 +328,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "+5.689",
           "points": 12
         },
@@ -305,6 +338,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+8.903",
           "points": 10
         },
@@ -314,6 +348,7 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "+15.092",
           "points": 8
         },
@@ -323,6 +358,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "+16.682",
           "points": 6
         },
@@ -332,6 +368,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "+17.456",
           "points": 4
         },
@@ -341,6 +378,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+21.146",
           "points": 2
         },
@@ -350,6 +388,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "+24.545",
           "points": 1
         },
@@ -359,6 +398,7 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "+31.650",
           "points": 0
         },
@@ -368,6 +408,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "Suspension",
           "points": 0
         },
@@ -377,6 +418,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "Electronics",
           "points": 0
         },
@@ -386,6 +428,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "Wheel",
           "points": 0
         },
@@ -395,6 +438,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "Fuel pressure",
           "points": 0
         },
@@ -404,6 +448,7 @@
           "driver": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "Brakes",
           "points": 0
         },
@@ -413,6 +458,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "Brakes",
           "points": 0
         },
@@ -422,6 +468,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "Engine",
           "points": 0
         },
@@ -431,6 +478,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "Overheating",
           "points": 0
         },
@@ -440,11 +488,21 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "Electronics",
           "points": 0
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "1Q470aUwi3E",
+          "title": "2020 Austrian Grand Prix: Race Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/1Q470aUwi3E/hqdefault.jpg",
+          "publishedAt": "2020-07-05T18:07:08+00:00",
+          "source": "Formula 1",
+          "duration": "6:53"
+        }
+      ]
     },
     {
       "id": "f1-2020-2-fp1",
@@ -511,6 +569,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:18.188",
           "q2": "1:17.825",
           "q3": "1:19.273"
@@ -521,6 +580,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:18.297",
           "q2": "1:17.938",
           "q3": "1:20.489"
@@ -531,6 +591,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:18.590",
           "q2": "1:18.836",
           "q3": "1:20.671"
@@ -541,6 +602,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:18.791",
           "q2": "1:18.657",
           "q3": "1:20.701"
@@ -551,6 +613,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:19.687",
           "q2": "1:18.764",
           "q3": "1:20.922"
@@ -561,6 +624,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:18.504",
           "q2": "1:18.448",
           "q3": "1:20.925"
@@ -571,6 +635,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:20.882",
           "q2": "1:19.014",
           "q3": "1:21.011"
@@ -581,6 +646,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:20.192",
           "q2": "1:18.744",
           "q3": "1:21.028"
@@ -591,6 +657,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:19.662",
           "q2": "1:19.229",
           "q3": "1:21.192"
@@ -601,6 +668,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:20.243",
           "q2": "1:19.545",
           "q3": "1:21.651"
@@ -611,6 +679,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:20.871",
           "q2": "1:19.628"
         },
@@ -620,6 +689,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:20.382",
           "q2": "1:19.636"
         },
@@ -629,6 +699,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:19.697",
           "q2": "1:19.645"
         },
@@ -638,6 +709,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:19.824",
           "q2": "1:19.717"
         },
@@ -647,6 +719,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "1:21.140",
           "q2": "1:20.211"
         },
@@ -656,6 +729,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:21.140"
         },
         {
@@ -664,6 +738,7 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:21.607"
         },
         {
@@ -672,6 +747,7 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:21.759"
         },
         {
@@ -680,6 +756,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:21.831"
         },
         {
@@ -687,10 +764,20 @@
           "number": "8",
           "driver": "Romain Grosjean",
           "code": "GRO",
-          "team": "Haas F1 Team"
+          "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "T-gwxLCKpEQ",
+          "title": "2020 Styrian Grand Prix: Qualifying Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/T-gwxLCKpEQ/hqdefault.jpg",
+          "publishedAt": "2020-07-11T15:24:11+00:00",
+          "source": "Formula 1",
+          "duration": "6:56"
+        }
+      ]
     },
     {
       "id": "f1-2020-2-race",
@@ -711,6 +798,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "1:22:50.683",
           "points": 25
         },
@@ -720,6 +808,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "+13.719",
           "points": 18
         },
@@ -729,6 +818,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "+33.698",
           "points": 15
         },
@@ -738,6 +828,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "+44.400",
           "points": 12
         },
@@ -747,6 +838,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+1:01.470",
           "points": 10
         },
@@ -756,6 +848,7 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "+1:02.387",
           "points": 8
         },
@@ -765,6 +858,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "+1:02.453",
           "points": 6
         },
@@ -774,6 +868,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "+1:02.591",
           "points": 4
         },
@@ -783,6 +878,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+1 Lap",
           "points": 3
         },
@@ -792,6 +888,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "+1 Lap",
           "points": 1
         },
@@ -801,6 +898,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -810,6 +908,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -819,6 +918,7 @@
           "driver": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -828,6 +928,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -837,6 +938,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "+1 Lap",
           "points": 0
         },
@@ -846,6 +948,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "+2 Laps",
           "points": 0
         },
@@ -855,6 +958,7 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "+2 Laps",
           "points": 0
         },
@@ -864,6 +968,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "Overheating",
           "points": 0
         },
@@ -873,6 +978,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "Collision damage",
           "points": 0
         },
@@ -882,11 +988,21 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "Collision damage",
           "points": 0
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "IEB3jc22izI",
+          "title": "2020 Styrian Grand Prix: Race Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/IEB3jc22izI/hqdefault.jpg",
+          "publishedAt": "2020-07-12T16:57:31+00:00",
+          "source": "Formula 1",
+          "duration": "6:08"
+        }
+      ]
     },
     {
       "id": "f1-2020-3-fp1",
@@ -953,6 +1069,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:14.907",
           "q2": "1:14.261",
           "q3": "1:13.447"
@@ -963,6 +1080,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:15.474",
           "q2": "1:14.530",
           "q3": "1:13.554"
@@ -973,6 +1091,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:14.895",
           "q2": "1:15.176",
           "q3": "1:14.377"
@@ -983,6 +1102,7 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:14.681",
           "q2": "1:15.394",
           "q3": "1:14.545"
@@ -993,6 +1113,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:15.455",
           "q2": "1:15.131",
           "q3": "1:14.774"
@@ -1003,6 +1124,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:15.793",
           "q2": "1:15.006",
           "q3": "1:14.817"
@@ -1013,6 +1135,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:15.495",
           "q2": "1:14.976",
           "q3": "1:14.849"
@@ -1023,6 +1146,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:15.444",
           "q2": "1:15.085",
           "q3": "1:14.966"
@@ -1033,6 +1157,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:15.281",
           "q2": "1:15.267",
           "q3": "1:15.027"
@@ -1043,6 +1168,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:15.767",
           "q2": "1:15.508"
         },
@@ -1052,6 +1178,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:15.848",
           "q2": "1:15.661"
         },
@@ -1061,6 +1188,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:15.585",
           "q2": "1:15.698"
         },
@@ -1070,6 +1198,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:15.722",
           "q2": "1:15.715"
         },
@@ -1079,6 +1208,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:15.719",
           "q2": "1:15.742"
         },
@@ -1088,6 +1218,7 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:16.105",
           "q2": "1:16.544"
         },
@@ -1097,6 +1228,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "1:16.152"
         },
         {
@@ -1105,6 +1237,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:16.204"
         },
         {
@@ -1113,6 +1246,7 @@
           "driver": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "1:16.407"
         },
         {
@@ -1121,6 +1255,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:16.506"
         },
         {
@@ -1129,10 +1264,20 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:16.614"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "gM60DhTXhVA",
+          "title": "2020 Hungarian Grand Prix: Qualifying Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/gM60DhTXhVA/hqdefault.jpg",
+          "publishedAt": "2020-07-18T14:36:27+00:00",
+          "source": "Formula 1",
+          "duration": "7:02"
+        }
+      ]
     },
     {
       "id": "f1-2020-3-race",
@@ -1153,6 +1298,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "1:36:12.473",
           "points": 26
         },
@@ -1162,6 +1308,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "+8.702",
           "points": 18
         },
@@ -1171,6 +1318,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "+9.452",
           "points": 15
         },
@@ -1180,6 +1328,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "+57.579",
           "points": 12
         },
@@ -1189,6 +1338,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "+1:18.316",
           "points": 10
         },
@@ -1198,6 +1348,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "+1 Lap",
           "points": 8
         },
@@ -1207,6 +1358,7 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "+1 Lap",
           "points": 6
         },
@@ -1216,6 +1368,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "+1 Lap",
           "points": 4
         },
@@ -1225,6 +1378,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+1 Lap",
           "points": 2
         },
@@ -1234,6 +1388,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 1
         },
@@ -1243,6 +1398,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "+1 Lap",
           "points": 0
         },
@@ -1252,6 +1408,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "+1 Lap",
           "points": 0
         },
@@ -1261,6 +1418,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+1 Lap",
           "points": 0
         },
@@ -1270,6 +1428,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "+1 Lap",
           "points": 0
         },
@@ -1279,6 +1438,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -1288,6 +1448,7 @@
           "driver": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -1297,6 +1458,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -1306,6 +1468,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -1315,6 +1478,7 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "+5 Laps",
           "points": 0
         },
@@ -1324,11 +1488,21 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "Engine",
           "points": 0
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "8KhJUWlNnCk",
+          "title": "2020 Hungarian Grand Prix: Race Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/8KhJUWlNnCk/hqdefault.jpg",
+          "publishedAt": "2020-07-19T17:05:09+00:00",
+          "source": "Formula 1",
+          "duration": "6:05"
+        }
+      ]
     },
     {
       "id": "f1-2020-4-fp1",
@@ -1395,6 +1569,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:25.900",
           "q2": "1:25.347",
           "q3": "1:24.303"
@@ -1405,6 +1580,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:25.801",
           "q2": "1:25.015",
           "q3": "1:24.616"
@@ -1415,6 +1591,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:26.115",
           "q2": "1:26.144",
           "q3": "1:25.325"
@@ -1425,6 +1602,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:26.550",
           "q2": "1:26.203",
           "q3": "1:25.427"
@@ -1435,6 +1613,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:26.855",
           "q2": "1:26.420",
           "q3": "1:25.782"
@@ -1445,6 +1624,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:26.243",
           "q2": "1:26.501",
           "q3": "1:25.839"
@@ -1455,6 +1635,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:26.715",
           "q2": "1:26.149",
           "q3": "1:25.965"
@@ -1465,6 +1646,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:26.677",
           "q2": "1:26.339",
           "q3": "1:26.009"
@@ -1475,6 +1657,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:26.396",
           "q2": "1:26.252",
           "q3": "1:26.209"
@@ -1485,6 +1668,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:26.469",
           "q2": "1:26.455",
           "q3": "1:26.339"
@@ -1495,6 +1679,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:26.343",
           "q2": "1:26.501"
         },
@@ -1504,6 +1689,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:26.565",
           "q2": "1:26.545"
         },
@@ -1513,6 +1699,7 @@
           "driver": "Nico Hülkenberg",
           "code": "HUL",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:26.327",
           "q2": "1:26.566"
         },
@@ -1522,6 +1709,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:26.774",
           "q2": "1:26.744"
         },
@@ -1531,6 +1719,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:26.732",
           "q2": "1:27.092"
         },
@@ -1540,6 +1729,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "1:27.158"
         },
         {
@@ -1548,6 +1738,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:27.164"
         },
         {
@@ -1556,6 +1747,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:27.366"
         },
         {
@@ -1564,6 +1756,7 @@
           "driver": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "1:27.643"
         },
         {
@@ -1572,10 +1765,20 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:27.705"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "ykxgszYJBUY",
+          "title": "2020 British Grand Prix: Qualifying Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/ykxgszYJBUY/hqdefault.jpg",
+          "publishedAt": "2020-08-01T15:00:21+00:00",
+          "source": "Formula 1",
+          "duration": "6:51"
+        }
+      ]
     },
     {
       "id": "f1-2020-4-race",
@@ -1596,6 +1799,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "1:28:01.283",
           "points": 25
         },
@@ -1605,6 +1809,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "+5.856",
           "points": 19
         },
@@ -1614,6 +1819,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "+18.474",
           "points": 15
         },
@@ -1623,6 +1829,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "+19.650",
           "points": 12
         },
@@ -1632,6 +1839,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+22.277",
           "points": 10
         },
@@ -1641,6 +1849,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "+26.937",
           "points": 8
         },
@@ -1650,6 +1859,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "+31.188",
           "points": 6
         },
@@ -1659,6 +1869,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "+32.670",
           "points": 4
         },
@@ -1668,6 +1879,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "+37.311",
           "points": 2
         },
@@ -1677,6 +1889,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "+41.857",
           "points": 1
         },
@@ -1686,6 +1899,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "+42.167",
           "points": 0
         },
@@ -1695,6 +1909,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "+52.004",
           "points": 0
         },
@@ -1704,6 +1919,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+53.370",
           "points": 0
         },
@@ -1713,6 +1929,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+54.205",
           "points": 0
         },
@@ -1722,6 +1939,7 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "+54.549",
           "points": 0
         },
@@ -1731,6 +1949,7 @@
           "driver": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "+55.050",
           "points": 0
         },
@@ -1740,6 +1959,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -1749,6 +1969,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "Accident",
           "points": 0
         },
@@ -1758,6 +1979,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "Collision",
           "points": 0
         },
@@ -1767,11 +1989,21 @@
           "driver": "Nico Hülkenberg",
           "code": "HUL",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "Power Unit",
           "points": 0
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "HmEsqWosuS8",
+          "title": "2020 British Grand Prix: Race Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/HmEsqWosuS8/hqdefault.jpg",
+          "publishedAt": "2020-08-02T16:26:44+00:00",
+          "source": "Formula 1",
+          "duration": "7:33"
+        }
+      ]
     },
     {
       "id": "f1-2020-5-fp1",
@@ -1838,6 +2070,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:26.738",
           "q2": "1:25.785",
           "q3": "1:25.154"
@@ -1848,6 +2081,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:26.818",
           "q2": "1:26.266",
           "q3": "1:25.217"
@@ -1858,6 +2092,7 @@
           "driver": "Nico Hülkenberg",
           "code": "HUL",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:27.279",
           "q2": "1:26.261",
           "q3": "1:26.082"
@@ -1868,6 +2103,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:27.154",
           "q2": "1:26.779",
           "q3": "1:26.176"
@@ -1878,6 +2114,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:27.442",
           "q2": "1:26.636",
           "q3": "1:26.297"
@@ -1888,6 +2125,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:27.187",
           "q2": "1:26.674",
           "q3": "1:26.428"
@@ -1898,6 +2136,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:27.154",
           "q2": "1:26.523",
           "q3": "1:26.534"
@@ -1908,6 +2147,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:27.427",
           "q2": "1:26.709",
           "q3": "1:26.614"
@@ -1918,6 +2158,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:27.153",
           "q2": "1:26.642",
           "q3": "1:26.669"
@@ -1928,6 +2169,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:27.217",
           "q2": "1:26.885",
           "q3": "1:26.778"
@@ -1938,6 +2180,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:27.278",
           "q2": "1:27.011"
         },
@@ -1947,6 +2190,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:27.612",
           "q2": "1:27.078"
         },
@@ -1956,6 +2200,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:27.450",
           "q2": "1:27.083"
         },
@@ -1965,6 +2210,7 @@
           "driver": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "1:27.519",
           "q2": "1:27.254"
         },
@@ -1974,6 +2220,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:27.757",
           "q2": "1:27.455"
         },
@@ -1983,6 +2230,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:27.882"
         },
         {
@@ -1991,6 +2239,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "1:28.236"
         },
         {
@@ -1999,6 +2248,7 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:28.430"
         },
         {
@@ -2007,6 +2257,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:28.433"
         },
         {
@@ -2015,10 +2266,20 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:28.493"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "ytLAOiYnNtU",
+          "title": "70th Anniversary Grand Prix: Qualifying Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/ytLAOiYnNtU/hqdefault.jpg",
+          "publishedAt": "2020-08-08T14:30:14+00:00",
+          "source": "Formula 1",
+          "duration": "6:48"
+        }
+      ]
     },
     {
       "id": "f1-2020-5-race",
@@ -2039,6 +2300,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "1:19:41.993",
           "points": 25
         },
@@ -2048,6 +2310,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "+11.326",
           "points": 19
         },
@@ -2057,6 +2320,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "+19.231",
           "points": 15
         },
@@ -2066,6 +2330,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "+29.289",
           "points": 12
         },
@@ -2075,6 +2340,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "+39.146",
           "points": 10
         },
@@ -2084,6 +2350,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "+42.538",
           "points": 8
         },
@@ -2093,6 +2360,7 @@
           "driver": "Nico Hülkenberg",
           "code": "HUL",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "+55.951",
           "points": 6
         },
@@ -2102,6 +2370,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "+1:04.773",
           "points": 4
         },
@@ -2111,6 +2380,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+1:05.544",
           "points": 2
         },
@@ -2120,6 +2390,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "+1:09.669",
           "points": 1
         },
@@ -2129,6 +2400,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "+1:10.642",
           "points": 0
         },
@@ -2138,6 +2410,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "+1:13.370",
           "points": 0
         },
@@ -2147,6 +2420,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+1:14.070",
           "points": 0
         },
@@ -2156,6 +2430,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "+1 Lap",
           "points": 0
         },
@@ -2165,6 +2440,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -2174,6 +2450,7 @@
           "driver": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -2183,6 +2460,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -2192,6 +2470,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -2201,6 +2480,7 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -2210,11 +2490,21 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "Retired",
           "points": 0
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "ffonCbGgzt0",
+          "title": "70th Anniversary Grand Prix: Race Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/ffonCbGgzt0/hqdefault.jpg",
+          "publishedAt": "2020-08-09T16:06:55+00:00",
+          "source": "Formula 1",
+          "duration": "7:08"
+        }
+      ]
     },
     {
       "id": "f1-2020-6-fp1",
@@ -2281,6 +2571,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:16.872",
           "q2": "1:16.013",
           "q3": "1:15.584"
@@ -2291,6 +2582,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:17.243",
           "q2": "1:16.152",
           "q3": "1:15.643"
@@ -2301,6 +2593,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:17.213",
           "q2": "1:16.518",
           "q3": "1:16.292"
@@ -2311,6 +2604,7 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:17.117",
           "q2": "1:16.936",
           "q3": "1:16.482"
@@ -2321,6 +2615,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:17.316",
           "q2": "1:16.666",
           "q3": "1:16.589"
@@ -2331,6 +2626,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:17.419",
           "q2": "1:17.163",
           "q3": "1:17.029"
@@ -2341,6 +2637,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:17.438",
           "q2": "1:16.876",
           "q3": "1:17.044"
@@ -2351,6 +2648,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:17.577",
           "q2": "1:17.166",
           "q3": "1:17.084"
@@ -2361,6 +2659,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:17.256",
           "q2": "1:16.953",
           "q3": "1:17.087"
@@ -2371,6 +2670,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:17.356",
           "q2": "1:16.800",
           "q3": "1:17.136"
@@ -2381,6 +2681,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:17.573",
           "q2": "1:17.168"
         },
@@ -2390,6 +2691,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:17.676",
           "q2": "1:17.192"
         },
@@ -2399,6 +2701,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:17.667",
           "q2": "1:17.198"
         },
@@ -2408,6 +2711,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:17.797",
           "q2": "1:17.386"
         },
@@ -2417,6 +2721,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:17.765",
           "q2": "1:17.567"
         },
@@ -2426,6 +2731,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "1:17.908"
         },
         {
@@ -2434,6 +2740,7 @@
           "driver": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "1:18.089"
         },
         {
@@ -2442,6 +2749,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:18.099"
         },
         {
@@ -2450,6 +2758,7 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:18.532"
         },
         {
@@ -2458,10 +2767,20 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:18.697"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "t8t4lbw6pBE",
+          "title": "2020 Spanish Grand Prix: Qualifying Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/t8t4lbw6pBE/hqdefault.jpg",
+          "publishedAt": "2020-08-15T14:34:14+00:00",
+          "source": "Formula 1",
+          "duration": "7:00"
+        }
+      ]
     },
     {
       "id": "f1-2020-6-race",
@@ -2482,6 +2801,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "1:31:45.279",
           "points": 25
         },
@@ -2491,6 +2811,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "+24.177",
           "points": 18
         },
@@ -2500,6 +2821,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "+44.752",
           "points": 16
         },
@@ -2509,6 +2831,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "+1 Lap",
           "points": 12
         },
@@ -2518,6 +2841,7 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "+1 Lap",
           "points": 10
         },
@@ -2527,6 +2851,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+1 Lap",
           "points": 8
         },
@@ -2536,6 +2861,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "+1 Lap",
           "points": 6
         },
@@ -2545,6 +2871,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "+1 Lap",
           "points": 4
         },
@@ -2554,6 +2881,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "+1 Lap",
           "points": 2
         },
@@ -2563,6 +2891,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+1 Lap",
           "points": 1
         },
@@ -2572,6 +2901,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "+1 Lap",
           "points": 0
         },
@@ -2581,6 +2911,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "+1 Lap",
           "points": 0
         },
@@ -2590,6 +2921,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "+1 Lap",
           "points": 0
         },
@@ -2599,6 +2931,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -2608,6 +2941,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -2617,6 +2951,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -2626,6 +2961,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -2635,6 +2971,7 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "+2 Laps",
           "points": 0
         },
@@ -2644,6 +2981,7 @@
           "driver": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "+2 Laps",
           "points": 0
         },
@@ -2653,11 +2991,21 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "Electronics",
           "points": 0
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "-yHbZWfkBwU",
+          "title": "2020 Spanish Grand Prix: Race Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/-yHbZWfkBwU/hqdefault.jpg",
+          "publishedAt": "2020-08-16T16:15:28+00:00",
+          "source": "Formula 1",
+          "duration": "6:00"
+        }
+      ]
     },
     {
       "id": "f1-2020-7-fp1",
@@ -2724,6 +3072,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:42.323",
           "q2": "1:42.014",
           "q3": "1:41.252"
@@ -2734,6 +3083,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:42.534",
           "q2": "1:42.126",
           "q3": "1:41.763"
@@ -2744,6 +3094,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:43.197",
           "q2": "1:42.473",
           "q3": "1:41.778"
@@ -2754,6 +3105,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:43.309",
           "q2": "1:42.487",
           "q3": "1:42.061"
@@ -2764,6 +3116,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:43.418",
           "q2": "1:42.193",
           "q3": "1:42.264"
@@ -2774,6 +3127,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:43.505",
           "q2": "1:42.534",
           "q3": "1:42.396"
@@ -2784,6 +3138,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:43.322",
           "q2": "1:42.478",
           "q3": "1:42.438"
@@ -2794,6 +3149,7 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:43.349",
           "q2": "1:42.670",
           "q3": "1:42.532"
@@ -2804,6 +3160,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:43.265",
           "q2": "1:42.491",
           "q3": "1:42.603"
@@ -2814,6 +3171,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:43.514",
           "q2": "1:42.722",
           "q3": "1:42.657"
@@ -2824,6 +3182,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:43.267",
           "q2": "1:42.730"
         },
@@ -2833,6 +3192,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:43.262",
           "q2": "1:42.745"
         },
@@ -2842,6 +3202,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:43.656",
           "q2": "1:42.996"
         },
@@ -2851,6 +3212,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:43.567",
           "q2": "1:43.261"
         },
@@ -2860,6 +3222,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:43.630",
           "q2": "1:43.468"
         },
@@ -2869,6 +3232,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:43.743"
         },
         {
@@ -2877,6 +3241,7 @@
           "driver": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "1:43.838"
         },
         {
@@ -2885,6 +3250,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:43.950"
         },
         {
@@ -2893,6 +3259,7 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:44.138"
         },
         {
@@ -2901,10 +3268,20 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "1:44.314"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "FgWrOroT3DE",
+          "title": "2020 Belgian Grand Prix: Qualifying Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/FgWrOroT3DE/hqdefault.jpg",
+          "publishedAt": "2020-08-29T15:04:41+00:00",
+          "source": "Formula 1",
+          "duration": "6:52"
+        }
+      ]
     },
     {
       "id": "f1-2020-7-race",
@@ -2925,6 +3302,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "1:24:08.761",
           "points": 25
         },
@@ -2934,6 +3312,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "+8.448",
           "points": 18
         },
@@ -2943,6 +3322,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "+15.455",
           "points": 15
         },
@@ -2952,6 +3332,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "+18.877",
           "points": 13
         },
@@ -2961,6 +3342,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "+40.650",
           "points": 10
         },
@@ -2970,6 +3352,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "+42.712",
           "points": 8
         },
@@ -2979,6 +3362,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+43.774",
           "points": 6
         },
@@ -2988,6 +3372,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "+47.371",
           "points": 4
         },
@@ -2997,6 +3382,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "+52.603",
           "points": 2
         },
@@ -3006,6 +3392,7 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "+53.179",
           "points": 1
         },
@@ -3015,6 +3402,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "+1:10.200",
           "points": 0
         },
@@ -3024,6 +3412,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+1:11.504",
           "points": 0
         },
@@ -3033,6 +3422,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "+1:12.894",
           "points": 0
         },
@@ -3042,6 +3432,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "+1:14.920",
           "points": 0
         },
@@ -3051,6 +3442,7 @@
           "driver": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "+1:16.793",
           "points": 0
         },
@@ -3060,6 +3452,7 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "+1:17.795",
           "points": 0
         },
@@ -3069,6 +3462,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "+1:25.540",
           "points": 0
         },
@@ -3078,6 +3472,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "Accident",
           "points": 0
         },
@@ -3087,6 +3482,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "Debris",
           "points": 0
         },
@@ -3096,11 +3492,21 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "Exhaust",
           "points": 0
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "xOy63dhQmUg",
+          "title": "2020 Belgian Grand Prix: Race Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/xOy63dhQmUg/hqdefault.jpg",
+          "publishedAt": "2020-08-30T15:53:57+00:00",
+          "source": "Formula 1",
+          "duration": "6:49"
+        }
+      ]
     },
     {
       "id": "f1-2020-8-fp1",
@@ -3167,6 +3573,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:19.514",
           "q2": "1:19.092",
           "q3": "1:18.887"
@@ -3177,6 +3584,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:19.786",
           "q2": "1:18.952",
           "q3": "1:18.956"
@@ -3187,6 +3595,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:20.099",
           "q2": "1:19.705",
           "q3": "1:19.695"
@@ -3197,6 +3606,7 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:20.048",
           "q2": "1:19.718",
           "q3": "1:19.720"
@@ -3207,6 +3617,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:20.193",
           "q2": "1:19.780",
           "q3": "1:19.795"
@@ -3217,6 +3628,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:20.344",
           "q2": "1:19.962",
           "q3": "1:19.820"
@@ -3227,6 +3639,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:20.548",
           "q2": "1:20.031",
           "q3": "1:19.864"
@@ -3237,6 +3650,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:20.400",
           "q2": "1:19.924",
           "q3": "1:20.049"
@@ -3247,6 +3661,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:21.104",
           "q2": "1:20.064",
           "q3": "1:20.090"
@@ -3257,6 +3672,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:20.145",
           "q2": "1:19.909",
           "q3": "1:20.177"
@@ -3267,6 +3683,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:20.307",
           "q2": "1:20.169"
         },
@@ -3276,6 +3693,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:20.747",
           "q2": "1:20.234"
         },
@@ -3285,6 +3703,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:20.443",
           "q2": "1:20.273"
         },
@@ -3294,6 +3713,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:21.010",
           "q2": "1:20.926"
         },
@@ -3303,6 +3723,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "1:20.869",
           "q2": "1:21.573"
         },
@@ -3312,6 +3733,7 @@
           "driver": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "1:21.139"
         },
         {
@@ -3320,6 +3742,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:21.151"
         },
         {
@@ -3328,6 +3751,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:21.206"
         },
         {
@@ -3336,6 +3760,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:21.587"
         },
         {
@@ -3344,10 +3769,20 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:21.717"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "-89ReJ8VnIM",
+          "title": "2020 Italian Grand Prix: Qualifying Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/-89ReJ8VnIM/hqdefault.jpg",
+          "publishedAt": "2020-09-05T14:57:38+00:00",
+          "source": "Formula 1",
+          "duration": "6:39"
+        }
+      ]
     },
     {
       "id": "f1-2020-8-race",
@@ -3368,6 +3803,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "1:47:06.056",
           "points": 25
         },
@@ -3377,6 +3813,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+0.415",
           "points": 18
         },
@@ -3386,6 +3823,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "+3.358",
           "points": 15
         },
@@ -3395,6 +3833,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+6.000",
           "points": 12
         },
@@ -3404,6 +3843,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "+7.108",
           "points": 10
         },
@@ -3413,6 +3853,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "+8.391",
           "points": 8
         },
@@ -3422,6 +3863,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "+17.245",
           "points": 7
         },
@@ -3431,6 +3873,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "+18.691",
           "points": 4
         },
@@ -3440,6 +3883,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "+22.208",
           "points": 2
         },
@@ -3449,6 +3893,7 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "+23.224",
           "points": 1
         },
@@ -3458,6 +3903,7 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "+32.876",
           "points": 0
         },
@@ -3467,6 +3913,7 @@
           "driver": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "+35.164",
           "points": 0
         },
@@ -3476,6 +3923,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+36.312",
           "points": 0
         },
@@ -3485,6 +3933,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "+36.593",
           "points": 0
         },
@@ -3494,6 +3943,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "+37.533",
           "points": 0
         },
@@ -3503,6 +3953,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+55.199",
           "points": 0
         },
@@ -3512,6 +3963,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "Power Unit",
           "points": 0
         },
@@ -3521,6 +3973,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "Accident",
           "points": 0
         },
@@ -3530,6 +3983,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "Power Unit",
           "points": 0
         },
@@ -3539,11 +3993,22 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "Brakes",
           "points": 0
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "TB5yhZdF8SI",
+          "title": "2020 Italian Grand Prix: Race Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/TB5yhZdF8SI/hqdefault.jpg",
+          "publishedAt": "2020-09-06T17:18:52+00:00",
+          "source": "Formula 1",
+          "duration": "7:40",
+          "embeddable": false
+        }
+      ]
     },
     {
       "id": "f1-2020-9-fp1",
@@ -3610,6 +4075,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:15.778",
           "q2": "1:15.309",
           "q3": "1:15.144"
@@ -3620,6 +4086,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:15.749",
           "q2": "1:15.322",
           "q3": "1:15.203"
@@ -3630,6 +4097,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:16.335",
           "q2": "1:15.471",
           "q3": "1:15.509"
@@ -3640,6 +4108,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:16.527",
           "q2": "1:15.914",
           "q3": "1:15.954"
@@ -3650,6 +4119,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:16.698",
           "q2": "1:16.324",
           "q3": "1:16.270"
@@ -3660,6 +4130,7 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:16.596",
           "q2": "1:16.489",
           "q3": "1:16.311"
@@ -3670,6 +4141,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:16.701",
           "q2": "1:16.271",
           "q3": "1:16.356"
@@ -3680,6 +4152,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:16.981",
           "q2": "1:16.243",
           "q3": "1:16.543"
@@ -3690,6 +4163,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:16.993",
           "q2": "1:16.522",
           "q3": "1:17.870"
@@ -3700,6 +4174,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:16.825",
           "q2": "1:16.297"
         },
@@ -3709,6 +4184,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:16.895",
           "q2": "1:16.640"
         },
@@ -3718,6 +4194,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:16.928",
           "q2": "1:16.854"
         },
@@ -3727,6 +4204,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:17.059",
           "q2": "1:16.854"
         },
@@ -3736,6 +4214,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:17.072",
           "q2": "1:16.858"
         },
@@ -3745,6 +4224,7 @@
           "driver": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "1:17.069",
           "q2": "1:17.254"
         },
@@ -3754,6 +4234,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:17.125"
         },
         {
@@ -3762,6 +4243,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:17.220"
         },
         {
@@ -3770,6 +4252,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:17.232"
         },
         {
@@ -3778,6 +4261,7 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:17.320"
         },
         {
@@ -3786,10 +4270,21 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "1:17.348"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "h8BGfuXkVaI",
+          "title": "2020 Tuscan Grand Prix: Qualifying Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/h8BGfuXkVaI/hqdefault.jpg",
+          "publishedAt": "2020-09-12T14:57:55+00:00",
+          "source": "Formula 1",
+          "duration": "6:45",
+          "embeddable": false
+        }
+      ]
     },
     {
       "id": "f1-2020-9-race",
@@ -3810,6 +4305,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "2:19:35.060",
           "points": 26
         },
@@ -3819,6 +4315,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "+4.880",
           "points": 18
         },
@@ -3828,6 +4325,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "+8.064",
           "points": 15
         },
@@ -3837,6 +4335,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "+10.417",
           "points": 12
         },
@@ -3846,6 +4345,7 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "+15.650",
           "points": 10
         },
@@ -3855,6 +4355,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+18.883",
           "points": 8
         },
@@ -3864,6 +4365,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "+21.756",
           "points": 6
         },
@@ -3873,6 +4375,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "+28.345",
           "points": 4
         },
@@ -3882,6 +4385,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+29.770",
           "points": 2
         },
@@ -3891,6 +4395,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "+29.983",
           "points": 1
         },
@@ -3900,6 +4405,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "+32.404",
           "points": 0
         },
@@ -3909,6 +4415,7 @@
           "driver": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "+42.036",
           "points": 0
         },
@@ -3918,6 +4425,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "Puncture",
           "points": 0
         },
@@ -3927,6 +4435,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "Brakes",
           "points": 0
         },
@@ -3936,6 +4445,7 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "Collision",
           "points": 0
         },
@@ -3945,6 +4455,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "Collision",
           "points": 0
         },
@@ -3954,6 +4465,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "Collision",
           "points": 0
         },
@@ -3963,6 +4475,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "Collision",
           "points": 0
         },
@@ -3972,6 +4485,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "Collision",
           "points": 0
         },
@@ -3981,11 +4495,22 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "Collision",
           "points": 0
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "R-Yq1AlIwsc",
+          "title": "2020 Tuscan Grand Prix: Race Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/R-Yq1AlIwsc/hqdefault.jpg",
+          "publishedAt": "2020-09-13T17:23:39+00:00",
+          "source": "Formula 1",
+          "duration": "6:43",
+          "embeddable": false
+        }
+      ]
     },
     {
       "id": "f1-2020-10-fp1",
@@ -4052,6 +4577,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:32.983",
           "q2": "1:32.835",
           "q3": "1:31.304"
@@ -4062,6 +4588,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:33.630",
           "q2": "1:33.157",
           "q3": "1:31.867"
@@ -4072,6 +4599,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:32.656",
           "q2": "1:32.405",
           "q3": "1:31.956"
@@ -4082,6 +4610,7 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:33.704",
           "q2": "1:33.038",
           "q3": "1:32.317"
@@ -4092,6 +4621,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:33.650",
           "q2": "1:32.218",
           "q3": "1:32.364"
@@ -4102,6 +4632,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:33.967",
           "q2": "1:32.757",
           "q3": "1:32.550"
@@ -4112,6 +4643,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:33.557",
           "q2": "1:33.196",
           "q3": "1:32.624"
@@ -4122,6 +4654,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:33.804",
           "q2": "1:33.081",
           "q3": "1:32.847"
@@ -4132,6 +4665,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:33.734",
           "q2": "1:33.139",
           "q3": "1:33.000"
@@ -4142,6 +4676,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:33.919",
           "q2": "1:33.153",
           "q3": "1:33.008"
@@ -4152,6 +4687,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:34.071",
           "q2": "1:33.239"
         },
@@ -4161,6 +4697,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:33.511",
           "q2": "1:33.249"
         },
@@ -4170,6 +4707,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:33.852",
           "q2": "1:33.364"
         },
@@ -4179,6 +4717,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:34.020",
           "q2": "1:33.583"
         },
@@ -4188,6 +4727,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:34.134",
           "q2": "1:33.609"
         },
@@ -4197,6 +4737,7 @@
           "driver": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "1:34.592"
         },
         {
@@ -4205,6 +4746,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:34.594"
         },
         {
@@ -4213,6 +4755,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "1:34.681"
         },
         {
@@ -4221,6 +4764,7 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:35.066"
         },
         {
@@ -4229,10 +4773,21 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:35.267"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "EtnquFvc93k",
+          "title": "2020 Russian Grand Prix: Qualifying Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/EtnquFvc93k/hqdefault.jpg",
+          "publishedAt": "2020-09-26T14:22:29+00:00",
+          "source": "Formula 1",
+          "duration": "6:51",
+          "embeddable": false
+        }
+      ]
     },
     {
       "id": "f1-2020-10-race",
@@ -4253,6 +4808,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "1:34:00.364",
           "points": 26
         },
@@ -4262,6 +4818,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "+7.729",
           "points": 18
         },
@@ -4271,6 +4828,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "+22.729",
           "points": 15
         },
@@ -4280,6 +4838,7 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "+30.558",
           "points": 12
         },
@@ -4289,6 +4848,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "+52.065",
           "points": 10
         },
@@ -4298,6 +4858,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "+1:02.186",
           "points": 8
         },
@@ -4307,6 +4868,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "+1:08.006",
           "points": 6
         },
@@ -4316,6 +4878,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "+1:08.740",
           "points": 4
         },
@@ -4325,6 +4888,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "+1:29.766",
           "points": 2
         },
@@ -4334,6 +4898,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "+1:37.860",
           "points": 1
         },
@@ -4343,6 +4908,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -4352,6 +4918,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -4361,6 +4928,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "+1 Lap",
           "points": 0
         },
@@ -4370,6 +4938,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -4379,6 +4948,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+1 Lap",
           "points": 0
         },
@@ -4388,6 +4958,7 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -4397,6 +4968,7 @@
           "driver": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -4406,6 +4978,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -4415,6 +4988,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "Accident",
           "points": 0
         },
@@ -4424,11 +4998,22 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "Collision",
           "points": 0
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "EmZtTd1YRmA",
+          "title": "2020 Russian Grand Prix: Race Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/EmZtTd1YRmA/hqdefault.jpg",
+          "publishedAt": "2020-09-27T13:31:01+00:00",
+          "source": "Formula 1",
+          "duration": "7:02",
+          "embeddable": false
+        }
+      ]
     },
     {
       "id": "f1-2020-11-fp1",
@@ -4495,6 +5080,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:26.573",
           "q2": "1:25.971",
           "q3": "1:25.269"
@@ -4505,6 +5091,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:26.620",
           "q2": "1:25.390",
           "q3": "1:25.525"
@@ -4515,6 +5102,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:26.319",
           "q2": "1:25.467",
           "q3": "1:25.562"
@@ -4525,6 +5113,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:26.857",
           "q2": "1:26.240",
           "q3": "1:26.035"
@@ -4535,6 +5124,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:27.126",
           "q2": "1:26.285",
           "q3": "1:26.047"
@@ -4545,6 +5135,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:26.836",
           "q2": "1:26.096",
           "q3": "1:26.223"
@@ -4555,6 +5146,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:27.086",
           "q2": "1:26.364",
           "q3": "1:26.242"
@@ -4565,6 +5157,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:26.829",
           "q2": "1:26.316",
           "q3": "1:26.458"
@@ -4575,6 +5168,7 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:27.120",
           "q2": "1:26.330",
           "q3": "1:26.704"
@@ -4585,6 +5179,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:27.378",
           "q2": "1:26.361",
           "q3": "1:26.709"
@@ -4595,6 +5190,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:27.107",
           "q2": "1:26.738"
         },
@@ -4604,6 +5200,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:27.072",
           "q2": "1:26.776"
         },
@@ -4613,6 +5210,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:27.285",
           "q2": "1:26.848"
         },
@@ -4622,6 +5220,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:27.532",
           "q2": "1:26.936"
         },
@@ -4631,6 +5230,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "1:27.231",
           "q2": "1:27.125"
         },
@@ -4640,6 +5240,7 @@
           "driver": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "1:27.552"
         },
         {
@@ -4648,6 +5249,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:27.564"
         },
         {
@@ -4656,6 +5258,7 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:27.812"
         },
         {
@@ -4664,6 +5267,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:27.817"
         },
         {
@@ -4672,10 +5276,21 @@
           "driver": "Nico Hülkenberg",
           "code": "HUL",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:28.021"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "ulh7fdLJtlg",
+          "title": "2020 Eifel Grand Prix: Qualifying Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/ulh7fdLJtlg/hqdefault.jpg",
+          "publishedAt": "2020-10-10T15:34:46+00:00",
+          "source": "Formula 1",
+          "duration": "7:00",
+          "embeddable": false
+        }
+      ]
     },
     {
       "id": "f1-2020-11-race",
@@ -4696,6 +5311,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "1:35:49.641",
           "points": 25
         },
@@ -4705,6 +5321,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "+4.470",
           "points": 19
         },
@@ -4714,6 +5331,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "+14.613",
           "points": 15
         },
@@ -4723,6 +5341,7 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "+16.070",
           "points": 12
         },
@@ -4732,6 +5351,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+21.905",
           "points": 10
         },
@@ -4741,6 +5361,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "+22.766",
           "points": 8
         },
@@ -4750,6 +5371,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "+30.814",
           "points": 6
         },
@@ -4759,6 +5381,7 @@
           "driver": "Nico Hülkenberg",
           "code": "HUL",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "+32.596",
           "points": 4
         },
@@ -4768,6 +5391,7 @@
           "driver": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "+39.081",
           "points": 2
         },
@@ -4777,6 +5401,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+40.035",
           "points": 1
         },
@@ -4786,6 +5411,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "+40.810",
           "points": 0
         },
@@ -4795,6 +5421,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+41.476",
           "points": 0
         },
@@ -4804,6 +5431,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "+49.585",
           "points": 0
         },
@@ -4813,6 +5441,7 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "+54.449",
           "points": 0
         },
@@ -4822,6 +5451,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "+55.588",
           "points": 0
         },
@@ -4831,6 +5461,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "Power Unit",
           "points": 0
         },
@@ -4840,6 +5471,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "Radiator",
           "points": 0
         },
@@ -4849,6 +5481,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "Gearbox",
           "points": 0
         },
@@ -4858,6 +5491,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "Power Unit",
           "points": 0
         },
@@ -4867,11 +5501,22 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "Collision",
           "points": 0
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "2femix89pTE",
+          "title": "2020 Eifel Grand Prix: Race Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/2femix89pTE/hqdefault.jpg",
+          "publishedAt": "2020-10-11T15:42:54+00:00",
+          "source": "Formula 1",
+          "duration": "7:07",
+          "embeddable": false
+        }
+      ]
     },
     {
       "id": "f1-2020-12-fp1",
@@ -4938,6 +5583,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:16.828",
           "q2": "1:16.824",
           "q3": "1:16.652"
@@ -4948,6 +5594,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:16.945",
           "q2": "1:16.466",
           "q3": "1:16.754"
@@ -4958,6 +5605,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:16.879",
           "q2": "1:17.038",
           "q3": "1:16.904"
@@ -4968,6 +5616,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:17.421",
           "q2": "1:17.367",
           "q3": "1:17.090"
@@ -4978,6 +5627,7 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:17.370",
           "q2": "1:17.129",
           "q3": "1:17.223"
@@ -4988,6 +5638,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:17.435",
           "q2": "1:17.411",
           "q3": "1:17.437"
@@ -4998,6 +5649,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:17.627",
           "q2": "1:17.183",
           "q3": "1:17.520"
@@ -5008,6 +5660,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:17.547",
           "q2": "1:17.321",
           "q3": "1:17.525"
@@ -5018,6 +5671,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:17.209",
           "q2": "1:17.367",
           "q3": "1:17.803"
@@ -5028,6 +5682,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:17.621",
           "q2": "1:17.481"
         },
@@ -5037,6 +5692,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:17.775",
           "q2": "1:17.614"
         },
@@ -5046,6 +5702,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:17.667",
           "q2": "1:17.626"
         },
@@ -5055,6 +5712,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:17.841",
           "q2": "1:17.728"
         },
@@ -5064,6 +5722,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:17.931",
           "q2": "1:17.788"
         },
@@ -5073,6 +5732,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:17.446",
           "q2": "1:17.919"
         },
@@ -5082,6 +5742,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:18.201"
         },
         {
@@ -5090,6 +5751,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:18.323"
         },
         {
@@ -5098,6 +5760,7 @@
           "driver": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "1:18.364"
         },
         {
@@ -5106,6 +5769,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "1:18.508"
         },
         {
@@ -5114,10 +5778,21 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:18.777"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "NfuZlK2qWRY",
+          "title": "2020 Portuguese Grand Prix: Qualifying Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/NfuZlK2qWRY/hqdefault.jpg",
+          "publishedAt": "2020-10-24T15:40:39+00:00",
+          "source": "Formula 1",
+          "duration": "7:12",
+          "embeddable": false
+        }
+      ]
     },
     {
       "id": "f1-2020-12-race",
@@ -5138,6 +5813,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "1:29:56.828",
           "points": 26
         },
@@ -5147,6 +5823,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "+25.592",
           "points": 18
         },
@@ -5156,6 +5833,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "+34.508",
           "points": 15
         },
@@ -5165,6 +5843,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "+1:05.312",
           "points": 12
         },
@@ -5174,6 +5853,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "+1 Lap",
           "points": 10
         },
@@ -5183,6 +5863,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+1 Lap",
           "points": 8
         },
@@ -5192,6 +5873,7 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "+1 Lap",
           "points": 6
         },
@@ -5201,6 +5883,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "+1 Lap",
           "points": 4
         },
@@ -5210,6 +5893,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "+1 Lap",
           "points": 2
         },
@@ -5219,6 +5903,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "+1 Lap",
           "points": 1
         },
@@ -5228,6 +5913,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -5237,6 +5923,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "+1 Lap",
           "points": 0
         },
@@ -5246,6 +5933,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+1 Lap",
           "points": 0
         },
@@ -5255,6 +5943,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -5264,6 +5953,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -5273,6 +5963,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -5282,6 +5973,7 @@
           "driver": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -5291,6 +5983,7 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "+2 Laps",
           "points": 0
         },
@@ -5300,6 +5993,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "+2 Laps",
           "points": 0
         },
@@ -5309,11 +6003,22 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "Collision damage",
           "points": 0
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "nQ8du5ysxTI",
+          "title": "2020 Portuguese Grand Prix: Race Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/nQ8du5ysxTI/hqdefault.jpg",
+          "publishedAt": "2020-10-25T16:25:13+00:00",
+          "source": "Formula 1",
+          "duration": "7:13",
+          "embeddable": false
+        }
+      ]
     },
     {
       "id": "f1-2020-13-fp1",
@@ -5380,6 +6085,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:14.221",
           "q2": "1:14.585",
           "q3": "1:13.609"
@@ -5390,6 +6096,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:14.229",
           "q2": "1:14.643",
           "q3": "1:13.706"
@@ -5400,6 +6107,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:15.034",
           "q2": "1:14.974",
           "q3": "1:14.176"
@@ -5410,6 +6118,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:15.183",
           "q2": "1:14.681",
           "q3": "1:14.502"
@@ -5420,6 +6129,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:15.474",
           "q2": "1:14.953",
           "q3": "1:14.520"
@@ -5430,6 +6140,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:15.402",
           "q2": "1:14.745",
           "q3": "1:14.572"
@@ -5440,6 +6151,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:15.123",
           "q2": "1:15.017",
           "q3": "1:14.616"
@@ -5450,6 +6162,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:15.412",
           "q2": "1:15.022",
           "q3": "1:14.696"
@@ -5460,6 +6173,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:15.274",
           "q2": "1:15.051",
           "q3": "1:14.814"
@@ -5470,6 +6184,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:15.528",
           "q2": "1:15.027",
           "q3": "1:14.911"
@@ -5480,6 +6195,7 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:15.407",
           "q2": "1:15.061"
         },
@@ -5489,6 +6205,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:15.352",
           "q2": "1:15.201"
         },
@@ -5498,6 +6215,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:15.760",
           "q2": "1:15.323"
         },
@@ -5507,6 +6225,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:15.571",
           "q2": "1:15.385"
         },
@@ -5516,6 +6235,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:15.822",
           "q2": "1:15.494"
         },
@@ -5525,6 +6245,7 @@
           "driver": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "1:15.918"
         },
         {
@@ -5533,6 +6254,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "1:15.939"
         },
         {
@@ -5541,6 +6263,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:15.953"
         },
         {
@@ -5549,6 +6272,7 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:15.987"
         },
         {
@@ -5557,10 +6281,21 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:16.208"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "xgpxtkecc44",
+          "title": "2020 Emilia Romagna Grand Prix: Qualifying Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/xgpxtkecc44/hqdefault.jpg",
+          "publishedAt": "2020-10-31T15:16:42+00:00",
+          "source": "Formula 1",
+          "duration": "6:54",
+          "embeddable": false
+        }
+      ]
     },
     {
       "id": "f1-2020-13-race",
@@ -5581,6 +6316,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "1:28:32.430",
           "points": 26
         },
@@ -5590,6 +6326,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "+5.783",
           "points": 18
         },
@@ -5599,6 +6336,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "+14.320",
           "points": 15
         },
@@ -5608,6 +6346,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "+15.141",
           "points": 12
         },
@@ -5617,6 +6356,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "+19.111",
           "points": 10
         },
@@ -5626,6 +6366,7 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "+19.652",
           "points": 8
         },
@@ -5635,6 +6376,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+20.230",
           "points": 6
         },
@@ -5644,6 +6386,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+21.131",
           "points": 4
         },
@@ -5653,6 +6396,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+22.224",
           "points": 2
         },
@@ -5662,6 +6406,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+26.398",
           "points": 1
         },
@@ -5671,6 +6416,7 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "+27.135",
           "points": 0
         },
@@ -5680,6 +6426,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "+28.453",
           "points": 0
         },
@@ -5689,6 +6436,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "+29.163",
           "points": 0
         },
@@ -5698,6 +6446,7 @@
           "driver": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "+32.935",
           "points": 0
         },
@@ -5707,6 +6456,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "+57.284",
           "points": 0
         },
@@ -5716,6 +6466,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "Accident",
           "points": 0
         },
@@ -5725,6 +6476,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "Puncture",
           "points": 0
         },
@@ -5734,6 +6486,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "Illness",
           "points": 0
         },
@@ -5743,6 +6496,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "Gearbox",
           "points": 0
         },
@@ -5752,11 +6506,22 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "Water pressure",
           "points": 0
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "RL1oFTz-NvA",
+          "title": "2020 Emilia Romagna Grand Prix: Race Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/RL1oFTz-NvA/hqdefault.jpg",
+          "publishedAt": "2020-11-01T15:36:02+00:00",
+          "source": "Formula 1",
+          "duration": "6:32",
+          "embeddable": false
+        }
+      ]
     },
     {
       "id": "f1-2020-14-fp1",
@@ -5823,6 +6588,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "2:07.467",
           "q2": "1:53.372",
           "q3": "1:47.765"
@@ -5833,6 +6599,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:57.485",
           "q2": "1:50.293",
           "q3": "1:48.055"
@@ -5843,6 +6610,7 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "2:07.614",
           "q2": "1:54.097",
           "q3": "1:49.321"
@@ -5853,6 +6621,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:59.431",
           "q2": "1:52.282",
           "q3": "1:50.448"
@@ -5863,6 +6632,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "2:05.598",
           "q2": "1:54.278",
           "q3": "1:51.595"
@@ -5873,6 +6643,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "2:07.599",
           "q2": "1:52.709",
           "q3": "1:52.560"
@@ -5883,6 +6654,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "2:06.115",
           "q2": "1:53.657",
           "q3": "1:52.622"
@@ -5893,6 +6665,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "2:01.249",
           "q2": "1:53.793",
           "q3": "1:52.745"
@@ -5903,6 +6676,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "2:07.001",
           "q2": "1:53.767",
           "q3": "1:53.258"
@@ -5913,6 +6687,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "2:07.341",
           "q2": "1:53.431",
           "q3": "1:57.226"
@@ -5923,6 +6698,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "2:07.167",
           "q2": "1:54.945"
         },
@@ -5932,6 +6708,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "2:03.356",
           "q2": "1:55.169"
         },
@@ -5941,6 +6718,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "2:07.489",
           "q2": "1:55.410"
         },
@@ -5950,6 +6728,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "2:04.464",
           "q2": "1:56.696"
         },
@@ -5959,6 +6738,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "2:05.579",
           "q2": "1:58.556"
         },
@@ -5968,6 +6748,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "2:08.007"
         },
         {
@@ -5976,6 +6757,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "2:09.070"
         },
         {
@@ -5984,6 +6766,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "2:10.017"
         },
         {
@@ -5992,6 +6775,7 @@
           "driver": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "2:12.909"
         },
         {
@@ -6000,10 +6784,21 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "2:21.611"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "nhZvvdRSQaE",
+          "title": "2020 Turkish Grand Prix: Qualifying Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/nhZvvdRSQaE/hqdefault.jpg",
+          "publishedAt": "2020-11-14T14:51:52+00:00",
+          "source": "Formula 1",
+          "duration": "7:17",
+          "embeddable": false
+        }
+      ]
     },
     {
       "id": "f1-2020-14-race",
@@ -6024,6 +6819,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "1:42:19.313",
           "points": 25
         },
@@ -6033,6 +6829,7 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "+31.633",
           "points": 18
         },
@@ -6042,6 +6839,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "+31.960",
           "points": 15
         },
@@ -6051,6 +6849,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "+33.858",
           "points": 12
         },
@@ -6060,6 +6859,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+34.363",
           "points": 10
         },
@@ -6069,6 +6869,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "+44.873",
           "points": 8
         },
@@ -6078,6 +6879,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "+46.484",
           "points": 6
         },
@@ -6087,6 +6889,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+1:01.259",
           "points": 5
         },
@@ -6096,6 +6899,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "+1:12.353",
           "points": 2
         },
@@ -6105,6 +6909,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "+1:35.460",
           "points": 1
         },
@@ -6114,6 +6919,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "+1 Lap",
           "points": 0
         },
@@ -6123,6 +6929,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "+1 Lap",
           "points": 0
         },
@@ -6132,6 +6939,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "+1 Lap",
           "points": 0
         },
@@ -6141,6 +6949,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "+1 Lap",
           "points": 0
         },
@@ -6150,6 +6959,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -6159,6 +6969,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -6168,6 +6979,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "Withdrew",
           "points": 0
         },
@@ -6177,6 +6989,7 @@
           "driver": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "Collision damage",
           "points": 0
         },
@@ -6186,6 +6999,7 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "Collision damage",
           "points": 0
         },
@@ -6195,11 +7009,22 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "Gearbox",
           "points": 0
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "bg3v8VKEtBc",
+          "title": "2020 Turkish Grand Prix: Race Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/bg3v8VKEtBc/hqdefault.jpg",
+          "publishedAt": "2020-11-15T14:10:21+00:00",
+          "source": "Formula 1",
+          "duration": "7:00",
+          "embeddable": false
+        }
+      ]
     },
     {
       "id": "f1-2020-15-fp1",
@@ -6266,6 +7091,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:28.343",
           "q2": "1:27.586",
           "q3": "1:27.264"
@@ -6276,6 +7102,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:28.767",
           "q2": "1:28.063",
           "q3": "1:27.553"
@@ -6286,6 +7113,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:28.885",
           "q2": "1:28.025",
           "q3": "1:27.678"
@@ -6296,6 +7124,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:28.732",
           "q2": "1:28.749",
           "q3": "1:28.274"
@@ -6306,6 +7135,7 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:29.178",
           "q2": "1:28.894",
           "q3": "1:28.322"
@@ -6316,6 +7146,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:29.005",
           "q2": "1:28.648",
           "q3": "1:28.417"
@@ -6326,6 +7157,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:29.203",
           "q2": "1:28.937",
           "q3": "1:28.419"
@@ -6336,6 +7168,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:28.971",
           "q2": "1:29.008",
           "q3": "1:28.448"
@@ -6346,6 +7179,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:29.464",
           "q2": "1:28.877",
           "q3": "1:28.542"
@@ -6356,6 +7190,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:29.158",
           "q2": "1:28.944",
           "q3": "1:28.618"
@@ -6366,6 +7201,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:29.142",
           "q2": "1:29.149"
         },
@@ -6375,6 +7211,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:29.137",
           "q2": "1:29.165"
         },
@@ -6384,6 +7221,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:28.679",
           "q2": "1:29.557"
         },
@@ -6393,6 +7231,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:29.294",
           "q2": "1:31.218"
         },
@@ -6402,6 +7241,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:28.975"
         },
         {
@@ -6410,6 +7250,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:29.491"
         },
         {
@@ -6418,6 +7259,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:29.810"
         },
         {
@@ -6426,6 +7268,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "1:30.111"
         },
         {
@@ -6434,6 +7277,7 @@
           "driver": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "1:30.138"
         },
         {
@@ -6442,10 +7286,21 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:30.182"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "K1kSL8JN3_k",
+          "title": "2020 Bahrain Grand Prix: Qualifying Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/K1kSL8JN3_k/hqdefault.jpg",
+          "publishedAt": "2020-11-28T15:57:53+00:00",
+          "source": "Formula 1",
+          "duration": "7:02",
+          "embeddable": false
+        }
+      ]
     },
     {
       "id": "f1-2020-15-race",
@@ -6466,6 +7321,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "2:59:47.515",
           "points": 25
         },
@@ -6475,6 +7331,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "+1.254",
           "points": 19
         },
@@ -6484,6 +7341,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "+8.005",
           "points": 15
         },
@@ -6493,6 +7351,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+11.337",
           "points": 12
         },
@@ -6502,6 +7361,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+11.787",
           "points": 10
         },
@@ -6511,6 +7371,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "+11.942",
           "points": 8
         },
@@ -6520,6 +7381,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "+19.368",
           "points": 6
         },
@@ -6529,6 +7391,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "+19.680",
           "points": 4
         },
@@ -6538,6 +7401,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "+22.803",
           "points": 2
         },
@@ -6547,6 +7411,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "+1 Lap",
           "points": 1
         },
@@ -6556,6 +7421,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "+1 Lap",
           "points": 0
         },
@@ -6565,6 +7431,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -6574,6 +7441,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "+1 Lap",
           "points": 0
         },
@@ -6583,6 +7451,7 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -6592,6 +7461,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -6601,6 +7471,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -6610,6 +7481,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -6619,6 +7491,7 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "Engine",
           "points": 0
         },
@@ -6628,6 +7501,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "Collision",
           "points": 0
         },
@@ -6637,11 +7511,21 @@
           "driver": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "Collision",
           "points": 0
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "HnfHMC02Mj4",
+          "title": "2020 Bahrain Grand Prix: Race Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/HnfHMC02Mj4/hqdefault.jpg",
+          "publishedAt": "2020-11-29T18:53:31+00:00",
+          "source": "Formula 1",
+          "duration": "6:32"
+        }
+      ]
     },
     {
       "id": "f1-2020-16-fp1",
@@ -6708,6 +7592,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "53.904",
           "q2": "53.803",
           "q3": "53.377"
@@ -6718,6 +7603,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "54.160",
           "q2": "53.819",
           "q3": "53.403"
@@ -6728,6 +7614,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "54.037",
           "q2": "53.647",
           "q3": "53.433"
@@ -6738,6 +7625,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "54.249",
           "q2": "53.825",
           "q3": "53.613"
@@ -6748,6 +7636,7 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "54.236",
           "q2": "53.787",
           "q3": "53.790"
@@ -6758,6 +7647,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "54.346",
           "q2": "53.856",
           "q3": "53.906"
@@ -6768,6 +7658,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "54.388",
           "q2": "53.871",
           "q3": "53.957"
@@ -6778,6 +7669,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "54.450",
           "q2": "53.818",
           "q3": "54.010"
@@ -6788,6 +7680,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "54.207",
           "q2": "53.941",
           "q3": "54.154"
@@ -6798,6 +7691,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "54.595",
           "q2": "53.840",
           "q3": "54.200"
@@ -6808,6 +7702,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "54.309",
           "q2": "53.995"
         },
@@ -6817,6 +7712,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "54.620",
           "q2": "54.026"
         },
@@ -6826,6 +7722,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "54.301",
           "q2": "54.175"
         },
@@ -6835,6 +7732,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "54.523",
           "q2": "54.377"
         },
@@ -6844,6 +7742,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "54.194",
           "q2": "54.693"
         },
@@ -6853,6 +7752,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "54.705"
         },
         {
@@ -6861,6 +7761,7 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "54.796"
         },
         {
@@ -6869,6 +7770,7 @@
           "driver": "Jack Aitken",
           "code": "AIT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "54.892"
         },
         {
@@ -6877,6 +7779,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "54.963"
         },
         {
@@ -6885,10 +7788,21 @@
           "driver": "Pietro Fittipaldi",
           "code": "FIT",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "55.426"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "ZLzxMIkBg7g",
+          "title": "2020 Sakhir Grand Prix: Qualifying Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/ZLzxMIkBg7g/hqdefault.jpg",
+          "publishedAt": "2020-12-05T19:17:20+00:00",
+          "source": "Formula 1",
+          "duration": "6:19",
+          "embeddable": false
+        }
+      ]
     },
     {
       "id": "f1-2020-16-race",
@@ -6909,6 +7823,7 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "1:31:15.114",
           "points": 25
         },
@@ -6918,6 +7833,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "+10.518",
           "points": 18
         },
@@ -6927,6 +7843,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "+11.869",
           "points": 15
         },
@@ -6936,6 +7853,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+12.580",
           "points": 12
         },
@@ -6945,6 +7863,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "+13.330",
           "points": 10
         },
@@ -6954,6 +7873,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "+13.842",
           "points": 8
         },
@@ -6963,6 +7883,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "+14.534",
           "points": 6
         },
@@ -6972,6 +7893,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "+15.389",
           "points": 4
         },
@@ -6981,6 +7903,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "+18.556",
           "points": 3
         },
@@ -6990,6 +7913,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+19.541",
           "points": 1
         },
@@ -6999,6 +7923,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "+20.527",
           "points": 0
         },
@@ -7008,6 +7933,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "+22.611",
           "points": 0
         },
@@ -7017,6 +7943,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+24.111",
           "points": 0
         },
@@ -7026,6 +7953,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+26.153",
           "points": 0
         },
@@ -7035,6 +7963,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "+32.370",
           "points": 0
         },
@@ -7044,6 +7973,7 @@
           "driver": "Jack Aitken",
           "code": "AIT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "+33.674",
           "points": 0
         },
@@ -7053,6 +7983,7 @@
           "driver": "Pietro Fittipaldi",
           "code": "FIT",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "+36.858",
           "points": 0
         },
@@ -7062,6 +7993,7 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "Engine",
           "points": 0
         },
@@ -7071,6 +8003,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "Accident",
           "points": 0
         },
@@ -7080,11 +8013,22 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "Collision",
           "points": 0
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "H0zwR2drgV4",
+          "title": "2020 Sakhir Grand Prix: Race Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/H0zwR2drgV4/hqdefault.jpg",
+          "publishedAt": "2020-12-06T21:15:44+00:00",
+          "source": "Formula 1",
+          "duration": "7:33",
+          "embeddable": false
+        }
+      ]
     },
     {
       "id": "f1-2020-17-fp1",
@@ -7151,6 +8095,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:35.993",
           "q2": "1:35.641",
           "q3": "1:35.246"
@@ -7161,6 +8106,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:35.699",
           "q2": "1:35.527",
           "q3": "1:35.271"
@@ -7171,6 +8117,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "q1": "1:35.528",
           "q2": "1:35.466",
           "q3": "1:35.332"
@@ -7181,6 +8128,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:36.016",
           "q2": "1:35.849",
           "q3": "1:35.497"
@@ -7191,6 +8139,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "q1": "1:36.106",
           "q2": "1:35.654",
           "q3": "1:35.571"
@@ -7201,6 +8150,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "q1": "1:36.517",
           "q2": "1:36.192",
           "q3": "1:35.815"
@@ -7211,6 +8161,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:36.459",
           "q2": "1:36.214",
           "q3": "1:35.963"
@@ -7221,6 +8172,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:36.502",
           "q2": "1:36.143",
           "q3": "1:36.046"
@@ -7231,6 +8183,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:35.881",
           "q2": "1:35.932",
           "q3": "1:36.065"
@@ -7241,6 +8194,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "q1": "1:36.545",
           "q2": "1:36.282",
           "q3": "1:36.242"
@@ -7251,6 +8205,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:36.783",
           "q2": "1:36.359"
         },
@@ -7260,6 +8215,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "q1": "1:36.704",
           "q2": "1:36.406"
         },
@@ -7269,6 +8225,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "q1": "1:36.655",
           "q2": "1:36.631"
         },
@@ -7278,6 +8235,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:37.075",
           "q2": "1:38.248"
         },
@@ -7287,6 +8245,7 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "q1": "1:36.034"
         },
         {
@@ -7295,6 +8254,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "q1": "1:37.555"
         },
         {
@@ -7303,6 +8263,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "1:37.863"
         },
         {
@@ -7311,6 +8272,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:38.045"
         },
         {
@@ -7319,6 +8281,7 @@
           "driver": "Pietro Fittipaldi",
           "code": "FIT",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "q1": "1:38.173"
         },
         {
@@ -7327,10 +8290,21 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "q1": "1:38.443"
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "3MYC6YLkfJw",
+          "title": "2020 Abu Dhabi Grand Prix: Qualifying Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/3MYC6YLkfJw/hqdefault.jpg",
+          "publishedAt": "2020-12-12T15:07:42+00:00",
+          "source": "Formula 1",
+          "duration": "7:08",
+          "embeddable": false
+        }
+      ]
     },
     {
       "id": "f1-2020-17-race",
@@ -7351,6 +8325,7 @@
           "driver": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "1:36:28.645",
           "points": 25
         },
@@ -7360,6 +8335,7 @@
           "driver": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "+15.976",
           "points": 18
         },
@@ -7369,6 +8345,7 @@
           "driver": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "time": "+18.415",
           "points": 15
         },
@@ -7378,6 +8355,7 @@
           "driver": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "time": "+19.987",
           "points": 12
         },
@@ -7387,6 +8365,7 @@
           "driver": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+1:00.729",
           "points": 10
         },
@@ -7396,6 +8375,7 @@
           "driver": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "time": "+1:05.662",
           "points": 8
         },
@@ -7405,6 +8385,7 @@
           "driver": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "+1:13.748",
           "points": 7
         },
@@ -7414,6 +8395,7 @@
           "driver": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "+1:29.718",
           "points": 4
         },
@@ -7423,6 +8405,7 @@
           "driver": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "time": "+11.351",
           "points": 2
         },
@@ -7432,6 +8415,7 @@
           "driver": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "+1.669",
           "points": 1
         },
@@ -7441,6 +8425,7 @@
           "driver": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "time": "+1 Lap",
           "points": 0
         },
@@ -7450,6 +8435,7 @@
           "driver": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -7459,6 +8445,7 @@
           "driver": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "+1 Lap",
           "points": 0
         },
@@ -7468,6 +8455,7 @@
           "driver": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "time": "+1 Lap",
           "points": 0
         },
@@ -7477,6 +8465,7 @@
           "driver": "George Russell",
           "code": "RUS",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -7486,6 +8475,7 @@
           "driver": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -7495,6 +8485,7 @@
           "driver": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -7504,6 +8495,7 @@
           "driver": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "+1 Lap",
           "points": 0
         },
@@ -7513,6 +8505,7 @@
           "driver": "Pietro Fittipaldi",
           "code": "FIT",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "time": "+2 Laps",
           "points": 0
         },
@@ -7522,11 +8515,22 @@
           "driver": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "time": "Transmission",
           "points": 0
         }
       ],
-      "videos": []
+      "videos": [
+        {
+          "videoId": "a92evkEC0qo",
+          "title": "2020 Abu Dhabi Grand Prix: Race Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/a92evkEC0qo/hqdefault.jpg",
+          "publishedAt": "2020-12-13T16:25:32+00:00",
+          "source": "Formula 1",
+          "duration": "6:50",
+          "embeddable": false
+        }
+      ]
     }
   ],
   "standings": [
@@ -7540,6 +8544,7 @@
           "name": "Lewis Hamilton",
           "code": "HAM",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "points": 347,
           "wins": 11
         },
@@ -7549,6 +8554,7 @@
           "name": "Valtteri Bottas",
           "code": "BOT",
           "team": "Mercedes",
+          "teamColor": "#000000",
           "points": 223,
           "wins": 2
         },
@@ -7558,6 +8564,7 @@
           "name": "Max Verstappen",
           "code": "VER",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "points": 214,
           "wins": 2
         },
@@ -7567,6 +8574,7 @@
           "name": "Sergio Pérez",
           "code": "PER",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "points": 125,
           "wins": 1
         },
@@ -7576,6 +8584,7 @@
           "name": "Daniel Ricciardo",
           "code": "RIC",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "points": 119,
           "wins": 0
         },
@@ -7585,6 +8594,7 @@
           "name": "Carlos Sainz",
           "code": "SAI",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "points": 105,
           "wins": 0
         },
@@ -7594,6 +8604,7 @@
           "name": "Alexander Albon",
           "code": "ALB",
           "team": "Red Bull",
+          "teamColor": "#00007D",
           "points": 105,
           "wins": 0
         },
@@ -7603,6 +8614,7 @@
           "name": "Charles Leclerc",
           "code": "LEC",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "points": 98,
           "wins": 0
         },
@@ -7612,6 +8624,7 @@
           "name": "Lando Norris",
           "code": "NOR",
           "team": "McLaren",
+          "teamColor": "#FF5F0F",
           "points": 97,
           "wins": 0
         },
@@ -7621,6 +8634,7 @@
           "name": "Pierre Gasly",
           "code": "GAS",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "points": 75,
           "wins": 1
         },
@@ -7630,6 +8644,7 @@
           "name": "Lance Stroll",
           "code": "STR",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "points": 75,
           "wins": 0
         },
@@ -7639,6 +8654,7 @@
           "name": "Esteban Ocon",
           "code": "OCO",
           "team": "Renault",
+          "teamColor": "#FFB800",
           "points": 62,
           "wins": 0
         },
@@ -7648,6 +8664,7 @@
           "name": "Sebastian Vettel",
           "code": "VET",
           "team": "Ferrari",
+          "teamColor": "#FF0000",
           "points": 33,
           "wins": 0
         },
@@ -7657,6 +8674,7 @@
           "name": "Daniil Kvyat",
           "code": "KVY",
           "team": "AlphaTauri",
+          "teamColor": "#252850",
           "points": 32,
           "wins": 0
         },
@@ -7666,6 +8684,7 @@
           "name": "Nico Hülkenberg",
           "code": "HUL",
           "team": "Racing Point",
+          "teamColor": "#FFC0CB",
           "points": 10,
           "wins": 0
         },
@@ -7675,6 +8694,7 @@
           "name": "Kimi Räikkönen",
           "code": "RAI",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "points": 4,
           "wins": 0
         },
@@ -7684,6 +8704,7 @@
           "name": "Antonio Giovinazzi",
           "code": "GIO",
           "team": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "points": 4,
           "wins": 0
         },
@@ -7693,6 +8714,7 @@
           "name": "George Russell",
           "code": "RUS",
           "team": "Williams / Mercedes",
+          "teamColor": "#FFFFFF",
           "points": 3,
           "wins": 0
         },
@@ -7702,6 +8724,7 @@
           "name": "Romain Grosjean",
           "code": "GRO",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "points": 2,
           "wins": 0
         },
@@ -7711,6 +8734,7 @@
           "name": "Kevin Magnussen",
           "code": "MAG",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "points": 1,
           "wins": 0
         },
@@ -7720,6 +8744,7 @@
           "name": "Nicholas Latifi",
           "code": "LAT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "points": 0,
           "wins": 0
         },
@@ -7729,6 +8754,7 @@
           "name": "Jack Aitken",
           "code": "AIT",
           "team": "Williams",
+          "teamColor": "#FFFFFF",
           "points": 0,
           "wins": 0
         },
@@ -7738,6 +8764,7 @@
           "name": "Pietro Fittipaldi",
           "code": "FIT",
           "team": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "points": 0,
           "wins": 0
         }
@@ -7751,6 +8778,7 @@
           "pos": 1,
           "posText": "1",
           "name": "Mercedes",
+          "teamColor": "#000000",
           "points": 573,
           "wins": 13
         },
@@ -7758,6 +8786,7 @@
           "pos": 2,
           "posText": "2",
           "name": "Red Bull",
+          "teamColor": "#00007D",
           "points": 319,
           "wins": 2
         },
@@ -7765,6 +8794,7 @@
           "pos": 3,
           "posText": "3",
           "name": "McLaren",
+          "teamColor": "#FF5F0F",
           "points": 202,
           "wins": 0
         },
@@ -7772,6 +8802,7 @@
           "pos": 4,
           "posText": "4",
           "name": "Racing Point",
+          "teamColor": "#FFC0CB",
           "points": 195,
           "wins": 1
         },
@@ -7779,6 +8810,7 @@
           "pos": 5,
           "posText": "5",
           "name": "Renault",
+          "teamColor": "#FFB800",
           "points": 181,
           "wins": 0
         },
@@ -7786,6 +8818,7 @@
           "pos": 6,
           "posText": "6",
           "name": "Ferrari",
+          "teamColor": "#FF0000",
           "points": 131,
           "wins": 0
         },
@@ -7793,6 +8826,7 @@
           "pos": 7,
           "posText": "7",
           "name": "AlphaTauri",
+          "teamColor": "#252850",
           "points": 107,
           "wins": 1
         },
@@ -7800,6 +8834,7 @@
           "pos": 8,
           "posText": "8",
           "name": "Alfa Romeo",
+          "teamColor": "#FFFFFF",
           "points": 8,
           "wins": 0
         },
@@ -7807,6 +8842,7 @@
           "pos": 9,
           "posText": "9",
           "name": "Haas F1 Team",
+          "teamColor": "#FFFFFF",
           "points": 3,
           "wins": 0
         },
@@ -7814,6 +8850,7 @@
           "pos": 10,
           "posText": "10",
           "name": "Williams",
+          "teamColor": "#FFFFFF",
           "points": 0,
           "wins": 0
         }
