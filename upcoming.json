@@ -1,34 +1,6 @@
 {
-  "generatedAt": "2026-12-18T21:01:05.4813987+00:00",
+  "generatedAt": "2026-12-18T23:01:00.055704+00:00",
   "events": [
-    {
-      "id": "serie-a-2026-27-558486",
-      "competition": "serie-a",
-      "season": "2026-27",
-      "round": 16,
-      "title": "Lecce - Inter",
-      "session": "match",
-      "startsAt": "2026-12-18T19:45:00+00:00",
-      "status": "live",
-      "homeTeam": {
-        "id": "5890",
-        "name": "US Lecce",
-        "shortName": "Lecce",
-        "logoUrl": "https://crests.football-data.org/5890.png"
-      },
-      "awayTeam": {
-        "id": "108",
-        "name": "FC Internazionale Milano",
-        "shortName": "Inter",
-        "logoUrl": "https://crests.football-data.org/108.png"
-      },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "DAZN"
-        }
-      ]
-    },
     {
       "id": "nba-2026-27-401910133",
       "competition": "nba",
@@ -3031,6 +3003,31 @@
         "name": "New York Knicks",
         "shortName": "Knicks",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910235",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Wizards - Spurs",
+      "session": "match",
+      "startsAt": "2027-01-01T22:00:00+00:00",
+      "venue": "Capital One Arena",
+      "city": "Washington",
+      "country": "Stati Uniti",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-27",
+        "name": "Washington Wizards",
+        "shortName": "Wizards",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+      },
+      "awayTeam": {
+        "id": "espn-24",
+        "name": "San Antonio Spurs",
+        "shortName": "Spurs",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
       },
       "videos": []
     }

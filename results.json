@@ -1,6 +1,316 @@
 {
-  "generatedAt": "2026-12-18T21:01:05.4813987+00:00",
+  "generatedAt": "2026-12-18T23:01:00.055704+00:00",
   "events": [
+    {
+      "id": "serie-a-2026-27-558486",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 16,
+      "title": "Lecce - Inter",
+      "session": "match",
+      "startsAt": "2026-12-18T19:45:00+00:00",
+      "status": "finished",
+      "homeTeam": {
+        "id": "5890",
+        "name": "US Lecce",
+        "shortName": "Lecce",
+        "logoUrl": "https://crests.football-data.org/5890.png"
+      },
+      "awayTeam": {
+        "id": "108",
+        "name": "FC Internazionale Milano",
+        "shortName": "Inter",
+        "logoUrl": "https://crests.football-data.org/108.png"
+      },
+      "homeScore": 1,
+      "awayScore": 5,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 15,
+            "type": "goal",
+            "side": "away",
+            "player": "Pio Esposito",
+            "short": "Esposito"
+          },
+          {
+            "minute": 17,
+            "type": "goal",
+            "side": "away",
+            "player": "Nicolò Barella",
+            "short": "Barella"
+          },
+          {
+            "minute": 43,
+            "type": "goal",
+            "side": "away",
+            "player": "Nicolò Barella",
+            "short": "Barella"
+          },
+          {
+            "minute": 55,
+            "type": "goal",
+            "side": "home",
+            "player": "Willem Geubbels",
+            "short": "Geubbels"
+          },
+          {
+            "minute": 64,
+            "type": "goal",
+            "side": "away",
+            "player": "Marcus Thuram",
+            "short": "Thuram"
+          },
+          {
+            "minute": 83,
+            "type": "goal",
+            "side": "away",
+            "player": "Ange-Yoan Bonny",
+            "short": "Bonny"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 30,
+              "name": "Wladimiro Falcone",
+              "short": "Falcone"
+            },
+            {
+              "number": 4,
+              "name": "Kialonda Gaspar",
+              "short": "Gaspar"
+            },
+            {
+              "number": 5,
+              "name": "Jamil Siebert",
+              "short": "Siebert"
+            },
+            {
+              "number": 17,
+              "name": "Danilo Veiga",
+              "short": "Veiga"
+            },
+            {
+              "number": 25,
+              "name": "Antonino Gallo",
+              "short": "Gallo"
+            },
+            {
+              "number": 2,
+              "name": "Ali Dembélé",
+              "short": "Dembélé"
+            },
+            {
+              "number": 79,
+              "name": "Oumar Ngom",
+              "short": "Ngom"
+            },
+            {
+              "number": 14,
+              "name": "Youssef Maleh",
+              "short": "Maleh"
+            },
+            {
+              "number": 29,
+              "name": "Lassana Coulibaly",
+              "short": "Coulibaly"
+            },
+            {
+              "number": 7,
+              "name": "Amar Ahmed",
+              "short": "Ahmed"
+            },
+            {
+              "number": 69,
+              "name": "Willem Geubbels",
+              "short": "Geubbels"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "in": {
+                "number": 11,
+                "name": "Konan N’Dri",
+                "short": "N’Dri"
+              },
+              "out": {
+                "number": 7,
+                "name": "Amar Ahmed",
+                "short": "Ahmed"
+              }
+            },
+            {
+              "minute": 45,
+              "in": {
+                "number": 44,
+                "name": "Tiago Gabriel"
+              },
+              "out": {
+                "number": 2,
+                "name": "Ali Dembélé",
+                "short": "Dembélé"
+              }
+            },
+            {
+              "minute": 66,
+              "in": {
+                "number": 28,
+                "name": "Olaf Gorter",
+                "short": "Gorter"
+              },
+              "out": {
+                "number": 29,
+                "name": "Lassana Coulibaly",
+                "short": "Coulibaly"
+              }
+            },
+            {
+              "minute": 76,
+              "in": {
+                "number": 99,
+                "name": "Joel Monteiro",
+                "short": "Almada Monteiro"
+              },
+              "out": {
+                "number": 14,
+                "name": "Youssef Maleh",
+                "short": "Maleh"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 49,
+              "name": "Ivan Provedel",
+              "short": "Provedel"
+            },
+            {
+              "number": 25,
+              "name": "Manuel Akanji",
+              "short": "Akanji"
+            },
+            {
+              "number": 31,
+              "name": "Yann Bisseck",
+              "short": "Bisseck"
+            },
+            {
+              "number": 28,
+              "name": "Benjamin Pavard",
+              "short": "Pavard"
+            },
+            {
+              "number": 22,
+              "name": "Henrikh Mkhitaryan",
+              "short": "Mkhitaryan"
+            },
+            {
+              "number": 23,
+              "name": "Nicolò Barella",
+              "short": "Barella"
+            },
+            {
+              "number": 5,
+              "name": "Aleksandar Stankovic",
+              "short": "Stankovic"
+            },
+            {
+              "number": 32,
+              "name": "Federico Dimarco",
+              "short": "Dimarco"
+            },
+            {
+              "number": 99,
+              "name": "Djed Spence",
+              "short": "Spence"
+            },
+            {
+              "number": 10,
+              "name": "Lautaro Martínez",
+              "short": "Martínez"
+            },
+            {
+              "number": 94,
+              "name": "Pio Esposito",
+              "short": "Esposito"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 61,
+              "in": {
+                "number": 21,
+                "name": "Curtis Jones",
+                "short": "Jones"
+              },
+              "out": {
+                "number": 22,
+                "name": "Henrikh Mkhitaryan",
+                "short": "Mkhitaryan"
+              }
+            },
+            {
+              "minute": 62,
+              "in": {
+                "number": 9,
+                "name": "Marcus Thuram",
+                "short": "Thuram"
+              },
+              "out": {
+                "number": 10,
+                "name": "Lautaro Martínez",
+                "short": "Martínez"
+              }
+            },
+            {
+              "minute": 76,
+              "in": {
+                "number": 14,
+                "name": "Ange-Yoan Bonny",
+                "short": "Bonny"
+              },
+              "out": {
+                "number": 94,
+                "name": "Pio Esposito",
+                "short": "Esposito"
+              }
+            },
+            {
+              "minute": 76,
+              "in": {
+                "number": 95,
+                "name": "Alessandro Bastoni",
+                "short": "Bastoni"
+              },
+              "out": {
+                "number": 31,
+                "name": "Yann Bisseck",
+                "short": "Bisseck"
+              }
+            },
+            {
+              "minute": 85,
+              "in": {
+                "number": 46,
+                "name": "Leonardo Bovio",
+                "short": "Bovio"
+              },
+              "out": {
+                "number": 99,
+                "name": "Djed Spence",
+                "short": "Spence"
+              }
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "serie-a-2026-27-558482",
       "competition": "serie-a",
@@ -24,7 +334,16 @@
       },
       "homeScore": 2,
       "awayScore": 6,
-      "videos": [],
+      "videos": [
+        {
+          "videoId": "N9bdqFVQPs8",
+          "title": "Doppio ROVELLA e DELE-BASHIRU show: Frosinone-Lazio 2-6 | Serie A Enilive | DAZN Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/N9bdqFVQPs8/hqdefault.jpg",
+          "publishedAt": "2026-12-18T22:27:07+00:00",
+          "source": "DAZN",
+          "duration": "3:46"
+        }
+      ],
       "details": {
         "version": 2,
         "incidents": [
