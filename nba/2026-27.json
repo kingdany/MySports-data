@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-17T23:01:07.6569682+00:00",
+  "generatedAt": "2026-12-18T03:01:05.179176+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -11006,7 +11006,7 @@
       "venue": "Gainbridge Fieldhouse",
       "city": "Indianapolis",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-11",
         "name": "Indiana Pacers",
@@ -11019,6 +11019,8 @@
         "shortName": "Trail Blazers",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
       },
+      "homeScore": 100,
+      "awayScore": 108,
       "videos": []
     },
     {
@@ -11031,7 +11033,7 @@
       "venue": "Xfinity Mobile Arena",
       "city": "Philadelphia",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-20",
         "name": "Philadelphia 76ers",
@@ -11044,6 +11046,8 @@
         "shortName": "Mavericks",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
       },
+      "homeScore": 111,
+      "awayScore": 108,
       "videos": []
     },
     {
@@ -11056,7 +11060,7 @@
       "venue": "Ball Arena",
       "city": "Denver",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-7",
         "name": "Denver Nuggets",
@@ -31960,9 +31964,9 @@
           "pos": 2,
           "posText": "2",
           "name": "76ers",
-          "points": 0.667,
-          "wins": 18,
-          "played": 27,
+          "points": 0.679,
+          "wins": 19,
+          "played": 28,
           "losses": 9,
           "zone": "nba_playoffs",
           "group": "Conference Est"
@@ -32036,18 +32040,18 @@
         {
           "pos": 9,
           "posText": "9",
-          "name": "Pacers",
-          "points": 0.423,
+          "name": "Cavaliers",
+          "points": 0.407,
           "wins": 11,
-          "played": 26,
-          "losses": 15,
+          "played": 27,
+          "losses": 16,
           "zone": "play_in",
           "group": "Conference Est"
         },
         {
           "pos": 10,
           "posText": "10",
-          "name": "Cavaliers",
+          "name": "Pacers",
           "points": 0.407,
           "wins": 11,
           "played": 27,
@@ -32163,11 +32167,11 @@
         {
           "pos": 6,
           "posText": "6",
-          "name": "Mavericks",
-          "points": 0.6,
-          "wins": 15,
-          "played": 25,
-          "losses": 10,
+          "name": "Trail Blazers",
+          "points": 0.593,
+          "wins": 16,
+          "played": 27,
+          "losses": 11,
           "zone": "nba_playoffs",
           "group": "Conference Ovest"
         },
@@ -32185,7 +32189,7 @@
         {
           "pos": 8,
           "posText": "8",
-          "name": "Trail Blazers",
+          "name": "Mavericks",
           "points": 0.577,
           "wins": 15,
           "played": 26,

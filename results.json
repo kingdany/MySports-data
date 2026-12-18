@@ -1,6 +1,60 @@
 {
-  "generatedAt": "2026-12-17T23:01:07.6569682+00:00",
+  "generatedAt": "2026-12-18T03:01:05.179176+00:00",
   "events": [
+    {
+      "id": "nba-2026-27-401910130",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Pacers - Trail Blazers",
+      "session": "match",
+      "startsAt": "2026-12-18T00:00:00+00:00",
+      "venue": "Gainbridge Fieldhouse",
+      "city": "Indianapolis",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-11",
+        "name": "Indiana Pacers",
+        "shortName": "Pacers",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+      },
+      "awayTeam": {
+        "id": "espn-22",
+        "name": "Portland Trail Blazers",
+        "shortName": "Trail Blazers",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+      },
+      "homeScore": 100,
+      "awayScore": 108,
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910131",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "76ers - Mavericks",
+      "session": "match",
+      "startsAt": "2026-12-18T00:00:00+00:00",
+      "venue": "Xfinity Mobile Arena",
+      "city": "Philadelphia",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-20",
+        "name": "Philadelphia 76ers",
+        "shortName": "76ers",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+      },
+      "awayTeam": {
+        "id": "espn-6",
+        "name": "Dallas Mavericks",
+        "shortName": "Mavericks",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+      },
+      "homeScore": 111,
+      "awayScore": 108,
+      "videos": []
+    },
     {
       "id": "conference-league-2026-27-401915731",
       "competition": "conference-league",
@@ -34516,87 +34570,6 @@
       "city": "Abu Dhabi",
       "country": "UAE",
       "status": "finished",
-      "videos": []
-    },
-    {
-      "id": "nba-2026-27-401910089",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Trail Blazers - Jazz",
-      "session": "match",
-      "startsAt": "2026-12-04T03:00:00+00:00",
-      "venue": "Moda Center",
-      "city": "Portland",
-      "country": "Stati Uniti",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-22",
-        "name": "Portland Trail Blazers",
-        "shortName": "Trail Blazers",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
-      },
-      "awayTeam": {
-        "id": "espn-26",
-        "name": "Utah Jazz",
-        "shortName": "Jazz",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
-      },
-      "homeScore": 118,
-      "awayScore": 109,
-      "videos": []
-    },
-    {
-      "id": "nba-2026-27-401910087",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Bulls - Cavaliers",
-      "session": "match",
-      "startsAt": "2026-12-04T01:00:00+00:00",
-      "venue": "United Center",
-      "city": "Chicago",
-      "country": "Stati Uniti",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-4",
-        "name": "Chicago Bulls",
-        "shortName": "Bulls",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
-      },
-      "awayTeam": {
-        "id": "espn-5",
-        "name": "Cleveland Cavaliers",
-        "shortName": "Cavaliers",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
-      },
-      "homeScore": 104,
-      "awayScore": 116,
-      "videos": []
-    },
-    {
-      "id": "nba-2026-27-401910086",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Heat - Wizards",
-      "session": "match",
-      "startsAt": "2026-12-04T00:30:00+00:00",
-      "venue": "Kaseya Center",
-      "city": "Miami",
-      "country": "Stati Uniti",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-14",
-        "name": "Miami Heat",
-        "shortName": "Heat",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
-      },
-      "awayTeam": {
-        "id": "espn-27",
-        "name": "Washington Wizards",
-        "shortName": "Wizards",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
-      },
-      "homeScore": 125,
-      "awayScore": 121,
       "videos": []
     }
   ]
