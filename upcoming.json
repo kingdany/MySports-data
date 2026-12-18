@@ -1,37 +1,6 @@
 {
-  "generatedAt": "2026-12-18T19:00:57.1921652+00:00",
+  "generatedAt": "2026-12-18T21:01:05.4813987+00:00",
   "events": [
-    {
-      "id": "serie-a-2026-27-558482",
-      "competition": "serie-a",
-      "season": "2026-27",
-      "round": 16,
-      "title": "Frosinone - Lazio",
-      "session": "match",
-      "startsAt": "2026-12-18T17:30:00+00:00",
-      "status": "scheduled",
-      "homeTeam": {
-        "id": "470",
-        "name": "Frosinone Calcio",
-        "shortName": "Frosinone",
-        "logoUrl": "https://crests.football-data.org/470.png"
-      },
-      "awayTeam": {
-        "id": "110",
-        "name": "SS Lazio",
-        "shortName": "Lazio",
-        "logoUrl": "https://crests.football-data.org/110.png"
-      },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "Sky Sport Calcio"
-        },
-        {
-          "name": "DAZN"
-        }
-      ]
-    },
     {
       "id": "serie-a-2026-27-558486",
       "competition": "serie-a",
@@ -40,7 +9,7 @@
       "title": "Lecce - Inter",
       "session": "match",
       "startsAt": "2026-12-18T19:45:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "5890",
         "name": "US Lecce",

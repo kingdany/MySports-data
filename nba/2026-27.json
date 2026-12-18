@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-18T19:00:57.1921652+00:00",
+  "generatedAt": "2026-12-18T21:01:05.4813987+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -15822,6 +15822,31 @@
       "videos": []
     },
     {
+      "id": "nba-2026-27-401910316",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Knicks - Nuggets",
+      "session": "match",
+      "startsAt": "2027-01-12T00:00:00+00:00",
+      "venue": "Madison Square Garden",
+      "city": "New York",
+      "country": "Stati Uniti",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-18",
+        "name": "New York Knicks",
+        "shortName": "Knicks",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+      },
+      "awayTeam": {
+        "id": "espn-7",
+        "name": "Denver Nuggets",
+        "shortName": "Nuggets",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+      },
+      "videos": []
+    },
+    {
       "id": "nba-2026-27-401910315",
       "competition": "nba",
       "season": "2026-27",
@@ -15847,37 +15872,12 @@
       "videos": []
     },
     {
-      "id": "nba-2026-27-401910316",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Knicks - Nuggets",
-      "session": "match",
-      "startsAt": "2027-01-12T00:30:00+00:00",
-      "venue": "Madison Square Garden",
-      "city": "New York",
-      "country": "Stati Uniti",
-      "status": "scheduled",
-      "homeTeam": {
-        "id": "espn-18",
-        "name": "New York Knicks",
-        "shortName": "Knicks",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
-      },
-      "awayTeam": {
-        "id": "espn-7",
-        "name": "Denver Nuggets",
-        "shortName": "Nuggets",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
-      },
-      "videos": []
-    },
-    {
       "id": "nba-2026-27-401910317",
       "competition": "nba",
       "season": "2026-27",
       "title": "Timberwolves - Cavaliers",
       "session": "match",
-      "startsAt": "2027-01-12T01:00:00+00:00",
+      "startsAt": "2027-01-12T02:30:00+00:00",
       "venue": "Target Center",
       "city": "Minneapolis",
       "country": "Stati Uniti",
@@ -15902,7 +15902,7 @@
       "season": "2026-27",
       "title": "Clippers - Lakers",
       "session": "match",
-      "startsAt": "2027-01-12T03:00:00+00:00",
+      "startsAt": "2027-01-12T03:30:00+00:00",
       "venue": "Intuit Dome",
       "city": "Inglewood",
       "country": "Stati Uniti",

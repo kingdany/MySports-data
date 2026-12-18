@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-12-18T19:00:57.1921652+00:00",
+  "generatedAt": "2026-12-18T21:01:05.4813987+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -49825,7 +49825,7 @@
       "title": "Frosinone - Lazio",
       "session": "match",
       "startsAt": "2026-12-18T17:30:00+00:00",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "470",
         "name": "Frosinone Calcio",
@@ -49838,15 +49838,357 @@
         "shortName": "Lazio",
         "logoUrl": "https://crests.football-data.org/110.png"
       },
+      "homeScore": 2,
+      "awayScore": 6,
       "videos": [],
-      "broadcasts": [
-        {
-          "name": "Sky Sport Calcio"
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 8,
+            "type": "yellow",
+            "side": "home",
+            "player": "Tomas Bobcek",
+            "short": "Bobcek"
+          },
+          {
+            "minute": 10,
+            "type": "yellow",
+            "side": "away",
+            "player": "Mattia Zaccagni",
+            "short": "Zaccagni"
+          },
+          {
+            "minute": 29,
+            "type": "goal",
+            "side": "away",
+            "player": "Fisayo Dele-Bashiru",
+            "short": "Dele-Bashiru"
+          },
+          {
+            "minute": 37,
+            "type": "yellow",
+            "side": "away",
+            "player": "Romano Floriani",
+            "short": "Floriani"
+          },
+          {
+            "minute": 44,
+            "type": "goal",
+            "side": "away",
+            "player": "Gustav Isaksen",
+            "short": "Isaksen"
+          },
+          {
+            "minute": 46,
+            "type": "goal",
+            "side": "away",
+            "player": "Nicolò Rovella",
+            "short": "Rovella"
+          },
+          {
+            "minute": 55,
+            "type": "goal",
+            "side": "away",
+            "player": "Nicolò Rovella",
+            "short": "Rovella"
+          },
+          {
+            "minute": 58,
+            "type": "yellow",
+            "side": "away",
+            "player": "Manuel Lazzari",
+            "short": "Lazzari"
+          },
+          {
+            "minute": 58,
+            "type": "yellow",
+            "side": "home",
+            "player": "Giorgio Cittadini",
+            "short": "Cittadini"
+          },
+          {
+            "minute": 63,
+            "type": "goal",
+            "side": "away",
+            "player": "Mattia Zaccagni",
+            "short": "Zaccagni"
+          },
+          {
+            "minute": 64,
+            "type": "goal",
+            "side": "away",
+            "player": "Davide Frattesi",
+            "short": "Frattesi"
+          },
+          {
+            "minute": 82,
+            "type": "penalty",
+            "side": "home",
+            "player": "Antonio Raimondo",
+            "short": "Raimondo"
+          },
+          {
+            "minute": 86,
+            "type": "goal",
+            "side": "home",
+            "player": "Romano Schmid",
+            "short": "Schmid"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 22,
+              "name": "Lorenzo Palmisani",
+              "short": "Palmisani"
+            },
+            {
+              "number": 3,
+              "name": "Gabriele Calvani",
+              "short": "Calvani"
+            },
+            {
+              "number": 2,
+              "name": "Giorgio Cittadini",
+              "short": "Cittadini"
+            },
+            {
+              "number": 79,
+              "name": "Gabriele Bracaglia",
+              "short": "Bracaglia"
+            },
+            {
+              "number": 20,
+              "name": "Anthony Oyono",
+              "short": "Oyono"
+            },
+            {
+              "number": 10,
+              "name": "Romano Schmid",
+              "short": "Schmid"
+            },
+            {
+              "number": 14,
+              "name": "Giacomo Calo",
+              "short": "Calo"
+            },
+            {
+              "number": 73,
+              "name": "Patrizio Masini",
+              "short": "Masini"
+            },
+            {
+              "number": 89,
+              "name": "Tomas Bobcek",
+              "short": "Bobcek"
+            },
+            {
+              "number": 17,
+              "name": "Giorgi Kvernadze",
+              "short": "Kvernadze"
+            },
+            {
+              "number": 7,
+              "name": "Farès Ghedjemis",
+              "short": "Ghedjemis"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 56,
+              "in": {
+                "number": 9,
+                "name": "Antonio Raimondo",
+                "short": "Raimondo"
+              },
+              "out": {
+                "number": 17,
+                "name": "Giorgi Kvernadze",
+                "short": "Kvernadze"
+              }
+            },
+            {
+              "minute": 56,
+              "in": {
+                "number": 24,
+                "name": "Alessio Zerbin",
+                "short": "Zerbin"
+              },
+              "out": {
+                "number": 79,
+                "name": "Gabriele Bracaglia",
+                "short": "Bracaglia"
+              }
+            },
+            {
+              "minute": 67,
+              "in": {
+                "number": 90,
+                "name": "Enzo Tchato",
+                "short": "Tchato"
+              },
+              "out": {
+                "number": 7,
+                "name": "Farès Ghedjemis",
+                "short": "Ghedjemis"
+              }
+            },
+            {
+              "minute": 67,
+              "in": {
+                "number": 34,
+                "name": "Anouar El Azzouzi",
+                "short": "El Azzouzi"
+              },
+              "out": {
+                "number": 14,
+                "name": "Giacomo Calo",
+                "short": "Calo"
+              }
+            },
+            {
+              "minute": 76,
+              "in": {
+                "number": 71,
+                "name": "Aleksa Terzic",
+                "short": "Terzic"
+              },
+              "out": {
+                "number": 89,
+                "name": "Tomas Bobcek",
+                "short": "Bobcek"
+              }
+            }
+          ]
         },
-        {
-          "name": "DAZN"
+        "away": {
+          "starters": [
+            {
+              "number": 35,
+              "name": "Christos Mandas",
+              "short": "Mandas"
+            },
+            {
+              "number": 25,
+              "name": "Oliver Provstgaard",
+              "short": "Provstgaard"
+            },
+            {
+              "number": 2,
+              "name": "Diogo Leite",
+              "short": "Leite"
+            },
+            {
+              "number": 17,
+              "name": "Nuno Tavares",
+              "short": "Tavares"
+            },
+            {
+              "number": 15,
+              "name": "Romano Floriani",
+              "short": "Floriani"
+            },
+            {
+              "number": 21,
+              "name": "Reda Belahyane",
+              "short": "Belahyane"
+            },
+            {
+              "number": 6,
+              "name": "Nicolò Rovella",
+              "short": "Rovella"
+            },
+            {
+              "number": 7,
+              "name": "Fisayo Dele-Bashiru",
+              "short": "Dele-Bashiru"
+            },
+            {
+              "number": 14,
+              "name": "Tijjani Noslin",
+              "short": "Noslin"
+            },
+            {
+              "number": 10,
+              "name": "Mattia Zaccagni",
+              "short": "Zaccagni"
+            },
+            {
+              "number": 11,
+              "name": "Gustav Isaksen",
+              "short": "Isaksen"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 48,
+              "in": {
+                "number": 16,
+                "name": "Davide Frattesi",
+                "short": "Frattesi"
+              },
+              "out": {
+                "number": 7,
+                "name": "Fisayo Dele-Bashiru",
+                "short": "Dele-Bashiru"
+              }
+            },
+            {
+              "minute": 48,
+              "in": {
+                "number": 29,
+                "name": "Manuel Lazzari",
+                "short": "Lazzari"
+              },
+              "out": {
+                "number": 15,
+                "name": "Romano Floriani",
+                "short": "Floriani"
+              }
+            },
+            {
+              "minute": 65,
+              "in": {
+                "number": 9,
+                "name": "Andrea Pinamonti",
+                "short": "Pinamonti"
+              },
+              "out": {
+                "number": 10,
+                "name": "Mattia Zaccagni",
+                "short": "Zaccagni"
+              }
+            },
+            {
+              "minute": 65,
+              "in": {
+                "number": 22,
+                "name": "Matteo Cancellieri",
+                "short": "Cancellieri"
+              },
+              "out": {
+                "number": 11,
+                "name": "Gustav Isaksen",
+                "short": "Isaksen"
+              }
+            },
+            {
+              "minute": 76,
+              "in": {
+                "number": 80,
+                "name": "Albert Gudmundsson",
+                "short": "Gudmundsson"
+              },
+              "out": {
+                "number": 14,
+                "name": "Tijjani Noslin",
+                "short": "Noslin"
+              }
+            }
+          ]
         }
-      ]
+      }
     },
     {
       "id": "serie-a-2026-27-558486",
@@ -49856,7 +50198,7 @@
       "title": "Lecce - Inter",
       "session": "match",
       "startsAt": "2026-12-18T19:45:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "5890",
         "name": "US Lecce",
@@ -56450,12 +56792,12 @@
           "posText": "1",
           "name": "Lazio",
           "code": "LAZ",
-          "points": 39,
-          "wins": 12,
-          "played": 15,
+          "points": 42,
+          "wins": 13,
+          "played": 16,
           "draws": 3,
           "losses": 0,
-          "goalDifference": 21,
+          "goalDifference": 25,
           "zone": "champions"
         },
         {
@@ -56517,10 +56859,10 @@
           "code": "FRO",
           "points": 27,
           "wins": 8,
-          "played": 15,
+          "played": 16,
           "draws": 3,
-          "losses": 4,
-          "goalDifference": 9,
+          "losses": 5,
+          "goalDifference": 5,
           "zone": "conference"
         },
         {
@@ -56724,6 +57066,20 @@
         {
           "pos": 4,
           "posText": "4",
+          "name": "Francesco Esposito",
+          "team": "Inter",
+          "points": 9
+        },
+        {
+          "pos": 4,
+          "posText": "4",
+          "name": "Antonio Raimondo",
+          "team": "Frosinone",
+          "points": 9
+        },
+        {
+          "pos": 4,
+          "posText": "4",
           "name": "Marcus Thuram-Ulien",
           "team": "Inter",
           "points": 9
@@ -56731,90 +57087,76 @@
         {
           "pos": 5,
           "posText": "5",
-          "name": "Francesco Esposito",
-          "team": "Inter",
-          "points": 8
-        },
-        {
-          "pos": 5,
-          "posText": "5",
-          "name": "Antonio Raimondo",
-          "team": "Frosinone",
-          "points": 8
-        },
-        {
-          "pos": 6,
-          "posText": "6",
           "name": "Anastasios Douvikas",
           "team": "Como",
           "points": 7
         },
         {
-          "pos": 6,
-          "posText": "6",
+          "pos": 5,
+          "posText": "5",
           "name": "Lautaro Martínez",
           "team": "Inter",
           "points": 7
         },
         {
-          "pos": 6,
-          "posText": "6",
+          "pos": 5,
+          "posText": "5",
           "name": "Tijjani Noslin",
           "team": "Lazio",
           "points": 7
         },
         {
-          "pos": 7,
-          "posText": "7",
+          "pos": 6,
+          "posText": "6",
           "name": "Alphadjo Cisse",
           "team": "Milan",
           "points": 6
         },
         {
-          "pos": 7,
-          "posText": "7",
+          "pos": 6,
+          "posText": "6",
           "name": "Adrien Rabiot",
           "team": "Milan",
           "points": 6
         },
         {
-          "pos": 7,
-          "posText": "7",
+          "pos": 6,
+          "posText": "6",
           "name": "Che Adams",
           "team": "Torino",
           "points": 6
         },
         {
-          "pos": 7,
-          "posText": "7",
+          "pos": 6,
+          "posText": "6",
           "name": "Davide Frattesi",
           "team": "Lazio",
           "points": 6
         },
         {
-          "pos": 7,
-          "posText": "7",
+          "pos": 6,
+          "posText": "6",
           "name": "Milutin Osmajić",
           "team": "Genoa",
           "points": 6
         },
         {
-          "pos": 7,
-          "posText": "7",
+          "pos": 6,
+          "posText": "6",
           "name": "Mateo Pellegrino",
           "team": "Fiorentina",
           "points": 6
         },
         {
-          "pos": 7,
-          "posText": "7",
+          "pos": 6,
+          "posText": "6",
           "name": "Christian Pulisic",
           "team": "Milan",
           "points": 6
         },
         {
-          "pos": 7,
-          "posText": "7",
+          "pos": 6,
+          "posText": "6",
           "name": "Gustav Isaksen",
           "team": "Lazio",
           "points": 6
