@@ -1,6 +1,33 @@
 {
-  "generatedAt": "2026-12-18T03:01:05.179176+00:00",
+  "generatedAt": "2026-12-18T07:01:22.6895366+00:00",
   "events": [
+    {
+      "id": "nba-2026-27-401910132",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Nuggets - Hawks",
+      "session": "match",
+      "startsAt": "2026-12-18T02:00:00+00:00",
+      "venue": "Ball Arena",
+      "city": "Denver",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-7",
+        "name": "Denver Nuggets",
+        "shortName": "Nuggets",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+      },
+      "awayTeam": {
+        "id": "espn-1",
+        "name": "Atlanta Hawks",
+        "shortName": "Hawks",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+      },
+      "homeScore": 115,
+      "awayScore": 122,
+      "videos": []
+    },
     {
       "id": "nba-2026-27-401910130",
       "competition": "nba",

@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-18T03:01:05.179176+00:00",
+  "generatedAt": "2026-12-18T07:01:22.6895366+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -11060,7 +11060,7 @@
       "venue": "Ball Arena",
       "city": "Denver",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-7",
         "name": "Denver Nuggets",
@@ -11073,6 +11073,8 @@
         "shortName": "Hawks",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
       },
+      "homeScore": 115,
+      "awayScore": 122,
       "videos": []
     },
     {
@@ -31986,9 +31988,9 @@
           "pos": 4,
           "posText": "4",
           "name": "Hawks",
-          "points": 0.6,
-          "wins": 15,
-          "played": 25,
+          "points": 0.615,
+          "wins": 16,
+          "played": 26,
           "losses": 10,
           "zone": "nba_playoffs",
           "group": "Conference Est"
@@ -32178,21 +32180,21 @@
         {
           "pos": 7,
           "posText": "7",
-          "name": "Nuggets",
-          "points": 0.583,
-          "wins": 14,
-          "played": 24,
-          "losses": 10,
+          "name": "Mavericks",
+          "points": 0.577,
+          "wins": 15,
+          "played": 26,
+          "losses": 11,
           "zone": "play_in",
           "group": "Conference Ovest"
         },
         {
           "pos": 8,
           "posText": "8",
-          "name": "Mavericks",
-          "points": 0.577,
-          "wins": 15,
-          "played": 26,
+          "name": "Nuggets",
+          "points": 0.56,
+          "wins": 14,
+          "played": 25,
           "losses": 11,
           "zone": "play_in",
           "group": "Conference Ovest"
