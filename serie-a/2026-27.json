@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-12-19T15:01:03.0895657+00:00",
+  "generatedAt": "2026-12-19T17:01:06.1439267+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -50526,7 +50526,7 @@
       "title": "Sassuolo - Parma",
       "session": "match",
       "startsAt": "2026-12-19T14:00:00+00:00",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "471",
         "name": "US Sassuolo Calcio",
@@ -50539,12 +50539,359 @@
         "shortName": "Parma",
         "logoUrl": "https://crests.football-data.org/112.png"
       },
+      "homeScore": 4,
+      "awayScore": 1,
       "videos": [],
-      "broadcasts": [
-        {
-          "name": "DAZN"
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 29,
+            "type": "yellow",
+            "side": "away",
+            "player": "Pontus Almqvist",
+            "short": "Almqvist"
+          },
+          {
+            "minute": 40,
+            "type": "goal",
+            "side": "away",
+            "player": "Emanuele Valeri",
+            "short": "Valeri"
+          },
+          {
+            "minute": 51,
+            "type": "yellow",
+            "side": "home",
+            "player": "Domenico Berardi",
+            "short": "Berardi"
+          },
+          {
+            "minute": 54,
+            "type": "yellow",
+            "side": "away",
+            "player": "Mandela Keita",
+            "short": "Keita"
+          },
+          {
+            "minute": 59,
+            "type": "yellow",
+            "side": "away",
+            "player": "Nesta Elphege",
+            "short": "Elphege"
+          },
+          {
+            "minute": 68,
+            "type": "penalty",
+            "side": "home",
+            "player": "Sebastiano Esposito",
+            "short": "Esposito"
+          },
+          {
+            "minute": 72,
+            "type": "yellow",
+            "side": "away",
+            "player": "Adrián Bernabé",
+            "short": "Bernabé"
+          },
+          {
+            "minute": 76,
+            "type": "yellow",
+            "side": "away",
+            "player": "Christian Ordoñez",
+            "short": "Ordoñez"
+          },
+          {
+            "minute": 79,
+            "type": "yellow",
+            "side": "home",
+            "player": "Benjamín Domínguez",
+            "short": "Domínguez"
+          },
+          {
+            "minute": 81,
+            "type": "yellow",
+            "side": "away",
+            "player": "Vincent Sierro",
+            "short": "Sierro"
+          },
+          {
+            "minute": 89,
+            "type": "goal",
+            "side": "home",
+            "player": "Kristian Thorstvedt",
+            "short": "Thorstvedt"
+          },
+          {
+            "minute": 90,
+            "addedTime": 1,
+            "type": "ownGoal",
+            "side": "home",
+            "player": "Emanuele Valeri",
+            "short": "Valeri"
+          },
+          {
+            "minute": 90,
+            "addedTime": 6,
+            "type": "goal",
+            "side": "home",
+            "player": "Benjamín Domínguez",
+            "short": "Domínguez"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 49,
+              "name": "Arijanet Muric",
+              "short": "Muric"
+            },
+            {
+              "number": 15,
+              "name": "Duje Caleta-Car",
+              "short": "Caleta-Car"
+            },
+            {
+              "number": 21,
+              "name": "Jay Idzes",
+              "short": "Idzes"
+            },
+            {
+              "number": 33,
+              "name": "Rafael Obrador",
+              "short": "Obrador"
+            },
+            {
+              "number": 20,
+              "name": "Ignace van der Brempt",
+              "short": "van der Brempt"
+            },
+            {
+              "number": 18,
+              "name": "Nemanja Matic",
+              "short": "Matic"
+            },
+            {
+              "number": 42,
+              "name": "Kristian Thorstvedt",
+              "short": "Thorstvedt"
+            },
+            {
+              "number": 55,
+              "name": "Sulemana"
+            },
+            {
+              "number": 94,
+              "name": "Sebastiano Esposito",
+              "short": "Esposito"
+            },
+            {
+              "number": 45,
+              "name": "Armand Laurienté",
+              "short": "Laurienté"
+            },
+            {
+              "number": 10,
+              "name": "Domenico Berardi",
+              "short": "Berardi"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 61,
+              "in": {
+                "number": 7,
+                "name": "Cristian Volpato",
+                "short": "Volpato"
+              },
+              "out": {
+                "number": 10,
+                "name": "Domenico Berardi",
+                "short": "Berardi"
+              }
+            },
+            {
+              "minute": 77,
+              "in": {
+                "number": 3,
+                "name": "Josh Doig",
+                "short": "Doig"
+              },
+              "out": {
+                "number": 33,
+                "name": "Rafael Obrador",
+                "short": "Obrador"
+              }
+            },
+            {
+              "minute": 77,
+              "in": {
+                "number": 25,
+                "name": "Benjamín Domínguez",
+                "short": "Domínguez"
+              },
+              "out": {
+                "number": 45,
+                "name": "Armand Laurienté",
+                "short": "Laurienté"
+              }
+            },
+            {
+              "minute": 84,
+              "in": {
+                "number": 9,
+                "name": "Kieron Bowie",
+                "short": "Bowie"
+              },
+              "out": {
+                "number": 94,
+                "name": "Sebastiano Esposito",
+                "short": "Esposito"
+              }
+            },
+            {
+              "minute": 85,
+              "in": {
+                "number": 50,
+                "name": "Darryl Bakola",
+                "short": "Bakola"
+              },
+              "out": {
+                "number": 18,
+                "name": "Nemanja Matic",
+                "short": "Matic"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 30,
+              "name": "Giovanni Daffara",
+              "short": "Daffara"
+            },
+            {
+              "number": 37,
+              "name": "Mariano Troilo",
+              "short": "Troilo"
+            },
+            {
+              "number": 3,
+              "name": "Abdoulaye Ndiaye",
+              "short": "Ndiaye"
+            },
+            {
+              "number": 15,
+              "name": "Enrico Del Prato",
+              "short": "Del Prato"
+            },
+            {
+              "number": 16,
+              "name": "Mandela Keita",
+              "short": "Keita"
+            },
+            {
+              "number": 10,
+              "name": "Adrián Bernabé",
+              "short": "Bernabé"
+            },
+            {
+              "number": 41,
+              "name": "Hans Nicolussi Caviglia",
+              "short": "Nicolussi Caviglia"
+            },
+            {
+              "number": 14,
+              "name": "Emanuele Valeri",
+              "short": "Valeri"
+            },
+            {
+              "number": 11,
+              "name": "Pontus Almqvist",
+              "short": "Almqvist"
+            },
+            {
+              "number": 76,
+              "name": "Simone Lontani",
+              "short": "Lontani"
+            },
+            {
+              "number": 23,
+              "name": "Nesta Elphege",
+              "short": "Elphege"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 31,
+              "in": {
+                "number": 7,
+                "name": "Ousmane Diallo",
+                "short": "Diallo"
+              },
+              "out": {
+                "number": 11,
+                "name": "Pontus Almqvist",
+                "short": "Almqvist"
+              }
+            },
+            {
+              "minute": 59,
+              "in": {
+                "number": 4,
+                "name": "Vincent Sierro",
+                "short": "Sierro"
+              },
+              "out": {
+                "number": 41,
+                "name": "Hans Nicolussi Caviglia",
+                "short": "Nicolussi Caviglia"
+              }
+            },
+            {
+              "minute": 59,
+              "in": {
+                "number": 32,
+                "name": "Christian Ordoñez",
+                "short": "Ordoñez"
+              },
+              "out": {
+                "number": 10,
+                "name": "Adrián Bernabé",
+                "short": "Bernabé"
+              }
+            },
+            {
+              "minute": 60,
+              "in": {
+                "number": 19,
+                "name": "El Bilal Toure",
+                "short": "Toure"
+              },
+              "out": {
+                "number": 76,
+                "name": "Simone Lontani",
+                "short": "Lontani"
+              }
+            },
+            {
+              "minute": 90,
+              "addedTime": 2,
+              "in": {
+                "number": 9,
+                "name": "José Romero",
+                "short": "Romero"
+              },
+              "out": {
+                "number": 16,
+                "name": "Mandela Keita",
+                "short": "Keita"
+              }
+            }
+          ]
         }
-      ]
+      }
     },
     {
       "id": "serie-a-2026-27-558479",
@@ -57264,6 +57611,18 @@
         {
           "pos": 15,
           "posText": "15",
+          "name": "Sassuolo",
+          "code": "SAS",
+          "points": 15,
+          "wins": 4,
+          "played": 16,
+          "draws": 3,
+          "losses": 9,
+          "goalDifference": -12
+        },
+        {
+          "pos": 16,
+          "posText": "16",
           "name": "Lecce",
           "code": "USL",
           "points": 13,
@@ -57274,8 +57633,8 @@
           "goalDifference": -18
         },
         {
-          "pos": 16,
-          "posText": "16",
+          "pos": 17,
+          "posText": "17",
           "name": "Fiorentina",
           "code": "FIO",
           "points": 12,
@@ -57286,33 +57645,8 @@
           "goalDifference": -11
         },
         {
-          "pos": 17,
-          "posText": "17",
-          "name": "Sassuolo",
-          "code": "SAS",
-          "points": 12,
-          "wins": 3,
-          "played": 15,
-          "draws": 3,
-          "losses": 9,
-          "goalDifference": -15
-        },
-        {
           "pos": 18,
           "posText": "18",
-          "name": "Parma",
-          "code": "PAR",
-          "points": 11,
-          "wins": 3,
-          "played": 15,
-          "draws": 2,
-          "losses": 10,
-          "goalDifference": -15,
-          "zone": "relegation"
-        },
-        {
-          "pos": 19,
-          "posText": "19",
           "name": "Venezia",
           "code": "VEN",
           "points": 11,
@@ -57321,6 +57655,19 @@
           "draws": 2,
           "losses": 10,
           "goalDifference": -16,
+          "zone": "relegation"
+        },
+        {
+          "pos": 19,
+          "posText": "19",
+          "name": "Parma",
+          "code": "PAR",
+          "points": 11,
+          "wins": 3,
+          "played": 16,
+          "draws": 2,
+          "losses": 11,
+          "goalDifference": -18,
           "zone": "relegation"
         },
         {

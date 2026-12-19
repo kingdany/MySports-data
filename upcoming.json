@@ -1,34 +1,6 @@
 {
-  "generatedAt": "2026-12-19T15:01:03.0895657+00:00",
+  "generatedAt": "2026-12-19T17:01:06.1439267+00:00",
   "events": [
-    {
-      "id": "serie-a-2026-27-558480",
-      "competition": "serie-a",
-      "season": "2026-27",
-      "round": 16,
-      "title": "Sassuolo - Parma",
-      "session": "match",
-      "startsAt": "2026-12-19T14:00:00+00:00",
-      "status": "live",
-      "homeTeam": {
-        "id": "471",
-        "name": "US Sassuolo Calcio",
-        "shortName": "Sassuolo",
-        "logoUrl": "https://crests.football-data.org/471.png"
-      },
-      "awayTeam": {
-        "id": "112",
-        "name": "Parma Calcio 1913",
-        "shortName": "Parma",
-        "logoUrl": "https://crests.football-data.org/112.png"
-      },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "DAZN"
-        }
-      ]
-    },
     {
       "id": "serie-a-2026-27-558479",
       "competition": "serie-a",
@@ -2948,6 +2920,34 @@
         "name": "SS Lazio",
         "shortName": "Lazio",
         "logoUrl": "https://crests.football-data.org/110.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-2026-27-558471",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 17,
+      "title": "Roma - Frosinone",
+      "session": "match",
+      "startsAt": "2027-01-02T17:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "100",
+        "name": "AS Roma",
+        "shortName": "Roma",
+        "logoUrl": "https://crests.football-data.org/100.png"
+      },
+      "awayTeam": {
+        "id": "470",
+        "name": "Frosinone Calcio",
+        "shortName": "Frosinone",
+        "logoUrl": "https://crests.football-data.org/470.png"
       },
       "videos": [],
       "broadcasts": [
