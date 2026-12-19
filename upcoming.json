@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T13:01:04.0566017+00:00",
+  "generatedAt": "2026-12-19T15:01:03.0895657+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558480",
@@ -9,7 +9,7 @@
       "title": "Sassuolo - Parma",
       "session": "match",
       "startsAt": "2026-12-19T14:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "471",
         "name": "US Sassuolo Calcio",
@@ -2892,6 +2892,62 @@
         "name": "Genoa CFC",
         "shortName": "Genoa",
         "logoUrl": "https://crests.football-data.org/107.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-2026-27-558474",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 17,
+      "title": "Torino - Venezia",
+      "session": "match",
+      "startsAt": "2027-01-02T14:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "586",
+        "name": "Torino FC",
+        "shortName": "Torino",
+        "logoUrl": "https://crests.football-data.org/586.png"
+      },
+      "awayTeam": {
+        "id": "454",
+        "name": "Venezia FC",
+        "shortName": "Venezia",
+        "logoUrl": "https://crests.football-data.org/454.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-2026-27-558478",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 17,
+      "title": "Fiorentina - Lazio",
+      "session": "match",
+      "startsAt": "2027-01-02T14:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "99",
+        "name": "ACF Fiorentina",
+        "shortName": "Fiorentina",
+        "logoUrl": "https://crests.football-data.org/99.png"
+      },
+      "awayTeam": {
+        "id": "110",
+        "name": "SS Lazio",
+        "shortName": "Lazio",
+        "logoUrl": "https://crests.football-data.org/110.png"
       },
       "videos": [],
       "broadcasts": [
