@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-12-19T17:01:06.1439267+00:00",
+  "generatedAt": "2026-12-19T19:01:11.0910209+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -50541,7 +50541,16 @@
       },
       "homeScore": 4,
       "awayScore": 1,
-      "videos": [],
+      "videos": [
+        {
+          "videoId": "D_k-lhKjQKQ",
+          "title": "Sassuolo-Parma: gol e highlights | Serie A",
+          "thumbnailUrl": "https://i.ytimg.com/vi/D_k-lhKjQKQ/hqdefault.jpg",
+          "publishedAt": "2026-12-19T18:55:07+00:00",
+          "source": "Sky Sport",
+          "duration": "3:29"
+        }
+      ],
       "details": {
         "version": 2,
         "incidents": [
@@ -57465,10 +57474,10 @@
           "posText": "3",
           "name": "Milan",
           "code": "MIL",
-          "points": 34,
+          "points": 35,
           "wins": 10,
-          "played": 15,
-          "draws": 4,
+          "played": 16,
+          "draws": 5,
           "losses": 1,
           "goalDifference": 16,
           "zone": "champions"
@@ -57491,10 +57500,10 @@
           "posText": "5",
           "name": "Como",
           "code": "COM",
-          "points": 32,
+          "points": 33,
           "wins": 10,
-          "played": 15,
-          "draws": 2,
+          "played": 16,
+          "draws": 3,
           "losses": 3,
           "goalDifference": 12,
           "zone": "europa"
@@ -57753,60 +57762,11 @@
           "points": 7
         },
         {
-          "pos": 6,
-          "posText": "6",
-          "name": "Alphadjo Cisse",
-          "team": "Milan",
-          "points": 6
-        },
-        {
-          "pos": 6,
-          "posText": "6",
-          "name": "Adrien Rabiot",
-          "team": "Milan",
-          "points": 6
-        },
-        {
-          "pos": 6,
-          "posText": "6",
-          "name": "Che Adams",
-          "team": "Torino",
-          "points": 6
-        },
-        {
-          "pos": 6,
-          "posText": "6",
-          "name": "Davide Frattesi",
-          "team": "Lazio",
-          "points": 6
-        },
-        {
-          "pos": 6,
-          "posText": "6",
-          "name": "Milutin Osmajić",
-          "team": "Genoa",
-          "points": 6
-        },
-        {
-          "pos": 6,
-          "posText": "6",
-          "name": "Mateo Pellegrino",
-          "team": "Fiorentina",
-          "points": 6
-        },
-        {
-          "pos": 6,
-          "posText": "6",
+          "pos": 5,
+          "posText": "5",
           "name": "Christian Pulisic",
           "team": "Milan",
-          "points": 6
-        },
-        {
-          "pos": 6,
-          "posText": "6",
-          "name": "Gustav Isaksen",
-          "team": "Lazio",
-          "points": 6
+          "points": 7
         }
       ]
     }
