@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-12-19T21:01:00.1205641+00:00",
+  "generatedAt": "2026-12-19T23:01:05.9174519+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -50925,7 +50925,17 @@
       },
       "homeScore": 1,
       "awayScore": 1,
-      "videos": [],
+      "videos": [
+        {
+          "videoId": "d3lQFsF3oE4",
+          "title": "PULISIC + NICO PAZ, pari tra AMORIM e FABREGAS: Milan-Como 1-1 | Serie A Enilive | DAZN Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/d3lQFsF3oE4/hqdefault.jpg",
+          "publishedAt": "2026-12-19T21:58:09+00:00",
+          "source": "DAZN",
+          "duration": "3:30",
+          "embeddable": false
+        }
+      ],
       "details": {
         "version": 2,
         "incidents": [
@@ -51205,7 +51215,7 @@
       "title": "Roma - Juventus",
       "session": "match",
       "startsAt": "2026-12-19T19:45:00+00:00",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "100",
         "name": "AS Roma",
@@ -51218,18 +51228,314 @@
         "shortName": "Juventus",
         "logoUrl": "https://crests.football-data.org/109.png"
       },
+      "homeScore": 0,
+      "awayScore": 3,
       "videos": [],
-      "broadcasts": [
-        {
-          "name": "Sky Sport Uno"
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 18,
+            "type": "goal",
+            "side": "away",
+            "player": "Randal Kolo Muani",
+            "short": "Kolo Muani"
+          },
+          {
+            "minute": 39,
+            "type": "yellow",
+            "side": "home",
+            "player": "Matìas Soulè",
+            "short": "Soulè"
+          },
+          {
+            "minute": 42,
+            "type": "penalty",
+            "side": "away",
+            "player": "Nick Woltemade",
+            "short": "Woltemade"
+          },
+          {
+            "minute": 44,
+            "type": "yellow",
+            "side": "home",
+            "player": "Marten de Roon",
+            "short": "de Roon"
+          },
+          {
+            "minute": 63,
+            "type": "yellow",
+            "side": "home",
+            "player": "Evan Ndicka",
+            "short": "Ndicka"
+          },
+          {
+            "minute": 67,
+            "type": "yellow",
+            "side": "away",
+            "player": "Teun Koopmeiners",
+            "short": "Koopmeiners"
+          },
+          {
+            "minute": 79,
+            "type": "goal",
+            "side": "away",
+            "player": "Francisco Conceição",
+            "short": "Conceição"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 99,
+              "name": "Mile Svilar",
+              "short": "Svilar"
+            },
+            {
+              "number": 5,
+              "name": "Evan Ndicka",
+              "short": "Ndicka"
+            },
+            {
+              "number": 22,
+              "name": "Mario Hermoso",
+              "short": "Hermoso"
+            },
+            {
+              "number": 26,
+              "name": "Leonardo Balerdi",
+              "short": "Balerdi"
+            },
+            {
+              "number": 15,
+              "name": "Marten de Roon",
+              "short": "de Roon"
+            },
+            {
+              "number": 4,
+              "name": "Bryan Cristante",
+              "short": "Cristante"
+            },
+            {
+              "number": 2,
+              "name": "Devyne Rensch",
+              "short": "Rensch"
+            },
+            {
+              "number": 77,
+              "name": "Emanuele Lulli",
+              "short": "Lulli"
+            },
+            {
+              "number": 14,
+              "name": "Donyell Malen",
+              "short": "Malen"
+            },
+            {
+              "number": 18,
+              "name": "Matìas Soulè",
+              "short": "Soulè"
+            },
+            {
+              "number": 21,
+              "name": "Paulo Dybala",
+              "short": "Dybala"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "in": {
+                "number": 61,
+                "name": "Niccolò Pisilli",
+                "short": "Pisilli"
+              },
+              "out": {
+                "number": 2,
+                "name": "Devyne Rensch",
+                "short": "Rensch"
+              }
+            },
+            {
+              "minute": 45,
+              "in": {
+                "number": 17,
+                "name": "Manu Koné",
+                "short": "Koné"
+              },
+              "out": {
+                "number": 15,
+                "name": "Marten de Roon",
+                "short": "de Roon"
+              }
+            },
+            {
+              "minute": 67,
+              "in": {
+                "number": 87,
+                "name": "Daniele Ghilardi",
+                "short": "Ghilardi"
+              },
+              "out": {
+                "number": 77,
+                "name": "Emanuele Lulli",
+                "short": "Lulli"
+              }
+            },
+            {
+              "minute": 76,
+              "in": {
+                "number": 86,
+                "name": "Rodrigo Mora",
+                "short": "Mora"
+              },
+              "out": {
+                "number": 21,
+                "name": "Paulo Dybala",
+                "short": "Dybala"
+              }
+            },
+            {
+              "minute": 80,
+              "in": {
+                "number": 9,
+                "name": "Santiago Castro",
+                "short": "Castro"
+              },
+              "out": {
+                "number": 14,
+                "name": "Donyell Malen",
+                "short": "Malen"
+              }
+            }
+          ]
         },
-        {
-          "name": "Sky Sport Calcio"
-        },
-        {
-          "name": "DAZN"
+        "away": {
+          "starters": [
+            {
+              "number": 25,
+              "name": "Guglielmo Vicario",
+              "short": "Vicario"
+            },
+            {
+              "number": 3,
+              "name": "Bremer"
+            },
+            {
+              "number": 26,
+              "name": "Jhon Lucumí",
+              "short": "Lucumí"
+            },
+            {
+              "number": 15,
+              "name": "Pierre Kalulu",
+              "short": "Kalulu"
+            },
+            {
+              "number": 8,
+              "name": "Teun Koopmeiners",
+              "short": "Koopmeiners"
+            },
+            {
+              "number": 22,
+              "name": "Weston McKennie",
+              "short": "McKennie"
+            },
+            {
+              "number": 20,
+              "name": "Andrea Cambiaso",
+              "short": "Cambiaso"
+            },
+            {
+              "number": 2,
+              "name": "Zeki Çelik",
+              "short": "Çelik"
+            },
+            {
+              "number": 27,
+              "name": "Nick Woltemade",
+              "short": "Woltemade"
+            },
+            {
+              "number": 9,
+              "name": "Randal Kolo Muani",
+              "short": "Kolo Muani"
+            },
+            {
+              "number": 31,
+              "name": "Nico González",
+              "short": "González"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 66,
+              "in": {
+                "number": 7,
+                "name": "Francisco Conceição",
+                "short": "Conceição"
+              },
+              "out": {
+                "number": 31,
+                "name": "Nico González",
+                "short": "González"
+              }
+            },
+            {
+              "minute": 80,
+              "in": {
+                "number": 29,
+                "name": "Pape Matar Sarr",
+                "short": "Sarr"
+              },
+              "out": {
+                "number": 22,
+                "name": "Weston McKennie",
+                "short": "McKennie"
+              }
+            },
+            {
+              "minute": 80,
+              "in": {
+                "number": 4,
+                "name": "Federico Gatti",
+                "short": "Gatti"
+              },
+              "out": {
+                "number": 20,
+                "name": "Andrea Cambiaso",
+                "short": "Cambiaso"
+              }
+            },
+            {
+              "minute": 88,
+              "in": {
+                "number": 6,
+                "name": "Lloyd Kelly",
+                "short": "Kelly"
+              },
+              "out": {
+                "number": 26,
+                "name": "Jhon Lucumí",
+                "short": "Lucumí"
+              }
+            },
+            {
+              "minute": 88,
+              "in": {
+                "number": 17,
+                "name": "Kerim Alajbegovic",
+                "short": "Alajbegovic"
+              },
+              "out": {
+                "number": 9,
+                "name": "Randal Kolo Muani",
+                "short": "Kolo Muani"
+              }
+            }
+          ]
         }
-      ]
+      }
     },
     {
       "id": "serie-a-2026-27-558484",
@@ -57756,10 +58062,10 @@
           "code": "ROM",
           "points": 33,
           "wins": 10,
-          "played": 15,
+          "played": 16,
           "draws": 3,
-          "losses": 2,
-          "goalDifference": 27,
+          "losses": 3,
+          "goalDifference": 24,
           "zone": "champions"
         },
         {
@@ -57778,6 +58084,19 @@
         {
           "pos": 6,
           "posText": "6",
+          "name": "Juventus",
+          "code": "JUV",
+          "points": 27,
+          "wins": 8,
+          "played": 16,
+          "draws": 3,
+          "losses": 5,
+          "goalDifference": 10,
+          "zone": "conference"
+        },
+        {
+          "pos": 7,
+          "posText": "7",
           "name": "Frosinone",
           "code": "FRO",
           "points": 27,
@@ -57785,20 +58104,7 @@
           "played": 16,
           "draws": 3,
           "losses": 5,
-          "goalDifference": 5,
-          "zone": "conference"
-        },
-        {
-          "pos": 7,
-          "posText": "7",
-          "name": "Juventus",
-          "code": "JUV",
-          "points": 24,
-          "wins": 7,
-          "played": 15,
-          "draws": 3,
-          "losses": 5,
-          "goalDifference": 7
+          "goalDifference": 5
         },
         {
           "pos": 8,
