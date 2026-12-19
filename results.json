@@ -1,6 +1,114 @@
 {
-  "generatedAt": "2026-12-18T23:01:00.055704+00:00",
+  "generatedAt": "2026-12-19T03:01:03.7725476+00:00",
   "events": [
+    {
+      "id": "nba-2026-27-401910136",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Celtics - Jazz",
+      "session": "match",
+      "startsAt": "2026-12-19T00:30:00+00:00",
+      "venue": "TD Garden",
+      "city": "Boston",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2",
+        "name": "Boston Celtics",
+        "shortName": "Celtics",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+      },
+      "awayTeam": {
+        "id": "espn-26",
+        "name": "Utah Jazz",
+        "shortName": "Jazz",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+      },
+      "homeScore": 144,
+      "awayScore": 129,
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910133",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Hornets - Thunder",
+      "session": "match",
+      "startsAt": "2026-12-19T00:00:00+00:00",
+      "venue": "Spectrum Center",
+      "city": "Charlotte",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-30",
+        "name": "Charlotte Hornets",
+        "shortName": "Hornets",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+      },
+      "awayTeam": {
+        "id": "espn-25",
+        "name": "Oklahoma City Thunder",
+        "shortName": "Thunder",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+      },
+      "homeScore": 121,
+      "awayScore": 109,
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910135",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Wizards - Knicks",
+      "session": "match",
+      "startsAt": "2026-12-19T00:00:00+00:00",
+      "venue": "Capital One Arena",
+      "city": "Washington",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-27",
+        "name": "Washington Wizards",
+        "shortName": "Wizards",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+      },
+      "awayTeam": {
+        "id": "espn-18",
+        "name": "New York Knicks",
+        "shortName": "Knicks",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+      },
+      "homeScore": 108,
+      "awayScore": 105,
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910139",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Raptors - Warriors",
+      "session": "match",
+      "startsAt": "2026-12-19T00:00:00+00:00",
+      "venue": "Scotiabank Arena",
+      "city": "Toronto",
+      "country": "Canada",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-28",
+        "name": "Toronto Raptors",
+        "shortName": "Raptors",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+      },
+      "awayTeam": {
+        "id": "espn-9",
+        "name": "Golden State Warriors",
+        "shortName": "Warriors",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+      },
+      "homeScore": 115,
+      "awayScore": 112,
+      "videos": []
+    },
     {
       "id": "serie-a-2026-27-558486",
       "competition": "serie-a",
@@ -24,7 +132,16 @@
       },
       "homeScore": 1,
       "awayScore": 5,
-      "videos": [],
+      "videos": [
+        {
+          "videoId": "finkY9LNoa4",
+          "title": "Manita Nerazzurra: Lecce-Inter 1-5 | Serie A Enilive | DAZN Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/finkY9LNoa4/hqdefault.jpg",
+          "publishedAt": "2026-12-19T00:42:08+00:00",
+          "source": "DAZN",
+          "duration": "3:18"
+        }
+      ],
       "details": {
         "version": 2,
         "incidents": [
@@ -34842,80 +34959,6 @@
       "country": "UAE",
       "status": "finished",
       "videos": []
-    },
-    {
-      "id": "nba-2026-27-401909451",
-      "competition": "nba",
-      "season": "2026-27",
-      "stage": "cup_quarter_finals",
-      "title": "Mavericks - Spurs",
-      "session": "match",
-      "startsAt": "2026-12-05T02:30:00+00:00",
-      "venue": "American Airlines Center",
-      "city": "Dallas",
-      "country": "Stati Uniti",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-6",
-        "name": "Dallas Mavericks",
-        "shortName": "Mavericks",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
-      },
-      "awayTeam": {
-        "id": "espn-24",
-        "name": "San Antonio Spurs",
-        "shortName": "Spurs",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
-      },
-      "homeScore": 122,
-      "awayScore": 129,
-      "videos": [
-        {
-          "videoId": "fFkIOp26HrY",
-          "title": "NBA, Dallas Mavericks-San Antonio Spurs | Highlights",
-          "thumbnailUrl": "https://i.ytimg.com/vi/fFkIOp26HrY/hqdefault.jpg",
-          "publishedAt": "2026-12-05T06:36:57+00:00",
-          "source": "Prime Video",
-          "duration": "4:57"
-        }
-      ]
-    },
-    {
-      "id": "nba-2026-27-401909450",
-      "competition": "nba",
-      "season": "2026-27",
-      "stage": "cup_quarter_finals",
-      "title": "Hawks - 76ers",
-      "session": "match",
-      "startsAt": "2026-12-05T00:00:00+00:00",
-      "venue": "State Farm Arena",
-      "city": "Atlanta",
-      "country": "Stati Uniti",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-1",
-        "name": "Atlanta Hawks",
-        "shortName": "Hawks",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
-      },
-      "awayTeam": {
-        "id": "espn-20",
-        "name": "Philadelphia 76ers",
-        "shortName": "76ers",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
-      },
-      "homeScore": 107,
-      "awayScore": 98,
-      "videos": [
-        {
-          "videoId": "4OrvYagxqRM",
-          "title": "NBA, Atlanta Hawks-Philadelphia 76ers | Highlights",
-          "thumbnailUrl": "https://i.ytimg.com/vi/4OrvYagxqRM/hqdefault.jpg",
-          "publishedAt": "2026-12-05T06:31:42+00:00",
-          "source": "Prime Video",
-          "duration": "5:00"
-        }
-      ]
     }
   ]
 }
