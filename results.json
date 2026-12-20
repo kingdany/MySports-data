@@ -1,6 +1,60 @@
 {
-  "generatedAt": "2026-12-19T23:01:05.9174519+00:00",
+  "generatedAt": "2026-12-20T03:01:00.0400335+00:00",
   "events": [
+    {
+      "id": "nba-2026-27-401910146",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Hawks - Magic",
+      "session": "match",
+      "startsAt": "2026-12-20T00:00:00+00:00",
+      "venue": "State Farm Arena",
+      "city": "Atlanta",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1",
+        "name": "Atlanta Hawks",
+        "shortName": "Hawks",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+      },
+      "awayTeam": {
+        "id": "espn-19",
+        "name": "Orlando Magic",
+        "shortName": "Magic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+      },
+      "homeScore": 99,
+      "awayScore": 91,
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910145",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Hornets - Trail Blazers",
+      "session": "match",
+      "startsAt": "2026-12-19T23:00:00+00:00",
+      "venue": "Spectrum Center",
+      "city": "Charlotte",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-30",
+        "name": "Charlotte Hornets",
+        "shortName": "Hornets",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+      },
+      "awayTeam": {
+        "id": "espn-22",
+        "name": "Portland Trail Blazers",
+        "shortName": "Trail Blazers",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+      },
+      "homeScore": 108,
+      "awayScore": 119,
+      "videos": []
+    },
     {
       "id": "serie-a-2026-27-558481",
       "competition": "serie-a",
@@ -24,7 +78,17 @@
       },
       "homeScore": 0,
       "awayScore": 3,
-      "videos": [],
+      "videos": [
+        {
+          "videoId": "ojOEA9tEOk4",
+          "title": "KOLO MUANI e WOLTEMADE show, ROMA fischiata: Roma-Juventus 0-3 | Serie A Enilive | DAZN Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/ojOEA9tEOk4/hqdefault.jpg",
+          "publishedAt": "2026-12-20T00:43:07+00:00",
+          "source": "DAZN",
+          "duration": "4:02",
+          "embeddable": false
+        }
+      ],
       "details": {
         "version": 2,
         "incidents": [
@@ -34876,80 +34940,6 @@
           ]
         }
       }
-    },
-    {
-      "id": "nba-2026-27-401909453",
-      "competition": "nba",
-      "season": "2026-27",
-      "stage": "cup_quarter_finals",
-      "title": "Trail Blazers - Grizzlies",
-      "session": "match",
-      "startsAt": "2026-12-06T03:00:00+00:00",
-      "venue": "Moda Center",
-      "city": "Portland",
-      "country": "Stati Uniti",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-22",
-        "name": "Portland Trail Blazers",
-        "shortName": "Trail Blazers",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
-      },
-      "awayTeam": {
-        "id": "espn-29",
-        "name": "Memphis Grizzlies",
-        "shortName": "Grizzlies",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
-      },
-      "homeScore": 88,
-      "awayScore": 102,
-      "videos": [
-        {
-          "videoId": "Fbz2IQWOcx0",
-          "title": "NBA Cup, Portland Trail Blazers-Memphis Grizzlies | Highlights",
-          "thumbnailUrl": "https://i.ytimg.com/vi/Fbz2IQWOcx0/hqdefault.jpg",
-          "publishedAt": "2026-12-06T06:25:07+00:00",
-          "source": "Prime Video",
-          "duration": "4:59"
-        }
-      ]
-    },
-    {
-      "id": "nba-2026-27-401909452",
-      "competition": "nba",
-      "season": "2026-27",
-      "stage": "cup_quarter_finals",
-      "title": "Pistons - Celtics",
-      "session": "match",
-      "startsAt": "2026-12-06T00:30:00+00:00",
-      "venue": "Little Caesars Arena",
-      "city": "Detroit",
-      "country": "Stati Uniti",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-8",
-        "name": "Detroit Pistons",
-        "shortName": "Pistons",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
-      },
-      "awayTeam": {
-        "id": "espn-2",
-        "name": "Boston Celtics",
-        "shortName": "Celtics",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
-      },
-      "homeScore": 103,
-      "awayScore": 117,
-      "videos": [
-        {
-          "videoId": "NvCrCMTuZUo",
-          "title": "NBA Cup, Detroit Pistons-Boston Celtics | Highlights",
-          "thumbnailUrl": "https://i.ytimg.com/vi/NvCrCMTuZUo/hqdefault.jpg",
-          "publishedAt": "2026-12-06T06:16:19+00:00",
-          "source": "Prime Video",
-          "duration": "4:59"
-        }
-      ]
     }
   ]
 }

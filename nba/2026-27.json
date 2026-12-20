@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-19T23:01:05.9174519+00:00",
+  "generatedAt": "2026-12-20T03:01:00.0400335+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -11420,7 +11420,7 @@
       "venue": "Spectrum Center",
       "city": "Charlotte",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-30",
         "name": "Charlotte Hornets",
@@ -11433,6 +11433,8 @@
         "shortName": "Trail Blazers",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
       },
+      "homeScore": 108,
+      "awayScore": 119,
       "videos": []
     },
     {
@@ -11445,7 +11447,7 @@
       "venue": "State Farm Arena",
       "city": "Atlanta",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-1",
         "name": "Atlanta Hawks",
@@ -11458,6 +11460,8 @@
         "shortName": "Magic",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
       },
+      "homeScore": 99,
+      "awayScore": 91,
       "videos": []
     },
     {
@@ -11470,7 +11474,7 @@
       "venue": "American Airlines Center",
       "city": "Dallas",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-6",
         "name": "Dallas Mavericks",
@@ -11495,7 +11499,7 @@
       "venue": "Ball Arena",
       "city": "Denver",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-7",
         "name": "Denver Nuggets",
@@ -13368,7 +13372,15 @@
         "shortName": "Heat",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
       },
-      "videos": []
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport Uno"
+        },
+        {
+          "name": "Sky Sport Basket"
+        }
+      ]
     },
     {
       "id": "nba-2026-27-401910215",
@@ -32037,9 +32049,9 @@
           "pos": 4,
           "posText": "4",
           "name": "Hawks",
-          "points": 0.615,
-          "wins": 16,
-          "played": 26,
+          "points": 0.63,
+          "wins": 17,
+          "played": 27,
           "losses": 10,
           "zone": "nba_playoffs",
           "group": "Conference Est"
@@ -32058,21 +32070,21 @@
         {
           "pos": 6,
           "posText": "6",
-          "name": "Magic",
-          "points": 0.538,
-          "wins": 14,
-          "played": 26,
-          "losses": 12,
+          "name": "Knicks",
+          "points": 0.536,
+          "wins": 15,
+          "played": 28,
+          "losses": 13,
           "zone": "nba_playoffs",
           "group": "Conference Est"
         },
         {
           "pos": 7,
           "posText": "7",
-          "name": "Knicks",
-          "points": 0.536,
-          "wins": 15,
-          "played": 28,
+          "name": "Magic",
+          "points": 0.519,
+          "wins": 14,
+          "played": 27,
           "losses": 13,
           "zone": "play_in",
           "group": "Conference Est"
@@ -32133,17 +32145,17 @@
         {
           "pos": 13,
           "posText": "13",
-          "name": "Hornets",
-          "points": 0.346,
+          "name": "Nets",
+          "points": 0.333,
           "wins": 9,
-          "played": 26,
-          "losses": 17,
+          "played": 27,
+          "losses": 18,
           "group": "Conference Est"
         },
         {
           "pos": 14,
           "posText": "14",
-          "name": "Nets",
+          "name": "Hornets",
           "points": 0.333,
           "wins": 9,
           "played": 27,
@@ -32219,9 +32231,9 @@
           "pos": 6,
           "posText": "6",
           "name": "Trail Blazers",
-          "points": 0.593,
-          "wins": 16,
-          "played": 27,
+          "points": 0.607,
+          "wins": 17,
+          "played": 28,
           "losses": 11,
           "zone": "nba_playoffs",
           "group": "Conference Ovest"
