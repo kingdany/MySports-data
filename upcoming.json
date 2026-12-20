@@ -1,62 +1,6 @@
 {
-  "generatedAt": "2026-12-20T15:01:06.7601477+00:00",
+  "generatedAt": "2026-12-20T17:01:15.0002292+00:00",
   "events": [
-    {
-      "id": "serie-a-2026-27-558487",
-      "competition": "serie-a",
-      "season": "2026-27",
-      "round": 16,
-      "title": "Torino - Cagliari",
-      "session": "match",
-      "startsAt": "2026-12-20T14:00:00+00:00",
-      "status": "live",
-      "homeTeam": {
-        "id": "586",
-        "name": "Torino FC",
-        "shortName": "Torino",
-        "logoUrl": "https://crests.football-data.org/586.png"
-      },
-      "awayTeam": {
-        "id": "104",
-        "name": "Cagliari Calcio",
-        "shortName": "Cagliari",
-        "logoUrl": "https://crests.football-data.org/104.png"
-      },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "DAZN"
-        }
-      ]
-    },
-    {
-      "id": "serie-a-2026-27-558488",
-      "competition": "serie-a",
-      "season": "2026-27",
-      "round": 16,
-      "title": "Venezia - Monza",
-      "session": "match",
-      "startsAt": "2026-12-20T14:00:00+00:00",
-      "status": "live",
-      "homeTeam": {
-        "id": "454",
-        "name": "Venezia FC",
-        "shortName": "Venezia",
-        "logoUrl": "https://crests.football-data.org/454.png"
-      },
-      "awayTeam": {
-        "id": "5911",
-        "name": "AC Monza",
-        "shortName": "Monza",
-        "logoUrl": "https://crests.football-data.org/5911.png"
-      },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "DAZN"
-        }
-      ]
-    },
     {
       "id": "serie-a-2026-27-558485",
       "competition": "serie-a",
@@ -3136,6 +3080,34 @@
         "name": "US Lecce",
         "shortName": "Lecce",
         "logoUrl": "https://crests.football-data.org/5890.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-2026-27-558472",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 17,
+      "title": "Parma - Napoli",
+      "session": "match",
+      "startsAt": "2027-01-03T17:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "112",
+        "name": "Parma Calcio 1913",
+        "shortName": "Parma",
+        "logoUrl": "https://crests.football-data.org/112.png"
+      },
+      "awayTeam": {
+        "id": "113",
+        "name": "SSC Napoli",
+        "shortName": "Napoli",
+        "logoUrl": "https://crests.football-data.org/113.png"
       },
       "videos": [],
       "broadcasts": [
