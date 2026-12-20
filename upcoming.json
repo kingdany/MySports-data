@@ -1,117 +1,6 @@
 {
-  "generatedAt": "2026-12-20T21:00:53.1982734+00:00",
+  "generatedAt": "2026-12-20T23:38:34.7837047+00:00",
   "events": [
-    {
-      "id": "serie-a-2026-27-558483",
-      "competition": "serie-a",
-      "season": "2026-27",
-      "round": 16,
-      "title": "Atalanta - Napoli",
-      "session": "match",
-      "startsAt": "2026-12-20T19:45:00+00:00",
-      "status": "live",
-      "homeTeam": {
-        "id": "102",
-        "name": "Atalanta BC",
-        "shortName": "Atalanta",
-        "logoUrl": "https://crests.football-data.org/102.png"
-      },
-      "awayTeam": {
-        "id": "113",
-        "name": "SSC Napoli",
-        "shortName": "Napoli",
-        "logoUrl": "https://crests.football-data.org/113.png"
-      },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "DAZN"
-        }
-      ]
-    },
-    {
-      "id": "nba-2026-27-401910149",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Nets - Wizards",
-      "session": "match",
-      "startsAt": "2026-12-20T20:00:00+00:00",
-      "venue": "Barclays Center",
-      "city": "Brooklyn",
-      "country": "Stati Uniti",
-      "status": "live",
-      "homeTeam": {
-        "id": "espn-17",
-        "name": "Brooklyn Nets",
-        "shortName": "Nets",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
-      },
-      "awayTeam": {
-        "id": "espn-27",
-        "name": "Washington Wizards",
-        "shortName": "Wizards",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
-      },
-      "videos": []
-    },
-    {
-      "id": "nba-2026-27-401910150",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Raptors - Rockets",
-      "session": "match",
-      "startsAt": "2026-12-20T20:30:00+00:00",
-      "venue": "Scotiabank Arena",
-      "city": "Toronto",
-      "country": "Canada",
-      "status": "live",
-      "homeTeam": {
-        "id": "espn-28",
-        "name": "Toronto Raptors",
-        "shortName": "Raptors",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
-      },
-      "awayTeam": {
-        "id": "espn-10",
-        "name": "Houston Rockets",
-        "shortName": "Rockets",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
-      },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "Sky Sport Uno"
-        },
-        {
-          "name": "Sky Sport Basket"
-        }
-      ]
-    },
-    {
-      "id": "nba-2026-27-401910151",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Grizzlies - Suns",
-      "session": "match",
-      "startsAt": "2026-12-20T21:00:00+00:00",
-      "venue": "FedExForum",
-      "city": "Memphis",
-      "country": "Stati Uniti",
-      "status": "scheduled",
-      "homeTeam": {
-        "id": "espn-29",
-        "name": "Memphis Grizzlies",
-        "shortName": "Grizzlies",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
-      },
-      "awayTeam": {
-        "id": "espn-21",
-        "name": "Phoenix Suns",
-        "shortName": "Suns",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
-      },
-      "videos": []
-    },
     {
       "id": "nba-2026-27-401910152",
       "competition": "nba",
@@ -122,7 +11,7 @@
       "venue": "Rocket Arena",
       "city": "Cleveland",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-5",
         "name": "Cleveland Cavaliers",
@@ -147,7 +36,7 @@
       "venue": "Kaseya Center",
       "city": "Miami",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-14",
         "name": "Miami Heat",
@@ -3112,6 +3001,81 @@
           "name": "DAZN"
         }
       ]
+    },
+    {
+      "id": "nba-2026-27-401910251",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Nuggets - Pistons",
+      "session": "match",
+      "startsAt": "2027-01-03T22:00:00+00:00",
+      "venue": "Ball Arena",
+      "city": "Denver",
+      "country": "Stati Uniti",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-7",
+        "name": "Denver Nuggets",
+        "shortName": "Nuggets",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+      },
+      "awayTeam": {
+        "id": "espn-8",
+        "name": "Detroit Pistons",
+        "shortName": "Pistons",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910252",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Bucks - Hornets",
+      "session": "match",
+      "startsAt": "2027-01-03T22:30:00+00:00",
+      "venue": "Fiserv Forum",
+      "city": "Milwaukee",
+      "country": "Stati Uniti",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-15",
+        "name": "Milwaukee Bucks",
+        "shortName": "Bucks",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+      },
+      "awayTeam": {
+        "id": "espn-30",
+        "name": "Charlotte Hornets",
+        "shortName": "Hornets",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910253",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Magic - Grizzlies",
+      "session": "match",
+      "startsAt": "2027-01-03T23:00:00+00:00",
+      "venue": "Kia Center",
+      "city": "Orlando",
+      "country": "Stati Uniti",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-19",
+        "name": "Orlando Magic",
+        "shortName": "Magic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+      },
+      "awayTeam": {
+        "id": "espn-29",
+        "name": "Memphis Grizzlies",
+        "shortName": "Grizzlies",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+      },
+      "videos": []
     }
   ]
 }

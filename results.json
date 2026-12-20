@@ -1,6 +1,404 @@
 {
-  "generatedAt": "2026-12-20T21:00:53.1982734+00:00",
+  "generatedAt": "2026-12-20T23:38:34.7837047+00:00",
   "events": [
+    {
+      "id": "nba-2026-27-401910151",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Grizzlies - Suns",
+      "session": "match",
+      "startsAt": "2026-12-20T21:00:00+00:00",
+      "venue": "FedExForum",
+      "city": "Memphis",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-29",
+        "name": "Memphis Grizzlies",
+        "shortName": "Grizzlies",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+      },
+      "awayTeam": {
+        "id": "espn-21",
+        "name": "Phoenix Suns",
+        "shortName": "Suns",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+      },
+      "homeScore": 96,
+      "awayScore": 105,
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910150",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Raptors - Rockets",
+      "session": "match",
+      "startsAt": "2026-12-20T20:30:00+00:00",
+      "venue": "Scotiabank Arena",
+      "city": "Toronto",
+      "country": "Canada",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-28",
+        "name": "Toronto Raptors",
+        "shortName": "Raptors",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+      },
+      "awayTeam": {
+        "id": "espn-10",
+        "name": "Houston Rockets",
+        "shortName": "Rockets",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+      },
+      "homeScore": 108,
+      "awayScore": 106,
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910149",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Nets - Wizards",
+      "session": "match",
+      "startsAt": "2026-12-20T20:00:00+00:00",
+      "venue": "Barclays Center",
+      "city": "Brooklyn",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-17",
+        "name": "Brooklyn Nets",
+        "shortName": "Nets",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+      },
+      "awayTeam": {
+        "id": "espn-27",
+        "name": "Washington Wizards",
+        "shortName": "Wizards",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+      },
+      "homeScore": 105,
+      "awayScore": 102,
+      "videos": []
+    },
+    {
+      "id": "serie-a-2026-27-558483",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 16,
+      "title": "Atalanta - Napoli",
+      "session": "match",
+      "startsAt": "2026-12-20T19:45:00+00:00",
+      "status": "finished",
+      "homeTeam": {
+        "id": "102",
+        "name": "Atalanta BC",
+        "shortName": "Atalanta",
+        "logoUrl": "https://crests.football-data.org/102.png"
+      },
+      "awayTeam": {
+        "id": "113",
+        "name": "SSC Napoli",
+        "shortName": "Napoli",
+        "logoUrl": "https://crests.football-data.org/113.png"
+      },
+      "homeScore": 2,
+      "awayScore": 2,
+      "videos": [],
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 15,
+            "type": "goal",
+            "side": "away",
+            "player": "Rasmus Højlund",
+            "short": "Højlund"
+          },
+          {
+            "minute": 40,
+            "type": "penalty",
+            "side": "home",
+            "player": "Franck Kessié",
+            "short": "Kessié"
+          },
+          {
+            "minute": 45,
+            "addedTime": 1,
+            "type": "goal",
+            "side": "away",
+            "player": "Scott McTominay",
+            "short": "McTominay"
+          },
+          {
+            "minute": 55,
+            "type": "yellow",
+            "side": "home",
+            "player": "Franck Kessié",
+            "short": "Kessié"
+          },
+          {
+            "minute": 65,
+            "type": "goal",
+            "side": "home",
+            "player": "Nikola Krstovic",
+            "short": "Krstovic"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 57,
+              "name": "Marco Sportiello",
+              "short": "Sportiello"
+            },
+            {
+              "number": 42,
+              "name": "Giorgio Scalvini",
+              "short": "Scalvini"
+            },
+            {
+              "number": 31,
+              "name": "Thomas Kristensen",
+              "short": "Kristensen"
+            },
+            {
+              "number": 77,
+              "name": "Davide Zappacosta",
+              "short": "Zappacosta"
+            },
+            {
+              "number": 16,
+              "name": "Raoul Bellanova",
+              "short": "Bellanova"
+            },
+            {
+              "number": 17,
+              "name": "Charles De Ketelaere",
+              "short": "De Ketelaere"
+            },
+            {
+              "number": 8,
+              "name": "Mario Pasalic",
+              "short": "Pasalic"
+            },
+            {
+              "number": 19,
+              "name": "Franck Kessié",
+              "short": "Kessié"
+            },
+            {
+              "number": 90,
+              "name": "Nikola Krstovic",
+              "short": "Krstovic"
+            },
+            {
+              "number": 59,
+              "name": "Nicola Zalewski",
+              "short": "Zalewski"
+            },
+            {
+              "number": 99,
+              "name": "Eljif Elmas",
+              "short": "Elmas"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 59,
+              "in": {
+                "number": 11,
+                "name": "Jon Rowe",
+                "short": "Rowe"
+              },
+              "out": {
+                "number": 99,
+                "name": "Eljif Elmas",
+                "short": "Elmas"
+              }
+            },
+            {
+              "minute": 59,
+              "in": {
+                "number": 13,
+                "name": "Éderson"
+              },
+              "out": {
+                "number": 19,
+                "name": "Franck Kessié",
+                "short": "Kessié"
+              }
+            },
+            {
+              "minute": 72,
+              "in": {
+                "number": 70,
+                "name": "Gianluca Gaetano",
+                "short": "Gaetano"
+              },
+              "out": {
+                "number": 59,
+                "name": "Nicola Zalewski",
+                "short": "Zalewski"
+              }
+            },
+            {
+              "minute": 79,
+              "in": {
+                "number": 23,
+                "name": "Sead Kolasinac",
+                "short": "Kolasinac"
+              },
+              "out": {
+                "number": 17,
+                "name": "Charles De Ketelaere",
+                "short": "De Ketelaere"
+              }
+            },
+            {
+              "minute": 79,
+              "in": {
+                "number": 9,
+                "name": "Gianluca Scamacca",
+                "short": "Scamacca"
+              },
+              "out": {
+                "number": 90,
+                "name": "Nikola Krstovic",
+                "short": "Krstovic"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 32,
+              "name": "Vanja Milinkovic-Savic",
+              "short": "Milinkovic-Savic"
+            },
+            {
+              "number": 5,
+              "name": "Benoît Badiashile",
+              "short": "Badiashile"
+            },
+            {
+              "number": 17,
+              "name": "Mathías Olivera",
+              "short": "Olivera"
+            },
+            {
+              "number": 16,
+              "name": "Rafa Marín",
+              "short": "Marín"
+            },
+            {
+              "number": 8,
+              "name": "Scott McTominay",
+              "short": "McTominay"
+            },
+            {
+              "number": 6,
+              "name": "Billy Gilmour",
+              "short": "Gilmour"
+            },
+            {
+              "number": 2,
+              "name": "Costantino Favasuli",
+              "short": "Favasuli"
+            },
+            {
+              "number": 22,
+              "name": "Giovanni Di Lorenzo",
+              "short": "Di Lorenzo"
+            },
+            {
+              "number": 19,
+              "name": "Rasmus Højlund",
+              "short": "Højlund"
+            },
+            {
+              "number": 70,
+              "name": "Noa Lang",
+              "short": "Lang"
+            },
+            {
+              "number": 21,
+              "name": "Matteo Politano",
+              "short": "Politano"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "in": {
+                "number": 37,
+                "name": "Leonardo Spinazzola",
+                "short": "Spinazzola"
+              },
+              "out": {
+                "number": 22,
+                "name": "Giovanni Di Lorenzo",
+                "short": "Di Lorenzo"
+              }
+            },
+            {
+              "minute": 67,
+              "in": {
+                "number": 68,
+                "name": "Stanislav Lobotka",
+                "short": "Lobotka"
+              },
+              "out": {
+                "number": 6,
+                "name": "Billy Gilmour",
+                "short": "Gilmour"
+              }
+            },
+            {
+              "minute": 67,
+              "in": {
+                "number": 27,
+                "name": "Alisson Santos",
+                "short": "Santos"
+              },
+              "out": {
+                "number": 21,
+                "name": "Matteo Politano",
+                "short": "Politano"
+              }
+            },
+            {
+              "minute": 71,
+              "in": {
+                "number": 99,
+                "name": "Frank Anguissa",
+                "short": "Anguissa"
+              },
+              "out": {
+                "number": 70,
+                "name": "Noa Lang",
+                "short": "Lang"
+              }
+            },
+            {
+              "minute": 87,
+              "in": {
+                "number": 7,
+                "name": "David Neres",
+                "short": "Neres"
+              },
+              "out": {
+                "number": 19,
+                "name": "Rasmus Højlund",
+                "short": "Højlund"
+              }
+            }
+          ]
+        }
+      }
+    },
     {
       "id": "serie-a-2026-27-558485",
       "competition": "serie-a",
@@ -24,7 +422,16 @@
       },
       "homeScore": 0,
       "awayScore": 2,
-      "videos": [],
+      "videos": [
+        {
+          "videoId": "zWeakXn98Ww",
+          "title": "ZARRAGA + GUEYE, ossigeno puro per ZANETTI: Genoa-Udinese 0-2 | Serie A Enilive | DAZN Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/zWeakXn98Ww/hqdefault.jpg",
+          "publishedAt": "2026-12-20T22:00:01+00:00",
+          "source": "DAZN",
+          "duration": "4:02"
+        }
+      ],
       "details": {
         "version": 2,
         "incidents": [
@@ -34679,87 +35086,6 @@
       },
       "homeScore": 113,
       "awayScore": 117,
-      "videos": []
-    },
-    {
-      "id": "nba-2026-27-401937098",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Cavaliers - Magic",
-      "session": "match",
-      "startsAt": "2026-12-06T23:00:00+00:00",
-      "venue": "Rocket Arena",
-      "city": "Cleveland",
-      "country": "Stati Uniti",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-5",
-        "name": "Cleveland Cavaliers",
-        "shortName": "Cavaliers",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
-      },
-      "awayTeam": {
-        "id": "espn-19",
-        "name": "Orlando Magic",
-        "shortName": "Magic",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
-      },
-      "homeScore": 105,
-      "awayScore": 118,
-      "videos": []
-    },
-    {
-      "id": "nba-2026-27-401937099",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Knicks - Wizards",
-      "session": "match",
-      "startsAt": "2026-12-06T23:00:00+00:00",
-      "venue": "Madison Square Garden",
-      "city": "New York",
-      "country": "Stati Uniti",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-18",
-        "name": "New York Knicks",
-        "shortName": "Knicks",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
-      },
-      "awayTeam": {
-        "id": "espn-27",
-        "name": "Washington Wizards",
-        "shortName": "Wizards",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
-      },
-      "homeScore": 112,
-      "awayScore": 115,
-      "videos": []
-    },
-    {
-      "id": "nba-2026-27-401937097",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Jazz - Bucks",
-      "session": "match",
-      "startsAt": "2026-12-06T22:00:00+00:00",
-      "venue": "Delta Center",
-      "city": "Salt Lake City",
-      "country": "Stati Uniti",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-26",
-        "name": "Utah Jazz",
-        "shortName": "Jazz",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
-      },
-      "awayTeam": {
-        "id": "espn-15",
-        "name": "Milwaukee Bucks",
-        "shortName": "Bucks",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
-      },
-      "homeScore": 136,
-      "awayScore": 109,
       "videos": []
     }
   ]

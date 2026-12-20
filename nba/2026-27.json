@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-20T21:00:53.1982734+00:00",
+  "generatedAt": "2026-12-20T23:38:34.7837047+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -11528,7 +11528,7 @@
       "venue": "Barclays Center",
       "city": "Brooklyn",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-17",
         "name": "Brooklyn Nets",
@@ -11541,6 +11541,8 @@
         "shortName": "Wizards",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
       },
+      "homeScore": 105,
+      "awayScore": 102,
       "videos": []
     },
     {
@@ -11553,7 +11555,7 @@
       "venue": "Scotiabank Arena",
       "city": "Toronto",
       "country": "Canada",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-28",
         "name": "Toronto Raptors",
@@ -11566,15 +11568,9 @@
         "shortName": "Rockets",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
       },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "Sky Sport Uno"
-        },
-        {
-          "name": "Sky Sport Basket"
-        }
-      ]
+      "homeScore": 108,
+      "awayScore": 106,
+      "videos": []
     },
     {
       "id": "nba-2026-27-401910151",
@@ -11586,7 +11582,7 @@
       "venue": "FedExForum",
       "city": "Memphis",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-29",
         "name": "Memphis Grizzlies",
@@ -11599,6 +11595,8 @@
         "shortName": "Suns",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
       },
+      "homeScore": 96,
+      "awayScore": 105,
       "videos": []
     },
     {
@@ -11611,7 +11609,7 @@
       "venue": "Rocket Arena",
       "city": "Cleveland",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-5",
         "name": "Cleveland Cavaliers",
@@ -11636,7 +11634,7 @@
       "venue": "Kaseya Center",
       "city": "Miami",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-14",
         "name": "Miami Heat",
@@ -16145,37 +16143,12 @@
       "videos": []
     },
     {
-      "id": "nba-2026-27-401910325",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Trail Blazers - Magic",
-      "session": "match",
-      "startsAt": "2027-01-13T03:00:00+00:00",
-      "venue": "Moda Center",
-      "city": "Portland",
-      "country": "Stati Uniti",
-      "status": "scheduled",
-      "homeTeam": {
-        "id": "espn-22",
-        "name": "Portland Trail Blazers",
-        "shortName": "Trail Blazers",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
-      },
-      "awayTeam": {
-        "id": "espn-19",
-        "name": "Orlando Magic",
-        "shortName": "Magic",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
-      },
-      "videos": []
-    },
-    {
       "id": "nba-2026-27-401910326",
       "competition": "nba",
       "season": "2026-27",
       "title": "Warriors - Kings",
       "session": "match",
-      "startsAt": "2027-01-13T04:00:00+00:00",
+      "startsAt": "2027-01-13T03:00:00+00:00",
       "venue": "Chase Center",
       "city": "San Francisco",
       "country": "Stati Uniti",
@@ -16191,6 +16164,31 @@
         "name": "Sacramento Kings",
         "shortName": "Kings",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910325",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Trail Blazers - Magic",
+      "session": "match",
+      "startsAt": "2027-01-13T04:00:00+00:00",
+      "venue": "Moda Center",
+      "city": "Portland",
+      "country": "Stati Uniti",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-22",
+        "name": "Portland Trail Blazers",
+        "shortName": "Trail Blazers",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+      },
+      "awayTeam": {
+        "id": "espn-19",
+        "name": "Orlando Magic",
+        "shortName": "Magic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
       },
       "videos": []
     },
@@ -32104,7 +32102,7 @@
         {
           "pos": 8,
           "posText": "8",
-          "name": "Bulls",
+          "name": "Raptors",
           "points": 0.429,
           "wins": 12,
           "played": 28,
@@ -32115,10 +32113,10 @@
         {
           "pos": 9,
           "posText": "9",
-          "name": "Raptors",
-          "points": 0.407,
-          "wins": 11,
-          "played": 27,
+          "name": "Bulls",
+          "points": 0.429,
+          "wins": 12,
+          "played": 28,
           "losses": 16,
           "zone": "play_in",
           "group": "Conference Est"
@@ -32147,7 +32145,7 @@
         {
           "pos": 12,
           "posText": "12",
-          "name": "Wizards",
+          "name": "Nets",
           "points": 0.357,
           "wins": 10,
           "played": 28,
@@ -32157,11 +32155,11 @@
         {
           "pos": 13,
           "posText": "13",
-          "name": "Nets",
-          "points": 0.333,
-          "wins": 9,
-          "played": 27,
-          "losses": 18,
+          "name": "Wizards",
+          "points": 0.345,
+          "wins": 10,
+          "played": 29,
+          "losses": 19,
           "group": "Conference Est"
         },
         {
@@ -32210,10 +32208,10 @@
           "pos": 3,
           "posText": "3",
           "name": "Rockets",
-          "points": 0.75,
+          "points": 0.724,
           "wins": 21,
-          "played": 28,
-          "losses": 7,
+          "played": 29,
+          "losses": 8,
           "zone": "nba_playoffs",
           "group": "Conference Ovest"
         },
@@ -32232,10 +32230,10 @@
           "pos": 5,
           "posText": "5",
           "name": "Grizzlies",
-          "points": 0.655,
+          "points": 0.633,
           "wins": 19,
-          "played": 29,
-          "losses": 10,
+          "played": 30,
+          "losses": 11,
           "zone": "nba_playoffs",
           "group": "Conference Ovest"
         },
@@ -32298,9 +32296,9 @@
           "pos": 11,
           "posText": "11",
           "name": "Suns",
-          "points": 0.481,
-          "wins": 13,
-          "played": 27,
+          "points": 0.5,
+          "wins": 14,
+          "played": 28,
           "losses": 14,
           "group": "Conference Ovest"
         },
