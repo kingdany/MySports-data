@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-12-20T13:01:01.2646269+00:00",
+  "generatedAt": "2026-12-20T15:01:06.7601477+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -51555,7 +51555,7 @@
       "title": "Fiorentina - Bologna",
       "session": "match",
       "startsAt": "2026-12-20T11:30:00+00:00",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "99",
         "name": "ACF Fiorentina",
@@ -51568,12 +51568,344 @@
         "shortName": "Bologna",
         "logoUrl": "https://crests.football-data.org/103.png"
       },
+      "homeScore": 1,
+      "awayScore": 3,
       "videos": [],
-      "broadcasts": [
-        {
-          "name": "DAZN"
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 12,
+            "type": "goal",
+            "side": "home",
+            "player": "Mateo Pellegrino",
+            "short": "Pellegrino"
+          },
+          {
+            "minute": 19,
+            "type": "yellow",
+            "side": "home",
+            "player": "Radu Dragusin",
+            "short": "Dragusin"
+          },
+          {
+            "minute": 34,
+            "type": "yellow",
+            "side": "away",
+            "player": "Oussama El Azzouzi",
+            "short": "El Azzouzi"
+          },
+          {
+            "minute": 37,
+            "type": "yellow",
+            "side": "home",
+            "player": "Viery"
+          },
+          {
+            "minute": 41,
+            "type": "yellow",
+            "side": "away",
+            "player": "Nadir Zortea",
+            "short": "Zortea"
+          },
+          {
+            "minute": 45,
+            "type": "yellow",
+            "side": "home",
+            "player": "Christ Inao Oulaï",
+            "short": "Inao Oulaï"
+          },
+          {
+            "minute": 51,
+            "type": "goal",
+            "side": "away",
+            "player": "Matteo Darmian",
+            "short": "Darmian"
+          },
+          {
+            "minute": 54,
+            "type": "secondYellow",
+            "side": "home",
+            "player": "Christ Inao Oulaï",
+            "short": "Inao Oulaï"
+          },
+          {
+            "minute": 59,
+            "type": "yellow",
+            "side": "away",
+            "player": "Matteo Darmian",
+            "short": "Darmian"
+          },
+          {
+            "minute": 66,
+            "type": "penalty",
+            "side": "away",
+            "player": "Roberto Piccoli",
+            "short": "Piccoli"
+          },
+          {
+            "minute": 79,
+            "type": "yellow",
+            "side": "away",
+            "player": "Juan Miranda",
+            "short": "Miranda"
+          },
+          {
+            "minute": 87,
+            "type": "goal",
+            "side": "away",
+            "player": "Jens Odgaard",
+            "short": "Odgaard"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 43,
+              "name": "David de Gea",
+              "short": "de Gea"
+            },
+            {
+              "number": 33,
+              "name": "Viery"
+            },
+            {
+              "number": 3,
+              "name": "Radu Dragusin",
+              "short": "Dragusin"
+            },
+            {
+              "number": 20,
+              "name": "Álex Jiménez",
+              "short": "Jiménez"
+            },
+            {
+              "number": 2,
+              "name": "Dodô"
+            },
+            {
+              "number": 42,
+              "name": "Christ Inao Oulaï",
+              "short": "Inao Oulaï"
+            },
+            {
+              "number": 14,
+              "name": "Arthur Atta",
+              "short": "Atta"
+            },
+            {
+              "number": 4,
+              "name": "Marco Brescianini",
+              "short": "Brescianini"
+            },
+            {
+              "number": 32,
+              "name": "Mateo Pellegrino",
+              "short": "Pellegrino"
+            },
+            {
+              "number": 28,
+              "name": "Pedro Gonçalves",
+              "short": "Gonçalves"
+            },
+            {
+              "number": 29,
+              "name": "Wilfried Gnonto",
+              "short": "Gnonto"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 13,
+              "in": {
+                "number": 17,
+                "name": "Joao Victor"
+              },
+              "out": {
+                "number": 28,
+                "name": "Pedro Gonçalves",
+                "short": "Gonçalves"
+              }
+            },
+            {
+              "minute": 60,
+              "in": {
+                "number": 27,
+                "name": "Cher Ndour",
+                "short": "Ndour"
+              },
+              "out": {
+                "number": 29,
+                "name": "Wilfried Gnonto",
+                "short": "Gnonto"
+              }
+            },
+            {
+              "minute": 60,
+              "in": {
+                "number": 23,
+                "name": "Beto"
+              },
+              "out": {
+                "number": 32,
+                "name": "Mateo Pellegrino",
+                "short": "Pellegrino"
+              }
+            },
+            {
+              "minute": 73,
+              "in": {
+                "number": 44,
+                "name": "Nicolò Fagioli",
+                "short": "Fagioli"
+              },
+              "out": {
+                "number": 20,
+                "name": "Álex Jiménez",
+                "short": "Jiménez"
+              }
+            },
+            {
+              "minute": 74,
+              "in": {
+                "number": 30,
+                "name": "Franco Mastantuono",
+                "short": "Mastantuono"
+              },
+              "out": {
+                "number": 17,
+                "name": "Joao Victor"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 1,
+              "name": "Lukasz Skorupski",
+              "short": "Skorupski"
+            },
+            {
+              "number": 16,
+              "name": "Nicoló Casale",
+              "short": "Casale"
+            },
+            {
+              "number": 3,
+              "name": "Arthur Theate",
+              "short": "Theate"
+            },
+            {
+              "number": 36,
+              "name": "Matteo Darmian",
+              "short": "Darmian"
+            },
+            {
+              "number": 6,
+              "name": "Nikola Moro",
+              "short": "Moro"
+            },
+            {
+              "number": 17,
+              "name": "Oussama El Azzouzi",
+              "short": "El Azzouzi"
+            },
+            {
+              "number": 33,
+              "name": "Juan Miranda",
+              "short": "Miranda"
+            },
+            {
+              "number": 20,
+              "name": "Nadir Zortea",
+              "short": "Zortea"
+            },
+            {
+              "number": 21,
+              "name": "Jens Odgaard",
+              "short": "Odgaard"
+            },
+            {
+              "number": 28,
+              "name": "Nicolò Cambiaghi",
+              "short": "Cambiaghi"
+            },
+            {
+              "number": 11,
+              "name": "Samuel Mbangula",
+              "short": "Mbangula"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "in": {
+                "number": 91,
+                "name": "Roberto Piccoli",
+                "short": "Piccoli"
+              },
+              "out": {
+                "number": 17,
+                "name": "Oussama El Azzouzi",
+                "short": "El Azzouzi"
+              }
+            },
+            {
+              "minute": 45,
+              "in": {
+                "number": 8,
+                "name": "Mikel Amondarain",
+                "short": "Amondarain"
+              },
+              "out": {
+                "number": 20,
+                "name": "Nadir Zortea",
+                "short": "Zortea"
+              }
+            },
+            {
+              "minute": 62,
+              "in": {
+                "number": 14,
+                "name": "Torbjørn Heggem",
+                "short": "Heggem"
+              },
+              "out": {
+                "number": 36,
+                "name": "Matteo Darmian",
+                "short": "Darmian"
+              }
+            },
+            {
+              "minute": 81,
+              "in": {
+                "number": 10,
+                "name": "Federico Bernardeschi",
+                "short": "Bernardeschi"
+              },
+              "out": {
+                "number": 6,
+                "name": "Nikola Moro",
+                "short": "Moro"
+              }
+            },
+            {
+              "minute": 88,
+              "in": {
+                "number": 5,
+                "name": "Eivind Helland",
+                "short": "Helland"
+              },
+              "out": {
+                "number": 11,
+                "name": "Samuel Mbangula",
+                "short": "Mbangula"
+              }
+            }
+          ]
         }
-      ]
+      }
     },
     {
       "id": "serie-a-2026-27-558487",
@@ -51583,7 +51915,7 @@
       "title": "Torino - Cagliari",
       "session": "match",
       "startsAt": "2026-12-20T14:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "586",
         "name": "Torino FC",
@@ -51611,7 +51943,7 @@
       "title": "Venezia - Monza",
       "session": "match",
       "startsAt": "2026-12-20T14:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "454",
         "name": "Venezia FC",
@@ -58121,12 +58453,12 @@
           "posText": "8",
           "name": "Bologna",
           "code": "BOL",
-          "points": 22,
-          "wins": 6,
-          "played": 15,
+          "points": 25,
+          "wins": 7,
+          "played": 16,
           "draws": 4,
           "losses": 5,
-          "goalDifference": 2
+          "goalDifference": 4
         },
         {
           "pos": 9,
@@ -58231,10 +58563,10 @@
           "code": "FIO",
           "points": 12,
           "wins": 3,
-          "played": 15,
+          "played": 16,
           "draws": 3,
-          "losses": 9,
-          "goalDifference": -11
+          "losses": 10,
+          "goalDifference": -13
         },
         {
           "pos": 18,
