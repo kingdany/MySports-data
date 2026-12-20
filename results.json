@@ -1,6 +1,60 @@
 {
-  "generatedAt": "2026-12-20T03:01:00.0400335+00:00",
+  "generatedAt": "2026-12-20T07:01:18.3055078+00:00",
   "events": [
+    {
+      "id": "nba-2026-27-401910148",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Nuggets - Lakers",
+      "session": "match",
+      "startsAt": "2026-12-20T02:00:00+00:00",
+      "venue": "Ball Arena",
+      "city": "Denver",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-7",
+        "name": "Denver Nuggets",
+        "shortName": "Nuggets",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+      },
+      "awayTeam": {
+        "id": "espn-13",
+        "name": "Los Angeles Lakers",
+        "shortName": "Lakers",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+      },
+      "homeScore": 106,
+      "awayScore": 114,
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910147",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Mavericks - Bulls",
+      "session": "match",
+      "startsAt": "2026-12-20T01:00:00+00:00",
+      "venue": "American Airlines Center",
+      "city": "Dallas",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-6",
+        "name": "Dallas Mavericks",
+        "shortName": "Mavericks",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+      },
+      "awayTeam": {
+        "id": "espn-4",
+        "name": "Chicago Bulls",
+        "shortName": "Bulls",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+      },
+      "homeScore": 128,
+      "awayScore": 107,
+      "videos": []
+    },
     {
       "id": "nba-2026-27-401910146",
       "competition": "nba",

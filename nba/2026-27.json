@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-20T03:01:00.0400335+00:00",
+  "generatedAt": "2026-12-20T07:01:18.3055078+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -11474,7 +11474,7 @@
       "venue": "American Airlines Center",
       "city": "Dallas",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-6",
         "name": "Dallas Mavericks",
@@ -11487,6 +11487,8 @@
         "shortName": "Bulls",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
       },
+      "homeScore": 128,
+      "awayScore": 107,
       "videos": []
     },
     {
@@ -11499,7 +11501,7 @@
       "venue": "Ball Arena",
       "city": "Denver",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-7",
         "name": "Denver Nuggets",
@@ -11512,6 +11514,8 @@
         "shortName": "Lakers",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
       },
+      "homeScore": 106,
+      "awayScore": 114,
       "videos": []
     },
     {
@@ -13505,7 +13509,15 @@
         "shortName": "Rockets",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
       },
-      "videos": []
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport Uno"
+        },
+        {
+          "name": "Sky Sport Basket"
+        }
+      ]
     },
     {
       "id": "nba-2026-27-401910220",
@@ -32093,10 +32105,10 @@
           "pos": 8,
           "posText": "8",
           "name": "Bulls",
-          "points": 0.444,
+          "points": 0.429,
           "wins": 12,
-          "played": 27,
-          "losses": 15,
+          "played": 28,
+          "losses": 16,
           "zone": "play_in",
           "group": "Conference Est"
         },
@@ -32187,9 +32199,9 @@
           "pos": 2,
           "posText": "2",
           "name": "Lakers",
-          "points": 0.778,
-          "wins": 21,
-          "played": 27,
+          "points": 0.786,
+          "wins": 22,
+          "played": 28,
           "losses": 6,
           "zone": "nba_playoffs",
           "group": "Conference Ovest"
@@ -32242,9 +32254,9 @@
           "pos": 7,
           "posText": "7",
           "name": "Mavericks",
-          "points": 0.577,
-          "wins": 15,
-          "played": 26,
+          "points": 0.593,
+          "wins": 16,
+          "played": 27,
           "losses": 11,
           "zone": "play_in",
           "group": "Conference Ovest"
@@ -32253,10 +32265,10 @@
           "pos": 8,
           "posText": "8",
           "name": "Nuggets",
-          "points": 0.56,
+          "points": 0.538,
           "wins": 14,
-          "played": 25,
-          "losses": 11,
+          "played": 26,
+          "losses": 12,
           "zone": "play_in",
           "group": "Conference Ovest"
         },
