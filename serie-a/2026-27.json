@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-12-20T17:01:15.0002292+00:00",
+  "generatedAt": "2026-12-20T19:00:51.5947123+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -52263,7 +52263,16 @@
       },
       "homeScore": 1,
       "awayScore": 2,
-      "videos": [],
+      "videos": [
+        {
+          "videoId": "8ti5x2WDNfs",
+          "title": "Venezia-Monza 1-2: gol e highlights | Serie A",
+          "thumbnailUrl": "https://i.ytimg.com/vi/8ti5x2WDNfs/hqdefault.jpg",
+          "publishedAt": "2026-12-20T18:55:06+00:00",
+          "source": "Sky Sport",
+          "duration": "3:22"
+        }
+      ],
       "details": {
         "version": 2,
         "incidents": [
@@ -52593,7 +52602,7 @@
       "title": "Genoa - Udinese",
       "session": "match",
       "startsAt": "2026-12-20T17:00:00+00:00",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "107",
         "name": "Genoa CFC",
@@ -52606,15 +52615,288 @@
         "shortName": "Udinese",
         "logoUrl": "https://crests.football-data.org/115.png"
       },
+      "homeScore": 0,
+      "awayScore": 2,
       "videos": [],
-      "broadcasts": [
-        {
-          "name": "Sky Sport Calcio"
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 68,
+            "type": "goal",
+            "side": "away",
+            "player": "Oier Zarraga",
+            "short": "Zarraga"
+          },
+          {
+            "minute": 77,
+            "type": "goal",
+            "side": "away",
+            "player": "Idrissa Gueye",
+            "short": "Gueye"
+          },
+          {
+            "minute": 83,
+            "type": "yellow",
+            "side": "away",
+            "player": "Oier Zarraga",
+            "short": "Zarraga"
+          },
+          {
+            "minute": 90,
+            "addedTime": 4,
+            "type": "yellow",
+            "side": "away",
+            "player": "Enzo Ebosse",
+            "short": "Ebosse"
+          },
+          {
+            "minute": 90,
+            "addedTime": 4,
+            "type": "yellow",
+            "side": "home",
+            "player": "Vitinha"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 1,
+              "name": "Justin Bijlow",
+              "short": "Bijlow"
+            },
+            {
+              "number": 27,
+              "name": "Alessandro Marcandalli",
+              "short": "Marcandalli"
+            },
+            {
+              "number": 22,
+              "name": "Johan Vásquez",
+              "short": "Vásquez"
+            },
+            {
+              "number": 3,
+              "name": "Kingsley Ehizibue",
+              "short": "Ehizibue"
+            },
+            {
+              "number": 97,
+              "name": "Djibril Sow",
+              "short": "Sow"
+            },
+            {
+              "number": 32,
+              "name": "Morten Frendrup",
+              "short": "Frendrup"
+            },
+            {
+              "number": 2,
+              "name": "Mario Mitaj",
+              "short": "Mitaj"
+            },
+            {
+              "number": 77,
+              "name": "Mikael Ellertsson",
+              "short": "Ellertsson"
+            },
+            {
+              "number": 18,
+              "name": "Milutin Osmajic",
+              "short": "Osmajic"
+            },
+            {
+              "number": 25,
+              "name": "Hamed Traoré",
+              "short": "Traoré"
+            },
+            {
+              "number": 10,
+              "name": "Junior Messias",
+              "short": "Messias"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 59,
+              "in": {
+                "number": 8,
+                "name": "Tommaso Baldanzi",
+                "short": "Baldanzi"
+              },
+              "out": {
+                "number": 10,
+                "name": "Junior Messias",
+                "short": "Messias"
+              }
+            },
+            {
+              "minute": 73,
+              "in": {
+                "number": 92,
+                "name": "Stephan El Shaarawy",
+                "short": "El Shaarawy"
+              },
+              "out": {
+                "number": 77,
+                "name": "Mikael Ellertsson",
+                "short": "Ellertsson"
+              }
+            },
+            {
+              "minute": 73,
+              "in": {
+                "number": 76,
+                "name": "Lorenzo Venturino",
+                "short": "Venturino"
+              },
+              "out": {
+                "number": 97,
+                "name": "Djibril Sow",
+                "short": "Sow"
+              }
+            },
+            {
+              "minute": 81,
+              "in": {
+                "number": 9,
+                "name": "Vitinha"
+              },
+              "out": {
+                "number": 25,
+                "name": "Hamed Traoré",
+                "short": "Traoré"
+              }
+            },
+            {
+              "minute": 81,
+              "in": {
+                "number": 71,
+                "name": "Samuel Wiafe",
+                "short": "Wiafe"
+              },
+              "out": {
+                "number": 32,
+                "name": "Morten Frendrup",
+                "short": "Frendrup"
+              }
+            }
+          ]
         },
-        {
-          "name": "DAZN"
+        "away": {
+          "starters": [
+            {
+              "number": 40,
+              "name": "Maduka Okoye",
+              "short": "Okoye"
+            },
+            {
+              "number": 27,
+              "name": "Christian Kabasele",
+              "short": "Kabasele"
+            },
+            {
+              "number": 28,
+              "name": "Oumar Solet",
+              "short": "Solet"
+            },
+            {
+              "number": 16,
+              "name": "Matteo Palma",
+              "short": "Palma"
+            },
+            {
+              "number": 32,
+              "name": "Jurgen Ekkelenkamp",
+              "short": "Ekkelenkamp"
+            },
+            {
+              "number": 4,
+              "name": "Sandi Lovric",
+              "short": "Lovric"
+            },
+            {
+              "number": 8,
+              "name": "Jesper Karlström",
+              "short": "Karlström"
+            },
+            {
+              "number": 11,
+              "name": "Hassane Kamara",
+              "short": "Kamara"
+            },
+            {
+              "number": 14,
+              "name": "James Abankwah",
+              "short": "Abankwah"
+            },
+            {
+              "number": 15,
+              "name": "Bayo Youssouf",
+              "short": "Youssouf"
+            },
+            {
+              "number": 10,
+              "name": "Nicolò Zaniolo",
+              "short": "Zaniolo"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 61,
+              "in": {
+                "number": 6,
+                "name": "Oier Zarraga",
+                "short": "Zarraga"
+              },
+              "out": {
+                "number": 4,
+                "name": "Sandi Lovric",
+                "short": "Lovric"
+              }
+            },
+            {
+              "minute": 76,
+              "in": {
+                "number": 7,
+                "name": "Idrissa Gueye",
+                "short": "Gueye"
+              },
+              "out": {
+                "number": 15,
+                "name": "Bayo Youssouf",
+                "short": "Youssouf"
+              }
+            },
+            {
+              "minute": 85,
+              "in": {
+                "number": 5,
+                "name": "David Alaba",
+                "short": "Alaba"
+              },
+              "out": {
+                "number": 11,
+                "name": "Hassane Kamara",
+                "short": "Kamara"
+              }
+            },
+            {
+              "minute": 85,
+              "in": {
+                "number": 77,
+                "name": "Enzo Ebosse",
+                "short": "Ebosse"
+              },
+              "out": {
+                "number": 10,
+                "name": "Nicolò Zaniolo",
+                "short": "Zaniolo"
+              }
+            }
+          ]
         }
-      ]
+      }
     },
     {
       "id": "serie-a-2026-27-558483",
@@ -59133,18 +59415,6 @@
         {
           "pos": 13,
           "posText": "13",
-          "name": "Genoa",
-          "code": "GEN",
-          "points": 17,
-          "wins": 5,
-          "played": 15,
-          "draws": 2,
-          "losses": 8,
-          "goalDifference": -10
-        },
-        {
-          "pos": 14,
-          "posText": "14",
           "name": "Cagliari",
           "code": "CAG",
           "points": 17,
@@ -59153,6 +59423,18 @@
           "draws": 2,
           "losses": 9,
           "goalDifference": -11
+        },
+        {
+          "pos": 14,
+          "posText": "14",
+          "name": "Genoa",
+          "code": "GEN",
+          "points": 17,
+          "wins": 5,
+          "played": 16,
+          "draws": 2,
+          "losses": 9,
+          "goalDifference": -12
         },
         {
           "pos": 15,
@@ -59193,6 +59475,19 @@
         {
           "pos": 18,
           "posText": "18",
+          "name": "Udinese",
+          "code": "UDI",
+          "points": 12,
+          "wins": 3,
+          "played": 16,
+          "draws": 3,
+          "losses": 10,
+          "goalDifference": -15,
+          "zone": "relegation"
+        },
+        {
+          "pos": 19,
+          "posText": "19",
           "name": "Venezia",
           "code": "VEN",
           "points": 11,
@@ -59204,8 +59499,8 @@
           "zone": "relegation"
         },
         {
-          "pos": 19,
-          "posText": "19",
+          "pos": 20,
+          "posText": "20",
           "name": "Parma",
           "code": "PAR",
           "points": 11,
@@ -59214,19 +59509,6 @@
           "draws": 2,
           "losses": 11,
           "goalDifference": -18,
-          "zone": "relegation"
-        },
-        {
-          "pos": 20,
-          "posText": "20",
-          "name": "Udinese",
-          "code": "UDI",
-          "points": 9,
-          "wins": 2,
-          "played": 15,
-          "draws": 3,
-          "losses": 10,
-          "goalDifference": -17,
           "zone": "relegation"
         }
       ]
