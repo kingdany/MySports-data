@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:00:51.5947123+00:00",
+  "generatedAt": "2026-12-20T21:00:53.1982734+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558483",
@@ -9,7 +9,7 @@
       "title": "Atalanta - Napoli",
       "session": "match",
       "startsAt": "2026-12-20T19:45:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "102",
         "name": "Atalanta BC",
@@ -39,7 +39,7 @@
       "venue": "Barclays Center",
       "city": "Brooklyn",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-17",
         "name": "Brooklyn Nets",
@@ -64,7 +64,7 @@
       "venue": "Scotiabank Arena",
       "city": "Toronto",
       "country": "Canada",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-28",
         "name": "Toronto Raptors",
@@ -3077,6 +3077,34 @@
         "name": "SSC Napoli",
         "shortName": "Napoli",
         "logoUrl": "https://crests.football-data.org/113.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-2026-27-558477",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 17,
+      "title": "Bologna - Juventus",
+      "session": "match",
+      "startsAt": "2027-01-03T19:45:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "103",
+        "name": "Bologna FC 1909",
+        "shortName": "Bologna",
+        "logoUrl": "https://crests.football-data.org/103.png"
+      },
+      "awayTeam": {
+        "id": "109",
+        "name": "Juventus FC",
+        "shortName": "Juventus",
+        "logoUrl": "https://crests.football-data.org/109.png"
       },
       "videos": [],
       "broadcasts": [

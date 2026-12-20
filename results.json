@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:00:51.5947123+00:00",
+  "generatedAt": "2026-12-20T21:00:53.1982734+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558485",
@@ -328,7 +328,16 @@
       },
       "homeScore": 1,
       "awayScore": 0,
-      "videos": [],
+      "videos": [
+        {
+          "videoId": "oQCVsaRHMsk",
+          "title": "MANDRAGORA letale su RIGORE, vince ABATE: Torino-Cagliari 1-0 | Serie A Enilive | DAZN Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/oQCVsaRHMsk/hqdefault.jpg",
+          "publishedAt": "2026-12-20T19:00:08+00:00",
+          "source": "DAZN",
+          "duration": "3:52"
+        }
+      ],
       "details": {
         "version": 2,
         "incidents": [
@@ -654,12 +663,12 @@
       "awayScore": 2,
       "videos": [
         {
-          "videoId": "8ti5x2WDNfs",
-          "title": "Venezia-Monza 1-2: gol e highlights | Serie A",
-          "thumbnailUrl": "https://i.ytimg.com/vi/8ti5x2WDNfs/hqdefault.jpg",
-          "publishedAt": "2026-12-20T18:55:06+00:00",
-          "source": "Sky Sport",
-          "duration": "3:22"
+          "videoId": "4wToGqPJAz8",
+          "title": "Ci pensa SEMPRE VARELA, 3 punti per JURIC: Venezia-Monza 1-2 | Serie A Enilive | DAZN Highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/4wToGqPJAz8/hqdefault.jpg",
+          "publishedAt": "2026-12-20T19:00:10+00:00",
+          "source": "DAZN",
+          "duration": "3:35"
         }
       ],
       "details": {
@@ -34752,353 +34761,6 @@
       "homeScore": 136,
       "awayScore": 109,
       "videos": []
-    },
-    {
-      "id": "nba-2026-27-401937096",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Rockets - Suns",
-      "session": "match",
-      "startsAt": "2026-12-06T20:30:00+00:00",
-      "venue": "Toyota Center (Houston)",
-      "city": "Houston",
-      "country": "Stati Uniti",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-10",
-        "name": "Houston Rockets",
-        "shortName": "Rockets",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
-      },
-      "awayTeam": {
-        "id": "espn-21",
-        "name": "Phoenix Suns",
-        "shortName": "Suns",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
-      },
-      "homeScore": 121,
-      "awayScore": 110,
-      "videos": []
-    },
-    {
-      "id": "serie-a-2026-27-558505",
-      "competition": "serie-a",
-      "season": "2026-27",
-      "round": 14,
-      "title": "Milan - Parma",
-      "session": "match",
-      "startsAt": "2026-12-06T19:45:00+00:00",
-      "status": "finished",
-      "homeTeam": {
-        "id": "98",
-        "name": "AC Milan",
-        "shortName": "Milan",
-        "logoUrl": "https://crests.football-data.org/98.png"
-      },
-      "awayTeam": {
-        "id": "112",
-        "name": "Parma Calcio 1913",
-        "shortName": "Parma",
-        "logoUrl": "https://crests.football-data.org/112.png"
-      },
-      "homeScore": 1,
-      "awayScore": 0,
-      "videos": [
-        {
-          "videoId": "20iF4Rr5h8g",
-          "title": "JASHARI in ROVESCIATA fa impazzire San Siro: Milan-Parma 1-0 | Serie A Enilive | DAZN Highlights",
-          "thumbnailUrl": "https://i.ytimg.com/vi/20iF4Rr5h8g/hqdefault.jpg",
-          "publishedAt": "2026-12-07T00:43:09+00:00",
-          "source": "DAZN",
-          "duration": "4:11"
-        }
-      ],
-      "details": {
-        "version": 2,
-        "incidents": [
-          {
-            "minute": 49,
-            "type": "yellow",
-            "side": "away",
-            "player": "Abdoulaye Ndiaye",
-            "short": "Ndiaye"
-          },
-          {
-            "minute": 70,
-            "type": "yellow",
-            "side": "away",
-            "player": "Giovanni Fabbian",
-            "short": "Fabbian"
-          },
-          {
-            "minute": 83,
-            "type": "goal",
-            "side": "home",
-            "player": "Ardon Jashari",
-            "short": "Jashari"
-          },
-          {
-            "minute": 90,
-            "addedTime": 5,
-            "type": "red",
-            "side": "away",
-            "player": "Giovanni Fabbian",
-            "short": "Fabbian"
-          }
-        ],
-        "home": {
-          "starters": [
-            {
-              "number": 16,
-              "name": "Mike Maignan",
-              "short": "Maignan"
-            },
-            {
-              "number": 5,
-              "name": "Koni De Winter",
-              "short": "De Winter"
-            },
-            {
-              "number": 13,
-              "name": "Sankhoun Diawara",
-              "short": "Diawara"
-            },
-            {
-              "number": 23,
-              "name": "Fikayo Tomori",
-              "short": "Tomori"
-            },
-            {
-              "number": 80,
-              "name": "Yunus Musah",
-              "short": "Musah"
-            },
-            {
-              "number": 14,
-              "name": "Luka Modric",
-              "short": "Modric"
-            },
-            {
-              "number": 33,
-              "name": "Davide Bartesaghi",
-              "short": "Bartesaghi"
-            },
-            {
-              "number": 22,
-              "name": "Diego Moreira",
-              "short": "Moreira"
-            },
-            {
-              "number": 9,
-              "name": "Gonçalo Ramos",
-              "short": "Ramos"
-            },
-            {
-              "number": 11,
-              "name": "Christian Pulisic",
-              "short": "Pulisic"
-            },
-            {
-              "number": 12,
-              "name": "Adrien Rabiot",
-              "short": "Rabiot"
-            }
-          ],
-          "substitutions": [
-            {
-              "minute": 56,
-              "in": {
-                "number": 70,
-                "name": "Alphadjo Cissè",
-                "short": "Cissè"
-              },
-              "out": {
-                "number": 80,
-                "name": "Yunus Musah",
-                "short": "Musah"
-              }
-            },
-            {
-              "minute": 57,
-              "in": {
-                "number": 20,
-                "name": "Omari Hutchinson",
-                "short": "Hutchinson"
-              },
-              "out": {
-                "number": 33,
-                "name": "Davide Bartesaghi",
-                "short": "Bartesaghi"
-              }
-            },
-            {
-              "minute": 68,
-              "in": {
-                "number": 30,
-                "name": "Ardon Jashari",
-                "short": "Jashari"
-              },
-              "out": {
-                "number": 12,
-                "name": "Adrien Rabiot",
-                "short": "Rabiot"
-              }
-            },
-            {
-              "minute": 82,
-              "in": {
-                "number": 73,
-                "name": "Francesco Camarda",
-                "short": "Camarda"
-              },
-              "out": {
-                "number": 11,
-                "name": "Christian Pulisic",
-                "short": "Pulisic"
-              }
-            },
-            {
-              "minute": 82,
-              "in": {
-                "number": 31,
-                "name": "Strahinja Pavlovic",
-                "short": "Pavlovic"
-              },
-              "out": {
-                "number": 23,
-                "name": "Fikayo Tomori",
-                "short": "Tomori"
-              }
-            }
-          ]
-        },
-        "away": {
-          "starters": [
-            {
-              "number": 30,
-              "name": "Giovanni Daffara",
-              "short": "Daffara"
-            },
-            {
-              "number": 37,
-              "name": "Mariano Troilo",
-              "short": "Troilo"
-            },
-            {
-              "number": 3,
-              "name": "Abdoulaye Ndiaye",
-              "short": "Ndiaye"
-            },
-            {
-              "number": 34,
-              "name": "Diego Carlos",
-              "short": "Carlos"
-            },
-            {
-              "number": 16,
-              "name": "Mandela Keita",
-              "short": "Keita"
-            },
-            {
-              "number": 32,
-              "name": "Christian Ordoñez",
-              "short": "Ordoñez"
-            },
-            {
-              "number": 41,
-              "name": "Hans Nicolussi Caviglia",
-              "short": "Nicolussi Caviglia"
-            },
-            {
-              "number": 14,
-              "name": "Emanuele Valeri",
-              "short": "Valeri"
-            },
-            {
-              "number": 15,
-              "name": "Enrico Del Prato",
-              "short": "Del Prato"
-            },
-            {
-              "number": 76,
-              "name": "Simone Lontani",
-              "short": "Lontani"
-            },
-            {
-              "number": 23,
-              "name": "Nesta Elphege",
-              "short": "Elphege"
-            }
-          ],
-          "substitutions": [
-            {
-              "minute": 58,
-              "in": {
-                "number": 80,
-                "name": "Giovanni Fabbian",
-                "short": "Fabbian"
-              },
-              "out": {
-                "number": 76,
-                "name": "Simone Lontani",
-                "short": "Lontani"
-              }
-            },
-            {
-              "minute": 68,
-              "in": {
-                "number": 19,
-                "name": "El Bilal Toure",
-                "short": "Toure"
-              },
-              "out": {
-                "number": 32,
-                "name": "Christian Ordoñez",
-                "short": "Ordoñez"
-              }
-            },
-            {
-              "minute": 68,
-              "in": {
-                "number": 4,
-                "name": "Vincent Sierro",
-                "short": "Sierro"
-              },
-              "out": {
-                "number": 41,
-                "name": "Hans Nicolussi Caviglia",
-                "short": "Nicolussi Caviglia"
-              }
-            },
-            {
-              "minute": 85,
-              "in": {
-                "number": 20,
-                "name": "Matija Frigan",
-                "short": "Frigan"
-              },
-              "out": {
-                "number": 23,
-                "name": "Nesta Elphege",
-                "short": "Elphege"
-              }
-            },
-            {
-              "minute": 85,
-              "in": {
-                "number": 11,
-                "name": "Pontus Almqvist",
-                "short": "Almqvist"
-              },
-              "out": {
-                "number": 34,
-                "name": "Diego Carlos",
-                "short": "Carlos"
-              }
-            }
-          ]
-        }
-      }
     }
   ]
 }
