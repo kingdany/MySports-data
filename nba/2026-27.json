@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-21T03:01:19.8823209+00:00",
+  "generatedAt": "2026-12-21T07:01:10.8771776+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -11717,7 +11717,7 @@
       "venue": "TD Garden",
       "city": "Boston",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-2",
         "name": "Boston Celtics",
@@ -11730,6 +11730,8 @@
         "shortName": "Pistons",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
       },
+      "homeScore": 118,
+      "awayScore": 115,
       "videos": []
     },
     {
@@ -11742,7 +11744,7 @@
       "venue": "Fiserv Forum",
       "city": "Milwaukee",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-15",
         "name": "Milwaukee Bucks",
@@ -11755,6 +11757,8 @@
         "shortName": "Warriors",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
       },
+      "homeScore": 101,
+      "awayScore": 116,
       "videos": []
     },
     {
@@ -11767,7 +11771,7 @@
       "venue": "Intuit Dome",
       "city": "Inglewood",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-12",
         "name": "LA Clippers",
@@ -11780,6 +11784,8 @@
         "shortName": "Pacers",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
       },
+      "homeScore": 124,
+      "awayScore": 132,
       "videos": []
     },
     {
@@ -32034,9 +32040,9 @@
           "pos": 1,
           "posText": "1",
           "name": "Celtics",
-          "points": 0.714,
-          "wins": 20,
-          "played": 28,
+          "points": 0.724,
+          "wins": 21,
+          "played": 29,
           "losses": 8,
           "zone": "nba_playoffs",
           "group": "Conference Est"
@@ -32078,10 +32084,10 @@
           "pos": 5,
           "posText": "5",
           "name": "Pistons",
-          "points": 0.593,
+          "points": 0.571,
           "wins": 16,
-          "played": 27,
-          "losses": 11,
+          "played": 28,
+          "losses": 12,
           "zone": "nba_playoffs",
           "group": "Conference Est"
         },
@@ -32132,22 +32138,22 @@
         {
           "pos": 10,
           "posText": "10",
-          "name": "Cavaliers",
-          "points": 0.414,
+          "name": "Pacers",
+          "points": 0.429,
           "wins": 12,
-          "played": 29,
-          "losses": 17,
+          "played": 28,
+          "losses": 16,
           "zone": "play_in",
           "group": "Conference Est"
         },
         {
           "pos": 11,
           "posText": "11",
-          "name": "Pacers",
-          "points": 0.407,
-          "wins": 11,
-          "played": 27,
-          "losses": 16,
+          "name": "Cavaliers",
+          "points": 0.414,
+          "wins": 12,
+          "played": 29,
+          "losses": 17,
           "group": "Conference Est"
         },
         {
@@ -32184,10 +32190,10 @@
           "pos": 15,
           "posText": "15",
           "name": "Bucks",
-          "points": 0.172,
+          "points": 0.167,
           "wins": 5,
-          "played": 29,
-          "losses": 24,
+          "played": 30,
+          "losses": 25,
           "group": "Conference Est"
         },
         {
@@ -32293,9 +32299,9 @@
           "pos": 10,
           "posText": "10",
           "name": "Warriors",
-          "points": 0.519,
-          "wins": 14,
-          "played": 27,
+          "points": 0.536,
+          "wins": 15,
+          "played": 28,
           "losses": 13,
           "zone": "play_in",
           "group": "Conference Ovest"
@@ -32334,10 +32340,10 @@
           "pos": 14,
           "posText": "14",
           "name": "Clippers",
-          "points": 0.192,
+          "points": 0.185,
           "wins": 5,
-          "played": 26,
-          "losses": 21,
+          "played": 27,
+          "losses": 22,
           "group": "Conference Ovest"
         },
         {

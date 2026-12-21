@@ -1,6 +1,87 @@
 {
-  "generatedAt": "2026-12-21T03:01:19.8823209+00:00",
+  "generatedAt": "2026-12-21T07:01:10.8771776+00:00",
   "events": [
+    {
+      "id": "nba-2026-27-401910158",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Clippers - Pacers",
+      "session": "match",
+      "startsAt": "2026-12-21T03:00:00+00:00",
+      "venue": "Intuit Dome",
+      "city": "Inglewood",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-12",
+        "name": "LA Clippers",
+        "shortName": "Clippers",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+      },
+      "awayTeam": {
+        "id": "espn-11",
+        "name": "Indiana Pacers",
+        "shortName": "Pacers",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+      },
+      "homeScore": 124,
+      "awayScore": 132,
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910156",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Celtics - Pistons",
+      "session": "match",
+      "startsAt": "2026-12-21T01:00:00+00:00",
+      "venue": "TD Garden",
+      "city": "Boston",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2",
+        "name": "Boston Celtics",
+        "shortName": "Celtics",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+      },
+      "awayTeam": {
+        "id": "espn-8",
+        "name": "Detroit Pistons",
+        "shortName": "Pistons",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+      },
+      "homeScore": 118,
+      "awayScore": 115,
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910157",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Bucks - Warriors",
+      "session": "match",
+      "startsAt": "2026-12-21T01:00:00+00:00",
+      "venue": "Fiserv Forum",
+      "city": "Milwaukee",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-15",
+        "name": "Milwaukee Bucks",
+        "shortName": "Bucks",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+      },
+      "awayTeam": {
+        "id": "espn-9",
+        "name": "Golden State Warriors",
+        "shortName": "Warriors",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+      },
+      "homeScore": 101,
+      "awayScore": 116,
+      "videos": []
+    },
     {
       "id": "nba-2026-27-401910154",
       "competition": "nba",
