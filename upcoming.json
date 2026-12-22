@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:01:37.7072509+00:00",
+  "generatedAt": "2026-12-22T21:00:59.1781316+00:00",
   "events": [
     {
       "id": "supercoppa-italiana-2026-27-401928184",
@@ -9,7 +9,7 @@
       "title": "Inter - Lazio",
       "session": "match",
       "startsAt": "2026-12-22T20:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-110",
         "name": "Internazionale",
@@ -2967,6 +2967,34 @@
         "name": "AS Roma",
         "shortName": "Roma",
         "logoUrl": "https://crests.football-data.org/100.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-2026-27-558464",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 18,
+      "title": "Milan - Fiorentina",
+      "session": "match",
+      "startsAt": "2027-01-05T19:45:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "98",
+        "name": "AC Milan",
+        "shortName": "Milan",
+        "logoUrl": "https://crests.football-data.org/98.png"
+      },
+      "awayTeam": {
+        "id": "99",
+        "name": "ACF Fiorentina",
+        "shortName": "Fiorentina",
+        "logoUrl": "https://crests.football-data.org/99.png"
       },
       "videos": [],
       "broadcasts": [
