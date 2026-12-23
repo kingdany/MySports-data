@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:01:10.5656984+00:00",
+  "generatedAt": "2026-12-23T13:01:32.4991376+00:00",
   "events": [
     {
       "id": "nba-2026-27-401910172",
@@ -3116,6 +3116,34 @@
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
       },
       "videos": []
+    },
+    {
+      "id": "serie-a-2026-27-558465",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 18,
+      "title": "Juventus - Torino",
+      "session": "match",
+      "startsAt": "2027-01-06T11:30:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "109",
+        "name": "Juventus FC",
+        "shortName": "Juventus",
+        "logoUrl": "https://crests.football-data.org/109.png"
+      },
+      "awayTeam": {
+        "id": "586",
+        "name": "Torino FC",
+        "shortName": "Torino",
+        "logoUrl": "https://crests.football-data.org/586.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
     }
   ]
 }
