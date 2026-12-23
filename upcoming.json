@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:01:32.4991376+00:00",
+  "generatedAt": "2026-12-23T15:01:00.9762246+00:00",
   "events": [
     {
       "id": "nba-2026-27-401910172",
@@ -1980,6 +1980,9 @@
       "videos": [],
       "broadcasts": [
         {
+          "name": "Sky Sport Calcio"
+        },
+        {
           "name": "DAZN"
         }
       ]
@@ -3137,6 +3140,62 @@
         "name": "Torino FC",
         "shortName": "Torino",
         "logoUrl": "https://crests.football-data.org/586.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-2026-27-558459",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 18,
+      "title": "Frosinone - Bologna",
+      "session": "match",
+      "startsAt": "2027-01-06T14:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "470",
+        "name": "Frosinone Calcio",
+        "shortName": "Frosinone",
+        "logoUrl": "https://crests.football-data.org/470.png"
+      },
+      "awayTeam": {
+        "id": "103",
+        "name": "Bologna FC 1909",
+        "shortName": "Bologna",
+        "logoUrl": "https://crests.football-data.org/103.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-2026-27-558468",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 18,
+      "title": "Lecce - Parma",
+      "session": "match",
+      "startsAt": "2027-01-06T14:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "5890",
+        "name": "US Lecce",
+        "shortName": "Lecce",
+        "logoUrl": "https://crests.football-data.org/5890.png"
+      },
+      "awayTeam": {
+        "id": "112",
+        "name": "Parma Calcio 1913",
+        "shortName": "Parma",
+        "logoUrl": "https://crests.football-data.org/112.png"
       },
       "videos": [],
       "broadcasts": [

@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2026-12-23T13:01:32.4991376+00:00",
+  "generatedAt": "2026-12-23T15:01:00.9762246+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -53295,6 +53295,9 @@
       "videos": [],
       "broadcasts": [
         {
+          "name": "Sky Sport Calcio"
+        },
+        {
           "name": "DAZN"
         }
       ]
@@ -54420,25 +54423,25 @@
       ]
     },
     {
-      "id": "serie-a-2026-27-558436",
+      "id": "serie-a-2026-27-558432",
       "competition": "serie-a",
       "season": "2026-27",
       "round": 21,
-      "title": "Genoa - Parma",
+      "title": "Fiorentina - Sassuolo",
       "session": "match",
       "startsAt": "2027-01-23T14:00:00+00:00",
       "status": "scheduled",
       "homeTeam": {
-        "id": "107",
-        "name": "Genoa CFC",
-        "shortName": "Genoa",
-        "logoUrl": "https://crests.football-data.org/107.png"
+        "id": "99",
+        "name": "ACF Fiorentina",
+        "shortName": "Fiorentina",
+        "logoUrl": "https://crests.football-data.org/99.png"
       },
       "awayTeam": {
-        "id": "112",
-        "name": "Parma Calcio 1913",
-        "shortName": "Parma",
-        "logoUrl": "https://crests.football-data.org/112.png"
+        "id": "471",
+        "name": "US Sassuolo Calcio",
+        "shortName": "Sassuolo",
+        "logoUrl": "https://crests.football-data.org/471.png"
       },
       "videos": [],
       "broadcasts": [
@@ -54504,25 +54507,25 @@
       ]
     },
     {
-      "id": "serie-a-2026-27-558432",
+      "id": "serie-a-2026-27-558436",
       "competition": "serie-a",
       "season": "2026-27",
       "round": 21,
-      "title": "Fiorentina - Sassuolo",
+      "title": "Genoa - Parma",
       "session": "match",
       "startsAt": "2027-01-24T11:30:00+00:00",
       "status": "scheduled",
       "homeTeam": {
-        "id": "99",
-        "name": "ACF Fiorentina",
-        "shortName": "Fiorentina",
-        "logoUrl": "https://crests.football-data.org/99.png"
+        "id": "107",
+        "name": "Genoa CFC",
+        "shortName": "Genoa",
+        "logoUrl": "https://crests.football-data.org/107.png"
       },
       "awayTeam": {
-        "id": "471",
-        "name": "US Sassuolo Calcio",
-        "shortName": "Sassuolo",
-        "logoUrl": "https://crests.football-data.org/471.png"
+        "id": "112",
+        "name": "Parma Calcio 1913",
+        "shortName": "Parma",
+        "logoUrl": "https://crests.football-data.org/112.png"
       },
       "videos": [],
       "broadcasts": [
