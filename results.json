@@ -1,6 +1,33 @@
 {
-  "generatedAt": "2026-12-22T23:01:05.9880345+00:00",
+  "generatedAt": "2026-12-23T03:01:05.5602024+00:00",
   "events": [
+    {
+      "id": "nba-2026-27-401910169",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Wizards - Raptors",
+      "session": "match",
+      "startsAt": "2026-12-23T00:00:00+00:00",
+      "venue": "Capital One Arena",
+      "city": "Washington",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-27",
+        "name": "Washington Wizards",
+        "shortName": "Wizards",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+      },
+      "awayTeam": {
+        "id": "espn-28",
+        "name": "Toronto Raptors",
+        "shortName": "Raptors",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+      },
+      "homeScore": 109,
+      "awayScore": 102,
+      "videos": []
+    },
     {
       "id": "supercoppa-italiana-2026-27-401928184",
       "competition": "supercoppa-italiana",
@@ -31915,80 +31942,6 @@
           ]
         }
       }
-    },
-    {
-      "id": "nba-2026-27-401937080",
-      "competition": "nba",
-      "season": "2026-27",
-      "stage": "cup_semi_finals",
-      "title": "Grizzlies - Spurs",
-      "session": "match",
-      "startsAt": "2026-12-09T02:30:00+00:00",
-      "venue": "FedExForum",
-      "city": "Memphis",
-      "country": "Stati Uniti",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-29",
-        "name": "Memphis Grizzlies",
-        "shortName": "Grizzlies",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
-      },
-      "awayTeam": {
-        "id": "espn-24",
-        "name": "San Antonio Spurs",
-        "shortName": "Spurs",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
-      },
-      "homeScore": 91,
-      "awayScore": 109,
-      "videos": [
-        {
-          "videoId": "-qkkGDXFWjg",
-          "title": "NBA Cup, Memphis Grizzlies-San Antonio Spurs | Highlights",
-          "thumbnailUrl": "https://i.ytimg.com/vi/-qkkGDXFWjg/hqdefault.jpg",
-          "publishedAt": "2026-12-09T06:16:28+00:00",
-          "source": "Prime Video",
-          "duration": "4:57"
-        }
-      ]
-    },
-    {
-      "id": "nba-2026-27-401937079",
-      "competition": "nba",
-      "season": "2026-27",
-      "stage": "cup_semi_finals",
-      "title": "Hawks - Celtics",
-      "session": "match",
-      "startsAt": "2026-12-09T00:00:00+00:00",
-      "venue": "State Farm Arena",
-      "city": "Atlanta",
-      "country": "Stati Uniti",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-1",
-        "name": "Atlanta Hawks",
-        "shortName": "Hawks",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
-      },
-      "awayTeam": {
-        "id": "espn-2",
-        "name": "Boston Celtics",
-        "shortName": "Celtics",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
-      },
-      "homeScore": 97,
-      "awayScore": 111,
-      "videos": [
-        {
-          "videoId": "nKWFe2qkdhg",
-          "title": "NBA Cup, Atlanta Hawks-Boston Celtics | Highlights",
-          "thumbnailUrl": "https://i.ytimg.com/vi/nKWFe2qkdhg/hqdefault.jpg",
-          "publishedAt": "2026-12-09T06:30:01+00:00",
-          "source": "Prime Video",
-          "duration": "4:59"
-        }
-      ]
     }
   ]
 }

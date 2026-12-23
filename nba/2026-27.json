@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-22T23:01:05.9880345+00:00",
+  "generatedAt": "2026-12-23T03:01:05.5602024+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -12068,7 +12068,7 @@
       "venue": "Capital One Arena",
       "city": "Washington",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-27",
         "name": "Washington Wizards",
@@ -12081,6 +12081,8 @@
         "shortName": "Raptors",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
       },
+      "homeScore": 109,
+      "awayScore": 102,
       "videos": []
     },
     {
@@ -12093,7 +12095,7 @@
       "venue": "Paycom Center",
       "city": "Oklahoma City",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-25",
         "name": "Oklahoma City Thunder",
@@ -14041,7 +14043,12 @@
         "shortName": "Mavericks",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
       },
-      "videos": []
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport Basket"
+        }
+      ]
     },
     {
       "id": "nba-2026-27-401910240",
@@ -32140,10 +32147,10 @@
           "pos": 9,
           "posText": "9",
           "name": "Raptors",
-          "points": 0.429,
+          "points": 0.414,
           "wins": 12,
-          "played": 28,
-          "losses": 16,
+          "played": 29,
+          "losses": 17,
           "zone": "play_in",
           "group": "Conference Est"
         },
@@ -32181,21 +32188,21 @@
         {
           "pos": 13,
           "posText": "13",
-          "name": "Hornets",
-          "points": 0.357,
-          "wins": 10,
-          "played": 28,
-          "losses": 18,
+          "name": "Wizards",
+          "points": 0.367,
+          "wins": 11,
+          "played": 30,
+          "losses": 19,
           "group": "Conference Est"
         },
         {
           "pos": 14,
           "posText": "14",
-          "name": "Wizards",
-          "points": 0.345,
+          "name": "Hornets",
+          "points": 0.357,
           "wins": 10,
-          "played": 29,
-          "losses": 19,
+          "played": 28,
+          "losses": 18,
           "group": "Conference Est"
         },
         {
