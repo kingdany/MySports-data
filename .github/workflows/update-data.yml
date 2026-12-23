@@ -26,6 +26,10 @@ on:
         type: boolean
         required: false
         default: false
+      recover_from:
+        description: "Riprendi il recupero dei video da questa data (es. 2023-05-19), se la quota di YouTube lo aveva fermato: è la data publishedAfter nell'avviso del log. Vuoto = dall'inizio"
+        required: false
+        default: ""
 
 permissions:
   contents: write   # per il push su gh-pages
@@ -68,13 +72,14 @@ jobs:
           COMPETITION: ${{ inputs.competition }}
           STANDINGS_ONLY: ${{ inputs.standings_only && '--standings-only' || '' }}
           RECOVER_VIDEOS: ${{ inputs.recover_videos && '--recover-videos' || '' }}
+          RECOVER_FROM: ${{ inputs.recover_from }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
         run: |
           if [ -n "$SEASONS" ]; then
-            dotnet run --project src/MySports.Importer -c Release -- --out site --competition "$COMPETITION" --seasons "$SEASONS" $STANDINGS_ONLY $RECOVER_VIDEOS
+            dotnet run --project src/MySports.Importer -c Release -- --out site --competition "$COMPETITION" --seasons "$SEASONS" $STANDINGS_ONLY $RECOVER_VIDEOS ${RECOVER_FROM:+--recover-from "$RECOVER_FROM"}
           else
-            dotnet run --project src/MySports.Importer -c Release -- --out site $RECOVER_VIDEOS
+            dotnet run --project src/MySports.Importer -c Release -- --out site $RECOVER_VIDEOS ${RECOVER_FROM:+--recover-from "$RECOVER_FROM"}
           fi
 
       # Si pubblica anche se una fonte o una stagione ha dato errore: le altre sono state salvate.
