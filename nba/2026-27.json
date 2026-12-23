@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-23T03:01:05.5602024+00:00",
+  "generatedAt": "2026-12-23T07:01:04.8613392+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -12095,7 +12095,7 @@
       "venue": "Paycom Center",
       "city": "Oklahoma City",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-25",
         "name": "Oklahoma City Thunder",
@@ -12108,15 +12108,9 @@
         "shortName": "Pistons",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
       },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "Sky Sport Uno"
-        },
-        {
-          "name": "Sky Sport Basket"
-        }
-      ]
+      "homeScore": 117,
+      "awayScore": 127,
+      "videos": []
     },
     {
       "id": "nba-2026-27-401910171",
@@ -12128,7 +12122,7 @@
       "venue": "Chase Center",
       "city": "San Francisco",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-9",
         "name": "Golden State Warriors",
@@ -12141,12 +12135,9 @@
         "shortName": "Mavericks",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
       },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "Sky Sport Basket"
-        }
-      ]
+      "homeScore": 118,
+      "awayScore": 128,
+      "videos": []
     },
     {
       "id": "nba-2026-27-401910172",
@@ -32103,9 +32094,9 @@
           "pos": 5,
           "posText": "5",
           "name": "Pistons",
-          "points": 0.571,
-          "wins": 16,
-          "played": 28,
+          "points": 0.586,
+          "wins": 17,
+          "played": 29,
           "losses": 12,
           "zone": "nba_playoffs",
           "group": "Conference Est"
@@ -32274,9 +32265,9 @@
           "pos": 6,
           "posText": "6",
           "name": "Mavericks",
-          "points": 0.593,
-          "wins": 16,
-          "played": 27,
+          "points": 0.607,
+          "wins": 17,
+          "played": 28,
           "losses": 11,
           "zone": "nba_playoffs",
           "group": "Conference Ovest"
@@ -32307,10 +32298,10 @@
           "pos": 9,
           "posText": "9",
           "name": "Thunder",
-          "points": 0.536,
+          "points": 0.517,
           "wins": 15,
-          "played": 28,
-          "losses": 13,
+          "played": 29,
+          "losses": 14,
           "zone": "play_in",
           "group": "Conference Ovest"
         },
@@ -32318,10 +32309,10 @@
           "pos": 10,
           "posText": "10",
           "name": "Warriors",
-          "points": 0.536,
+          "points": 0.517,
           "wins": 15,
-          "played": 28,
-          "losses": 13,
+          "played": 29,
+          "losses": 14,
           "zone": "play_in",
           "group": "Conference Ovest"
         },

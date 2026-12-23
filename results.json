@@ -1,6 +1,60 @@
 {
-  "generatedAt": "2026-12-23T03:01:05.5602024+00:00",
+  "generatedAt": "2026-12-23T07:01:04.8613392+00:00",
   "events": [
+    {
+      "id": "nba-2026-27-401910171",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Warriors - Mavericks",
+      "session": "match",
+      "startsAt": "2026-12-23T03:30:00+00:00",
+      "venue": "Chase Center",
+      "city": "San Francisco",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-9",
+        "name": "Golden State Warriors",
+        "shortName": "Warriors",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+      },
+      "awayTeam": {
+        "id": "espn-6",
+        "name": "Dallas Mavericks",
+        "shortName": "Mavericks",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+      },
+      "homeScore": 118,
+      "awayScore": 128,
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910170",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Thunder - Pistons",
+      "session": "match",
+      "startsAt": "2026-12-23T01:00:00+00:00",
+      "venue": "Paycom Center",
+      "city": "Oklahoma City",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-25",
+        "name": "Oklahoma City Thunder",
+        "shortName": "Thunder",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+      },
+      "awayTeam": {
+        "id": "espn-8",
+        "name": "Detroit Pistons",
+        "shortName": "Pistons",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+      },
+      "homeScore": 117,
+      "awayScore": 127,
+      "videos": []
+    },
     {
       "id": "nba-2026-27-401910169",
       "competition": "nba",
