@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:01:06.7427837+00:00",
+  "generatedAt": "2026-12-24T19:01:09.4765824+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909097",
@@ -3018,6 +3018,34 @@
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
       },
       "videos": []
+    },
+    {
+      "id": "serie-a-2026-27-558460",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 18,
+      "title": "Sassuolo - Udinese",
+      "session": "match",
+      "startsAt": "2027-01-07T17:30:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "471",
+        "name": "US Sassuolo Calcio",
+        "shortName": "Sassuolo",
+        "logoUrl": "https://crests.football-data.org/471.png"
+      },
+      "awayTeam": {
+        "id": "115",
+        "name": "Udinese Calcio",
+        "shortName": "Udinese",
+        "logoUrl": "https://crests.football-data.org/115.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
     }
   ]
 }
