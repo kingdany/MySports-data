@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:01:09.4765824+00:00",
+  "generatedAt": "2026-12-24T21:01:12.3803463+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909097",
@@ -3039,6 +3039,34 @@
         "name": "Udinese Calcio",
         "shortName": "Udinese",
         "logoUrl": "https://crests.football-data.org/115.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-2026-27-558463",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 18,
+      "title": "Napoli - Cagliari",
+      "session": "match",
+      "startsAt": "2027-01-07T19:45:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "113",
+        "name": "SSC Napoli",
+        "shortName": "Napoli",
+        "logoUrl": "https://crests.football-data.org/113.png"
+      },
+      "awayTeam": {
+        "id": "104",
+        "name": "Cagliari Calcio",
+        "shortName": "Cagliari",
+        "logoUrl": "https://crests.football-data.org/104.png"
       },
       "videos": [],
       "broadcasts": [
