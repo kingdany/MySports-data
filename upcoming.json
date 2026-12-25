@@ -1,39 +1,6 @@
 {
-  "generatedAt": "2026-12-25T21:01:06.624658+00:00",
+  "generatedAt": "2026-12-25T23:01:06.3202119+00:00",
   "events": [
-    {
-      "id": "nba-2026-27-401909098",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Celtics - Heat",
-      "session": "match",
-      "startsAt": "2026-12-25T19:30:00+00:00",
-      "venue": "TD Garden",
-      "city": "Boston",
-      "country": "Stati Uniti",
-      "status": "live",
-      "homeTeam": {
-        "id": "espn-2",
-        "name": "Boston Celtics",
-        "shortName": "Celtics",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
-      },
-      "awayTeam": {
-        "id": "espn-14",
-        "name": "Miami Heat",
-        "shortName": "Heat",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
-      },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "Sky Sport Uno"
-        },
-        {
-          "name": "Sky Sport Basket"
-        }
-      ]
-    },
     {
       "id": "nba-2026-27-401909099",
       "competition": "nba",
@@ -44,7 +11,7 @@
       "venue": "crypto.com Arena",
       "city": "Los Angeles",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-13",
         "name": "Los Angeles Lakers",

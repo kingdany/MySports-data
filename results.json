@@ -1,6 +1,33 @@
 {
-  "generatedAt": "2026-12-25T21:01:06.624658+00:00",
+  "generatedAt": "2026-12-25T23:01:06.3202119+00:00",
   "events": [
+    {
+      "id": "nba-2026-27-401909098",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Celtics - Heat",
+      "session": "match",
+      "startsAt": "2026-12-25T19:30:00+00:00",
+      "venue": "TD Garden",
+      "city": "Boston",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-2",
+        "name": "Boston Celtics",
+        "shortName": "Celtics",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+      },
+      "awayTeam": {
+        "id": "espn-14",
+        "name": "Miami Heat",
+        "shortName": "Heat",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+      },
+      "homeScore": 131,
+      "awayScore": 85,
+      "videos": []
+    },
     {
       "id": "nba-2026-27-401909097",
       "competition": "nba",
@@ -26,7 +53,16 @@
       },
       "homeScore": 91,
       "awayScore": 93,
-      "videos": []
+      "videos": [
+        {
+          "videoId": "F_RKcPuxrqE",
+          "title": "NBA Christmas Day, Knicks-Spurs 91-93: gli highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/F_RKcPuxrqE/hqdefault.jpg",
+          "publishedAt": "2026-12-25T21:32:37+00:00",
+          "source": "Sky Sport",
+          "duration": "2:01"
+        }
+      ]
     },
     {
       "id": "nba-2026-27-401910186",

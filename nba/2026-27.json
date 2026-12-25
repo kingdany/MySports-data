@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-25T21:01:06.624658+00:00",
+  "generatedAt": "2026-12-25T23:01:06.3202119+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -12587,7 +12587,16 @@
       },
       "homeScore": 91,
       "awayScore": 93,
-      "videos": []
+      "videos": [
+        {
+          "videoId": "F_RKcPuxrqE",
+          "title": "NBA Christmas Day, Knicks-Spurs 91-93: gli highlights",
+          "thumbnailUrl": "https://i.ytimg.com/vi/F_RKcPuxrqE/hqdefault.jpg",
+          "publishedAt": "2026-12-25T21:32:37+00:00",
+          "source": "Sky Sport",
+          "duration": "2:01"
+        }
+      ]
     },
     {
       "id": "nba-2026-27-401909098",
@@ -12599,7 +12608,7 @@
       "venue": "TD Garden",
       "city": "Boston",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-2",
         "name": "Boston Celtics",
@@ -12612,15 +12621,9 @@
         "shortName": "Heat",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
       },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "Sky Sport Uno"
-        },
-        {
-          "name": "Sky Sport Basket"
-        }
-      ]
+      "homeScore": 131,
+      "awayScore": 85,
+      "videos": []
     },
     {
       "id": "nba-2026-27-401909099",
@@ -12632,7 +12635,7 @@
       "venue": "crypto.com Arena",
       "city": "Los Angeles",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-13",
         "name": "Los Angeles Lakers",
@@ -32100,9 +32103,9 @@
           "pos": 1,
           "posText": "1",
           "name": "Celtics",
-          "points": 0.733,
-          "wins": 22,
-          "played": 30,
+          "points": 0.742,
+          "wins": 23,
+          "played": 31,
           "losses": 8,
           "zone": "nba_playoffs",
           "group": "Conference Est"
@@ -32111,10 +32114,10 @@
           "pos": 2,
           "posText": "2",
           "name": "Heat",
-          "points": 0.667,
+          "points": 0.645,
           "wins": 20,
-          "played": 30,
-          "losses": 10,
+          "played": 31,
+          "losses": 11,
           "zone": "nba_playoffs",
           "group": "Conference Est"
         },
