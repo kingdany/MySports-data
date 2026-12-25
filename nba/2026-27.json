@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-25T19:01:07.2837133+00:00",
+  "generatedAt": "2026-12-25T21:01:06.624658+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -12572,7 +12572,7 @@
       "venue": "Madison Square Garden",
       "city": "New York",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-18",
         "name": "New York Knicks",
@@ -12585,15 +12585,9 @@
         "shortName": "Spurs",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
       },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "Sky Sport Uno"
-        },
-        {
-          "name": "Sky Sport Basket"
-        }
-      ]
+      "homeScore": 91,
+      "awayScore": 93,
+      "videos": []
     },
     {
       "id": "nba-2026-27-401909098",
@@ -12605,7 +12599,7 @@
       "venue": "TD Garden",
       "city": "Boston",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-2",
         "name": "Boston Celtics",
@@ -32172,10 +32166,10 @@
           "pos": 7,
           "posText": "7",
           "name": "Knicks",
-          "points": 0.5,
+          "points": 0.484,
           "wins": 15,
-          "played": 30,
-          "losses": 15,
+          "played": 31,
+          "losses": 16,
           "zone": "play_in",
           "group": "Conference Est"
         },
@@ -32266,9 +32260,9 @@
           "pos": 1,
           "posText": "1",
           "name": "Spurs",
-          "points": 0.812,
-          "wins": 26,
-          "played": 32,
+          "points": 0.818,
+          "wins": 27,
+          "played": 33,
           "losses": 6,
           "zone": "nba_playoffs",
           "group": "Conference Ovest"
