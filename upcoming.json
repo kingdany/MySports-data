@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T13:01:14.0117656+00:00",
+  "generatedAt": "2026-12-26T15:01:02.831243+00:00",
   "events": [
     {
       "id": "nba-2026-27-401910187",
@@ -3425,6 +3425,34 @@
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
       },
       "videos": []
+    },
+    {
+      "id": "serie-a-2026-27-558452",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 19,
+      "title": "Monza - Frosinone",
+      "session": "match",
+      "startsAt": "2027-01-09T14:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "5911",
+        "name": "AC Monza",
+        "shortName": "Monza",
+        "logoUrl": "https://crests.football-data.org/5911.png"
+      },
+      "awayTeam": {
+        "id": "470",
+        "name": "Frosinone Calcio",
+        "shortName": "Frosinone",
+        "logoUrl": "https://crests.football-data.org/470.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
     }
   ]
 }
