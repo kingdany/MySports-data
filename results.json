@@ -1,6 +1,33 @@
 {
-  "generatedAt": "2026-12-25T23:01:06.3202119+00:00",
+  "generatedAt": "2026-12-26T03:00:52.9421143+00:00",
   "events": [
+    {
+      "id": "nba-2026-27-401909099",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Lakers - 76ers",
+      "session": "match",
+      "startsAt": "2026-12-25T22:00:00+00:00",
+      "venue": "crypto.com Arena",
+      "city": "Los Angeles",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-13",
+        "name": "Los Angeles Lakers",
+        "shortName": "Lakers",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+      },
+      "awayTeam": {
+        "id": "espn-20",
+        "name": "Philadelphia 76ers",
+        "shortName": "76ers",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+      },
+      "homeScore": 104,
+      "awayScore": 126,
+      "videos": []
+    },
     {
       "id": "nba-2026-27-401909098",
       "competition": "nba",
@@ -16672,43 +16699,6 @@
         }
       ],
       "posterUrl": "https://en.wikipedia.org/wiki/Special:FilePath/WWE_Wrestlepalooza_2026_Poster.jpeg"
-    },
-    {
-      "id": "nba-2026-27-401909456",
-      "competition": "nba",
-      "season": "2026-27",
-      "stage": "cup_final",
-      "title": "Celtics - Spurs",
-      "session": "match",
-      "startsAt": "2026-12-12T01:00:00+00:00",
-      "venue": "Hinkle Fieldhouse",
-      "city": "Indianapolis",
-      "country": "Stati Uniti",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-2",
-        "name": "Boston Celtics",
-        "shortName": "Celtics",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
-      },
-      "awayTeam": {
-        "id": "espn-24",
-        "name": "San Antonio Spurs",
-        "shortName": "Spurs",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
-      },
-      "homeScore": 94,
-      "awayScore": 84,
-      "videos": [
-        {
-          "videoId": "Ee1dDVs5TBE",
-          "title": "NBA Cup Final, Boston Celtics-San Antonio Spurs | Highlights",
-          "thumbnailUrl": "https://i.ytimg.com/vi/Ee1dDVs5TBE/hqdefault.jpg",
-          "publishedAt": "2026-12-12T06:13:56+00:00",
-          "source": "Prime Video",
-          "duration": "4:58"
-        }
-      ]
     }
   ]
 }

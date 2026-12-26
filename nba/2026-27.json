@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-25T23:01:06.3202119+00:00",
+  "generatedAt": "2026-12-26T03:00:52.9421143+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -12635,7 +12635,7 @@
       "venue": "crypto.com Arena",
       "city": "Los Angeles",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-13",
         "name": "Los Angeles Lakers",
@@ -12648,15 +12648,9 @@
         "shortName": "76ers",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
       },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "Sky Sport Uno"
-        },
-        {
-          "name": "Sky Sport Basket"
-        }
-      ]
+      "homeScore": 104,
+      "awayScore": 126,
+      "videos": []
     },
     {
       "id": "nba-2026-27-401909100",
@@ -12668,7 +12662,7 @@
       "venue": "Target Center",
       "city": "Minneapolis",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-16",
         "name": "Minnesota Timberwolves",
@@ -14592,7 +14586,15 @@
         "shortName": "Bulls",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
       },
-      "videos": []
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport Uno"
+        },
+        {
+          "name": "Sky Sport Basket"
+        }
+      ]
     },
     {
       "id": "nba-2026-27-401910260",
@@ -32113,7 +32115,7 @@
         {
           "pos": 2,
           "posText": "2",
-          "name": "Heat",
+          "name": "76ers",
           "points": 0.645,
           "wins": 20,
           "played": 31,
@@ -32124,10 +32126,10 @@
         {
           "pos": 3,
           "posText": "3",
-          "name": "76ers",
-          "points": 0.633,
-          "wins": 19,
-          "played": 30,
+          "name": "Heat",
+          "points": 0.645,
+          "wins": 20,
+          "played": 31,
           "losses": 11,
           "zone": "nba_playoffs",
           "group": "Conference Est"
@@ -32274,10 +32276,10 @@
           "pos": 2,
           "posText": "2",
           "name": "Lakers",
-          "points": 0.767,
+          "points": 0.742,
           "wins": 23,
-          "played": 30,
-          "losses": 7,
+          "played": 31,
+          "losses": 8,
           "zone": "nba_playoffs",
           "group": "Conference Ovest"
         },
