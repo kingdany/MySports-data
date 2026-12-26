@@ -1,31 +1,6 @@
 {
-  "generatedAt": "2026-12-26T19:01:09.6507568+00:00",
+  "generatedAt": "2026-12-26T21:01:12.5407507+00:00",
   "events": [
-    {
-      "id": "nba-2026-27-401910187",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Wizards - Trail Blazers",
-      "session": "match",
-      "startsAt": "2026-12-26T18:00:00+00:00",
-      "venue": "Capital One Arena",
-      "city": "Washington",
-      "country": "Stati Uniti",
-      "status": "live",
-      "homeTeam": {
-        "id": "espn-27",
-        "name": "Washington Wizards",
-        "shortName": "Wizards",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
-      },
-      "awayTeam": {
-        "id": "espn-22",
-        "name": "Portland Trail Blazers",
-        "shortName": "Trail Blazers",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
-      },
-      "videos": []
-    },
     {
       "id": "nba-2026-27-401910188",
       "competition": "nba",
@@ -36,7 +11,7 @@
       "venue": "State Farm Arena",
       "city": "Atlanta",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-1",
         "name": "Atlanta Hawks",
@@ -2379,6 +2354,12 @@
       "videos": [],
       "broadcasts": [
         {
+          "name": "Sky Sport Uno"
+        },
+        {
+          "name": "Sky Sport Calcio"
+        },
+        {
           "name": "DAZN"
         }
       ]
@@ -3477,6 +3458,34 @@
         "name": "AC Milan",
         "shortName": "Milan",
         "logoUrl": "https://crests.football-data.org/98.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-2026-27-558455",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 19,
+      "title": "Bologna - Genoa",
+      "session": "match",
+      "startsAt": "2027-01-09T19:45:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "103",
+        "name": "Bologna FC 1909",
+        "shortName": "Bologna",
+        "logoUrl": "https://crests.football-data.org/103.png"
+      },
+      "awayTeam": {
+        "id": "107",
+        "name": "Genoa CFC",
+        "shortName": "Genoa",
+        "logoUrl": "https://crests.football-data.org/107.png"
       },
       "videos": [],
       "broadcasts": [

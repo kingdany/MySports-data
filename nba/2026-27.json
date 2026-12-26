@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-26T19:01:09.6507568+00:00",
+  "generatedAt": "2026-12-26T21:01:12.5407507+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -12716,7 +12716,7 @@
       "venue": "Capital One Arena",
       "city": "Washington",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-27",
         "name": "Washington Wizards",
@@ -12729,6 +12729,8 @@
         "shortName": "Trail Blazers",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
       },
+      "homeScore": 123,
+      "awayScore": 113,
       "videos": []
     },
     {
@@ -12741,7 +12743,7 @@
       "venue": "State Farm Arena",
       "city": "Atlanta",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-1",
         "name": "Atlanta Hawks",
@@ -32222,21 +32224,21 @@
         {
           "pos": 13,
           "posText": "13",
-          "name": "Nets",
-          "points": 0.367,
-          "wins": 11,
-          "played": 30,
-          "losses": 19,
+          "name": "Wizards",
+          "points": 0.375,
+          "wins": 12,
+          "played": 32,
+          "losses": 20,
           "group": "Conference Est"
         },
         {
           "pos": 14,
           "posText": "14",
-          "name": "Wizards",
-          "points": 0.355,
+          "name": "Nets",
+          "points": 0.367,
           "wins": 11,
-          "played": 31,
-          "losses": 20,
+          "played": 30,
+          "losses": 19,
           "group": "Conference Est"
         },
         {
@@ -32330,10 +32332,10 @@
           "pos": 8,
           "posText": "8",
           "name": "Trail Blazers",
-          "points": 0.567,
+          "points": 0.548,
           "wins": 17,
-          "played": 30,
-          "losses": 13,
+          "played": 31,
+          "losses": 14,
           "zone": "play_in",
           "group": "Conference Ovest"
         },
