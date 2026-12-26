@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T15:01:02.831243+00:00",
+  "generatedAt": "2026-12-26T17:01:18.9617367+00:00",
   "events": [
     {
       "id": "nba-2026-27-401910187",
@@ -3446,6 +3446,34 @@
         "name": "Frosinone Calcio",
         "shortName": "Frosinone",
         "logoUrl": "https://crests.football-data.org/470.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-2026-27-558458",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 19,
+      "title": "Roma - Milan",
+      "session": "match",
+      "startsAt": "2027-01-09T17:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "100",
+        "name": "AS Roma",
+        "shortName": "Roma",
+        "logoUrl": "https://crests.football-data.org/100.png"
+      },
+      "awayTeam": {
+        "id": "98",
+        "name": "AC Milan",
+        "shortName": "Milan",
+        "logoUrl": "https://crests.football-data.org/98.png"
       },
       "videos": [],
       "broadcasts": [
