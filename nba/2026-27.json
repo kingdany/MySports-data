@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-26T21:01:12.5407507+00:00",
+  "generatedAt": "2026-12-26T23:01:13.412504+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -12743,7 +12743,7 @@
       "venue": "State Farm Arena",
       "city": "Atlanta",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-1",
         "name": "Atlanta Hawks",
@@ -12756,6 +12756,8 @@
         "shortName": "Hornets",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
       },
+      "homeScore": 107,
+      "awayScore": 111,
       "videos": []
     },
     {
@@ -12768,7 +12770,7 @@
       "venue": "Delta Center",
       "city": "Salt Lake City",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-26",
         "name": "Utah Jazz",
@@ -32128,10 +32130,10 @@
           "pos": 4,
           "posText": "4",
           "name": "Hawks",
-          "points": 0.621,
+          "points": 0.6,
           "wins": 18,
-          "played": 29,
-          "losses": 11,
+          "played": 30,
+          "losses": 12,
           "zone": "nba_playoffs",
           "group": "Conference Est"
         },
@@ -32215,9 +32217,9 @@
           "pos": 12,
           "posText": "12",
           "name": "Hornets",
-          "points": 0.379,
-          "wins": 11,
-          "played": 29,
+          "points": 0.4,
+          "wins": 12,
+          "played": 30,
           "losses": 18,
           "group": "Conference Est"
         },

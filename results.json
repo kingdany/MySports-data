@@ -1,6 +1,33 @@
 {
-  "generatedAt": "2026-12-26T21:01:12.5407507+00:00",
+  "generatedAt": "2026-12-26T23:01:13.412504+00:00",
   "events": [
+    {
+      "id": "nba-2026-27-401910188",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Hawks - Hornets",
+      "session": "match",
+      "startsAt": "2026-12-26T20:30:00+00:00",
+      "venue": "State Farm Arena",
+      "city": "Atlanta",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1",
+        "name": "Atlanta Hawks",
+        "shortName": "Hawks",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+      },
+      "awayTeam": {
+        "id": "espn-30",
+        "name": "Charlotte Hornets",
+        "shortName": "Hornets",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+      },
+      "homeScore": 107,
+      "awayScore": 111,
+      "videos": []
+    },
     {
       "id": "nba-2026-27-401910187",
       "competition": "nba",
@@ -15395,33 +15422,6 @@
       },
       "homeScore": 90,
       "awayScore": 96,
-      "videos": []
-    },
-    {
-      "id": "nba-2026-27-401910090",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Grizzlies - Bucks",
-      "session": "match",
-      "startsAt": "2026-12-12T22:00:00+00:00",
-      "venue": "FedExForum",
-      "city": "Memphis",
-      "country": "Stati Uniti",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-29",
-        "name": "Memphis Grizzlies",
-        "shortName": "Grizzlies",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
-      },
-      "awayTeam": {
-        "id": "espn-15",
-        "name": "Milwaukee Bucks",
-        "shortName": "Bucks",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
-      },
-      "homeScore": 136,
-      "awayScore": 103,
       "videos": []
     }
   ]

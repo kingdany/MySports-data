@@ -1,31 +1,6 @@
 {
-  "generatedAt": "2026-12-26T21:01:12.5407507+00:00",
+  "generatedAt": "2026-12-26T23:01:13.412504+00:00",
   "events": [
-    {
-      "id": "nba-2026-27-401910188",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Hawks - Hornets",
-      "session": "match",
-      "startsAt": "2026-12-26T20:30:00+00:00",
-      "venue": "State Farm Arena",
-      "city": "Atlanta",
-      "country": "Stati Uniti",
-      "status": "live",
-      "homeTeam": {
-        "id": "espn-1",
-        "name": "Atlanta Hawks",
-        "shortName": "Hawks",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
-      },
-      "awayTeam": {
-        "id": "espn-30",
-        "name": "Charlotte Hornets",
-        "shortName": "Hornets",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
-      },
-      "videos": []
-    },
     {
       "id": "nba-2026-27-401910189",
       "competition": "nba",
@@ -36,7 +11,7 @@
       "venue": "Delta Center",
       "city": "Salt Lake City",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-26",
         "name": "Utah Jazz",
@@ -3493,6 +3468,56 @@
           "name": "DAZN"
         }
       ]
+    },
+    {
+      "id": "nba-2026-27-401910299",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Cavaliers - Nuggets",
+      "session": "match",
+      "startsAt": "2027-01-09T22:00:00+00:00",
+      "venue": "Rocket Arena",
+      "city": "Cleveland",
+      "country": "Stati Uniti",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-5",
+        "name": "Cleveland Cavaliers",
+        "shortName": "Cavaliers",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+      },
+      "awayTeam": {
+        "id": "espn-7",
+        "name": "Denver Nuggets",
+        "shortName": "Nuggets",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910300",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Nets - Rockets",
+      "session": "match",
+      "startsAt": "2027-01-09T23:00:00+00:00",
+      "venue": "Barclays Center",
+      "city": "Brooklyn",
+      "country": "Stati Uniti",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-17",
+        "name": "Brooklyn Nets",
+        "shortName": "Nets",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
+      },
+      "awayTeam": {
+        "id": "espn-10",
+        "name": "Houston Rockets",
+        "shortName": "Rockets",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+      },
+      "videos": []
     }
   ]
 }
