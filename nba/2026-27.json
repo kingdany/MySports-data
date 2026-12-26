@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-26T03:00:52.9421143+00:00",
+  "generatedAt": "2026-12-26T07:01:03.0768874+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -12662,7 +12662,7 @@
       "venue": "Target Center",
       "city": "Minneapolis",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-16",
         "name": "Minnesota Timberwolves",
@@ -12675,15 +12675,9 @@
         "shortName": "Thunder",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
       },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "Sky Sport Uno"
-        },
-        {
-          "name": "Sky Sport Basket"
-        }
-      ]
+      "homeScore": 107,
+      "awayScore": 114,
+      "videos": []
     },
     {
       "id": "nba-2026-27-401909101",
@@ -12695,7 +12689,7 @@
       "venue": "Chase Center",
       "city": "San Francisco",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-9",
         "name": "Golden State Warriors",
@@ -12708,15 +12702,9 @@
         "shortName": "Nuggets",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
       },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "Sky Sport Uno"
-        },
-        {
-          "name": "Sky Sport Basket"
-        }
-      ]
+      "homeScore": 108,
+      "awayScore": 116,
+      "videos": []
     },
     {
       "id": "nba-2026-27-401910187",
@@ -32298,10 +32286,10 @@
           "pos": 4,
           "posText": "4",
           "name": "Timberwolves",
-          "points": 0.677,
+          "points": 0.656,
           "wins": 21,
-          "played": 31,
-          "losses": 10,
+          "played": 32,
+          "losses": 11,
           "zone": "nba_playoffs",
           "group": "Conference Ovest"
         },
@@ -32331,9 +32319,9 @@
           "pos": 7,
           "posText": "7",
           "name": "Nuggets",
-          "points": 0.571,
-          "wins": 16,
-          "played": 28,
+          "points": 0.586,
+          "wins": 17,
+          "played": 29,
           "losses": 12,
           "zone": "play_in",
           "group": "Conference Ovest"
@@ -32353,9 +32341,9 @@
           "pos": 9,
           "posText": "9",
           "name": "Thunder",
-          "points": 0.533,
-          "wins": 16,
-          "played": 30,
+          "points": 0.548,
+          "wins": 17,
+          "played": 31,
           "losses": 14,
           "zone": "play_in",
           "group": "Conference Ovest"
@@ -32363,7 +32351,7 @@
         {
           "pos": 10,
           "posText": "10",
-          "name": "Warriors",
+          "name": "Suns",
           "points": 0.5,
           "wins": 15,
           "played": 30,
@@ -32374,11 +32362,11 @@
         {
           "pos": 11,
           "posText": "11",
-          "name": "Suns",
-          "points": 0.5,
+          "name": "Warriors",
+          "points": 0.484,
           "wins": 15,
-          "played": 30,
-          "losses": 15,
+          "played": 31,
+          "losses": 16,
           "group": "Conference Ovest"
         },
         {

@@ -1,6 +1,60 @@
 {
-  "generatedAt": "2026-12-26T03:00:52.9421143+00:00",
+  "generatedAt": "2026-12-26T07:01:03.0768874+00:00",
   "events": [
+    {
+      "id": "nba-2026-27-401909101",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Warriors - Nuggets",
+      "session": "match",
+      "startsAt": "2026-12-26T03:30:00+00:00",
+      "venue": "Chase Center",
+      "city": "San Francisco",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-9",
+        "name": "Golden State Warriors",
+        "shortName": "Warriors",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+      },
+      "awayTeam": {
+        "id": "espn-7",
+        "name": "Denver Nuggets",
+        "shortName": "Nuggets",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+      },
+      "homeScore": 108,
+      "awayScore": 116,
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401909100",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Timberwolves - Thunder",
+      "session": "match",
+      "startsAt": "2026-12-26T01:00:00+00:00",
+      "venue": "Target Center",
+      "city": "Minneapolis",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-16",
+        "name": "Minnesota Timberwolves",
+        "shortName": "Timberwolves",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+      },
+      "awayTeam": {
+        "id": "espn-25",
+        "name": "Oklahoma City Thunder",
+        "shortName": "Thunder",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+      },
+      "homeScore": 107,
+      "awayScore": 114,
+      "videos": []
+    },
     {
       "id": "nba-2026-27-401909099",
       "competition": "nba",
