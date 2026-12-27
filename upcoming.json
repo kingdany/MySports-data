@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:01:05.1930458+00:00",
+  "generatedAt": "2026-12-27T21:01:01.9956661+00:00",
   "events": [
     {
       "id": "nba-2026-27-401910195",
@@ -11,7 +11,7 @@
       "venue": "Toyota Center (Houston)",
       "city": "Houston",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-10",
         "name": "Houston Rockets",
@@ -3593,6 +3593,59 @@
           "name": "DAZN"
         }
       ]
+    },
+    {
+      "id": "serie-a-2026-27-558453",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 19,
+      "title": "Inter - Juventus",
+      "session": "match",
+      "startsAt": "2027-01-10T19:45:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "108",
+        "name": "FC Internazionale Milano",
+        "shortName": "Inter",
+        "logoUrl": "https://crests.football-data.org/108.png"
+      },
+      "awayTeam": {
+        "id": "109",
+        "name": "Juventus FC",
+        "shortName": "Juventus",
+        "logoUrl": "https://crests.football-data.org/109.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
+    },
+    {
+      "id": "nba-2026-27-401910305",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Hawks - Spurs",
+      "session": "match",
+      "startsAt": "2027-01-10T20:00:00+00:00",
+      "venue": "State Farm Arena",
+      "city": "Atlanta",
+      "country": "Stati Uniti",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-1",
+        "name": "Atlanta Hawks",
+        "shortName": "Hawks",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+      },
+      "awayTeam": {
+        "id": "espn-24",
+        "name": "San Antonio Spurs",
+        "shortName": "Spurs",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+      },
+      "videos": []
     }
   ]
 }
