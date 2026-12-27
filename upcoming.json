@@ -1,81 +1,6 @@
 {
-  "generatedAt": "2026-12-27T03:01:15.0091596+00:00",
+  "generatedAt": "2026-12-27T07:01:13.4378151+00:00",
   "events": [
-    {
-      "id": "nba-2026-27-401910192",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Bulls - Pistons",
-      "session": "match",
-      "startsAt": "2026-12-27T01:00:00+00:00",
-      "venue": "United Center",
-      "city": "Chicago",
-      "country": "Stati Uniti",
-      "status": "live",
-      "homeTeam": {
-        "id": "espn-4",
-        "name": "Chicago Bulls",
-        "shortName": "Bulls",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
-      },
-      "awayTeam": {
-        "id": "espn-8",
-        "name": "Detroit Pistons",
-        "shortName": "Pistons",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
-      },
-      "videos": []
-    },
-    {
-      "id": "nba-2026-27-401910193",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Mavericks - Suns",
-      "session": "match",
-      "startsAt": "2026-12-27T01:00:00+00:00",
-      "venue": "American Airlines Center",
-      "city": "Dallas",
-      "country": "Stati Uniti",
-      "status": "live",
-      "homeTeam": {
-        "id": "espn-6",
-        "name": "Dallas Mavericks",
-        "shortName": "Mavericks",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
-      },
-      "awayTeam": {
-        "id": "espn-21",
-        "name": "Phoenix Suns",
-        "shortName": "Suns",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
-      },
-      "videos": []
-    },
-    {
-      "id": "nba-2026-27-401910194",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Clippers - Grizzlies",
-      "session": "match",
-      "startsAt": "2026-12-27T03:30:00+00:00",
-      "venue": "Intuit Dome",
-      "city": "Inglewood",
-      "country": "Stati Uniti",
-      "status": "scheduled",
-      "homeTeam": {
-        "id": "espn-12",
-        "name": "LA Clippers",
-        "shortName": "Clippers",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
-      },
-      "awayTeam": {
-        "id": "espn-29",
-        "name": "Memphis Grizzlies",
-        "shortName": "Grizzlies",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
-      },
-      "videos": []
-    },
     {
       "id": "nba-2026-27-401910195",
       "competition": "nba",
@@ -3526,6 +3451,31 @@
         "name": "Charlotte Hornets",
         "shortName": "Hornets",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910304",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Clippers - Celtics",
+      "session": "match",
+      "startsAt": "2027-01-10T03:30:00+00:00",
+      "venue": "Intuit Dome",
+      "city": "Inglewood",
+      "country": "Stati Uniti",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-12",
+        "name": "LA Clippers",
+        "shortName": "Clippers",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+      },
+      "awayTeam": {
+        "id": "espn-2",
+        "name": "Boston Celtics",
+        "shortName": "Celtics",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
       },
       "videos": []
     }

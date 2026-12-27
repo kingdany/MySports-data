@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-27T03:01:15.0091596+00:00",
+  "generatedAt": "2026-12-27T07:01:13.4378151+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -12851,7 +12851,7 @@
       "venue": "United Center",
       "city": "Chicago",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-4",
         "name": "Chicago Bulls",
@@ -12864,6 +12864,8 @@
         "shortName": "Pistons",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
       },
+      "homeScore": 106,
+      "awayScore": 115,
       "videos": []
     },
     {
@@ -12876,7 +12878,7 @@
       "venue": "American Airlines Center",
       "city": "Dallas",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-6",
         "name": "Dallas Mavericks",
@@ -12889,6 +12891,8 @@
         "shortName": "Suns",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
       },
+      "homeScore": 117,
+      "awayScore": 109,
       "videos": []
     },
     {
@@ -12901,7 +12905,7 @@
       "venue": "Intuit Dome",
       "city": "Inglewood",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-12",
         "name": "LA Clippers",
@@ -12914,6 +12918,8 @@
         "shortName": "Grizzlies",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
       },
+      "homeScore": 100,
+      "awayScore": 122,
       "videos": []
     },
     {
@@ -32157,9 +32163,9 @@
           "pos": 5,
           "posText": "5",
           "name": "Pistons",
-          "points": 0.567,
-          "wins": 17,
-          "played": 30,
+          "points": 0.581,
+          "wins": 18,
+          "played": 31,
           "losses": 13,
           "zone": "nba_playoffs",
           "group": "Conference Est"
@@ -32212,10 +32218,10 @@
           "pos": 10,
           "posText": "10",
           "name": "Bulls",
-          "points": 0.433,
+          "points": 0.419,
           "wins": 13,
-          "played": 30,
-          "losses": 17,
+          "played": 31,
+          "losses": 18,
           "zone": "play_in",
           "group": "Conference Est"
         },
@@ -32305,10 +32311,10 @@
         {
           "pos": 4,
           "posText": "4",
-          "name": "Timberwolves",
-          "points": 0.656,
-          "wins": 21,
-          "played": 32,
+          "name": "Grizzlies",
+          "points": 0.667,
+          "wins": 22,
+          "played": 33,
           "losses": 11,
           "zone": "nba_playoffs",
           "group": "Conference Ovest"
@@ -32316,7 +32322,7 @@
         {
           "pos": 5,
           "posText": "5",
-          "name": "Grizzlies",
+          "name": "Timberwolves",
           "points": 0.656,
           "wins": 21,
           "played": 32,
@@ -32328,9 +32334,9 @@
           "pos": 6,
           "posText": "6",
           "name": "Mavericks",
-          "points": 0.621,
-          "wins": 18,
-          "played": 29,
+          "points": 0.633,
+          "wins": 19,
+          "played": 30,
           "losses": 11,
           "zone": "nba_playoffs",
           "group": "Conference Ovest"
@@ -32371,18 +32377,18 @@
         {
           "pos": 10,
           "posText": "10",
-          "name": "Suns",
-          "points": 0.5,
+          "name": "Warriors",
+          "points": 0.484,
           "wins": 15,
-          "played": 30,
-          "losses": 15,
+          "played": 31,
+          "losses": 16,
           "zone": "play_in",
           "group": "Conference Ovest"
         },
         {
           "pos": 11,
           "posText": "11",
-          "name": "Warriors",
+          "name": "Suns",
           "points": 0.484,
           "wins": 15,
           "played": 31,
@@ -32413,10 +32419,10 @@
           "pos": 14,
           "posText": "14",
           "name": "Clippers",
-          "points": 0.207,
+          "points": 0.2,
           "wins": 6,
-          "played": 29,
-          "losses": 23,
+          "played": 30,
+          "losses": 24,
           "group": "Conference Ovest"
         },
         {

@@ -1,6 +1,87 @@
 {
-  "generatedAt": "2026-12-27T03:01:15.0091596+00:00",
+  "generatedAt": "2026-12-27T07:01:13.4378151+00:00",
   "events": [
+    {
+      "id": "nba-2026-27-401910194",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Clippers - Grizzlies",
+      "session": "match",
+      "startsAt": "2026-12-27T03:30:00+00:00",
+      "venue": "Intuit Dome",
+      "city": "Inglewood",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-12",
+        "name": "LA Clippers",
+        "shortName": "Clippers",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+      },
+      "awayTeam": {
+        "id": "espn-29",
+        "name": "Memphis Grizzlies",
+        "shortName": "Grizzlies",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+      },
+      "homeScore": 100,
+      "awayScore": 122,
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910192",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Bulls - Pistons",
+      "session": "match",
+      "startsAt": "2026-12-27T01:00:00+00:00",
+      "venue": "United Center",
+      "city": "Chicago",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-4",
+        "name": "Chicago Bulls",
+        "shortName": "Bulls",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+      },
+      "awayTeam": {
+        "id": "espn-8",
+        "name": "Detroit Pistons",
+        "shortName": "Pistons",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+      },
+      "homeScore": 106,
+      "awayScore": 115,
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910193",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Mavericks - Suns",
+      "session": "match",
+      "startsAt": "2026-12-27T01:00:00+00:00",
+      "venue": "American Airlines Center",
+      "city": "Dallas",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-6",
+        "name": "Dallas Mavericks",
+        "shortName": "Mavericks",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
+      },
+      "awayTeam": {
+        "id": "espn-21",
+        "name": "Phoenix Suns",
+        "shortName": "Suns",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+      },
+      "homeScore": 117,
+      "awayScore": 109,
+      "videos": []
+    },
     {
       "id": "nba-2026-27-401910191",
       "competition": "nba",
