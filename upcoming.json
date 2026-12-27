@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:01:02.4864663+00:00",
+  "generatedAt": "2026-12-27T17:01:03.1913621+00:00",
   "events": [
     {
       "id": "nba-2026-27-401910195",
@@ -3558,6 +3558,34 @@
         "name": "Venezia FC",
         "shortName": "Venezia",
         "logoUrl": "https://crests.football-data.org/454.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-2026-27-558451",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 19,
+      "title": "Torino - Atalanta",
+      "session": "match",
+      "startsAt": "2027-01-10T17:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "586",
+        "name": "Torino FC",
+        "shortName": "Torino",
+        "logoUrl": "https://crests.football-data.org/586.png"
+      },
+      "awayTeam": {
+        "id": "102",
+        "name": "Atalanta BC",
+        "shortName": "Atalanta",
+        "logoUrl": "https://crests.football-data.org/102.png"
       },
       "videos": [],
       "broadcasts": [
