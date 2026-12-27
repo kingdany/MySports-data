@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:01:22.0995312+00:00",
+  "generatedAt": "2026-12-27T15:01:02.4864663+00:00",
   "events": [
     {
       "id": "nba-2026-27-401910195",
@@ -2476,6 +2476,9 @@
       "videos": [],
       "broadcasts": [
         {
+          "name": "Sky Sport Calcio"
+        },
+        {
           "name": "DAZN"
         }
       ]
@@ -3499,6 +3502,62 @@
         "name": "SS Lazio",
         "shortName": "Lazio",
         "logoUrl": "https://crests.football-data.org/110.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-2026-27-558449",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 19,
+      "title": "Fiorentina - Lecce",
+      "session": "match",
+      "startsAt": "2027-01-10T14:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "99",
+        "name": "ACF Fiorentina",
+        "shortName": "Fiorentina",
+        "logoUrl": "https://crests.football-data.org/99.png"
+      },
+      "awayTeam": {
+        "id": "5890",
+        "name": "US Lecce",
+        "shortName": "Lecce",
+        "logoUrl": "https://crests.football-data.org/5890.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-2026-27-558454",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 19,
+      "title": "Parma - Venezia",
+      "session": "match",
+      "startsAt": "2027-01-10T14:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "112",
+        "name": "Parma Calcio 1913",
+        "shortName": "Parma",
+        "logoUrl": "https://crests.football-data.org/112.png"
+      },
+      "awayTeam": {
+        "id": "454",
+        "name": "Venezia FC",
+        "shortName": "Venezia",
+        "logoUrl": "https://crests.football-data.org/454.png"
       },
       "videos": [],
       "broadcasts": [
