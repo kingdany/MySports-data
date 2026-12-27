@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T11:01:06.7977039+00:00",
+  "generatedAt": "2026-12-27T13:01:22.0995312+00:00",
   "events": [
     {
       "id": "nba-2026-27-401910195",
@@ -3478,6 +3478,34 @@
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
       },
       "videos": []
+    },
+    {
+      "id": "serie-a-2026-27-558457",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 19,
+      "title": "Como - Lazio",
+      "session": "match",
+      "startsAt": "2027-01-10T11:30:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "7397",
+        "name": "Como 1907",
+        "shortName": "Como",
+        "logoUrl": "https://crests.football-data.org/7397.png"
+      },
+      "awayTeam": {
+        "id": "110",
+        "name": "SS Lazio",
+        "shortName": "Lazio",
+        "logoUrl": "https://crests.football-data.org/110.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
     }
   ]
 }
