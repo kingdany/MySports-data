@@ -1,6 +1,33 @@
 {
-  "generatedAt": "2026-12-27T21:01:01.9956661+00:00",
+  "generatedAt": "2026-12-27T23:01:09.3907024+00:00",
   "events": [
+    {
+      "id": "nba-2026-27-401910195",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Rockets - Thunder",
+      "session": "match",
+      "startsAt": "2026-12-27T20:30:00+00:00",
+      "venue": "Toyota Center (Houston)",
+      "city": "Houston",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-10",
+        "name": "Houston Rockets",
+        "shortName": "Rockets",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
+      },
+      "awayTeam": {
+        "id": "espn-25",
+        "name": "Oklahoma City Thunder",
+        "shortName": "Thunder",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+      },
+      "homeScore": 102,
+      "awayScore": 119,
+      "videos": []
+    },
     {
       "id": "nba-2026-27-401910194",
       "competition": "nba",
@@ -13898,60 +13925,6 @@
       },
       "homeScore": 111,
       "awayScore": 106,
-      "videos": []
-    },
-    {
-      "id": "nba-2026-27-401910101",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Bulls - Rockets",
-      "session": "match",
-      "startsAt": "2026-12-13T23:00:00+00:00",
-      "venue": "United Center",
-      "city": "Chicago",
-      "country": "Stati Uniti",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-4",
-        "name": "Chicago Bulls",
-        "shortName": "Bulls",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
-      },
-      "awayTeam": {
-        "id": "espn-10",
-        "name": "Houston Rockets",
-        "shortName": "Rockets",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
-      },
-      "homeScore": 115,
-      "awayScore": 107,
-      "videos": []
-    },
-    {
-      "id": "nba-2026-27-401910100",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Pacers - Pistons",
-      "session": "match",
-      "startsAt": "2026-12-13T22:00:00+00:00",
-      "venue": "Gainbridge Fieldhouse",
-      "city": "Indianapolis",
-      "country": "Stati Uniti",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-11",
-        "name": "Indiana Pacers",
-        "shortName": "Pacers",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
-      },
-      "awayTeam": {
-        "id": "espn-8",
-        "name": "Detroit Pistons",
-        "shortName": "Pistons",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
-      },
-      "homeScore": 122,
-      "awayScore": 108,
       "videos": []
     }
   ]

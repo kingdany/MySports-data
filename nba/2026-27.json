@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-27T21:01:01.9956661+00:00",
+  "generatedAt": "2026-12-27T23:01:09.3907024+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -12932,7 +12932,7 @@
       "venue": "Toyota Center (Houston)",
       "city": "Houston",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-10",
         "name": "Houston Rockets",
@@ -12945,6 +12945,8 @@
         "shortName": "Thunder",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
       },
+      "homeScore": 102,
+      "awayScore": 119,
       "videos": []
     },
     {
@@ -32301,10 +32303,10 @@
           "pos": 3,
           "posText": "3",
           "name": "Rockets",
-          "points": 0.733,
+          "points": 0.71,
           "wins": 22,
-          "played": 30,
-          "losses": 8,
+          "played": 31,
+          "losses": 9,
           "zone": "nba_playoffs",
           "group": "Conference Ovest"
         },
@@ -32355,10 +32357,10 @@
         {
           "pos": 8,
           "posText": "8",
-          "name": "Trail Blazers",
-          "points": 0.548,
-          "wins": 17,
-          "played": 31,
+          "name": "Thunder",
+          "points": 0.562,
+          "wins": 18,
+          "played": 32,
           "losses": 14,
           "zone": "play_in",
           "group": "Conference Ovest"
@@ -32366,7 +32368,7 @@
         {
           "pos": 9,
           "posText": "9",
-          "name": "Thunder",
+          "name": "Trail Blazers",
           "points": 0.548,
           "wins": 17,
           "played": 31,

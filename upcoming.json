@@ -1,31 +1,6 @@
 {
-  "generatedAt": "2026-12-27T21:01:01.9956661+00:00",
+  "generatedAt": "2026-12-27T23:01:09.3907024+00:00",
   "events": [
-    {
-      "id": "nba-2026-27-401910195",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Rockets - Thunder",
-      "session": "match",
-      "startsAt": "2026-12-27T20:30:00+00:00",
-      "venue": "Toyota Center (Houston)",
-      "city": "Houston",
-      "country": "Stati Uniti",
-      "status": "live",
-      "homeTeam": {
-        "id": "espn-10",
-        "name": "Houston Rockets",
-        "shortName": "Rockets",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
-      },
-      "awayTeam": {
-        "id": "espn-25",
-        "name": "Oklahoma City Thunder",
-        "shortName": "Thunder",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
-      },
-      "videos": []
-    },
     {
       "id": "nba-2026-27-401910196",
       "competition": "nba",
@@ -3644,6 +3619,131 @@
         "name": "San Antonio Spurs",
         "shortName": "Spurs",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910306",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Pistons - Jazz",
+      "session": "match",
+      "startsAt": "2027-01-10T23:00:00+00:00",
+      "venue": "Little Caesars Arena",
+      "city": "Detroit",
+      "country": "Stati Uniti",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-8",
+        "name": "Detroit Pistons",
+        "shortName": "Pistons",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+      },
+      "awayTeam": {
+        "id": "espn-26",
+        "name": "Utah Jazz",
+        "shortName": "Jazz",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910307",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Heat - Pelicans",
+      "session": "match",
+      "startsAt": "2027-01-10T23:00:00+00:00",
+      "venue": "Kaseya Center",
+      "city": "Miami",
+      "country": "Stati Uniti",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-14",
+        "name": "Miami Heat",
+        "shortName": "Heat",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+      },
+      "awayTeam": {
+        "id": "espn-3",
+        "name": "New Orleans Pelicans",
+        "shortName": "Pelicans",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910308",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Magic - Thunder",
+      "session": "match",
+      "startsAt": "2027-01-10T23:00:00+00:00",
+      "venue": "Kia Center",
+      "city": "Orlando",
+      "country": "Stati Uniti",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-19",
+        "name": "Orlando Magic",
+        "shortName": "Magic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+      },
+      "awayTeam": {
+        "id": "espn-25",
+        "name": "Oklahoma City Thunder",
+        "shortName": "Thunder",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910309",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Raptors - 76ers",
+      "session": "match",
+      "startsAt": "2027-01-10T23:00:00+00:00",
+      "venue": "Scotiabank Arena",
+      "city": "Toronto",
+      "country": "Canada",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-28",
+        "name": "Toronto Raptors",
+        "shortName": "Raptors",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+      },
+      "awayTeam": {
+        "id": "espn-20",
+        "name": "Philadelphia 76ers",
+        "shortName": "76ers",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910310",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Grizzlies - Mavericks",
+      "session": "match",
+      "startsAt": "2027-01-10T23:00:00+00:00",
+      "venue": "FedExForum",
+      "city": "Memphis",
+      "country": "Stati Uniti",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-29",
+        "name": "Memphis Grizzlies",
+        "shortName": "Grizzlies",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+      },
+      "awayTeam": {
+        "id": "espn-6",
+        "name": "Dallas Mavericks",
+        "shortName": "Mavericks",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
       },
       "videos": []
     }
