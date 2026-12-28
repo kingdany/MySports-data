@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T19:01:13.4997899+00:00",
+  "generatedAt": "2026-12-28T21:01:01.8881962+00:00",
   "events": [
     {
       "id": "nba-2026-27-401910207",
@@ -3547,6 +3547,34 @@
         "name": "US Sassuolo Calcio",
         "shortName": "Sassuolo",
         "logoUrl": "https://crests.football-data.org/471.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-2026-27-558450",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 19,
+      "title": "Udinese - Napoli",
+      "session": "match",
+      "startsAt": "2027-01-11T19:45:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "115",
+        "name": "Udinese Calcio",
+        "shortName": "Udinese",
+        "logoUrl": "https://crests.football-data.org/115.png"
+      },
+      "awayTeam": {
+        "id": "113",
+        "name": "SSC Napoli",
+        "shortName": "Napoli",
+        "logoUrl": "https://crests.football-data.org/113.png"
       },
       "videos": [],
       "broadcasts": [
