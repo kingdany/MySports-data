@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T17:01:16.4407736+00:00",
+  "generatedAt": "2026-12-28T19:01:13.4997899+00:00",
   "events": [
     {
       "id": "nba-2026-27-401910207",
@@ -3526,6 +3526,34 @@
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
       },
       "videos": []
+    },
+    {
+      "id": "serie-a-2026-27-558456",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 19,
+      "title": "Cagliari - Sassuolo",
+      "session": "match",
+      "startsAt": "2027-01-11T17:30:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "104",
+        "name": "Cagliari Calcio",
+        "shortName": "Cagliari",
+        "logoUrl": "https://crests.football-data.org/104.png"
+      },
+      "awayTeam": {
+        "id": "471",
+        "name": "US Sassuolo Calcio",
+        "shortName": "Sassuolo",
+        "logoUrl": "https://crests.football-data.org/471.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
     }
   ]
 }
