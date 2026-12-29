@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-29T03:00:59.5562768+00:00",
+  "generatedAt": "2026-12-29T07:01:07.5538183+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -13292,7 +13292,7 @@
       "venue": "TD Garden",
       "city": "Boston",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-2",
         "name": "Boston Celtics",
@@ -13305,15 +13305,9 @@
         "shortName": "Cavaliers",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
       },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "Sky Sport Uno"
-        },
-        {
-          "name": "Sky Sport Basket"
-        }
-      ]
+      "homeScore": 134,
+      "awayScore": 120,
+      "videos": []
     },
     {
       "id": "nba-2026-27-401910209",
@@ -13325,7 +13319,7 @@
       "venue": "Mortgage Matchup Center",
       "city": "Phoenix",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-21",
         "name": "Phoenix Suns",
@@ -13338,6 +13332,8 @@
         "shortName": "Warriors",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
       },
+      "homeScore": 110,
+      "awayScore": 107,
       "videos": []
     },
     {
@@ -13350,7 +13346,7 @@
       "venue": "Ball Arena",
       "city": "Denver",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-7",
         "name": "Denver Nuggets",
@@ -13363,15 +13359,9 @@
         "shortName": "Timberwolves",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
       },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "Sky Sport Uno"
-        },
-        {
-          "name": "Sky Sport Basket"
-        }
-      ]
+      "homeScore": 101,
+      "awayScore": 113,
+      "videos": []
     },
     {
       "id": "nba-2026-27-401910211",
@@ -32159,9 +32149,9 @@
           "pos": 1,
           "posText": "1",
           "name": "Celtics",
-          "points": 0.742,
-          "wins": 23,
-          "played": 31,
+          "points": 0.75,
+          "wins": 24,
+          "played": 32,
           "losses": 8,
           "zone": "nba_playoffs",
           "group": "Conference Est"
@@ -32236,10 +32226,10 @@
           "pos": 8,
           "posText": "8",
           "name": "Cavaliers",
-          "points": 0.469,
+          "points": 0.455,
           "wins": 15,
-          "played": 32,
-          "losses": 17,
+          "played": 33,
+          "losses": 18,
           "zone": "play_in",
           "group": "Conference Est"
         },
@@ -32279,9 +32269,9 @@
           "pos": 12,
           "posText": "12",
           "name": "Raptors",
-          "points": 0.387,
-          "wins": 12,
-          "played": 31,
+          "points": 0.406,
+          "wins": 13,
+          "played": 32,
           "losses": 19,
           "group": "Conference Est"
         },
@@ -32351,7 +32341,7 @@
         {
           "pos": 4,
           "posText": "4",
-          "name": "Grizzlies",
+          "name": "Timberwolves",
           "points": 0.647,
           "wins": 22,
           "played": 34,
@@ -32362,10 +32352,10 @@
         {
           "pos": 5,
           "posText": "5",
-          "name": "Timberwolves",
-          "points": 0.636,
-          "wins": 21,
-          "played": 33,
+          "name": "Grizzlies",
+          "points": 0.647,
+          "wins": 22,
+          "played": 34,
           "losses": 12,
           "zone": "nba_playoffs",
           "group": "Conference Ovest"
@@ -32385,10 +32375,10 @@
           "pos": 7,
           "posText": "7",
           "name": "Nuggets",
-          "points": 0.6,
+          "points": 0.581,
           "wins": 18,
-          "played": 30,
-          "losses": 12,
+          "played": 31,
+          "losses": 13,
           "zone": "play_in",
           "group": "Conference Ovest"
         },
@@ -32417,7 +32407,7 @@
         {
           "pos": 10,
           "posText": "10",
-          "name": "Warriors",
+          "name": "Suns",
           "points": 0.5,
           "wins": 16,
           "played": 32,
@@ -32428,11 +32418,11 @@
         {
           "pos": 11,
           "posText": "11",
-          "name": "Suns",
-          "points": 0.484,
-          "wins": 15,
-          "played": 31,
-          "losses": 16,
+          "name": "Warriors",
+          "points": 0.485,
+          "wins": 16,
+          "played": 33,
+          "losses": 17,
           "group": "Conference Ovest"
         },
         {
@@ -32449,10 +32439,10 @@
           "pos": 13,
           "posText": "13",
           "name": "Pelicans",
-          "points": 0.242,
+          "points": 0.235,
           "wins": 8,
-          "played": 33,
-          "losses": 25,
+          "played": 34,
+          "losses": 26,
           "group": "Conference Ovest"
         },
         {
