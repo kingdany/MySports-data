@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:01:04.4914606+00:00",
+  "generatedAt": "2026-12-29T21:01:14.143888+00:00",
   "events": [
     {
       "id": "nba-2026-27-401910211",
@@ -3616,6 +3616,34 @@
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
       },
       "videos": []
+    },
+    {
+      "id": "coppa-italia-2026-27-401912496",
+      "competition": "coppa-italia",
+      "season": "2026-27",
+      "stage": "last_16",
+      "title": "Roma - Verona",
+      "session": "match",
+      "startsAt": "2027-01-12T20:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-104",
+        "name": "AS Roma",
+        "shortName": "Roma",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png"
+      },
+      "awayTeam": {
+        "id": "espn-119",
+        "name": "Hellas Verona",
+        "shortName": "Verona",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/119.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Mediaset"
+        }
+      ]
     }
   ]
 }
