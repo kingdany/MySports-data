@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-28T23:01:34.3860934+00:00",
+  "generatedAt": "2026-12-29T03:00:59.5562768+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -13265,7 +13265,7 @@
       "venue": "Scotiabank Arena",
       "city": "Toronto",
       "country": "Canada",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-28",
         "name": "Toronto Raptors",
@@ -13278,6 +13278,8 @@
         "shortName": "Pelicans",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
       },
+      "homeScore": 108,
+      "awayScore": 95,
       "videos": []
     },
     {
@@ -13290,7 +13292,7 @@
       "venue": "TD Garden",
       "city": "Boston",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-2",
         "name": "Boston Celtics",
@@ -13323,7 +13325,7 @@
       "venue": "Mortgage Matchup Center",
       "city": "Phoenix",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-21",
         "name": "Phoenix Suns",
