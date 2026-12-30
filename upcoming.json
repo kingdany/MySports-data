@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:00:59.9672278+00:00",
+  "generatedAt": "2026-12-30T21:00:59.2822394+00:00",
   "events": [
     {
       "id": "nba-2026-27-401910220",
@@ -2676,6 +2676,12 @@
       "videos": [],
       "broadcasts": [
         {
+          "name": "Sky Sport Uno"
+        },
+        {
+          "name": "Sky Sport Calcio"
+        },
+        {
           "name": "DAZN"
         }
       ]
@@ -3603,6 +3609,34 @@
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
       },
       "videos": []
+    },
+    {
+      "id": "coppa-italia-2026-27-401912252",
+      "competition": "coppa-italia",
+      "season": "2026-27",
+      "stage": "last_16",
+      "title": "Milan - Monza",
+      "session": "match",
+      "startsAt": "2027-01-13T20:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-103",
+        "name": "AC Milan",
+        "shortName": "Milan",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png"
+      },
+      "awayTeam": {
+        "id": "espn-4007",
+        "name": "Monza",
+        "shortName": "Monza",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Mediaset"
+        }
+      ]
     }
   ]
 }
