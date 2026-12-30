@@ -1,6 +1,87 @@
 {
-  "generatedAt": "2026-12-29T23:01:05.9933386+00:00",
+  "generatedAt": "2026-12-30T03:01:06.1976168+00:00",
   "events": [
+    {
+      "id": "nba-2026-27-401910211",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Hawks - Bulls",
+      "session": "match",
+      "startsAt": "2026-12-30T00:00:00+00:00",
+      "venue": "State Farm Arena",
+      "city": "Atlanta",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1",
+        "name": "Atlanta Hawks",
+        "shortName": "Hawks",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+      },
+      "awayTeam": {
+        "id": "espn-4",
+        "name": "Chicago Bulls",
+        "shortName": "Bulls",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+      },
+      "homeScore": 112,
+      "awayScore": 111,
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910212",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Hornets - Magic",
+      "session": "match",
+      "startsAt": "2026-12-30T00:00:00+00:00",
+      "venue": "Spectrum Center",
+      "city": "Charlotte",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-30",
+        "name": "Charlotte Hornets",
+        "shortName": "Hornets",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+      },
+      "awayTeam": {
+        "id": "espn-19",
+        "name": "Orlando Magic",
+        "shortName": "Magic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+      },
+      "homeScore": 102,
+      "awayScore": 79,
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910213",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Pacers - Clippers",
+      "session": "match",
+      "startsAt": "2026-12-30T00:00:00+00:00",
+      "venue": "Gainbridge Fieldhouse",
+      "city": "Indianapolis",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-11",
+        "name": "Indiana Pacers",
+        "shortName": "Pacers",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+      },
+      "awayTeam": {
+        "id": "espn-12",
+        "name": "LA Clippers",
+        "shortName": "Clippers",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+      },
+      "homeScore": 120,
+      "awayScore": 118,
+      "videos": []
+    },
     {
       "id": "nba-2026-27-401910210",
       "competition": "nba",
@@ -12967,33 +13048,6 @@
       },
       "homeScore": 111,
       "awayScore": 120,
-      "videos": []
-    },
-    {
-      "id": "nba-2026-27-401910115",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Cavaliers - Spurs",
-      "session": "match",
-      "startsAt": "2026-12-16T01:00:00+00:00",
-      "venue": "Rocket Arena",
-      "city": "Cleveland",
-      "country": "Stati Uniti",
-      "status": "finished",
-      "homeTeam": {
-        "id": "espn-5",
-        "name": "Cleveland Cavaliers",
-        "shortName": "Cavaliers",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
-      },
-      "awayTeam": {
-        "id": "espn-24",
-        "name": "San Antonio Spurs",
-        "shortName": "Spurs",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
-      },
-      "homeScore": 113,
-      "awayScore": 117,
       "videos": []
     }
   ]

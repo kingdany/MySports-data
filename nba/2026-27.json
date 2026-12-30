@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-29T23:01:05.9933386+00:00",
+  "generatedAt": "2026-12-30T03:01:06.1976168+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -13373,7 +13373,7 @@
       "venue": "State Farm Arena",
       "city": "Atlanta",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-1",
         "name": "Atlanta Hawks",
@@ -13386,6 +13386,8 @@
         "shortName": "Bulls",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
       },
+      "homeScore": 112,
+      "awayScore": 111,
       "videos": []
     },
     {
@@ -13398,7 +13400,7 @@
       "venue": "Spectrum Center",
       "city": "Charlotte",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-30",
         "name": "Charlotte Hornets",
@@ -13411,6 +13413,8 @@
         "shortName": "Magic",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
       },
+      "homeScore": 102,
+      "awayScore": 79,
       "videos": []
     },
     {
@@ -13423,7 +13427,7 @@
       "venue": "Gainbridge Fieldhouse",
       "city": "Indianapolis",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-11",
         "name": "Indiana Pacers",
@@ -13436,6 +13440,8 @@
         "shortName": "Clippers",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
       },
+      "homeScore": 120,
+      "awayScore": 118,
       "videos": []
     },
     {
@@ -13448,7 +13454,7 @@
       "venue": "American Airlines Center",
       "city": "Dallas",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-6",
         "name": "Dallas Mavericks",
@@ -13481,7 +13487,7 @@
       "venue": "FedExForum",
       "city": "Memphis",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-29",
         "name": "Memphis Grizzlies",
@@ -13506,7 +13512,7 @@
       "venue": "Paycom Center",
       "city": "Oklahoma City",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-25",
         "name": "Oklahoma City Thunder",
@@ -32181,7 +32187,7 @@
         {
           "pos": 4,
           "posText": "4",
-          "name": "Pistons",
+          "name": "Hawks",
           "points": 0.594,
           "wins": 19,
           "played": 32,
@@ -32192,10 +32198,10 @@
         {
           "pos": 5,
           "posText": "5",
-          "name": "Hawks",
-          "points": 0.581,
-          "wins": 18,
-          "played": 31,
+          "name": "Pistons",
+          "points": 0.594,
+          "wins": 19,
+          "played": 32,
           "losses": 13,
           "zone": "nba_playoffs",
           "group": "Conference Est"
@@ -32204,10 +32210,10 @@
           "pos": 6,
           "posText": "6",
           "name": "Magic",
-          "points": 0.548,
+          "points": 0.531,
           "wins": 17,
-          "played": 31,
-          "losses": 14,
+          "played": 32,
+          "losses": 15,
           "zone": "nba_playoffs",
           "group": "Conference Est"
         },
@@ -32237,6 +32243,17 @@
           "pos": 9,
           "posText": "9",
           "name": "Pacers",
+          "points": 0.455,
+          "wins": 15,
+          "played": 33,
+          "losses": 18,
+          "zone": "play_in",
+          "group": "Conference Est"
+        },
+        {
+          "pos": 10,
+          "posText": "10",
+          "name": "Hornets",
           "points": 0.438,
           "wins": 14,
           "played": 32,
@@ -32245,30 +32262,19 @@
           "group": "Conference Est"
         },
         {
-          "pos": 10,
-          "posText": "10",
-          "name": "Bulls",
-          "points": 0.419,
-          "wins": 13,
-          "played": 31,
-          "losses": 18,
-          "zone": "play_in",
-          "group": "Conference Est"
-        },
-        {
           "pos": 11,
           "posText": "11",
-          "name": "Hornets",
-          "points": 0.419,
+          "name": "Raptors",
+          "points": 0.406,
           "wins": 13,
-          "played": 31,
-          "losses": 18,
+          "played": 32,
+          "losses": 19,
           "group": "Conference Est"
         },
         {
           "pos": 12,
           "posText": "12",
-          "name": "Raptors",
+          "name": "Bulls",
           "points": 0.406,
           "wins": 13,
           "played": 32,
@@ -32449,10 +32455,10 @@
           "pos": 14,
           "posText": "14",
           "name": "Clippers",
-          "points": 0.194,
+          "points": 0.188,
           "wins": 6,
-          "played": 31,
-          "losses": 25,
+          "played": 32,
+          "losses": 26,
           "group": "Conference Ovest"
         },
         {
