@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-31T03:01:04.0028285+00:00",
+  "generatedAt": "2026-12-31T07:01:03.4267043+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -13643,7 +13643,7 @@
       "venue": "Scotiabank Arena",
       "city": "Toronto",
       "country": "Canada",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-28",
         "name": "Toronto Raptors",
@@ -13656,6 +13656,8 @@
         "shortName": "Wizards",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
       },
+      "homeScore": 113,
+      "awayScore": 100,
       "videos": []
     },
     {
@@ -13668,7 +13670,7 @@
       "venue": "United Center",
       "city": "Chicago",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-4",
         "name": "Chicago Bulls",
@@ -13681,6 +13683,8 @@
         "shortName": "Celtics",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
       },
+      "homeScore": 100,
+      "awayScore": 115,
       "videos": []
     },
     {
@@ -13693,7 +13697,7 @@
       "venue": "Mortgage Matchup Center",
       "city": "Phoenix",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-21",
         "name": "Phoenix Suns",
@@ -13706,6 +13710,8 @@
         "shortName": "76ers",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
       },
+      "homeScore": 123,
+      "awayScore": 117,
       "videos": []
     },
     {
@@ -13718,7 +13724,7 @@
       "venue": "Delta Center",
       "city": "Salt Lake City",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-26",
         "name": "Utah Jazz",
@@ -13731,6 +13737,8 @@
         "shortName": "Knicks",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
       },
+      "homeScore": 111,
+      "awayScore": 115,
       "videos": []
     },
     {
@@ -13743,7 +13751,7 @@
       "venue": "Chase Center",
       "city": "San Francisco",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-9",
         "name": "Golden State Warriors",
@@ -13756,6 +13764,8 @@
         "shortName": "Rockets",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png"
       },
+      "homeScore": 106,
+      "awayScore": 105,
       "videos": []
     },
     {
@@ -32161,9 +32171,9 @@
           "pos": 1,
           "posText": "1",
           "name": "Celtics",
-          "points": 0.75,
-          "wins": 24,
-          "played": 32,
+          "points": 0.758,
+          "wins": 25,
+          "played": 33,
           "losses": 8,
           "zone": "nba_playoffs",
           "group": "Conference Est"
@@ -32172,10 +32182,10 @@
           "pos": 2,
           "posText": "2",
           "name": "76ers",
-          "points": 0.667,
+          "points": 0.647,
           "wins": 22,
-          "played": 33,
-          "losses": 11,
+          "played": 34,
+          "losses": 12,
           "zone": "nba_playoffs",
           "group": "Conference Est"
         },
@@ -32227,9 +32237,9 @@
           "pos": 7,
           "posText": "7",
           "name": "Knicks",
-          "points": 0.5,
-          "wins": 16,
-          "played": 32,
+          "points": 0.515,
+          "wins": 17,
+          "played": 33,
           "losses": 16,
           "zone": "play_in",
           "group": "Conference Est"
@@ -32271,9 +32281,9 @@
           "pos": 11,
           "posText": "11",
           "name": "Raptors",
-          "points": 0.406,
-          "wins": 13,
-          "played": 32,
+          "points": 0.424,
+          "wins": 14,
+          "played": 33,
           "losses": 19,
           "group": "Conference Est"
         },
@@ -32281,10 +32291,10 @@
           "pos": 12,
           "posText": "12",
           "name": "Bulls",
-          "points": 0.406,
+          "points": 0.394,
           "wins": 13,
-          "played": 32,
-          "losses": 19,
+          "played": 33,
+          "losses": 20,
           "group": "Conference Est"
         },
         {
@@ -32301,10 +32311,10 @@
           "pos": 14,
           "posText": "14",
           "name": "Wizards",
-          "points": 0.364,
+          "points": 0.353,
           "wins": 12,
-          "played": 33,
-          "losses": 21,
+          "played": 34,
+          "losses": 22,
           "group": "Conference Est"
         },
         {
@@ -32343,10 +32353,10 @@
           "pos": 3,
           "posText": "3",
           "name": "Rockets",
-          "points": 0.688,
+          "points": 0.667,
           "wins": 22,
-          "played": 32,
-          "losses": 10,
+          "played": 33,
+          "losses": 11,
           "zone": "nba_playoffs",
           "group": "Conference Ovest"
         },
@@ -32420,9 +32430,9 @@
           "pos": 10,
           "posText": "10",
           "name": "Suns",
-          "points": 0.5,
-          "wins": 16,
-          "played": 32,
+          "points": 0.515,
+          "wins": 17,
+          "played": 33,
           "losses": 16,
           "zone": "play_in",
           "group": "Conference Ovest"
@@ -32431,9 +32441,9 @@
           "pos": 11,
           "posText": "11",
           "name": "Warriors",
-          "points": 0.485,
-          "wins": 16,
-          "played": 33,
+          "points": 0.5,
+          "wins": 17,
+          "played": 34,
           "losses": 17,
           "group": "Conference Ovest"
         },
@@ -32441,10 +32451,10 @@
           "pos": 12,
           "posText": "12",
           "name": "Jazz",
-          "points": 0.273,
+          "points": 0.265,
           "wins": 9,
-          "played": 33,
-          "losses": 24,
+          "played": 34,
+          "losses": 25,
           "group": "Conference Ovest"
         },
         {
