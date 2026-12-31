@@ -1,31 +1,6 @@
 {
-  "generatedAt": "2026-12-31T19:01:02.7786394+00:00",
+  "generatedAt": "2026-12-31T21:00:59.8596476+00:00",
   "events": [
-    {
-      "id": "nba-2026-27-401910226",
-      "competition": "nba",
-      "season": "2026-27",
-      "title": "Hornets - Spurs",
-      "session": "match",
-      "startsAt": "2026-12-31T18:00:00+00:00",
-      "venue": "Spectrum Center",
-      "city": "Charlotte",
-      "country": "Stati Uniti",
-      "status": "live",
-      "homeTeam": {
-        "id": "espn-30",
-        "name": "Charlotte Hornets",
-        "shortName": "Hornets",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
-      },
-      "awayTeam": {
-        "id": "espn-24",
-        "name": "San Antonio Spurs",
-        "shortName": "Spurs",
-        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
-      },
-      "videos": []
-    },
     {
       "id": "nba-2026-27-401910227",
       "competition": "nba",
@@ -36,7 +11,7 @@
       "venue": "State Farm Arena",
       "city": "Atlanta",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-1",
         "name": "Atlanta Hawks",
@@ -61,7 +36,7 @@
       "venue": "Rocket Arena",
       "city": "Cleveland",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-5",
         "name": "Cleveland Cavaliers",
@@ -86,7 +61,7 @@
       "venue": "Gainbridge Fieldhouse",
       "city": "Indianapolis",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-11",
         "name": "Indiana Pacers",

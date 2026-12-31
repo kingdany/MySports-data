@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-31T19:01:02.7786394+00:00",
+  "generatedAt": "2026-12-31T21:00:59.8596476+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -13778,7 +13778,7 @@
       "venue": "Spectrum Center",
       "city": "Charlotte",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-30",
         "name": "Charlotte Hornets",
@@ -13791,6 +13791,8 @@
         "shortName": "Spurs",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
       },
+      "homeScore": 93,
+      "awayScore": 115,
       "videos": []
     },
     {
@@ -13803,7 +13805,7 @@
       "venue": "State Farm Arena",
       "city": "Atlanta",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-1",
         "name": "Atlanta Hawks",
@@ -13828,7 +13830,7 @@
       "venue": "Rocket Arena",
       "city": "Cleveland",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-5",
         "name": "Cleveland Cavaliers",
@@ -13853,7 +13855,7 @@
       "venue": "Gainbridge Fieldhouse",
       "city": "Indianapolis",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-11",
         "name": "Indiana Pacers",
@@ -32270,10 +32272,10 @@
           "pos": 10,
           "posText": "10",
           "name": "Hornets",
-          "points": 0.438,
+          "points": 0.424,
           "wins": 14,
-          "played": 32,
-          "losses": 18,
+          "played": 33,
+          "losses": 19,
           "zone": "play_in",
           "group": "Conference Est"
         },
@@ -32331,9 +32333,9 @@
           "pos": 1,
           "posText": "1",
           "name": "Spurs",
-          "points": 0.829,
-          "wins": 29,
-          "played": 35,
+          "points": 0.833,
+          "wins": 30,
+          "played": 36,
           "losses": 6,
           "zone": "nba_playoffs",
           "group": "Conference Ovest"
