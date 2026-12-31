@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T17:00:57.3252185+00:00",
+  "generatedAt": "2026-12-31T19:01:02.7786394+00:00",
   "events": [
     {
       "id": "nba-2026-27-401910226",
@@ -11,7 +11,7 @@
       "venue": "Spectrum Center",
       "city": "Charlotte",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-30",
         "name": "Charlotte Hornets",
@@ -3671,6 +3671,31 @@
         "name": "Los Angeles Lakers",
         "shortName": "Lakers",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+      },
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910334",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Spurs - Pelicans",
+      "session": "match",
+      "startsAt": "2027-01-14T19:00:00+00:00",
+      "venue": "Accor Arena",
+      "city": "Parigi",
+      "country": "Francia",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn-24",
+        "name": "San Antonio Spurs",
+        "shortName": "Spurs",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+      },
+      "awayTeam": {
+        "id": "espn-3",
+        "name": "New Orleans Pelicans",
+        "shortName": "Pelicans",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
       },
       "videos": []
     }
