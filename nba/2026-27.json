@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-30T23:00:57.9086726+00:00",
+  "generatedAt": "2026-12-31T03:01:04.0028285+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -13616,7 +13616,7 @@
       "venue": "Little Caesars Arena",
       "city": "Detroit",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-8",
         "name": "Detroit Pistons",
@@ -13629,6 +13629,8 @@
         "shortName": "Pelicans",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
       },
+      "homeScore": 115,
+      "awayScore": 97,
       "videos": []
     },
     {
@@ -13641,7 +13643,7 @@
       "venue": "Scotiabank Arena",
       "city": "Toronto",
       "country": "Canada",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-28",
         "name": "Toronto Raptors",
@@ -13666,7 +13668,7 @@
       "venue": "United Center",
       "city": "Chicago",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-4",
         "name": "Chicago Bulls",
@@ -13691,7 +13693,7 @@
       "venue": "Mortgage Matchup Center",
       "city": "Phoenix",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-21",
         "name": "Phoenix Suns",
@@ -13716,7 +13718,7 @@
       "venue": "Delta Center",
       "city": "Salt Lake City",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-26",
         "name": "Utah Jazz",
@@ -32191,10 +32193,10 @@
         {
           "pos": 4,
           "posText": "4",
-          "name": "Hawks",
-          "points": 0.594,
-          "wins": 19,
-          "played": 32,
+          "name": "Pistons",
+          "points": 0.606,
+          "wins": 20,
+          "played": 33,
           "losses": 13,
           "zone": "nba_playoffs",
           "group": "Conference Est"
@@ -32202,7 +32204,7 @@
         {
           "pos": 5,
           "posText": "5",
-          "name": "Pistons",
+          "name": "Hawks",
           "points": 0.594,
           "wins": 19,
           "played": 32,
@@ -32449,10 +32451,10 @@
           "pos": 13,
           "posText": "13",
           "name": "Pelicans",
-          "points": 0.235,
+          "points": 0.229,
           "wins": 8,
-          "played": 34,
-          "losses": 26,
+          "played": 35,
+          "losses": 27,
           "group": "Conference Ovest"
         },
         {
