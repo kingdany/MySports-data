@@ -1,6 +1,87 @@
 {
-  "generatedAt": "2026-12-31T21:00:59.8596476+00:00",
+  "generatedAt": "2026-12-31T23:01:14.5831243+00:00",
   "events": [
+    {
+      "id": "nba-2026-27-401910227",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Hawks - Bucks",
+      "session": "match",
+      "startsAt": "2026-12-31T20:00:00+00:00",
+      "venue": "State Farm Arena",
+      "city": "Atlanta",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-1",
+        "name": "Atlanta Hawks",
+        "shortName": "Hawks",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+      },
+      "awayTeam": {
+        "id": "espn-15",
+        "name": "Milwaukee Bucks",
+        "shortName": "Bucks",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+      },
+      "homeScore": 128,
+      "awayScore": 111,
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910228",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Cavaliers - Clippers",
+      "session": "match",
+      "startsAt": "2026-12-31T20:00:00+00:00",
+      "venue": "Rocket Arena",
+      "city": "Cleveland",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-5",
+        "name": "Cleveland Cavaliers",
+        "shortName": "Cavaliers",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+      },
+      "awayTeam": {
+        "id": "espn-12",
+        "name": "LA Clippers",
+        "shortName": "Clippers",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+      },
+      "homeScore": 135,
+      "awayScore": 123,
+      "videos": []
+    },
+    {
+      "id": "nba-2026-27-401910229",
+      "competition": "nba",
+      "season": "2026-27",
+      "title": "Pacers - Magic",
+      "session": "match",
+      "startsAt": "2026-12-31T20:00:00+00:00",
+      "venue": "Gainbridge Fieldhouse",
+      "city": "Indianapolis",
+      "country": "Stati Uniti",
+      "status": "finished",
+      "homeTeam": {
+        "id": "espn-11",
+        "name": "Indiana Pacers",
+        "shortName": "Pacers",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+      },
+      "awayTeam": {
+        "id": "espn-19",
+        "name": "Orlando Magic",
+        "shortName": "Magic",
+        "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+      },
+      "homeScore": 110,
+      "awayScore": 135,
+      "videos": []
+    },
     {
       "id": "nba-2026-27-401910226",
       "competition": "nba",

@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-31T21:00:59.8596476+00:00",
+  "generatedAt": "2026-12-31T23:01:14.5831243+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -13805,7 +13805,7 @@
       "venue": "State Farm Arena",
       "city": "Atlanta",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-1",
         "name": "Atlanta Hawks",
@@ -13818,6 +13818,8 @@
         "shortName": "Bucks",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
       },
+      "homeScore": 128,
+      "awayScore": 111,
       "videos": []
     },
     {
@@ -13830,7 +13832,7 @@
       "venue": "Rocket Arena",
       "city": "Cleveland",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-5",
         "name": "Cleveland Cavaliers",
@@ -13843,6 +13845,8 @@
         "shortName": "Clippers",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
       },
+      "homeScore": 135,
+      "awayScore": 123,
       "videos": []
     },
     {
@@ -13855,7 +13859,7 @@
       "venue": "Gainbridge Fieldhouse",
       "city": "Indianapolis",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-11",
         "name": "Indiana Pacers",
@@ -13868,6 +13872,8 @@
         "shortName": "Magic",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
       },
+      "homeScore": 110,
+      "awayScore": 135,
       "videos": []
     },
     {
@@ -13880,7 +13886,7 @@
       "venue": "Target Center",
       "city": "Minneapolis",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-16",
         "name": "Minnesota Timberwolves",
@@ -15912,7 +15918,15 @@
         "shortName": "76ers",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
       },
-      "videos": []
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport Uno"
+        },
+        {
+          "name": "Sky Sport Basket"
+        }
+      ]
     },
     {
       "id": "nba-2026-27-401910310",
@@ -32217,9 +32231,9 @@
           "pos": 5,
           "posText": "5",
           "name": "Hawks",
-          "points": 0.594,
-          "wins": 19,
-          "played": 32,
+          "points": 0.606,
+          "wins": 20,
+          "played": 33,
           "losses": 13,
           "zone": "nba_playoffs",
           "group": "Conference Est"
@@ -32228,9 +32242,9 @@
           "pos": 6,
           "posText": "6",
           "name": "Magic",
-          "points": 0.531,
-          "wins": 17,
-          "played": 32,
+          "points": 0.545,
+          "wins": 18,
+          "played": 33,
           "losses": 15,
           "zone": "nba_playoffs",
           "group": "Conference Est"
@@ -32250,9 +32264,9 @@
           "pos": 8,
           "posText": "8",
           "name": "Cavaliers",
-          "points": 0.455,
-          "wins": 15,
-          "played": 33,
+          "points": 0.471,
+          "wins": 16,
+          "played": 34,
           "losses": 18,
           "zone": "play_in",
           "group": "Conference Est"
@@ -32261,10 +32275,10 @@
           "pos": 9,
           "posText": "9",
           "name": "Pacers",
-          "points": 0.455,
+          "points": 0.441,
           "wins": 15,
-          "played": 33,
-          "losses": 18,
+          "played": 34,
+          "losses": 19,
           "zone": "play_in",
           "group": "Conference Est"
         },
@@ -32323,10 +32337,10 @@
           "pos": 15,
           "posText": "15",
           "name": "Bucks",
-          "points": 0.147,
+          "points": 0.143,
           "wins": 5,
-          "played": 34,
-          "losses": 29,
+          "played": 35,
+          "losses": 30,
           "group": "Conference Est"
         },
         {
@@ -32473,10 +32487,10 @@
           "pos": 14,
           "posText": "14",
           "name": "Clippers",
-          "points": 0.188,
+          "points": 0.182,
           "wins": 6,
-          "played": 32,
-          "losses": 26,
+          "played": 33,
+          "losses": 27,
           "group": "Conference Ovest"
         },
         {
