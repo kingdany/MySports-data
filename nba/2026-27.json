@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2027-01-01T03:01:01.7022791+00:00",
+  "generatedAt": "2027-01-01T07:01:02.002377+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -13940,7 +13940,7 @@
       "venue": "Smoothie King Center",
       "city": "New Orleans",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-3",
         "name": "New Orleans Pelicans",
@@ -13953,6 +13953,8 @@
         "shortName": "Lakers",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
       },
+      "homeScore": 111,
+      "awayScore": 116,
       "videos": []
     },
     {
@@ -13965,7 +13967,7 @@
       "venue": "Paycom Center",
       "city": "Oklahoma City",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-25",
         "name": "Oklahoma City Thunder",
@@ -13978,6 +13980,8 @@
         "shortName": "Heat",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
       },
+      "homeScore": 114,
+      "awayScore": 109,
       "videos": []
     },
     {
@@ -13990,7 +13994,7 @@
       "venue": "Mortgage Matchup Center",
       "city": "Phoenix",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-21",
         "name": "Phoenix Suns",
@@ -14003,6 +14007,8 @@
         "shortName": "Knicks",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
       },
+      "homeScore": 121,
+      "awayScore": 102,
       "videos": []
     },
     {
@@ -32212,7 +32218,7 @@
         {
           "pos": 3,
           "posText": "3",
-          "name": "Heat",
+          "name": "Hawks",
           "points": 0.606,
           "wins": 20,
           "played": 33,
@@ -32234,11 +32240,11 @@
         {
           "pos": 5,
           "posText": "5",
-          "name": "Hawks",
-          "points": 0.606,
+          "name": "Heat",
+          "points": 0.588,
           "wins": 20,
-          "played": 33,
-          "losses": 13,
+          "played": 34,
+          "losses": 14,
           "zone": "nba_playoffs",
           "group": "Conference Est"
         },
@@ -32257,10 +32263,10 @@
           "pos": 7,
           "posText": "7",
           "name": "Knicks",
-          "points": 0.515,
+          "points": 0.5,
           "wins": 17,
-          "played": 33,
-          "losses": 16,
+          "played": 34,
+          "losses": 17,
           "zone": "play_in",
           "group": "Conference Est"
         },
@@ -32362,9 +32368,9 @@
           "pos": 2,
           "posText": "2",
           "name": "Lakers",
-          "points": 0.758,
-          "wins": 25,
-          "played": 33,
+          "points": 0.765,
+          "wins": 26,
+          "played": 34,
           "losses": 8,
           "zone": "nba_playoffs",
           "group": "Conference Ovest"
@@ -32428,9 +32434,9 @@
           "pos": 8,
           "posText": "8",
           "name": "Thunder",
-          "points": 0.576,
-          "wins": 19,
-          "played": 33,
+          "points": 0.588,
+          "wins": 20,
+          "played": 34,
           "losses": 14,
           "zone": "play_in",
           "group": "Conference Ovest"
@@ -32450,9 +32456,9 @@
           "pos": 10,
           "posText": "10",
           "name": "Suns",
-          "points": 0.515,
-          "wins": 17,
-          "played": 33,
+          "points": 0.529,
+          "wins": 18,
+          "played": 34,
           "losses": 16,
           "zone": "play_in",
           "group": "Conference Ovest"
@@ -32481,10 +32487,10 @@
           "pos": 13,
           "posText": "13",
           "name": "Pelicans",
-          "points": 0.229,
+          "points": 0.222,
           "wins": 8,
-          "played": 35,
-          "losses": 27,
+          "played": 36,
+          "losses": 28,
           "group": "Conference Ovest"
         },
         {
