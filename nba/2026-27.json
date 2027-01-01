@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2026-12-31T23:01:14.5831243+00:00",
+  "generatedAt": "2027-01-01T03:01:01.7022791+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -13886,7 +13886,7 @@
       "venue": "Target Center",
       "city": "Minneapolis",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-16",
         "name": "Minnesota Timberwolves",
@@ -13899,6 +13899,8 @@
         "shortName": "Nuggets",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
       },
+      "homeScore": 114,
+      "awayScore": 123,
       "videos": []
     },
     {
@@ -13911,7 +13913,7 @@
       "venue": "Golden 1 Center",
       "city": "Sacramento",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-23",
         "name": "Sacramento Kings",
@@ -13924,6 +13926,8 @@
         "shortName": "Nets",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
       },
+      "homeScore": 105,
+      "awayScore": 129,
       "videos": []
     },
     {
@@ -13936,7 +13940,7 @@
       "venue": "Smoothie King Center",
       "city": "New Orleans",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-3",
         "name": "New Orleans Pelicans",
@@ -13961,7 +13965,7 @@
       "venue": "Paycom Center",
       "city": "Oklahoma City",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-25",
         "name": "Oklahoma City Thunder",
@@ -13986,7 +13990,7 @@
       "venue": "Mortgage Matchup Center",
       "city": "Phoenix",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-21",
         "name": "Phoenix Suns",
@@ -32317,9 +32321,9 @@
           "pos": 13,
           "posText": "13",
           "name": "Nets",
-          "points": 0.364,
-          "wins": 12,
-          "played": 33,
+          "points": 0.382,
+          "wins": 13,
+          "played": 34,
           "losses": 21,
           "group": "Conference Est"
         },
@@ -32379,22 +32383,22 @@
         {
           "pos": 4,
           "posText": "4",
-          "name": "Timberwolves",
-          "points": 0.647,
-          "wins": 22,
-          "played": 34,
-          "losses": 12,
+          "name": "Mavericks",
+          "points": 0.645,
+          "wins": 20,
+          "played": 31,
+          "losses": 11,
           "zone": "nba_playoffs",
           "group": "Conference Ovest"
         },
         {
           "pos": 5,
           "posText": "5",
-          "name": "Mavericks",
-          "points": 0.645,
-          "wins": 20,
-          "played": 31,
-          "losses": 11,
+          "name": "Timberwolves",
+          "points": 0.629,
+          "wins": 22,
+          "played": 35,
+          "losses": 13,
           "zone": "nba_playoffs",
           "group": "Conference Ovest"
         },
@@ -32413,9 +32417,9 @@
           "pos": 7,
           "posText": "7",
           "name": "Nuggets",
-          "points": 0.581,
-          "wins": 18,
-          "played": 31,
+          "points": 0.594,
+          "wins": 19,
+          "played": 32,
           "losses": 13,
           "zone": "play_in",
           "group": "Conference Ovest"
@@ -32497,10 +32501,10 @@
           "pos": 15,
           "posText": "15",
           "name": "Kings",
-          "points": 0.129,
+          "points": 0.125,
           "wins": 4,
-          "played": 31,
-          "losses": 27,
+          "played": 32,
+          "losses": 28,
           "group": "Conference Ovest"
         }
       ]

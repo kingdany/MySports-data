@@ -1,0 +1,360 @@
+{
+  "competition": "atp-australian-open",
+  "season": "2027",
+  "generatedAt": "2027-01-01T03:01:01.7022791+00:00",
+  "events": [
+    {
+      "id": "atp-australian-open-2027-188633",
+      "competition": "atp-australian-open",
+      "season": "2027",
+      "stage": "last_32",
+      "title": "TBD - TBD",
+      "session": "match",
+      "startsAt": "2027-01-22T12:00:00+00:00",
+      "dateOnly": true,
+      "city": "Melbourne",
+      "country": "Australia",
+      "status": "cancelled",
+      "homeTeam": {
+        "id": "espn--3",
+        "name": "TBD",
+        "shortName": "TBD"
+      },
+      "awayTeam": {
+        "id": "espn--4",
+        "name": "TBD",
+        "shortName": "TBD"
+      },
+      "videos": []
+    },
+    {
+      "id": "atp-australian-open-2027-188637",
+      "competition": "atp-australian-open",
+      "season": "2027",
+      "stage": "last_16",
+      "title": "TBD - TBD",
+      "session": "match",
+      "startsAt": "2027-01-24T12:00:00+00:00",
+      "dateOnly": true,
+      "city": "Melbourne",
+      "country": "Australia",
+      "status": "cancelled",
+      "homeTeam": {
+        "id": "espn--3",
+        "name": "TBD",
+        "shortName": "TBD"
+      },
+      "awayTeam": {
+        "id": "espn--4",
+        "name": "TBD",
+        "shortName": "TBD"
+      },
+      "videos": []
+    },
+    {
+      "id": "atp-australian-open-2027-188656",
+      "competition": "atp-australian-open",
+      "season": "2027",
+      "stage": "quarter_finals",
+      "title": "TBD - TBD",
+      "session": "match",
+      "startsAt": "2027-01-26T12:00:00+00:00",
+      "dateOnly": true,
+      "city": "Melbourne",
+      "country": "Australia",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn--3",
+        "name": "TBD",
+        "shortName": "TBD"
+      },
+      "awayTeam": {
+        "id": "espn--4",
+        "name": "TBD",
+        "shortName": "TBD"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Eurosport"
+        }
+      ]
+    },
+    {
+      "id": "atp-australian-open-2027-188660",
+      "competition": "atp-australian-open",
+      "season": "2027",
+      "stage": "semi_finals",
+      "title": "TBD - TBD",
+      "session": "match",
+      "startsAt": "2027-01-29T12:00:00+00:00",
+      "dateOnly": true,
+      "city": "Melbourne",
+      "country": "Australia",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn--3",
+        "name": "TBD",
+        "shortName": "TBD"
+      },
+      "awayTeam": {
+        "id": "espn--4",
+        "name": "TBD",
+        "shortName": "TBD"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Eurosport"
+        }
+      ]
+    },
+    {
+      "id": "atp-australian-open-2027-188654",
+      "competition": "atp-australian-open",
+      "season": "2027",
+      "stage": "final",
+      "title": "TBD - TBD",
+      "session": "match",
+      "startsAt": "2027-01-31T12:00:00+00:00",
+      "dateOnly": true,
+      "city": "Melbourne",
+      "country": "Australia",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "espn--3",
+        "name": "TBD",
+        "shortName": "TBD"
+      },
+      "awayTeam": {
+        "id": "espn--4",
+        "name": "TBD",
+        "shortName": "TBD"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Eurosport"
+        }
+      ]
+    }
+  ],
+  "standings": [
+    {
+      "id": "ranking",
+      "title": "Ranking ATP",
+      "rows": [
+        {
+          "pos": 1,
+          "posText": "1",
+          "name": "Alexander Zverev",
+          "points": 10350,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png"
+        },
+        {
+          "pos": 2,
+          "posText": "2",
+          "name": "Jannik Sinner",
+          "points": 7950,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+        },
+        {
+          "pos": 3,
+          "posText": "3",
+          "name": "Carlos Alcaraz",
+          "points": 7600,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+        },
+        {
+          "pos": 4,
+          "posText": "4",
+          "name": "Ben Shelton",
+          "points": 5570,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+        },
+        {
+          "pos": 5,
+          "posText": "5",
+          "name": "Daniil Medvedev",
+          "points": 4220,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+        },
+        {
+          "pos": 6,
+          "posText": "6",
+          "name": "Arthur Fils",
+          "points": 3825,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png"
+        },
+        {
+          "pos": 7,
+          "posText": "7",
+          "name": "Flavio Cobolli",
+          "points": 3680,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+        },
+        {
+          "pos": 8,
+          "posText": "8",
+          "name": "Frances Tiafoe",
+          "points": 3590,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+        },
+        {
+          "pos": 9,
+          "posText": "9",
+          "name": "Taylor Fritz",
+          "points": 3300,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+        },
+        {
+          "pos": 10,
+          "posText": "10",
+          "name": "Rafael Jodar",
+          "points": 3234,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+        },
+        {
+          "pos": 11,
+          "posText": "11",
+          "name": "Alex de Minaur",
+          "points": 3170,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png"
+        },
+        {
+          "pos": 12,
+          "posText": "12",
+          "name": "Novak Djokovic",
+          "points": 2940,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png"
+        },
+        {
+          "pos": 13,
+          "posText": "13",
+          "name": "Tommy Paul",
+          "points": 2925,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+        },
+        {
+          "pos": 14,
+          "posText": "14",
+          "name": "Jiri Lehecka",
+          "points": 2540,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+        },
+        {
+          "pos": 15,
+          "posText": "15",
+          "name": "Jakub Mensik",
+          "points": 2500,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/cze.png"
+        },
+        {
+          "pos": 16,
+          "posText": "16",
+          "name": "Alejandro Davidovich Fokina",
+          "points": 2500,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png"
+        },
+        {
+          "pos": 17,
+          "posText": "17",
+          "name": "Felix Auger-Aliassime",
+          "points": 2465,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/can.png"
+        },
+        {
+          "pos": 18,
+          "posText": "18",
+          "name": "Casper Ruud",
+          "points": 2435,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/nor.png"
+        },
+        {
+          "pos": 19,
+          "posText": "19",
+          "name": "Brandon Nakashima",
+          "points": 2360,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+        },
+        {
+          "pos": 20,
+          "posText": "20",
+          "name": "Francisco Cerundolo",
+          "points": 2220,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png"
+        },
+        {
+          "pos": 21,
+          "posText": "21",
+          "name": "Luciano Darderi",
+          "points": 2160,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+        },
+        {
+          "pos": 22,
+          "posText": "22",
+          "name": "Learner Tien",
+          "points": 2145,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png"
+        },
+        {
+          "pos": 23,
+          "posText": "23",
+          "name": "Andrey Rublev",
+          "points": 2085,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+        },
+        {
+          "pos": 24,
+          "posText": "24",
+          "name": "Karen Khachanov",
+          "points": 1980,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png"
+        },
+        {
+          "pos": 25,
+          "posText": "25",
+          "name": "Alexander Bublik",
+          "points": 1885,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/kaz.png"
+        },
+        {
+          "pos": 26,
+          "posText": "26",
+          "name": "Valentin Vacherot",
+          "points": 1790,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/mon.png"
+        },
+        {
+          "pos": 27,
+          "posText": "27",
+          "name": "Lorenzo Musetti",
+          "points": 1785,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png"
+        },
+        {
+          "pos": 28,
+          "posText": "28",
+          "name": "Alexander Blockx",
+          "points": 1640,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png"
+        },
+        {
+          "pos": 29,
+          "posText": "29",
+          "name": "Tomas Martin Etcheverry",
+          "points": 1640,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/arg.png"
+        },
+        {
+          "pos": 30,
+          "posText": "30",
+          "name": "Hubert Hurkacz",
+          "points": 1625,
+          "logoUrl": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png"
+        }
+      ]
+    }
+  ]
+}

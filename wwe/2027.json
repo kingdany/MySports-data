@@ -1,0 +1,98 @@
+{
+  "competition": "wwe",
+  "season": "2027",
+  "generatedAt": "2027-01-01T03:01:01.7022791+00:00",
+  "events": [
+    {
+      "id": "wwe-2027-royal-rumble-2027",
+      "competition": "wwe",
+      "season": "2027",
+      "title": "Royal Rumble",
+      "session": "ple",
+      "startsAt": "2027-02-06T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "State Farm Stadium",
+      "city": "Glendale, Arizona",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Netflix"
+        }
+      ]
+    },
+    {
+      "id": "wwe-2027-elimination-chamber-2027",
+      "competition": "wwe",
+      "season": "2027",
+      "title": "Elimination Chamber",
+      "session": "ple",
+      "startsAt": "2027-02-27T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Prudential Center",
+      "city": "Newark, New Jersey",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Netflix"
+        }
+      ]
+    },
+    {
+      "id": "wwe-2027-wrestlemania-43-1",
+      "competition": "wwe",
+      "season": "2027",
+      "title": "WrestleMania 43 – Notte 1",
+      "session": "ple",
+      "startsAt": "2027-04-10T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "TBA",
+      "city": "Riyadh, Saudi Arabia",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Netflix"
+        }
+      ]
+    },
+    {
+      "id": "wwe-2027-wrestlemania-43-2",
+      "competition": "wwe",
+      "season": "2027",
+      "title": "WrestleMania 43 – Notte 2",
+      "session": "ple",
+      "startsAt": "2027-04-11T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "TBA",
+      "city": "Riyadh, Saudi Arabia",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Netflix"
+        }
+      ]
+    },
+    {
+      "id": "wwe-2027-tba",
+      "competition": "wwe",
+      "season": "2027",
+      "title": "TBA",
+      "session": "ple",
+      "startsAt": "2027-06-12T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Estadio Banorte",
+      "city": "Coyoacán, Mexico City, Mexico",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Netflix"
+        }
+      ]
+    }
+  ],
+  "standings": []
+}

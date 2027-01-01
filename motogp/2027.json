@@ -1,0 +1,541 @@
+{
+  "competition": "motogp",
+  "season": "2027",
+  "generatedAt": "2027-01-01T03:01:01.7022791+00:00",
+  "events": [
+    {
+      "id": "motogp-2027-1-fp1",
+      "competition": "motogp",
+      "season": "2027",
+      "round": 1,
+      "title": "Grand Prix of Thailand",
+      "session": "fp1",
+      "startsAt": "2027-03-05T05:00:00+00:00",
+      "venue": "Chang International Circuit",
+      "city": "Tambon Isan",
+      "country": "Thailand",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport MotoGP"
+        }
+      ]
+    },
+    {
+      "id": "motogp-2027-1-fp2",
+      "competition": "motogp",
+      "season": "2027",
+      "round": 1,
+      "title": "Grand Prix of Thailand",
+      "session": "fp2",
+      "startsAt": "2027-03-05T08:15:00+00:00",
+      "venue": "Chang International Circuit",
+      "city": "Tambon Isan",
+      "country": "Thailand",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport MotoGP"
+        }
+      ]
+    },
+    {
+      "id": "motogp-2027-1-fp3",
+      "competition": "motogp",
+      "season": "2027",
+      "round": 1,
+      "title": "Grand Prix of Thailand",
+      "session": "fp3",
+      "startsAt": "2027-03-06T04:30:00+00:00",
+      "venue": "Chang International Circuit",
+      "city": "Tambon Isan",
+      "country": "Thailand",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport MotoGP"
+        }
+      ]
+    },
+    {
+      "id": "motogp-2027-1-qualifying",
+      "competition": "motogp",
+      "season": "2027",
+      "round": 1,
+      "title": "Grand Prix of Thailand",
+      "session": "qualifying",
+      "startsAt": "2027-03-06T05:00:00+00:00",
+      "venue": "Chang International Circuit",
+      "city": "Tambon Isan",
+      "country": "Thailand",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport MotoGP"
+        }
+      ]
+    },
+    {
+      "id": "motogp-2027-1-sprint",
+      "competition": "motogp",
+      "season": "2027",
+      "round": 1,
+      "title": "Grand Prix of Thailand",
+      "session": "sprint",
+      "startsAt": "2027-03-06T09:00:00+00:00",
+      "venue": "Chang International Circuit",
+      "city": "Tambon Isan",
+      "country": "Thailand",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport MotoGP"
+        }
+      ]
+    },
+    {
+      "id": "motogp-2027-1-race",
+      "competition": "motogp",
+      "season": "2027",
+      "round": 1,
+      "title": "Grand Prix of Thailand",
+      "session": "race",
+      "startsAt": "2027-03-07T08:00:00+00:00",
+      "venue": "Chang International Circuit",
+      "city": "Tambon Isan",
+      "country": "Thailand",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport MotoGP"
+        }
+      ]
+    },
+    {
+      "id": "motogp-2027-2-race",
+      "competition": "motogp",
+      "season": "2027",
+      "round": 2,
+      "title": "Grand Prix of Qatar",
+      "session": "race",
+      "startsAt": "2027-03-14T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Lusail International Circuit",
+      "city": "Doha",
+      "country": "Qatar",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport MotoGP"
+        }
+      ]
+    },
+    {
+      "id": "motogp-2027-3-race",
+      "competition": "motogp",
+      "season": "2027",
+      "round": 3,
+      "title": "Grand Prix of Brazil",
+      "session": "race",
+      "startsAt": "2027-04-04T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Autódromo Internacional de Goiânia – Ayrton Senna",
+      "city": "",
+      "country": "Brazil",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport MotoGP"
+        }
+      ]
+    },
+    {
+      "id": "motogp-2027-4-race",
+      "competition": "motogp",
+      "season": "2027",
+      "round": 4,
+      "title": "Grand Prix of Argentina",
+      "session": "race",
+      "startsAt": "2027-04-11T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Autódromo Oscar y Juan Gálvez",
+      "city": "CABA",
+      "country": "Argentina",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport MotoGP"
+        }
+      ]
+    },
+    {
+      "id": "motogp-2027-5-race",
+      "competition": "motogp",
+      "season": "2027",
+      "round": 5,
+      "title": "Grand Prix of the United States",
+      "session": "race",
+      "startsAt": "2027-04-25T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Circuit Of The Americas",
+      "city": "",
+      "country": "United States",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport MotoGP"
+        }
+      ]
+    },
+    {
+      "id": "motogp-2027-6-race",
+      "competition": "motogp",
+      "season": "2027",
+      "round": 6,
+      "title": "Grand Prix of Spain",
+      "session": "race",
+      "startsAt": "2027-05-09T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Circuito de Jerez - Ángel Nieto",
+      "city": "Jerez de la Frontera",
+      "country": "Spain",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport MotoGP"
+        }
+      ]
+    },
+    {
+      "id": "motogp-2027-7-race",
+      "competition": "motogp",
+      "season": "2027",
+      "round": 7,
+      "title": "Grand Prix of France",
+      "session": "race",
+      "startsAt": "2027-05-16T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Le Mans",
+      "city": "Le Mans",
+      "country": "France",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport MotoGP"
+        }
+      ]
+    },
+    {
+      "id": "motogp-2027-8-race",
+      "competition": "motogp",
+      "season": "2027",
+      "round": 8,
+      "title": "Grand Prix of Italy",
+      "session": "race",
+      "startsAt": "2027-05-30T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Autodromo Internazionale del Mugello",
+      "city": "Scarperia e San Piero",
+      "country": "Italy",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport MotoGP"
+        }
+      ]
+    },
+    {
+      "id": "motogp-2027-9-race",
+      "competition": "motogp",
+      "season": "2027",
+      "round": 9,
+      "title": "Grand Prix of Catalonia",
+      "session": "race",
+      "startsAt": "2027-06-13T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Circuit de Barcelona-Catalunya",
+      "city": "",
+      "country": "Spain",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport MotoGP"
+        }
+      ]
+    },
+    {
+      "id": "motogp-2027-10-race",
+      "competition": "motogp",
+      "season": "2027",
+      "round": 10,
+      "title": "Grand Prix of the Netherlands",
+      "session": "race",
+      "startsAt": "2027-06-27T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "TT Circuit Assen",
+      "city": "Assen",
+      "country": "Netherlands",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport MotoGP"
+        }
+      ]
+    },
+    {
+      "id": "motogp-2027-11-race",
+      "competition": "motogp",
+      "season": "2027",
+      "round": 11,
+      "title": "Grand Prix of Germany",
+      "session": "race",
+      "startsAt": "2027-07-11T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Sachsenring",
+      "city": "Oberlungwitz",
+      "country": "Germany",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport MotoGP"
+        }
+      ]
+    },
+    {
+      "id": "motogp-2027-12-race",
+      "competition": "motogp",
+      "season": "2027",
+      "round": 12,
+      "title": "Grand Prix of Czechia",
+      "session": "race",
+      "startsAt": "2027-07-18T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "CREDITAS Autodrom Brno",
+      "city": "",
+      "country": "Czechia",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport MotoGP"
+        }
+      ]
+    },
+    {
+      "id": "motogp-2027-13-race",
+      "competition": "motogp",
+      "season": "2027",
+      "round": 13,
+      "title": "Grand Prix of Great Britain",
+      "session": "race",
+      "startsAt": "2027-08-15T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Silverstone Circuit",
+      "city": "",
+      "country": "United Kingdom",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport MotoGP"
+        }
+      ]
+    },
+    {
+      "id": "motogp-2027-14-race",
+      "competition": "motogp",
+      "season": "2027",
+      "round": 14,
+      "title": "Grand Prix of Austria",
+      "session": "race",
+      "startsAt": "2027-08-29T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Red Bull Ring - Spielberg",
+      "city": "Spielberg",
+      "country": "Austria",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport MotoGP"
+        }
+      ]
+    },
+    {
+      "id": "motogp-2027-15-race",
+      "competition": "motogp",
+      "season": "2027",
+      "round": 15,
+      "title": "Grand Prix of San Marino and the Rimini Riviera",
+      "session": "race",
+      "startsAt": "2027-09-12T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Misano World Circuit Marco Simoncelli",
+      "city": "Santa Monica-Cella",
+      "country": "Italy",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport MotoGP"
+        }
+      ]
+    },
+    {
+      "id": "motogp-2027-16-race",
+      "competition": "motogp",
+      "season": "2027",
+      "round": 16,
+      "title": "Grand Prix of Aragon",
+      "session": "race",
+      "startsAt": "2027-09-19T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "MotorLand Aragón",
+      "city": "",
+      "country": "Spain",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport MotoGP"
+        }
+      ]
+    },
+    {
+      "id": "motogp-2027-17-race",
+      "competition": "motogp",
+      "season": "2027",
+      "round": 17,
+      "title": "Grand Prix of Portugal",
+      "session": "race",
+      "startsAt": "2027-10-03T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Autódromo Internacional do Algarve",
+      "city": "Portimão",
+      "country": "Portugal",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport MotoGP"
+        }
+      ]
+    },
+    {
+      "id": "motogp-2027-18-race",
+      "competition": "motogp",
+      "season": "2027",
+      "round": 18,
+      "title": "Grand Prix of Japan",
+      "session": "race",
+      "startsAt": "2027-10-17T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Mobility Resort Motegi",
+      "city": "Motegi",
+      "country": "Japan",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport MotoGP"
+        }
+      ]
+    },
+    {
+      "id": "motogp-2027-19-race",
+      "competition": "motogp",
+      "season": "2027",
+      "round": 19,
+      "title": "Grand Prix of Malaysia",
+      "session": "race",
+      "startsAt": "2027-10-24T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Petronas Sepang International Circuit",
+      "city": "Sepang",
+      "country": "Malaysia",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport MotoGP"
+        }
+      ]
+    },
+    {
+      "id": "motogp-2027-20-race",
+      "competition": "motogp",
+      "season": "2027",
+      "round": 20,
+      "title": "Grand Prix of Indonesia",
+      "session": "race",
+      "startsAt": "2027-10-31T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Pertamina Mandalika International Circuit",
+      "city": "",
+      "country": "Indonesia",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport MotoGP"
+        }
+      ]
+    },
+    {
+      "id": "motogp-2027-21-race",
+      "competition": "motogp",
+      "season": "2027",
+      "round": 21,
+      "title": "Grand Prix of Australia",
+      "session": "race",
+      "startsAt": "2027-11-14T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Adelaide Street Circuit",
+      "city": "",
+      "country": "Australia",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport MotoGP"
+        }
+      ]
+    },
+    {
+      "id": "motogp-2027-22-race",
+      "competition": "motogp",
+      "season": "2027",
+      "round": 22,
+      "title": "Grand Prix of Valencia",
+      "session": "race",
+      "startsAt": "2027-11-28T12:00:00+00:00",
+      "dateOnly": true,
+      "venue": "Circuit Ricardo Tormo",
+      "city": "Cheste",
+      "country": "Spain",
+      "status": "scheduled",
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport MotoGP"
+        }
+      ]
+    }
+  ]
+}
