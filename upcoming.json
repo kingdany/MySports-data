@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T19:01:18.2081998+00:00",
+  "generatedAt": "2027-01-01T21:00:59.6638496+00:00",
   "events": [
     {
       "id": "nba-2026-27-401910235",
@@ -2872,6 +2872,9 @@
       "videos": [],
       "broadcasts": [
         {
+          "name": "Sky Sport Calcio"
+        },
+        {
           "name": "DAZN"
         }
       ]
@@ -3702,6 +3705,34 @@
         "name": "FC Internazionale Milano",
         "shortName": "Inter",
         "logoUrl": "https://crests.football-data.org/108.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-2026-27-558448",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 20,
+      "title": "Atalanta - Roma",
+      "session": "match",
+      "startsAt": "2027-01-15T19:45:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "102",
+        "name": "Atalanta BC",
+        "shortName": "Atalanta",
+        "logoUrl": "https://crests.football-data.org/102.png"
+      },
+      "awayTeam": {
+        "id": "100",
+        "name": "AS Roma",
+        "shortName": "Roma",
+        "logoUrl": "https://crests.football-data.org/100.png"
       },
       "videos": [],
       "broadcasts": [
