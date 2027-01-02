@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2027-01-02T03:01:15.438053+00:00",
+  "generatedAt": "2027-01-02T07:00:57.7119433+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -14057,7 +14057,7 @@
       "venue": "Little Caesars Arena",
       "city": "Detroit",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-8",
         "name": "Detroit Pistons",
@@ -14070,6 +14070,8 @@
         "shortName": "Magic",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
       },
+      "homeScore": 119,
+      "awayScore": 104,
       "videos": []
     },
     {
@@ -14109,7 +14111,7 @@
       "venue": "Fiserv Forum",
       "city": "Milwaukee",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-15",
         "name": "Milwaukee Bucks",
@@ -14122,6 +14124,8 @@
         "shortName": "76ers",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
       },
+      "homeScore": 101,
+      "awayScore": 113,
       "videos": []
     },
     {
@@ -14134,7 +14138,7 @@
       "venue": "Toyota Center (Houston)",
       "city": "Houston",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-10",
         "name": "Houston Rockets",
@@ -14147,12 +14151,9 @@
         "shortName": "Mavericks",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
       },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "Sky Sport Basket"
-        }
-      ]
+      "homeScore": 104,
+      "awayScore": 114,
+      "videos": []
     },
     {
       "id": "nba-2026-27-401910240",
@@ -14164,7 +14165,7 @@
       "venue": "Delta Center",
       "city": "Salt Lake City",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-26",
         "name": "Utah Jazz",
@@ -14177,6 +14178,8 @@
         "shortName": "Celtics",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
       },
+      "homeScore": 107,
+      "awayScore": 121,
       "videos": []
     },
     {
@@ -32223,9 +32226,9 @@
           "pos": 1,
           "posText": "1",
           "name": "Celtics",
-          "points": 0.758,
-          "wins": 25,
-          "played": 33,
+          "points": 0.765,
+          "wins": 26,
+          "played": 34,
           "losses": 8,
           "zone": "nba_playoffs",
           "group": "Conference Est"
@@ -32234,9 +32237,9 @@
           "pos": 2,
           "posText": "2",
           "name": "76ers",
-          "points": 0.647,
-          "wins": 22,
-          "played": 34,
+          "points": 0.657,
+          "wins": 23,
+          "played": 35,
           "losses": 12,
           "zone": "nba_playoffs",
           "group": "Conference Est"
@@ -32244,10 +32247,10 @@
         {
           "pos": 3,
           "posText": "3",
-          "name": "Hawks",
-          "points": 0.606,
-          "wins": 20,
-          "played": 33,
+          "name": "Pistons",
+          "points": 0.618,
+          "wins": 21,
+          "played": 34,
           "losses": 13,
           "zone": "nba_playoffs",
           "group": "Conference Est"
@@ -32255,7 +32258,7 @@
         {
           "pos": 4,
           "posText": "4",
-          "name": "Pistons",
+          "name": "Hawks",
           "points": 0.606,
           "wins": 20,
           "played": 33,
@@ -32278,10 +32281,10 @@
           "pos": 6,
           "posText": "6",
           "name": "Magic",
-          "points": 0.545,
+          "points": 0.529,
           "wins": 18,
-          "played": 33,
-          "losses": 15,
+          "played": 34,
+          "losses": 16,
           "zone": "nba_playoffs",
           "group": "Conference Est"
         },
@@ -32310,7 +32313,7 @@
         {
           "pos": 9,
           "posText": "9",
-          "name": "Pacers",
+          "name": "Raptors",
           "points": 0.441,
           "wins": 15,
           "played": 34,
@@ -32321,10 +32324,10 @@
         {
           "pos": 10,
           "posText": "10",
-          "name": "Hornets",
-          "points": 0.424,
-          "wins": 14,
-          "played": 33,
+          "name": "Pacers",
+          "points": 0.441,
+          "wins": 15,
+          "played": 34,
           "losses": 19,
           "zone": "play_in",
           "group": "Conference Est"
@@ -32332,7 +32335,7 @@
         {
           "pos": 11,
           "posText": "11",
-          "name": "Raptors",
+          "name": "Hornets",
           "points": 0.424,
           "wins": 14,
           "played": 33,
@@ -32373,10 +32376,10 @@
           "pos": 15,
           "posText": "15",
           "name": "Bucks",
-          "points": 0.143,
+          "points": 0.139,
           "wins": 5,
-          "played": 35,
-          "losses": 30,
+          "played": 36,
+          "losses": 31,
           "group": "Conference Est"
         },
         {
@@ -32404,10 +32407,10 @@
         {
           "pos": 3,
           "posText": "3",
-          "name": "Rockets",
-          "points": 0.667,
-          "wins": 22,
-          "played": 33,
+          "name": "Mavericks",
+          "points": 0.656,
+          "wins": 21,
+          "played": 32,
           "losses": 11,
           "zone": "nba_playoffs",
           "group": "Conference Ovest"
@@ -32415,11 +32418,11 @@
         {
           "pos": 4,
           "posText": "4",
-          "name": "Mavericks",
-          "points": 0.645,
-          "wins": 20,
-          "played": 31,
-          "losses": 11,
+          "name": "Rockets",
+          "points": 0.647,
+          "wins": 22,
+          "played": 34,
+          "losses": 12,
           "zone": "nba_playoffs",
           "group": "Conference Ovest"
         },
@@ -32503,10 +32506,10 @@
           "pos": 12,
           "posText": "12",
           "name": "Jazz",
-          "points": 0.265,
+          "points": 0.257,
           "wins": 9,
-          "played": 34,
-          "losses": 25,
+          "played": 35,
+          "losses": 26,
           "group": "Conference Ovest"
         },
         {
