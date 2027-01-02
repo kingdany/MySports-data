@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2027-01-02T15:01:00.0922983+00:00",
+  "generatedAt": "2027-01-02T17:01:01.3189779+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -53266,7 +53266,17 @@
       },
       "homeScore": 2,
       "awayScore": 1,
-      "videos": [],
+      "videos": [
+        {
+          "videoId": "qWva1RTkS5s",
+          "title": "La doppietta di SUGAMELE trascina alla vittoria: Cagliari-Genoa 2-1 | Serie A Enilive | DAZN",
+          "thumbnailUrl": "https://i.ytimg.com/vi/qWva1RTkS5s/hqdefault.jpg",
+          "publishedAt": "2027-01-02T16:30:08+00:00",
+          "source": "DAZN",
+          "duration": "4:02",
+          "embeddable": false
+        }
+      ],
       "details": {
         "version": 2,
         "incidents": [
@@ -53574,7 +53584,7 @@
       "title": "Torino - Venezia",
       "session": "match",
       "startsAt": "2027-01-02T14:00:00+00:00",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "586",
         "name": "Torino FC",
@@ -53587,15 +53597,315 @@
         "shortName": "Venezia",
         "logoUrl": "https://crests.football-data.org/454.png"
       },
+      "homeScore": 2,
+      "awayScore": 1,
       "videos": [],
-      "broadcasts": [
-        {
-          "name": "Sky Sport Calcio"
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 7,
+            "type": "goal",
+            "side": "home",
+            "player": "Cesare Casadei",
+            "short": "Casadei"
+          },
+          {
+            "minute": 29,
+            "type": "goal",
+            "side": "away",
+            "player": "Enrique Perez",
+            "short": "Perez"
+          },
+          {
+            "minute": 36,
+            "type": "yellow",
+            "side": "home",
+            "player": "Nathan Patterson",
+            "short": "Patterson"
+          },
+          {
+            "minute": 43,
+            "type": "yellow",
+            "side": "home",
+            "player": "Pietro Pellegri",
+            "short": "Pellegri"
+          },
+          {
+            "minute": 43,
+            "type": "yellow",
+            "side": "away",
+            "player": "Redouane Halhal",
+            "short": "Halhal"
+          },
+          {
+            "minute": 57,
+            "type": "yellow",
+            "side": "away",
+            "player": "Matteo Dagasso",
+            "short": "Dagasso"
+          },
+          {
+            "minute": 86,
+            "type": "goal",
+            "side": "home",
+            "player": "Ché Adams",
+            "short": "Adams"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 20,
+              "name": "Lucas Perri",
+              "short": "Perri"
+            },
+            {
+              "number": 23,
+              "name": "Saúl Coco",
+              "short": "Coco"
+            },
+            {
+              "number": 66,
+              "name": "Gvidas Gineitis",
+              "short": "Gineitis"
+            },
+            {
+              "number": 15,
+              "name": "Pietro Comuzzo",
+              "short": "Comuzzo"
+            },
+            {
+              "number": 21,
+              "name": "Daniel Bragança",
+              "short": "Bragança"
+            },
+            {
+              "number": 22,
+              "name": "Cesare Casadei",
+              "short": "Casadei"
+            },
+            {
+              "number": 6,
+              "name": "Emirhan Ilkhan",
+              "short": "Ilkhan"
+            },
+            {
+              "number": 77,
+              "name": "Alessio Cacciamani",
+              "short": "Cacciamani"
+            },
+            {
+              "number": 2,
+              "name": "Nathan Patterson",
+              "short": "Patterson"
+            },
+            {
+              "number": 9,
+              "name": "Pietro Pellegri",
+              "short": "Pellegri"
+            },
+            {
+              "number": 19,
+              "name": "Ché Adams",
+              "short": "Adams"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "in": {
+                "number": 28,
+                "name": "Kian Fitz-Jim",
+                "short": "Fitz-Jim"
+              },
+              "out": {
+                "number": 6,
+                "name": "Emirhan Ilkhan",
+                "short": "Ilkhan"
+              }
+            },
+            {
+              "minute": 61,
+              "in": {
+                "number": 18,
+                "name": "Giovanni Simeone",
+                "short": "Simeone"
+              },
+              "out": {
+                "number": 9,
+                "name": "Pietro Pellegri",
+                "short": "Pellegri"
+              }
+            },
+            {
+              "minute": 68,
+              "in": {
+                "number": 10,
+                "name": "Nikola Vlasic",
+                "short": "Vlasic"
+              },
+              "out": {
+                "number": 21,
+                "name": "Daniel Bragança",
+                "short": "Bragança"
+              }
+            },
+            {
+              "minute": 68,
+              "in": {
+                "number": 29,
+                "name": "Niccolò Fortini",
+                "short": "Fortini"
+              },
+              "out": {
+                "number": 77,
+                "name": "Alessio Cacciamani",
+                "short": "Cacciamani"
+              }
+            },
+            {
+              "minute": 73,
+              "in": {
+                "number": 11,
+                "name": "Gaetano Oristanio",
+                "short": "Oristanio"
+              },
+              "out": {
+                "number": 2,
+                "name": "Nathan Patterson",
+                "short": "Patterson"
+              }
+            }
+          ]
         },
-        {
-          "name": "DAZN"
+        "away": {
+          "starters": [
+            {
+              "number": 1,
+              "name": "Filip Stankovic",
+              "short": "Stankovic"
+            },
+            {
+              "number": 2,
+              "name": "Matías Moreno",
+              "short": "Moreno"
+            },
+            {
+              "number": 17,
+              "name": "Armel Bella-Kotchap",
+              "short": "Bella-Kotchap"
+            },
+            {
+              "number": 25,
+              "name": "Redouane Halhal",
+              "short": "Halhal"
+            },
+            {
+              "number": 26,
+              "name": "Toma Basic",
+              "short": "Basic"
+            },
+            {
+              "number": 71,
+              "name": "Enrique Perez",
+              "short": "Perez"
+            },
+            {
+              "number": 30,
+              "name": "Matteo Dagasso",
+              "short": "Dagasso"
+            },
+            {
+              "number": 18,
+              "name": "Antoine Hainaut",
+              "short": "Hainaut"
+            },
+            {
+              "number": 70,
+              "name": "Pasquale Mazzocchi",
+              "short": "Mazzocchi"
+            },
+            {
+              "number": 10,
+              "name": "John Yeboah",
+              "short": "Yeboah"
+            },
+            {
+              "number": 45,
+              "name": "Akor Adams",
+              "short": "Adams"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "in": {
+                "number": 3,
+                "name": "Joel Schingtienne",
+                "short": "Schingtienne"
+              },
+              "out": {
+                "number": 25,
+                "name": "Redouane Halhal",
+                "short": "Halhal"
+              }
+            },
+            {
+              "minute": 61,
+              "in": {
+                "number": 6,
+                "name": "Gianluca Busio",
+                "short": "Busio"
+              },
+              "out": {
+                "number": 30,
+                "name": "Matteo Dagasso",
+                "short": "Dagasso"
+              }
+            },
+            {
+              "minute": 61,
+              "in": {
+                "number": 7,
+                "name": "Albion Rrahmani",
+                "short": "Rrahmani"
+              },
+              "out": {
+                "number": 10,
+                "name": "John Yeboah",
+                "short": "Yeboah"
+              }
+            },
+            {
+              "minute": 82,
+              "in": {
+                "number": 9,
+                "name": "Andrea Adorante",
+                "short": "Adorante"
+              },
+              "out": {
+                "number": 45,
+                "name": "Akor Adams",
+                "short": "Adams"
+              }
+            },
+            {
+              "minute": 83,
+              "in": {
+                "number": 21,
+                "name": "Thorir Johann Helgason",
+                "short": "Helgason"
+              },
+              "out": {
+                "number": 71,
+                "name": "Enrique Perez",
+                "short": "Perez"
+              }
+            }
+          ]
         }
-      ]
+      }
     },
     {
       "id": "serie-a-2026-27-558478",
@@ -53605,7 +53915,7 @@
       "title": "Fiorentina - Lazio",
       "session": "match",
       "startsAt": "2027-01-02T14:00:00+00:00",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "99",
         "name": "ACF Fiorentina",
@@ -53618,12 +53928,353 @@
         "shortName": "Lazio",
         "logoUrl": "https://crests.football-data.org/110.png"
       },
+      "homeScore": 5,
+      "awayScore": 2,
       "videos": [],
-      "broadcasts": [
-        {
-          "name": "DAZN"
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 5,
+            "type": "goal",
+            "side": "home",
+            "player": "Mateo Pellegrino",
+            "short": "Pellegrino"
+          },
+          {
+            "minute": 12,
+            "type": "goal",
+            "side": "home",
+            "player": "Wilfried Gnonto",
+            "short": "Gnonto"
+          },
+          {
+            "minute": 20,
+            "type": "yellow",
+            "side": "home",
+            "player": "Nicolò Fagioli",
+            "short": "Fagioli"
+          },
+          {
+            "minute": 24,
+            "type": "goal",
+            "side": "away",
+            "player": "Davide Frattesi",
+            "short": "Frattesi"
+          },
+          {
+            "minute": 36,
+            "type": "yellow",
+            "side": "home",
+            "player": "Dodô"
+          },
+          {
+            "minute": 49,
+            "type": "goal",
+            "side": "home",
+            "player": "Mateo Pellegrino",
+            "short": "Pellegrino"
+          },
+          {
+            "minute": 51,
+            "type": "yellow",
+            "side": "home",
+            "player": "Wilfried Gnonto",
+            "short": "Gnonto"
+          },
+          {
+            "minute": 53,
+            "type": "goal",
+            "side": "home",
+            "player": "Mateo Pellegrino",
+            "short": "Pellegrino"
+          },
+          {
+            "minute": 56,
+            "type": "yellow",
+            "side": "away",
+            "player": "Tijjani Noslin",
+            "short": "Noslin"
+          },
+          {
+            "minute": 56,
+            "type": "yellow",
+            "side": "away",
+            "player": "Nuno Tavares",
+            "short": "Tavares"
+          },
+          {
+            "minute": 64,
+            "type": "goal",
+            "side": "home",
+            "player": "Cher Ndour",
+            "short": "Ndour"
+          },
+          {
+            "minute": 71,
+            "type": "yellow",
+            "side": "away",
+            "player": "Alfonso Pedraza",
+            "short": "Pedraza"
+          },
+          {
+            "minute": 84,
+            "type": "penalty",
+            "side": "away",
+            "player": "Kenneth Taylor",
+            "short": "Taylor"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 43,
+              "name": "David de Gea",
+              "short": "de Gea"
+            },
+            {
+              "number": 33,
+              "name": "Viery"
+            },
+            {
+              "number": 3,
+              "name": "Radu Dragusin",
+              "short": "Dragusin"
+            },
+            {
+              "number": 20,
+              "name": "Álex Jiménez",
+              "short": "Jiménez"
+            },
+            {
+              "number": 2,
+              "name": "Dodô"
+            },
+            {
+              "number": 44,
+              "name": "Nicolò Fagioli",
+              "short": "Fagioli"
+            },
+            {
+              "number": 14,
+              "name": "Arthur Atta",
+              "short": "Atta"
+            },
+            {
+              "number": 4,
+              "name": "Marco Brescianini",
+              "short": "Brescianini"
+            },
+            {
+              "number": 32,
+              "name": "Mateo Pellegrino",
+              "short": "Pellegrino"
+            },
+            {
+              "number": 25,
+              "name": "Alieu Njie",
+              "short": "Njie"
+            },
+            {
+              "number": 29,
+              "name": "Wilfried Gnonto",
+              "short": "Gnonto"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 41,
+              "in": {
+                "number": 27,
+                "name": "Cher Ndour",
+                "short": "Ndour"
+              },
+              "out": {
+                "number": 4,
+                "name": "Marco Brescianini",
+                "short": "Brescianini"
+              }
+            },
+            {
+              "minute": 70,
+              "in": {
+                "number": 5,
+                "name": "Marin Pongracic",
+                "short": "Pongracic"
+              },
+              "out": {
+                "number": 3,
+                "name": "Radu Dragusin",
+                "short": "Dragusin"
+              }
+            },
+            {
+              "minute": 70,
+              "in": {
+                "number": 30,
+                "name": "Franco Mastantuono",
+                "short": "Mastantuono"
+              },
+              "out": {
+                "number": 29,
+                "name": "Wilfried Gnonto",
+                "short": "Gnonto"
+              }
+            },
+            {
+              "minute": 79,
+              "in": {
+                "number": 23,
+                "name": "Beto"
+              },
+              "out": {
+                "number": 32,
+                "name": "Mateo Pellegrino",
+                "short": "Pellegrino"
+              }
+            },
+            {
+              "minute": 80,
+              "in": {
+                "number": 28,
+                "name": "Pedro Gonçalves",
+                "short": "Gonçalves"
+              },
+              "out": {
+                "number": 25,
+                "name": "Alieu Njie",
+                "short": "Njie"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 35,
+              "name": "Christos Mandas",
+              "short": "Mandas"
+            },
+            {
+              "number": 25,
+              "name": "Oliver Provstgaard",
+              "short": "Provstgaard"
+            },
+            {
+              "number": 2,
+              "name": "Diogo Leite",
+              "short": "Leite"
+            },
+            {
+              "number": 17,
+              "name": "Nuno Tavares",
+              "short": "Tavares"
+            },
+            {
+              "number": 15,
+              "name": "Romano Floriani",
+              "short": "Floriani"
+            },
+            {
+              "number": 21,
+              "name": "Reda Belahyane",
+              "short": "Belahyane"
+            },
+            {
+              "number": 24,
+              "name": "Kenneth Taylor",
+              "short": "Taylor"
+            },
+            {
+              "number": 16,
+              "name": "Davide Frattesi",
+              "short": "Frattesi"
+            },
+            {
+              "number": 14,
+              "name": "Tijjani Noslin",
+              "short": "Noslin"
+            },
+            {
+              "number": 10,
+              "name": "Mattia Zaccagni",
+              "short": "Zaccagni"
+            },
+            {
+              "number": 11,
+              "name": "Gustav Isaksen",
+              "short": "Isaksen"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 51,
+              "in": {
+                "number": 9,
+                "name": "Andrea Pinamonti",
+                "short": "Pinamonti"
+              },
+              "out": {
+                "number": 10,
+                "name": "Mattia Zaccagni",
+                "short": "Zaccagni"
+              }
+            },
+            {
+              "minute": 55,
+              "in": {
+                "number": 77,
+                "name": "Adam Marusic",
+                "short": "Marusic"
+              },
+              "out": {
+                "number": 25,
+                "name": "Oliver Provstgaard",
+                "short": "Provstgaard"
+              }
+            },
+            {
+              "minute": 55,
+              "in": {
+                "number": 7,
+                "name": "Fisayo Dele-Bashiru",
+                "short": "Dele-Bashiru"
+              },
+              "out": {
+                "number": 16,
+                "name": "Davide Frattesi",
+                "short": "Frattesi"
+              }
+            },
+            {
+              "minute": 66,
+              "in": {
+                "number": 22,
+                "name": "Matteo Cancellieri",
+                "short": "Cancellieri"
+              },
+              "out": {
+                "number": 11,
+                "name": "Gustav Isaksen",
+                "short": "Isaksen"
+              }
+            },
+            {
+              "minute": 66,
+              "in": {
+                "number": 23,
+                "name": "Alfonso Pedraza",
+                "short": "Pedraza"
+              },
+              "out": {
+                "number": 17,
+                "name": "Nuno Tavares",
+                "short": "Tavares"
+              }
+            }
+          ]
         }
-      ]
+      }
     },
     {
       "id": "serie-a-2026-27-558471",
@@ -59917,10 +60568,10 @@
           "code": "LAZ",
           "points": 42,
           "wins": 13,
-          "played": 16,
+          "played": 17,
           "draws": 3,
-          "losses": 0,
-          "goalDifference": 25,
+          "losses": 1,
+          "goalDifference": 22,
           "zone": "champions"
         },
         {
@@ -60027,6 +60678,18 @@
         {
           "pos": 10,
           "posText": "10",
+          "name": "Torino",
+          "code": "TOR",
+          "points": 22,
+          "wins": 6,
+          "played": 17,
+          "draws": 4,
+          "losses": 7,
+          "goalDifference": -2
+        },
+        {
+          "pos": 11,
+          "posText": "11",
           "name": "Napoli",
           "code": "NAP",
           "points": 21,
@@ -60037,8 +60700,8 @@
           "goalDifference": 4
         },
         {
-          "pos": 11,
-          "posText": "11",
+          "pos": 12,
+          "posText": "12",
           "name": "Cagliari",
           "code": "CAG",
           "points": 20,
@@ -60047,18 +60710,6 @@
           "draws": 2,
           "losses": 9,
           "goalDifference": -10
-        },
-        {
-          "pos": 12,
-          "posText": "12",
-          "name": "Torino",
-          "code": "TOR",
-          "points": 19,
-          "wins": 5,
-          "played": 16,
-          "draws": 4,
-          "losses": 7,
-          "goalDifference": -3
         },
         {
           "pos": 13,
@@ -60087,6 +60738,18 @@
         {
           "pos": 15,
           "posText": "15",
+          "name": "Fiorentina",
+          "code": "FIO",
+          "points": 15,
+          "wins": 4,
+          "played": 17,
+          "draws": 3,
+          "losses": 10,
+          "goalDifference": -10
+        },
+        {
+          "pos": 16,
+          "posText": "16",
           "name": "Sassuolo",
           "code": "SAS",
           "points": 15,
@@ -60097,8 +60760,8 @@
           "goalDifference": -12
         },
         {
-          "pos": 16,
-          "posText": "16",
+          "pos": 17,
+          "posText": "17",
           "name": "Lecce",
           "code": "USL",
           "points": 13,
@@ -60107,18 +60770,6 @@
           "draws": 1,
           "losses": 11,
           "goalDifference": -18
-        },
-        {
-          "pos": 17,
-          "posText": "17",
-          "name": "Fiorentina",
-          "code": "FIO",
-          "points": 12,
-          "wins": 3,
-          "played": 16,
-          "draws": 3,
-          "losses": 10,
-          "goalDifference": -13
         },
         {
           "pos": 18,
@@ -60136,19 +60787,6 @@
         {
           "pos": 19,
           "posText": "19",
-          "name": "Venezia",
-          "code": "VEN",
-          "points": 11,
-          "wins": 3,
-          "played": 16,
-          "draws": 2,
-          "losses": 11,
-          "goalDifference": -17,
-          "zone": "relegation"
-        },
-        {
-          "pos": 20,
-          "posText": "20",
           "name": "Parma",
           "code": "PAR",
           "points": 11,
@@ -60156,6 +60794,19 @@
           "played": 16,
           "draws": 2,
           "losses": 11,
+          "goalDifference": -18,
+          "zone": "relegation"
+        },
+        {
+          "pos": 20,
+          "posText": "20",
+          "name": "Venezia",
+          "code": "VEN",
+          "points": 11,
+          "wins": 3,
+          "played": 17,
+          "draws": 2,
+          "losses": 12,
           "goalDifference": -18,
           "zone": "relegation"
         }
@@ -60189,6 +60840,13 @@
         {
           "pos": 4,
           "posText": "4",
+          "name": "Mateo Pellegrino",
+          "team": "Fiorentina",
+          "points": 10
+        },
+        {
+          "pos": 4,
+          "posText": "4",
           "name": "Marcus Thuram-Ulien",
           "team": "Inter",
           "points": 10
@@ -60210,41 +60868,41 @@
         {
           "pos": 6,
           "posText": "6",
-          "name": "Mateo Pellegrino",
-          "team": "Fiorentina",
-          "points": 8
-        },
-        {
-          "pos": 7,
-          "posText": "7",
           "name": "Anastasios Douvikas",
           "team": "Como",
           "points": 7
         },
         {
-          "pos": 7,
-          "posText": "7",
+          "pos": 6,
+          "posText": "6",
+          "name": "Che Adams",
+          "team": "Torino",
+          "points": 7
+        },
+        {
+          "pos": 6,
+          "posText": "6",
           "name": "Davide Frattesi",
           "team": "Lazio",
           "points": 7
         },
         {
-          "pos": 7,
-          "posText": "7",
+          "pos": 6,
+          "posText": "6",
           "name": "Lautaro Martínez",
           "team": "Inter",
           "points": 7
         },
         {
-          "pos": 7,
-          "posText": "7",
+          "pos": 6,
+          "posText": "6",
           "name": "Tijjani Noslin",
           "team": "Lazio",
           "points": 7
         },
         {
-          "pos": 7,
-          "posText": "7",
+          "pos": 6,
+          "posText": "6",
           "name": "Christian Pulisic",
           "team": "Milan",
           "points": 7

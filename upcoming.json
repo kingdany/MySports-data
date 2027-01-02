@@ -1,65 +1,6 @@
 {
-  "generatedAt": "2027-01-02T15:01:00.0922983+00:00",
+  "generatedAt": "2027-01-02T17:01:01.3189779+00:00",
   "events": [
-    {
-      "id": "serie-a-2026-27-558474",
-      "competition": "serie-a",
-      "season": "2026-27",
-      "round": 17,
-      "title": "Torino - Venezia",
-      "session": "match",
-      "startsAt": "2027-01-02T14:00:00+00:00",
-      "status": "live",
-      "homeTeam": {
-        "id": "586",
-        "name": "Torino FC",
-        "shortName": "Torino",
-        "logoUrl": "https://crests.football-data.org/586.png"
-      },
-      "awayTeam": {
-        "id": "454",
-        "name": "Venezia FC",
-        "shortName": "Venezia",
-        "logoUrl": "https://crests.football-data.org/454.png"
-      },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "Sky Sport Calcio"
-        },
-        {
-          "name": "DAZN"
-        }
-      ]
-    },
-    {
-      "id": "serie-a-2026-27-558478",
-      "competition": "serie-a",
-      "season": "2026-27",
-      "round": 17,
-      "title": "Fiorentina - Lazio",
-      "session": "match",
-      "startsAt": "2027-01-02T14:00:00+00:00",
-      "status": "live",
-      "homeTeam": {
-        "id": "99",
-        "name": "ACF Fiorentina",
-        "shortName": "Fiorentina",
-        "logoUrl": "https://crests.football-data.org/99.png"
-      },
-      "awayTeam": {
-        "id": "110",
-        "name": "SS Lazio",
-        "shortName": "Lazio",
-        "logoUrl": "https://crests.football-data.org/110.png"
-      },
-      "videos": [],
-      "broadcasts": [
-        {
-          "name": "DAZN"
-        }
-      ]
-    },
     {
       "id": "serie-a-2026-27-558471",
       "competition": "serie-a",
@@ -3791,6 +3732,34 @@
         "name": "Como 1907",
         "shortName": "Como",
         "logoUrl": "https://crests.football-data.org/7397.png"
+      },
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "DAZN"
+        }
+      ]
+    },
+    {
+      "id": "serie-a-2026-27-558446",
+      "competition": "serie-a",
+      "season": "2026-27",
+      "round": 20,
+      "title": "Lazio - Bologna",
+      "session": "match",
+      "startsAt": "2027-01-16T17:00:00+00:00",
+      "status": "scheduled",
+      "homeTeam": {
+        "id": "110",
+        "name": "SS Lazio",
+        "shortName": "Lazio",
+        "logoUrl": "https://crests.football-data.org/110.png"
+      },
+      "awayTeam": {
+        "id": "103",
+        "name": "Bologna FC 1909",
+        "shortName": "Bologna",
+        "logoUrl": "https://crests.football-data.org/103.png"
       },
       "videos": [],
       "broadcasts": [
