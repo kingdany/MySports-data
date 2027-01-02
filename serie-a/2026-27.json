@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2027-01-02T13:01:02.3136589+00:00",
+  "generatedAt": "2027-01-02T15:01:00.0922983+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -53251,7 +53251,7 @@
       "title": "Cagliari - Genoa",
       "session": "match",
       "startsAt": "2027-01-02T11:30:00+00:00",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "104",
         "name": "Cagliari Calcio",
@@ -53264,12 +53264,307 @@
         "shortName": "Genoa",
         "logoUrl": "https://crests.football-data.org/107.png"
       },
+      "homeScore": 2,
+      "awayScore": 1,
       "videos": [],
-      "broadcasts": [
-        {
-          "name": "DAZN"
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 24,
+            "type": "goal",
+            "side": "away",
+            "player": "Djibril Sow",
+            "short": "Sow"
+          },
+          {
+            "minute": 28,
+            "type": "goal",
+            "side": "home",
+            "player": "Alessandro Sugamele",
+            "short": "Sugamele"
+          },
+          {
+            "minute": 32,
+            "type": "yellow",
+            "side": "home",
+            "player": "Adam Obert",
+            "short": "Obert"
+          },
+          {
+            "minute": 47,
+            "type": "goal",
+            "side": "home",
+            "player": "Alessandro Sugamele",
+            "short": "Sugamele"
+          },
+          {
+            "minute": 85,
+            "type": "yellow",
+            "side": "away",
+            "player": "Samuel Wiafe",
+            "short": "Wiafe"
+          },
+          {
+            "minute": 89,
+            "type": "yellow",
+            "side": "home",
+            "player": "Elia Caprile",
+            "short": "Caprile"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 1,
+              "name": "Elia Caprile",
+              "short": "Caprile"
+            },
+            {
+              "number": 15,
+              "name": "Juan Rodríguez",
+              "short": "Rodríguez"
+            },
+            {
+              "number": 14,
+              "name": "Alessandro Deiola",
+              "short": "Deiola"
+            },
+            {
+              "number": 33,
+              "name": "Adam Obert",
+              "short": "Obert"
+            },
+            {
+              "number": 2,
+              "name": "Zé Pedro"
+            },
+            {
+              "number": 6,
+              "name": "Harry Winks",
+              "short": "Winks"
+            },
+            {
+              "number": 10,
+              "name": "Jacopo Fazzini",
+              "short": "Fazzini"
+            },
+            {
+              "number": 4,
+              "name": "Alessandro Romano",
+              "short": "Romano"
+            },
+            {
+              "number": 35,
+              "name": "Alessandro Sugamele",
+              "short": "Sugamele"
+            },
+            {
+              "number": 70,
+              "name": "Daniel Maldini",
+              "short": "Maldini"
+            },
+            {
+              "number": 8,
+              "name": "Michel Adopo",
+              "short": "Adopo"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 64,
+              "in": {
+                "number": 36,
+                "name": "Nicola Grandu",
+                "short": "Grandu"
+              },
+              "out": {
+                "number": 4,
+                "name": "Alessandro Romano",
+                "short": "Romano"
+              }
+            },
+            {
+              "minute": 76,
+              "in": {
+                "number": 31,
+                "name": "Paul Mendy",
+                "short": "Mendy"
+              },
+              "out": {
+                "number": 70,
+                "name": "Daniel Maldini",
+                "short": "Maldini"
+              }
+            },
+            {
+              "minute": 87,
+              "in": {
+                "number": 39,
+                "name": "Alieu Fadera",
+                "short": "Fadera"
+              },
+              "out": {
+                "number": 10,
+                "name": "Jacopo Fazzini",
+                "short": "Fazzini"
+              }
+            },
+            {
+              "minute": 87,
+              "in": {
+                "number": 24,
+                "name": "Giuseppe Aurelio",
+                "short": "Aurelio"
+              },
+              "out": {
+                "number": 33,
+                "name": "Adam Obert",
+                "short": "Obert"
+              }
+            },
+            {
+              "minute": 87,
+              "in": {
+                "number": 21,
+                "name": "Roberto Gagliardini",
+                "short": "Gagliardini"
+              },
+              "out": {
+                "number": 8,
+                "name": "Michel Adopo",
+                "short": "Adopo"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 1,
+              "name": "Justin Bijlow",
+              "short": "Bijlow"
+            },
+            {
+              "number": 5,
+              "name": "Leo Østigard",
+              "short": "Østigard"
+            },
+            {
+              "number": 22,
+              "name": "Johan Vásquez",
+              "short": "Vásquez"
+            },
+            {
+              "number": 27,
+              "name": "Alessandro Marcandalli",
+              "short": "Marcandalli"
+            },
+            {
+              "number": 25,
+              "name": "Hamed Traoré",
+              "short": "Traoré"
+            },
+            {
+              "number": 71,
+              "name": "Samuel Wiafe",
+              "short": "Wiafe"
+            },
+            {
+              "number": 97,
+              "name": "Djibril Sow",
+              "short": "Sow"
+            },
+            {
+              "number": 2,
+              "name": "Mario Mitaj",
+              "short": "Mitaj"
+            },
+            {
+              "number": 77,
+              "name": "Mikael Ellertsson",
+              "short": "Ellertsson"
+            },
+            {
+              "number": 23,
+              "name": "Lorenzo Lucca",
+              "short": "Lucca"
+            },
+            {
+              "number": 18,
+              "name": "Milutin Osmajic",
+              "short": "Osmajic"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 50,
+              "in": {
+                "number": 4,
+                "name": "Alexsandro Amorim",
+                "short": "Amorim"
+              },
+              "out": {
+                "number": 97,
+                "name": "Djibril Sow",
+                "short": "Sow"
+              }
+            },
+            {
+              "minute": 62,
+              "in": {
+                "number": 92,
+                "name": "Stephan El Shaarawy",
+                "short": "El Shaarawy"
+              },
+              "out": {
+                "number": 5,
+                "name": "Leo Østigard",
+                "short": "Østigard"
+              }
+            },
+            {
+              "minute": 62,
+              "in": {
+                "number": 8,
+                "name": "Tommaso Baldanzi",
+                "short": "Baldanzi"
+              },
+              "out": {
+                "number": 25,
+                "name": "Hamed Traoré",
+                "short": "Traoré"
+              }
+            },
+            {
+              "minute": 80,
+              "in": {
+                "number": 11,
+                "name": "Ethan Meichtry",
+                "short": "Meichtry"
+              },
+              "out": {
+                "number": 2,
+                "name": "Mario Mitaj",
+                "short": "Mitaj"
+              }
+            },
+            {
+              "minute": 80,
+              "in": {
+                "number": 31,
+                "name": "David Puczka",
+                "short": "Puczka"
+              },
+              "out": {
+                "number": 77,
+                "name": "Mikael Ellertsson",
+                "short": "Ellertsson"
+              }
+            }
+          ]
         }
-      ]
+      }
     },
     {
       "id": "serie-a-2026-27-558474",
@@ -53279,7 +53574,7 @@
       "title": "Torino - Venezia",
       "session": "match",
       "startsAt": "2027-01-02T14:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "586",
         "name": "Torino FC",
@@ -53310,7 +53605,7 @@
       "title": "Fiorentina - Lazio",
       "session": "match",
       "startsAt": "2027-01-02T14:00:00+00:00",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "99",
         "name": "ACF Fiorentina",
@@ -59744,6 +60039,18 @@
         {
           "pos": 11,
           "posText": "11",
+          "name": "Cagliari",
+          "code": "CAG",
+          "points": 20,
+          "wins": 6,
+          "played": 17,
+          "draws": 2,
+          "losses": 9,
+          "goalDifference": -10
+        },
+        {
+          "pos": 12,
+          "posText": "12",
           "name": "Torino",
           "code": "TOR",
           "points": 19,
@@ -59754,8 +60061,8 @@
           "goalDifference": -3
         },
         {
-          "pos": 12,
-          "posText": "12",
+          "pos": 13,
+          "posText": "13",
           "name": "Monza",
           "code": "MON",
           "points": 19,
@@ -59766,28 +60073,16 @@
           "goalDifference": -5
         },
         {
-          "pos": 13,
-          "posText": "13",
-          "name": "Cagliari",
-          "code": "CAG",
-          "points": 17,
-          "wins": 5,
-          "played": 16,
-          "draws": 2,
-          "losses": 9,
-          "goalDifference": -11
-        },
-        {
           "pos": 14,
           "posText": "14",
           "name": "Genoa",
           "code": "GEN",
           "points": 17,
           "wins": 5,
-          "played": 16,
+          "played": 17,
           "draws": 2,
-          "losses": 9,
-          "goalDifference": -12
+          "losses": 10,
+          "goalDifference": -13
         },
         {
           "pos": 15,
@@ -59915,34 +60210,41 @@
         {
           "pos": 6,
           "posText": "6",
+          "name": "Mateo Pellegrino",
+          "team": "Fiorentina",
+          "points": 8
+        },
+        {
+          "pos": 7,
+          "posText": "7",
           "name": "Anastasios Douvikas",
           "team": "Como",
           "points": 7
         },
         {
-          "pos": 6,
-          "posText": "6",
-          "name": "Mateo Pellegrino",
-          "team": "Fiorentina",
+          "pos": 7,
+          "posText": "7",
+          "name": "Davide Frattesi",
+          "team": "Lazio",
           "points": 7
         },
         {
-          "pos": 6,
-          "posText": "6",
+          "pos": 7,
+          "posText": "7",
           "name": "Lautaro Martínez",
           "team": "Inter",
           "points": 7
         },
         {
-          "pos": 6,
-          "posText": "6",
+          "pos": 7,
+          "posText": "7",
           "name": "Tijjani Noslin",
           "team": "Lazio",
           "points": 7
         },
         {
-          "pos": 6,
-          "posText": "6",
+          "pos": 7,
+          "posText": "7",
           "name": "Christian Pulisic",
           "team": "Milan",
           "points": 7
