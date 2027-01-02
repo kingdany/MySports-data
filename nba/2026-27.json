@@ -1,7 +1,7 @@
 {
   "competition": "nba",
   "season": "2026-27",
-  "generatedAt": "2027-01-01T23:02:24.5525035+00:00",
+  "generatedAt": "2027-01-02T03:01:15.438053+00:00",
   "events": [
     {
       "id": "nba-2026-27-401909088",
@@ -14030,7 +14030,7 @@
       "venue": "Capital One Arena",
       "city": "Washington",
       "country": "Stati Uniti",
-      "status": "live",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-27",
         "name": "Washington Wizards",
@@ -14043,6 +14043,8 @@
         "shortName": "Spurs",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
       },
+      "homeScore": 101,
+      "awayScore": 120,
       "videos": []
     },
     {
@@ -14055,7 +14057,7 @@
       "venue": "Little Caesars Arena",
       "city": "Detroit",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-8",
         "name": "Detroit Pistons",
@@ -14080,7 +14082,7 @@
       "venue": "Scotiabank Arena",
       "city": "Toronto",
       "country": "Canada",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "espn-28",
         "name": "Toronto Raptors",
@@ -14093,6 +14095,8 @@
         "shortName": "Clippers",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
       },
+      "homeScore": 130,
+      "awayScore": 95,
       "videos": []
     },
     {
@@ -14105,7 +14109,7 @@
       "venue": "Fiserv Forum",
       "city": "Milwaukee",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-15",
         "name": "Milwaukee Bucks",
@@ -14130,7 +14134,7 @@
       "venue": "Toyota Center (Houston)",
       "city": "Houston",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-10",
         "name": "Houston Rockets",
@@ -14160,7 +14164,7 @@
       "venue": "Delta Center",
       "city": "Salt Lake City",
       "country": "Stati Uniti",
-      "status": "scheduled",
+      "status": "live",
       "homeTeam": {
         "id": "espn-26",
         "name": "Utah Jazz",
@@ -16095,7 +16099,15 @@
         "shortName": "Nuggets",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
       },
-      "videos": []
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport Uno"
+        },
+        {
+          "name": "Sky Sport Basket"
+        }
+      ]
     },
     {
       "id": "nba-2026-27-401910315",
@@ -16145,7 +16157,12 @@
         "shortName": "Cavaliers",
         "logoUrl": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
       },
-      "videos": []
+      "videos": [],
+      "broadcasts": [
+        {
+          "name": "Sky Sport Basket"
+        }
+      ]
     },
     {
       "id": "nba-2026-27-401910318",
@@ -32346,10 +32363,10 @@
           "pos": 14,
           "posText": "14",
           "name": "Wizards",
-          "points": 0.353,
+          "points": 0.343,
           "wins": 12,
-          "played": 34,
-          "losses": 22,
+          "played": 35,
+          "losses": 23,
           "group": "Conference Est"
         },
         {
@@ -32366,9 +32383,9 @@
           "pos": 1,
           "posText": "1",
           "name": "Spurs",
-          "points": 0.833,
-          "wins": 30,
-          "played": 36,
+          "points": 0.838,
+          "wins": 31,
+          "played": 37,
           "losses": 6,
           "zone": "nba_playoffs",
           "group": "Conference Ovest"
@@ -32506,10 +32523,10 @@
           "pos": 14,
           "posText": "14",
           "name": "Clippers",
-          "points": 0.182,
+          "points": 0.176,
           "wins": 6,
-          "played": 33,
-          "losses": 27,
+          "played": 34,
+          "losses": 28,
           "group": "Conference Ovest"
         },
         {
