@@ -1,7 +1,7 @@
 {
   "competition": "serie-a",
   "season": "2026-27",
-  "generatedAt": "2027-01-02T17:01:01.3189779+00:00",
+  "generatedAt": "2027-01-02T19:00:50.6622242+00:00",
   "events": [
     {
       "id": "serie-a-2026-27-558629",
@@ -53599,7 +53599,16 @@
       },
       "homeScore": 2,
       "awayScore": 1,
-      "videos": [],
+      "videos": [
+        {
+          "videoId": "-YrzJKzduSE",
+          "title": "Torino-Venezia 2-1: gol e highlights | Serie A",
+          "thumbnailUrl": "https://i.ytimg.com/vi/-YrzJKzduSE/hqdefault.jpg",
+          "publishedAt": "2027-01-02T18:55:07+00:00",
+          "source": "Sky Sport",
+          "duration": "3:23"
+        }
+      ],
       "details": {
         "version": 2,
         "incidents": [
@@ -54284,7 +54293,7 @@
       "title": "Roma - Frosinone",
       "session": "match",
       "startsAt": "2027-01-02T17:00:00+00:00",
-      "status": "scheduled",
+      "status": "finished",
       "homeTeam": {
         "id": "100",
         "name": "AS Roma",
@@ -54297,12 +54306,314 @@
         "shortName": "Frosinone",
         "logoUrl": "https://crests.football-data.org/470.png"
       },
+      "homeScore": 2,
+      "awayScore": 1,
       "videos": [],
-      "broadcasts": [
-        {
-          "name": "DAZN"
+      "details": {
+        "version": 2,
+        "incidents": [
+          {
+            "minute": 21,
+            "type": "yellow",
+            "side": "away",
+            "player": "Gabriele Calvani",
+            "short": "Calvani"
+          },
+          {
+            "minute": 23,
+            "type": "goal",
+            "side": "away",
+            "player": "Antonio Raimondo",
+            "short": "Raimondo"
+          },
+          {
+            "minute": 43,
+            "type": "yellow",
+            "side": "away",
+            "player": "Alessio Zerbin",
+            "short": "Zerbin"
+          },
+          {
+            "minute": 48,
+            "type": "goal",
+            "side": "home",
+            "player": "Matìas Soulè",
+            "short": "Soulè"
+          },
+          {
+            "minute": 52,
+            "type": "goal",
+            "side": "home",
+            "player": "Daniele Ghilardi",
+            "short": "Ghilardi"
+          },
+          {
+            "minute": 53,
+            "type": "yellow",
+            "side": "home",
+            "player": "Bryan Cristante",
+            "short": "Cristante"
+          },
+          {
+            "minute": 71,
+            "type": "yellow",
+            "side": "home",
+            "player": "Daniele Ghilardi",
+            "short": "Ghilardi"
+          },
+          {
+            "minute": 74,
+            "type": "yellow",
+            "side": "away",
+            "player": "Enzo Tchato",
+            "short": "Tchato"
+          },
+          {
+            "minute": 80,
+            "type": "secondYellow",
+            "side": "away",
+            "player": "Enzo Tchato",
+            "short": "Tchato"
+          }
+        ],
+        "home": {
+          "starters": [
+            {
+              "number": 99,
+              "name": "Mile Svilar",
+              "short": "Svilar"
+            },
+            {
+              "number": 5,
+              "name": "Evan Ndicka",
+              "short": "Ndicka"
+            },
+            {
+              "number": 26,
+              "name": "Leonardo Balerdi",
+              "short": "Balerdi"
+            },
+            {
+              "number": 87,
+              "name": "Daniele Ghilardi",
+              "short": "Ghilardi"
+            },
+            {
+              "number": 61,
+              "name": "Niccolò Pisilli",
+              "short": "Pisilli"
+            },
+            {
+              "number": 15,
+              "name": "Marten de Roon",
+              "short": "de Roon"
+            },
+            {
+              "number": 4,
+              "name": "Bryan Cristante",
+              "short": "Cristante"
+            },
+            {
+              "number": 2,
+              "name": "Devyne Rensch",
+              "short": "Rensch"
+            },
+            {
+              "number": 43,
+              "name": "Wesley"
+            },
+            {
+              "number": 14,
+              "name": "Donyell Malen",
+              "short": "Malen"
+            },
+            {
+              "number": 18,
+              "name": "Matìas Soulè",
+              "short": "Soulè"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 45,
+              "in": {
+                "number": 77,
+                "name": "Emanuele Lulli",
+                "short": "Lulli"
+              },
+              "out": {
+                "number": 43,
+                "name": "Wesley"
+              }
+            },
+            {
+              "minute": 45,
+              "in": {
+                "number": 21,
+                "name": "Paulo Dybala",
+                "short": "Dybala"
+              },
+              "out": {
+                "number": 61,
+                "name": "Niccolò Pisilli",
+                "short": "Pisilli"
+              }
+            },
+            {
+              "minute": 74,
+              "in": {
+                "number": 9,
+                "name": "Santiago Castro",
+                "short": "Castro"
+              },
+              "out": {
+                "number": 14,
+                "name": "Donyell Malen",
+                "short": "Malen"
+              }
+            },
+            {
+              "minute": 77,
+              "in": {
+                "number": 17,
+                "name": "Manu Koné",
+                "short": "Koné"
+              },
+              "out": {
+                "number": 18,
+                "name": "Matìas Soulè",
+                "short": "Soulè"
+              }
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "number": 22,
+              "name": "Lorenzo Palmisani",
+              "short": "Palmisani"
+            },
+            {
+              "number": 2,
+              "name": "Giorgio Cittadini",
+              "short": "Cittadini"
+            },
+            {
+              "number": 3,
+              "name": "Gabriele Calvani",
+              "short": "Calvani"
+            },
+            {
+              "number": 79,
+              "name": "Gabriele Bracaglia",
+              "short": "Bracaglia"
+            },
+            {
+              "number": 90,
+              "name": "Enzo Tchato",
+              "short": "Tchato"
+            },
+            {
+              "number": 10,
+              "name": "Romano Schmid",
+              "short": "Schmid"
+            },
+            {
+              "number": 14,
+              "name": "Giacomo Calo",
+              "short": "Calo"
+            },
+            {
+              "number": 73,
+              "name": "Patrizio Masini",
+              "short": "Masini"
+            },
+            {
+              "number": 9,
+              "name": "Antonio Raimondo",
+              "short": "Raimondo"
+            },
+            {
+              "number": 24,
+              "name": "Alessio Zerbin",
+              "short": "Zerbin"
+            },
+            {
+              "number": 7,
+              "name": "Farès Ghedjemis",
+              "short": "Ghedjemis"
+            }
+          ],
+          "substitutions": [
+            {
+              "minute": 65,
+              "in": {
+                "number": 17,
+                "name": "Giorgi Kvernadze",
+                "short": "Kvernadze"
+              },
+              "out": {
+                "number": 24,
+                "name": "Alessio Zerbin",
+                "short": "Zerbin"
+              }
+            },
+            {
+              "minute": 71,
+              "in": {
+                "number": 71,
+                "name": "Aleksa Terzic",
+                "short": "Terzic"
+              },
+              "out": {
+                "number": 79,
+                "name": "Gabriele Bracaglia",
+                "short": "Bracaglia"
+              }
+            },
+            {
+              "minute": 71,
+              "in": {
+                "number": 89,
+                "name": "Tomas Bobcek",
+                "short": "Bobcek"
+              },
+              "out": {
+                "number": 9,
+                "name": "Antonio Raimondo",
+                "short": "Raimondo"
+              }
+            },
+            {
+              "minute": 85,
+              "in": {
+                "number": 5,
+                "name": "Wisdom Amey",
+                "short": "Amey"
+              },
+              "out": {
+                "number": 7,
+                "name": "Farès Ghedjemis",
+                "short": "Ghedjemis"
+              }
+            },
+            {
+              "minute": 85,
+              "in": {
+                "number": 27,
+                "name": "Florian Grillitsch",
+                "short": "Grillitsch"
+              },
+              "out": {
+                "number": 73,
+                "name": "Patrizio Masini",
+                "short": "Masini"
+              }
+            }
+          ]
         }
-      ]
+      }
     },
     {
       "id": "serie-a-2026-27-558475",
@@ -60590,6 +60901,19 @@
         {
           "pos": 3,
           "posText": "3",
+          "name": "Roma",
+          "code": "ROM",
+          "points": 36,
+          "wins": 11,
+          "played": 17,
+          "draws": 3,
+          "losses": 3,
+          "goalDifference": 25,
+          "zone": "champions"
+        },
+        {
+          "pos": 4,
+          "posText": "4",
           "name": "Milan",
           "code": "MIL",
           "points": 35,
@@ -60598,19 +60922,6 @@
           "draws": 5,
           "losses": 1,
           "goalDifference": 16,
-          "zone": "champions"
-        },
-        {
-          "pos": 4,
-          "posText": "4",
-          "name": "Roma",
-          "code": "ROM",
-          "points": 33,
-          "wins": 10,
-          "played": 16,
-          "draws": 3,
-          "losses": 3,
-          "goalDifference": 24,
           "zone": "champions"
         },
         {
@@ -60646,10 +60957,10 @@
           "code": "FRO",
           "points": 27,
           "wins": 8,
-          "played": 16,
+          "played": 17,
           "draws": 3,
-          "losses": 5,
-          "goalDifference": 5
+          "losses": 6,
+          "goalDifference": 4
         },
         {
           "pos": 8,
@@ -60840,6 +61151,13 @@
         {
           "pos": 4,
           "posText": "4",
+          "name": "Antonio Raimondo",
+          "team": "Frosinone",
+          "points": 10
+        },
+        {
+          "pos": 4,
+          "posText": "4",
           "name": "Mateo Pellegrino",
           "team": "Fiorentina",
           "points": 10
@@ -60856,13 +61174,6 @@
           "posText": "5",
           "name": "Francesco Esposito",
           "team": "Inter",
-          "points": 9
-        },
-        {
-          "pos": 5,
-          "posText": "5",
-          "name": "Antonio Raimondo",
-          "team": "Frosinone",
           "points": 9
         },
         {
